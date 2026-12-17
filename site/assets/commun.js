@@ -152,6 +152,11 @@ const V = (() => {
       ["lavande", "Lavande", ["#f6f3fc", "#ffffff", "#6b3fc4"]],
       ["rose", "Rose", ["#fcf4f7", "#ffffff", "#c0306b"]],
       ["sable", "Sable", ["#faf6ef", "#fffdf9", "#a4561a"]],
+      ["peche", "Pêche", ["#fdf4ee", "#ffffff", "#d4572a"]],
+      ["corail", "Corail", ["#fff4f2", "#ffffff", "#e04f3c"]],
+      ["citron", "Citron", ["#fbfaea", "#ffffff", "#8a7a00"]],
+      ["glacier", "Glacier", ["#eef8f9", "#ffffff", "#0a8a9c"]],
+      ["papier", "Papier", ["#f4efe4", "#fbf8f1", "#6b5a2e"]],
       ["contraste", "Contraste", ["#ffffff", "#000000", "#0040c0"]],
     ],
     "Sombres": [
@@ -161,6 +166,13 @@ const V = (() => {
       ["aubergine", "Aubergine", ["#16111d", "#1f1829", "#c09bf5"]],
       ["braise", "Braise", ["#1a1210", "#241916", "#ff8f5a"]],
       ["ardoise", "Ardoise", ["#16181b", "#1f2226", "#b8c0cc"]],
+      ["nuit", "Nuit", ["#0d1024", "#151a35", "#8c9cff"]],
+      ["minuit", "Minuit", ["#08111f", "#0f1b2e", "#5aa2ff"]],
+      ["emeraude", "Émeraude", ["#0a1714", "#10221d", "#2fd3a0"]],
+      ["cerise", "Cerise", ["#1a0d12", "#25131a", "#ff6b8e"]],
+      ["cafe", "Café", ["#17120e", "#211a14", "#d9a066"]],
+      ["neon", "Néon", ["#120a1c", "#1b1029", "#ff4fd8"]],
+      ["terminal", "Terminal", ["#050806", "#0c120e", "#39ff6e"]],
     ],
   };
   const themeActuel = () => localStorage.getItem("veille.theme") || "auto";
