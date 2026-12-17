@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("veille.theme")||"auto"}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tableau de bord — Veille CVE</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f5fbf' stroke-width='2.4'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3C/svg%3E">
+</head>
+<body>
+<main class="large">
+  <div class="titre-page" id="outils">
+    <div>
+      <h1>Tableau de bord</h1>
+      <p class="sous-titre">Vue d'ensemble des nouvelles CVE. Le tableau est enregistré dans ce navigateur.</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn" type="button" id="btn-modifier">Modifier le tableau</button>
+      <button class="btn" type="button" id="btn-ajouter" hidden>+ Ajouter un bloc</button>
+      <button class="btn" type="button" id="btn-affichage" title="Plein écran, sans menus, actualisation automatique">Mode affichage</button>
+      <details class="menu-plus"><summary class="btn">⋯</summary><div>
+        <button class="btn btn-petit" type="button" id="btn-exporter-tb">Exporter le tableau</button>
+        <label class="btn btn-petit">Importer un tableau<input type="file" accept="application/json,.json" id="import-tb" class="visuel-cache"></label>
+        <button class="btn btn-petit" type="button" id="btn-defaut">Tableau par défaut</button>
+      </div></details>
+    </div>
+  </div>
+  <p class="info-site" id="aide-edition" hidden>Glissez un bloc pour le déplacer, tirez son coin en bas à droite pour le redimensionner,
+    ⚙ pour choisir son type, ses catégories et sa période.</p>
+  <div id="bandeau"></div>
+  <div class="tableau-grille" id="grille"><div class="chargement" style="grid-column:1/-1">Chargement…</div></div>
+</main>
+<script src="assets/commun.js"></script>
+<script src="assets/tableau.js"></script>
+<script>Tableau.demarrer().catch((e) => { document.getElementById("grille").innerHTML = `<div class="vide" style="grid-column:1/-1"><h2>Erreur</h2><p>${V.echapper(e.message)}</p></div>`; });</script>
+</body>
+</html>

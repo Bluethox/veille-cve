@@ -14,7 +14,7 @@
   <div class="titre-page">
     <div>
       <h1>Alertes de sécurité</h1>
-      <p class="sous-titre">Vulnérabilités qui concernent les produits que vous avez sélectionnés.</p>
+      <p class="sous-titre">Toutes les vulnérabilités publiées ces 6 derniers mois, à filtrer par période, catégorie, produit ou éditeur.</p>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
       <a class="btn" href="selection.html">Modifier ma sélection</a>
@@ -33,7 +33,7 @@
   const idx = await V.chargerIndex();
   V.afficherMaj(idx);
   V.bandeauEtat(idx, document.getElementById("bandeau"));
-  const liste = Liste.monter({ conteneur: document.getElementById("liste"), periodeDefaut: 30 });
+  const liste = Liste.monter({ conteneur: document.getElementById("liste"), periodeDefaut: "7" });
   V.brancherActualiser(async (i) => { V.bandeauEtat(i, document.getElementById("bandeau")); await liste.recharger(); });
   document.getElementById("btn-exporter").addEventListener("click", V.exporter);
   document.getElementById("fichier-import").addEventListener("change", async (e) => {

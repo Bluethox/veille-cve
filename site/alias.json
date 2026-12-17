@@ -1,0 +1,6 @@
+{
+ "_aide": "Noms usuels des failles (ex. NemesIIS), pour les retrouver avec la barre de recherche. Format : \"Nom\": [\"CVE-AAAA-NNNN\", ...]. Pris en compte à la collecte suivante.",
+ "alias": {
+  "NemesIIS": ["CVE-2026-142748"]
+ }
+}

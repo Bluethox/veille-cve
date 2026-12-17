@@ -19,7 +19,7 @@ concurrency:
 jobs:
   collecte:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
 
@@ -37,32 +37,32 @@ jobs:
             echo "Première collecte : pas encore de données."
           fi
 
-      - name: Collecter (CERT-FR, NVD, CISA KEV, résumés Gemini)
+      - name: Collecter (CERT-FR, NVD, CVE.org, CISA KEV, résumés Gemini)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}   # lecture de CVE.org (dépôt GitHub public)
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_MODEL_SECOURS: ${{ vars.GEMINI_MODEL_SECOURS }}
-          GEMINI_MODEL_TRADUCTION: ${{ vars.GEMINI_MODEL_TRADUCTION }}
           GEMINI_JOURS: ${{ vars.GEMINI_JOURS }}
           SITE_URL: ${{ vars.SITE_URL }}
+          RETENTION_JOURS: ${{ vars.RETENTION_JOURS }}
           DUREE_MAX_MINUTES: "40"
         run: python scripts/update.py
 
       - name: Enregistrer les données (branche « donnees », sans historique)
         if: always()
-        env:
-          TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd site/data
-          [ -f index.json ] || { echo "Rien à enregistrer"; exit 0; }
-          rm -rf .git
-          git init -q -b donnees
-          git add -A
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -qm "Données du $(date -u +'%Y-%m-%d %H:%M') UTC"
-          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" donnees
-          rm -rf .git
+          [ -f site/data/index.json ] || { echo "Rien à enregistrer"; exit 0; }
+          # Commit sans parent construit à partir des objets déjà récupérés : seuls les
+          # fichiers modifiés depuis la collecte précédente sont envoyés à GitHub.
+          export GIT_INDEX_FILE="$RUNNER_TEMP/index-donnees" GIT_DIR="$GITHUB_WORKSPACE/.git"
+          rm -f "$GIT_INDEX_FILE"
+          (cd site/data && git --work-tree=. add -A .)
+          arbre=$(git write-tree)
+          commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit-tree "$arbre" -m "Données du $(date -u +'%Y-%m-%d %H:%M') UTC")
+          git push -qf origin "$commit:refs/heads/donnees"
 
       - uses: actions/upload-pages-artifact@v3
         with:

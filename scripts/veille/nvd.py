@@ -3,14 +3,27 @@ from __future__ import annotations
 
 import os
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode
+from zoneinfo import ZoneInfo
 
 from .common import HttpError, http_json, iso, log, maintenant
 
 API = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 FENETRE_MAX = timedelta(days=119)   # l'API refuse les plages de plus de 120 jours
 PAR_PAGE = 2000
+PARIS = ZoneInfo("Europe/Paris")
+
+
+def jour_paris(horodatage: str | None) -> str | None:
+    """Date (AAAA-MM-JJ) en heure de Paris d'un horodatage NVD exprimé en UTC."""
+    if not horodatage:
+        return None
+    try:
+        d = datetime.fromisoformat(horodatage[:19]).replace(tzinfo=timezone.utc)
+    except ValueError:
+        return horodatage[:10] or None
+    return d.astimezone(PARIS).date().isoformat()
 
 
 class Nvd:
@@ -79,26 +92,32 @@ def _cvss(metrics: dict) -> dict | None:
     return None
 
 
-def _cpes(cve: dict) -> tuple[list[str], list[list]]:
-    """CPE vulnérables : (préfixes vendeur/produit/version, plages de versions)."""
+def _cpes(cve: dict) -> tuple[list[str], list[list], list[str]]:
+    """CPE de la CVE : (préfixes vulnérables vendeur/produit/version, plages de versions,
+    plateformes). Les plateformes sont les CPE « non vulnérables » d'une configuration :
+    le système sur lequel tourne le produit vulnérable (ex. Windows Server pour .NET)."""
     prefixes: list[str] = []
     plages: list[list] = []
+    plateformes: list[str] = []
     for conf in cve.get("configurations") or []:
         for node in conf.get("nodes") or []:
             for m in node.get("cpeMatch") or []:
-                if not m.get("vulnerable"):
-                    continue
                 parts = m.get("criteria", "").lower().split(":")
                 if len(parts) < 6:
                     continue
                 p = ":".join(parts[:6])
+                if not m.get("vulnerable"):
+                    if p not in plateformes:
+                        plateformes.append(p)
+                    continue
                 if p not in prefixes:
                     prefixes.append(p)
                 plage = [p, m.get("versionStartIncluding", ""), m.get("versionStartExcluding", ""),
                          m.get("versionEndIncluding", ""), m.get("versionEndExcluding", "")]
-                if plage not in plages and len(plages) < 150:
+                if plage not in plages and len(plages) < 60:
                     plages.append(plage)
-    return prefixes[:300], plages
+    plateformes = [p for p in plateformes if p not in prefixes]
+    return prefixes[:80], plages, plateformes[:40]
 
 
 def extraire(cve: dict) -> dict:
@@ -115,12 +134,12 @@ def extraire(cve: dict) -> dict:
                 cwe.append(v)
     refs = []
     for r in cve.get("references") or []:
-        if r.get("url") and len(refs) < 40:
+        if r.get("url") and len(refs) < 30:
             refs.append({"url": r["url"], "tags": r.get("tags") or []})
-    prefixes, plages = _cpes(cve)
+    prefixes, plages, plateformes = _cpes(cve)
     return {
         "id": cve["id"],
-        "publie": (cve.get("published") or "")[:10] or None,
+        "publie": jour_paris(cve.get("published")),
         "modifie": (cve.get("lastModified") or "")[:19] or None,
         "statut_nvd": cve.get("vulnStatus", ""),
         "description": desc,
@@ -129,6 +148,8 @@ def extraire(cve: dict) -> dict:
         "references": refs,
         "cpes": prefixes,
         "plages": plages,
+        "plateformes": plateformes,
+        "rejetee": cve.get("vulnStatus") == "Rejected",
     }
 
 

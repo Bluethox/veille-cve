@@ -47,6 +47,17 @@ PRODUITS = [
 SEVS = [(9.8, "CRITICAL"), (7.8, "HIGH"), (5.5, "MEDIUM"), (3.1, "LOW")]
 CVES = [cve(i, *PRODUITS[i % len(PRODUITS)], jours=(i * 3) % 700, score=SEVS[i % 4][0], sev=SEVS[i % 4][1])
         for i in range(1, 400)]
+# CVE du jour, pas encore analysée par le NVD (pas de CPE) : produit connu par CVE.org
+CVES.append(cve(500, None, "Windows SMB Server Remote Code Execution Vulnerability.", 0, 8.8, "HIGH"))
+# Faille .NET : Windows Server n'est que la plateforme ; site dédié nemesiis.org
+_n = cve(501, "cpe:2.3:a:microsoft:.net_framework:4.8:*:*:*:*:*:*:*", "Code injection in .NET Framework allows remote code execution.", 1, 9.8, "CRITICAL")
+_n["cve"]["configurations"][0]["nodes"].append({"cpeMatch": [{"vulnerable": False, "criteria": "cpe:2.3:o:microsoft:windows_server_2022:-:*:*:*:*:*:*:*"}]})
+_n["cve"]["references"].append({"url": "https://nemesiis.org/", "tags": []})
+CVES.append(_n)
+CNA = {
+    "CVE-2026-00500": ("Windows SMB Server Remote Code Execution Vulnerability", [["Microsoft", "Windows Server 2025"], ["Microsoft", "Windows 11 Version 25H2"]]),
+    "CVE-2026-00006": ("Unrelated product flaw", [["Acme Corp.", "Unrelated"]]),
+}
 
 BULLETINS = {
     "CERTFR-2026-AVI-0001": {"title": "Multiples vulnérabilités dans le noyau Linux de Debian",
@@ -101,13 +112,14 @@ def http(url, **kw):
         sel = [c for c in CVES if d0 <= common.parse_date(c["cve"][champ]) <= d1]
         s = int(q.get("startIndex", 0)); n = int(q.get("resultsPerPage", 2000))
         return json.dumps({"totalResults": len(sel), "vulnerabilities": sel[s:s + n]}).encode()
+    if "cvelistV5" in url:
+        cid = url.rsplit("/", 1)[1][:-5]
+        titre, aff = CNA.get(cid, ("", [["Acme", "Produit"]]))
+        return json.dumps({"cveMetadata": {"cveId": cid, "state": "PUBLISHED", "assignerShortName": "test"},
+                           "containers": {"cna": {"title": titre, "affected": [{"vendor": v, "product": p} for v, p in aff]}}}).encode()
     if "generativelanguage" in url:
         corps = json.loads(kw["data"])
         entrees = json.loads(corps["contents"][0]["parts"][0]["text"])
-        if "traduis" in corps["systemInstruction"]["parts"][0]["text"]:
-            rep = {e["id"]: {"titre": f"Titre traduit {e['id']}", "description": "Description traduite : " + e["description"][:60],
-                             "action_kev": "Appliquer les mesures de l'éditeur." if e.get("action_kev") else ""} for e in entrees}
-            return json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(rep)}]}}]}).encode()
         rep = {e["id"]: {"titre": f"Titre simulé {e['id']}", "resume": "Résumé simulé de la faille.",
                          "impact": "Exécution de code.", "versions": "7.0.0 à 7.4.4", "correctif": "Mettre à jour en 7.4.5.",
                          "contournement": "", "priorite": "Haute"} for e in entrees}
@@ -116,8 +128,8 @@ def http(url, **kw):
 
 
 common.http = http
-import veille.certfr, veille.nvd, veille.kev, veille.gemini  # noqa: E401,E402
-for mod in (veille.certfr, veille.kev, veille.gemini):
+import veille.certfr, veille.nvd, veille.kev, veille.gemini, veille.cvelist  # noqa: E401,E402
+for mod in (veille.certfr, veille.kev, veille.gemini, veille.cvelist):
     mod.http = http
 veille.certfr.PAUSE = 0
 import os  # noqa: E402

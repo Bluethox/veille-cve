@@ -2,12 +2,22 @@
 "use strict";
 
 const Liste = (() => {
-  const PERIODES = [[7, "7 derniers jours"], [30, "30 derniers jours"], [90, "90 derniers jours"], [365, "1 an"], [730, "2 ans"]];
+  const PERIODES = [["aujourdhui", "Aujourd'hui"], ["hier", "Hier"], ["7", "7 derniers jours"], ["30", "30 derniers jours"],
+    ["90", "90 derniers jours"], ["183", "6 mois"]];
+  const PERIMETRES = [["toutes", "Toutes les CVE"], ["selection", "Ma sélection"], ["catalogue", "Produits du catalogue"]];
+  /* Jours [du, au] (AAAA-MM-JJ, heure de Paris) couverts par une période. */
+  function bornes(periode) {
+    if (periode === "aujourdhui") return [V.jourParis(), null];
+    if (periode === "hier") { const h = V.jourParis(-1); return [h, h]; }
+    return [V.jourParis(-(Number(periode) || 30) + 1), null];
+  }
   const TAILLES = [10, 25, 50, 100, 250, 500, 1000];
   const { echapper, el, ICONES } = V;
 
-  function monter({ conteneur, produitFixe = null, periodeDefaut = 30 }) {
+  function monter({ conteneur, produitFixe = null, periodeDefaut = "7" }) {
+    periodeDefaut = String(periodeDefaut);
     let cat = null;
+    let eds = { liste: [], noms: new Map() };
     let alertes = [];
     let base = V.repereVisite();
     const etat = lireUrl();
@@ -15,9 +25,14 @@ const Liste = (() => {
     function lireUrl() {
       const u = new URLSearchParams(location.search);
       const taille = Number(u.get("taille")) || V.lire(V.CLES.taille, 25);
+      const periode = u.get("periode") || periodeDefaut;
+      const perimetre = u.get("perimetre") || V.lire(V.CLES.perimetre, "toutes");
       return {
         q: u.get("q") || "",
-        periode: Number(u.get("periode")) || periodeDefaut,
+        periode: PERIODES.some(([v]) => v === periode) ? periode : periodeDefaut,
+        perimetre: PERIMETRES.some(([v]) => v === perimetre) ? perimetre : "toutes",
+        categorie: u.get("categorie") || "",
+        editeur: u.get("editeur") || "",
         produit: u.get("produit") || "",
         sev: u.get("sev") || "",
         statut: u.get("statut") || "",
@@ -32,7 +47,12 @@ const Liste = (() => {
       if (produitFixe) u.set("id", produitFixe);
       if (etat.q) u.set("q", etat.q);
       if (etat.periode !== periodeDefaut) u.set("periode", etat.periode);
-      if (etat.produit && !produitFixe) u.set("produit", etat.produit);
+      if (!produitFixe) {
+        if (etat.perimetre !== "toutes") u.set("perimetre", etat.perimetre);
+        if (etat.categorie) u.set("categorie", etat.categorie);
+        if (etat.editeur) u.set("editeur", etat.editeur);
+        if (etat.produit) u.set("produit", etat.produit);
+      }
       if (etat.sev) u.set("sev", etat.sev);
       if (etat.statut) u.set("statut", etat.statut);
       if (etat.kev) u.set("kev", "1");
@@ -47,9 +67,13 @@ const Liste = (() => {
     conteneur.innerHTML = `
       <form class="filtres" role="search" onsubmit="return false">
         <label class="champ recherche">Rechercher
-          <input type="search" name="q" placeholder="Texte, numéro de CVE, produit…" autocomplete="off">${ICONES.loupe}</label>
+          <input type="search" name="q" placeholder="Texte, CVE, produit, éditeur, nom de faille…" autocomplete="off">${ICONES.loupe}</label>
         <label class="champ">Période<select name="periode">${PERIODES.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>
+        <label class="champ ${produitFixe ? "cache" : ""}">Périmètre<select name="perimetre">${PERIMETRES.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select></label>
+        <label class="champ ${produitFixe ? "cache" : ""}">Catégorie<select name="categorie"></select></label>
         <label class="champ ${produitFixe ? "cache" : ""}">Produit<select name="produit"></select></label>
+        <label class="champ ${produitFixe ? "cache" : ""}">Éditeur<input type="search" name="editeur" list="liste-editeurs" placeholder="Tous" autocomplete="off"></label>
+        <datalist id="liste-editeurs"></datalist>
         <label class="champ">Sévérité<select name="sev">
           <option value="">Toutes</option><option value="C">Critique</option>
           <option value="H">Haute et plus</option><option value="M">Moyenne et plus</option></select></label>
@@ -74,7 +98,10 @@ const Liste = (() => {
 
     function remplirFormulaire() {
       form.q.value = etat.q;
-      form.periode.value = String(etat.periode);
+      form.periode.value = etat.periode;
+      form.perimetre.value = etat.perimetre;
+      form.editeur.value = etat.editeur;
+      if (cat) form.categorie.value = etat.categorie;
       form.sev.value = etat.sev;
       form.statut.value = etat.statut;
       form.kev.checked = etat.kev;
@@ -82,28 +109,61 @@ const Liste = (() => {
       if (cat) form.produit.value = etat.produit;
     }
 
+    function remplirCategories() {
+      form.categorie.innerHTML = `<option value="">Toutes</option>` +
+        cat.categories.map((c) => `<option value="${echapper(c)}">${echapper(c)}</option>`).join("") +
+        `<option value="__hors">Hors catalogue</option>`;
+      if (etat.categorie && etat.categorie !== "__hors" && !cat.categories.includes(etat.categorie)) etat.categorie = "";
+      form.categorie.value = etat.categorie;
+    }
     function remplirProduits() {
       const sel = V.selection();
-      const opts = cat.produits.filter((p) => sel.has(p.id));
-      form.produit.innerHTML = `<option value="">Tous mes produits (${opts.length})</option>` +
-        opts.map((p) => `<option value="${p.id}">${echapper(p.nom)}</option>`).join("");
-      if (etat.produit && !sel.has(etat.produit)) etat.produit = "";
+      const visibles = cat.produits.filter((p) =>
+        (etat.perimetre !== "selection" || sel.has(p.id)) && (!etat.categorie || p.categorie === etat.categorie));
+      const groupes = cat.categories.map((c) => [c, visibles.filter((p) => p.categorie === c)]).filter(([, l]) => l.length);
+      form.produit.innerHTML = `<option value="">Tous</option>` + groupes.map(([c, l]) =>
+        `<optgroup label="${echapper(c)}">${l.map((p) => `<option value="${p.id}">${echapper(p.nom)}${sel.has(p.id) ? " ✓" : ""}</option>`).join("")}</optgroup>`).join("");
+      form.produit.disabled = etat.categorie === "__hors";
+      if (etat.produit && !visibles.some((p) => p.id === etat.produit)) etat.produit = "";
       form.produit.value = etat.produit;
+    }
+    function remplirEditeurs() {
+      conteneur.querySelector("#liste-editeurs").innerHTML =
+        eds.liste.slice(0, 3000).map(([, n, c]) => `<option value="${echapper(n)}">${V.nombre(c)} CVE</option>`).join("");
     }
 
     // ------------------------------------------------------------- filtrage
+    /* Produits acceptés (null = pas de contrainte de produit). */
     function produitsActifs() {
       if (produitFixe) return new Set([produitFixe]);
       if (etat.produit) return new Set([etat.produit]);
-      return V.selection();
+      let l = null;
+      if (etat.perimetre === "selection") l = cat.produits.filter((p) => V.selection().has(p.id));
+      else if (etat.perimetre === "catalogue") l = cat.produits;
+      if (etat.categorie && etat.categorie !== "__hors") l = (l || cat.produits).filter((p) => p.categorie === etat.categorie);
+      return l ? new Set(l.map((p) => p.id)) : null;
     }
+    /* Clés d'éditeur correspondant au texte saisi (nom exact de la liste, sinon morceau de nom). */
+    function editeursActifs() {
+      if (!etat.editeur) return null;
+      const exact = eds.liste.find(([, n]) => n.toLowerCase() === etat.editeur.toLowerCase());
+      if (exact) return new Set([exact[0]]);
+      const t = V.cleTexte(etat.editeur);
+      return new Set(eds.liste.filter(([k, n]) => k.includes(t) || V.cleTexte(n).includes(t)).map(([k]) => k));
+    }
+    const nomEditeur = (k) => eds.noms.get(k) || k;
     function filtrer() {
       const prods = produitsActifs();
+      const hors = !produitFixe && etat.categorie === "__hors";
+      const edsOk = produitFixe ? null : editeursActifs();
+      const [du, au] = bornes(etat.periode);
       const suivi = V.suivi();
       const mots = etat.q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/\s+/).filter(Boolean);
       const sevOk = { "": null, C: ["C"], H: ["C", "H"], M: ["C", "H", "M"] }[etat.sev];
       return alertes.filter((a) => {
-        if (!a.p.some((p) => prods.has(p))) return false;
+        if (a.d < du || (au && a.d > au)) return false;
+        if (hors ? a.p.length : prods && !a.p.some((p) => prods.has(p))) return false;
+        if (edsOk && !(a.e || []).some((k) => edsOk.has(k))) return false;
         if (sevOk && !sevOk.includes(a.v)) return false;
         if (etat.kev && !a.k) return false;
         if (etat.nouveaux && !(base && a.n > base)) return false;
@@ -113,7 +173,8 @@ const Liste = (() => {
         }
         if (mots.length) {
           if (!a._txt) {
-            a._txt = [a.id, a.t, ...(a.c || []), ...a.p.map((p) => (cat.parId[p] || {}).nom || p)]
+            a._txt = [a.id, a.t, a.a, a.m, ...(a.c || []), ...a.p.map((p) => (cat.parId[p] || {}).nom || p),
+              ...(a.e || []).map(nomEditeur)]
               .join(" ").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
           }
           if (!mots.every((m) => a._txt.includes(m))) return false;
@@ -129,9 +190,11 @@ const Liste = (() => {
       const prods = a.p.map((p) => cat.parId[p]).filter(Boolean);
       return `<li><a class="alerte" href="alerte.html?id=${encodeURIComponent(a.id)}">
         ${V.badgeSeverite(a)}
-        <div><span class="titre">${echapper(a.t)}</span>
+        <div><span class="titre">${a.a ? `<span class="nom-faille">${echapper(a.a)}</span> ` : ""}${echapper(a.t)}</span>
           <div class="meta"><span class="cve">${echapper(a.id)}</span>
             ${prods.map((p) => `<span class="badge badge-produit">${echapper(p.nom)}</span>`).join("")}
+            ${prods.length ? "" : (a.e || []).slice(0, 3).map((k) => `<span class="badge badge-editeur">${echapper(nomEditeur(k))}</span>`).join("")}
+            ${!prods.length && !(a.e || []).length ? `<span class="badge badge-editeur" title="Éditeur pas encore connu">Non classée</span>` : ""}
             ${a.c ? `<span class="badge badge-source">CERT-FR</span>` : ""}
             ${a.r
               ? `<span class="badge badge-resume" title="Résumé en français disponible">✓ Résumé</span>`
@@ -162,7 +225,7 @@ const Liste = (() => {
 
     function rendre() {
       const sel = V.selection();
-      if (!produitFixe && sel.size === 0) {
+      if (!produitFixe && etat.perimetre === "selection" && sel.size === 0) {
         stats.innerHTML = "";
         pags.forEach((p) => (p.innerHTML = ""));
         zone.innerHTML = `<div class="vide"><h2>Aucun produit sélectionné</h2>
@@ -179,11 +242,13 @@ const Liste = (() => {
       const suivi = V.suivi();
 
       const crit = res.filter((a) => a.v === "C").length;
+      const prodsCat = res.filter((a) => a.p.length).length;
       const kev = res.filter((a) => a.k).length;
       const nouv = base ? res.filter((a) => a.n > base).length : 0;
       const atraiter = res.filter((a) => suivi[a.id] && suivi[a.id].statut === "a_traiter").length;
       stats.innerHTML = `
         <div class="stat"><b>${V.nombre(total)}</b><span>alertes</span></div>
+        ${produitFixe ? "" : `<div class="stat"><b>${V.nombre(prodsCat)}</b><span>sur des produits du catalogue</span></div>`}
         <div class="stat"><b>${V.nombre(crit)}</b><span>critiques</span></div>
         <div class="stat"><b>${V.nombre(kev)}</b><span>activement exploitées</span></div>
         <div class="stat"><b>${V.nombre(nouv)}</b><span>nouvelles depuis ma visite</span></div>
@@ -227,7 +292,14 @@ const Liste = (() => {
         minuterie = setTimeout(() => { etat.q = t.value.trim(); etat.page = 1; ecrireUrl(false); rendre(); }, 180);
         return;
       }
-      if (t.name === "periode") { etat.periode = Number(t.value); etat.page = 1; ecrireUrl(false); charger(); return; }
+      if (t.name === "editeur") {
+        clearTimeout(minuterie);
+        minuterie = setTimeout(() => { etat.editeur = t.value.trim(); etat.page = 1; ecrireUrl(false); rendre(); }, 250);
+        return;
+      }
+      if (t.name === "periode") { etat.periode = t.value; etat.page = 1; ecrireUrl(false); charger(); return; }
+      if (t.name === "perimetre") { etat.perimetre = t.value; V.ecrire(V.CLES.perimetre, t.value); remplirProduits(); }
+      if (t.name === "categorie") { etat.categorie = t.value; remplirProduits(); }
       if (t.name === "produit") etat.produit = t.value;
       if (t.name === "sev") etat.sev = t.value;
       if (t.name === "statut") etat.statut = t.value;
@@ -238,8 +310,9 @@ const Liste = (() => {
       rendre();
     });
     form.querySelector("[data-reinit]").addEventListener("click", () => {
-      Object.assign(etat, { q: "", periode: periodeDefaut, produit: "", sev: "", statut: "", kev: false, nouveaux: false, page: 1 });
+      Object.assign(etat, { q: "", periode: periodeDefaut, categorie: "", editeur: "", produit: "", sev: "", statut: "", kev: false, nouveaux: false, page: 1 });
       remplirFormulaire();
+      if (cat) remplirProduits();
       ecrireUrl(false);
       charger();
     });
@@ -266,13 +339,14 @@ const Liste = (() => {
     window.addEventListener("popstate", () => {
       Object.assign(etat, lireUrl());
       remplirFormulaire();
+      if (cat && !produitFixe) remplirProduits();
       charger();
     });
 
     async function charger() {
       zone.innerHTML = `<div class="chargement">Chargement des alertes…</div>`;
       try {
-        alertes = await V.chargerAlertes(etat.periode);
+        alertes = await V.chargerAlertes(bornes(etat.periode)[0]);
         rendre();
       } catch (e) {
         zone.innerHTML = `<div class="vide"><h2>Impossible de charger les alertes</h2><p>${echapper(e.message)}</p></div>`;
@@ -280,8 +354,8 @@ const Liste = (() => {
     }
 
     async function demarrer() {
-      cat = await V.chargerCatalogue();
-      if (!produitFixe) remplirProduits();
+      [cat, eds] = await Promise.all([V.chargerCatalogue(), produitFixe ? eds : V.chargerEditeurs()]);
+      if (!produitFixe) { remplirCategories(); remplirProduits(); remplirEditeurs(); }
       remplirFormulaire();
       await charger();
     }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mise à jour des données de veille : CERT-FR, NVD, CISA KEV, résumés Gemini.
+"""Mise à jour des données de veille : CERT-FR, NVD, CVE.org, CISA KEV, résumés Gemini.
 
 Lancé toutes les heures par GitHub Actions. Peut aussi être lancé à la main :
     python scripts/update.py --minutes 10
@@ -14,13 +14,19 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from veille import certfr, gemini, kev, nvd, sorties  # noqa: E402
+from veille import certfr, cvelist, gemini, kev, nvd, sorties  # noqa: E402
 from veille.catalogue import Catalogue  # noqa: E402
 from veille.common import (ERREURS, Echeance, ecrire_json, erreur, iso, lire_json,  # noqa: E402
                            log, maintenant, parse_date)
 
 RACINE = Path(__file__).resolve().parent.parent
-RETENTION_JOURS = int(os.environ.get("RETENTION_JOURS", "730"))
+RETENTION_JOURS = int(os.environ.get("RETENTION_JOURS", "") or "183")  # 6 mois
+# Version du format des données : la changer relance le parcours complet de l'historique.
+# 2 : toutes les CVE (plus seulement celles du catalogue), 6 mois, CVE.org.
+SCHEMA = 2
+# Un bulletin CERT-FR qui cite beaucoup de CVE anciennes (noyau Linux, bibliothèques
+# tierces) n'ajoute ces CVE que s'il concerne un produit du catalogue.
+MAX_CVE_BULLETIN_HORS_CATALOGUE = 25
 
 
 class Stockage:
@@ -109,6 +115,13 @@ def main() -> int:
     # CERT-FR et NVD pour retrouver les alertes passées des nouveaux produits. Les fiches,
     # résumés et traductions déjà enregistrés sont conservés.
     empreinte_cat = cat.empreinte()
+    if etat.get("schema") != SCHEMA:
+        log(f"Nouveau format de données ({SCHEMA}) : parcours complet de l'historique")
+        etat["catalogue"] = None
+        etat["schema"] = SCHEMA
+        for r in st.recs.values():
+            if r.pop("traduction", None) is not None:  # traductions abandonnées
+                st.sales.add(r["id"])
     if etat.get("catalogue") != empreinte_cat:
         if st.recs:
             log("Catalogue modifié : nouveau parcours de l'historique")
@@ -130,6 +143,10 @@ def main() -> int:
         kev_data = kev.charger()
         if kev_data is not None:
             sources["kev"] = {"ok": iso(maintenant()), "n": len(kev_data)}
+            # Failles anciennes ajoutées récemment au catalogue KEV : alertes du jour
+            for cid, k in kev_data.items():
+                if cid not in st.recs and (k.get("ajout") or "") >= limite.date().isoformat():
+                    st.obtenir(cid)
 
     # -------------------------------------------------------------- CERT-FR
     ecf = etat.setdefault("certfr", {})
@@ -141,13 +158,14 @@ def main() -> int:
         if d and d < limite:
             return
         prods = cat.par_certfr(certfr.texte_correspondance(b))
-        if not prods:
-            return
         b["produits"] = prods
         st.bulletins[b["ref"]] = b
         st.bulletins_sales.add(b["ref"])
         ids = b["cves"] or [b["ref"]]  # bulletin sans CVE : il devient lui-même une alerte
+        creer = bool(prods) or len(ids) <= MAX_CVE_BULLETIN_HORS_CATALOGUE
         for cid in ids:
+            if cid not in st.recs and not creer:
+                continue
             r = st.obtenir(cid)
             if b["ref"] not in r["certfr"]:
                 r["certfr"].append(b["ref"])
@@ -204,22 +222,26 @@ def main() -> int:
     api = nvd.Nvd()
 
     def fusionner(ex: dict) -> None:
-        r = st.obtenir(ex["id"])
-        if r.get("fiche") and r.get("modifie") == ex["modifie"]:
+        r = st.recs.get(ex["id"])
+        if r and r.get("nvd") and r.get("modifie") == ex["modifie"] and r.get("publie") == ex["publie"]:
             return
+        r = st.obtenir(ex["id"])
         r.update(ex)
         r["nvd"] = True
 
+    jour_limite = limite.date().isoformat()
+
     def traiter_cve(cve: dict) -> None:
+        """Toutes les CVE publiées dans la période de conservation sont gardées."""
         cid = cve.get("id")
         if not cid:
             return
-        if cid in st.recs:
-            fusionner(nvd.extraire(cve))
-            return
         ex = nvd.extraire(cve)
-        prods = cat.par_cpe(ex["cpes"]) if ex["cpes"] else cat.par_motscles(ex["description"])
-        if prods:
+        if ex["rejetee"]:
+            if cid in st.recs:
+                st.supprimer(cid)
+            return
+        if cid in st.recs or (ex["publie"] or "") >= jour_limite:
             fusionner(ex)
 
     if not args.sans_reseau:
@@ -260,6 +282,29 @@ def main() -> int:
         st.enregistrer()
         sauver_etat()
 
+    # -------------------------------------------------------------- CVE.org
+    # Éditeur, produits et titre déclarés par l'éditeur : disponibles dès la publication,
+    # bien avant l'analyse du NVD. Les CVE récentes sont relues deux fois par jour.
+    if not args.sans_reseau:
+        try:
+            semaine = (maintenant() - timedelta(days=7)).date().isoformat()
+            il_y_a_12h = iso(maintenant() - timedelta(hours=12))
+            a_lire = [r for r in st.recs.values()
+                      if r["id"].startswith("CVE-") and not r.get("sans_cve")
+                      and (not r.get("cna") or ((r.get("date") or r.get("publie") or "") >= semaine
+                                                and r["cna"].get("le", "") < il_y_a_12h))]
+            a_lire.sort(key=lambda r: (r.get("cna") is None, r.get("date") or r.get("publie") or ""), reverse=True)
+            lues = cvelist.recuperer([r["id"] for r in a_lire], ech, marge=min(900, args.minutes * 60 * 0.35))
+            for cid, fiche in lues.items():
+                st.recs[cid]["cna"] = fiche
+                st.sales.add(cid)
+            reste = len(a_lire) - len(lues)
+            log(f"CVE.org : {len(lues)} fiches lues, {reste} en attente")
+            sources["cveorg"] = {"ok": iso(maintenant()), "en_attente": reste}
+        except Exception as e:  # noqa: BLE001
+            erreur(f"CVE.org : {e}")
+        st.enregistrer()
+
     # --------------------------------------------- KEV, produits, rétention
     if kev_data is not None:
         for cid, r in st.recs.items():
@@ -283,7 +328,7 @@ def main() -> int:
                 dates.append(b["date"])
         if r.get("kev", {}).get("ajout") and r["kev"]["ajout"] >= limite.date().isoformat():
             dates.append(r["kev"]["ajout"])
-        if not prods or not dates:
+        if not dates or r.get("rejetee") or (r.get("cna") or {}).get("etat") == "REJECTED":
             st.supprimer(cid)
             continue
         date = min(dates)
@@ -306,6 +351,8 @@ def main() -> int:
         recent = (maintenant() - timedelta(days=jours)).date().isoformat() if jours else ""
         sans, perimees = [], []
         for r in st.recs.values():
+            if not r["produits"]:  # résumés réservés aux produits du catalogue
+                continue
             if recent and r["date"] < recent and not r.get("kev"):
                 continue
             e = gemini.entree(r, st.bulletins, [noms[p] for p in r["produits"]])
@@ -323,34 +370,16 @@ def main() -> int:
                 st.sales.add(r["id"])
         log(f"Gemini : {faites} fiches générées, {len(sans)} sans résumé avant ce passage")
 
-        # Traduction des titres et descriptions NVD (peu coûteux : ~40 alertes par appel),
-        # d'abord les alertes sans résumé, de la plus récente à la plus ancienne.
-        a_traduire = []
-        for r in st.recs.values():
-            if r.get("sans_cve") or not r.get("description"):
-                continue
-            e = gemini.entree_traduction(r)
-            if (r.get("traduction") or {}).get("empreinte") != gemini.empreinte(e):
-                a_traduire.append((r, e))
-        a_traduire.sort(key=lambda x: (0 if x[0].get("fiche") else 1, x[0]["date"]), reverse=True)
-        modeles_trad = (os.environ.get("GEMINI_MODEL_TRADUCTION", "").strip() or gemini.MODELES_TRADUCTION).split(",")
-        gt = gemini.Gemini(modeles_trad[0].strip(), ",".join(modeles_trad[1:]))
-        traduites = gemini.traduire(gt, a_traduire, ech, int(os.environ.get("GEMINI_MAX_APPELS_TRADUCTION", "12") or 12))
-        for r, _ in a_traduire:
-            if r.get("traduction"):
-                st.sales.add(r["id"])
-        log(f"Gemini : {traduites} descriptions traduites, {len(a_traduire) - traduites} en attente")
         sources["gemini"] = {"ok": iso(maintenant()), "modele": g.modele, "jours": jours,
-                             "en_attente": max(0, len(sans) - faites),
-                             "a_traduire": max(0, len(a_traduire) - traduites)}
+                             "en_attente": max(0, len(sans) - faites)}
 
     st.enregistrer()
 
     # -------------------------------------------------------------- sorties
     recs = list(st.recs.values())
-    mois = sorties.ecrire_listes(dossier, recs, st.bulletins)
+    mois = sorties.ecrire_listes(dossier, recs, st.bulletins, sorties.lire_alias(RACINE / "site" / "alias.json"))
     sorties.ecrire_rss(dossier, recs, st.bulletins, cat, site_url())
-    sans_fiche = sum(1 for r in recs if not r.get("fiche"))
+    sans_fiche = sum(1 for r in recs if r["produits"] and not r.get("fiche"))
     sorties.ecrire_index(dossier, mois, recs, etat, {
         "sources": sources,
         "historique": {"certfr": bool(ecf.get("historique_fini")), "nvd": bool(env.get("historique_fini"))},

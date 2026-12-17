@@ -7,6 +7,9 @@ const V = (() => {
     suivi: "veille.suivi",
     taille: "veille.taille",
     visite: "veille.derniere_visite",
+    perimetre: "veille.perimetre",
+    tableau: "veille.tableau",
+    logo: "veille.logo",
   };
 
   // ---------------------------------------------------------------- stockage
@@ -57,6 +60,20 @@ const V = (() => {
     return isNaN(d) ? s : d.toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
   };
   const nombre = (n) => Number(n || 0).toLocaleString("fr-FR");
+  /* Date AAAA-MM-JJ en heure de Paris, décalée de `jours` (négatif = passé). */
+  const FMT_PARIS = new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit" });
+  function jourParis(jours = 0, base = new Date()) {
+    return FMT_PARIS.format(new Date(base.getTime() + jours * 86400000));
+  }
+  /* Premier jour de la semaine (lundi) et du mois, en heure de Paris. */
+  function debutSemaine() {
+    const auj = jourParis();
+    const jour = new Date(auj + "T12:00:00Z").getUTCDay(); // 0 = dimanche
+    return jourParis(-((jour + 6) % 7));
+  }
+  const debutMois = () => jourParis().slice(0, 8) + "01";
+  /* Clé d'éditeur, comme la collecte (scripts/veille/editeurs.py), pour la recherche. */
+  const cleTexte = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^0-9a-z]+/g, "");
   function echapper(s) {
     return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   }
@@ -115,10 +132,9 @@ const V = (() => {
     }
     return catalogue;
   }
-  /* Charge les listes mensuelles nécessaires pour couvrir `jours` jours. */
-  async function chargerAlertes(jours) {
+  /* Charge les listes mensuelles des alertes datées à partir du jour `limite` (AAAA-MM-JJ). */
+  async function chargerAlertes(limite) {
     const idx = await chargerIndex();
-    const limite = new Date(Date.now() - jours * 86400000).toISOString().slice(0, 10);
     const mois = idx.mois.filter((m) => m.m >= limite.slice(0, 7));
     const v = encodeURIComponent(idx.maj || jeton);
     const listes = await Promise.all(mois.map(async (m) => {
@@ -127,6 +143,16 @@ const V = (() => {
       return moisCache.get(cle);
     }));
     return listes.flat().filter((a) => a.d >= limite);
+  }
+  let editeurs = null;
+  /* Éditeurs connus : Map clé → nom affiché, et liste triée par nombre de CVE. */
+  async function chargerEditeurs() {
+    if (!editeurs) {
+      const v = encodeURIComponent((await chargerIndex()).maj || jeton);
+      const liste = await json(`data/editeurs.json?v=${v}`).catch(() => []);
+      editeurs = { liste, noms: new Map(liste.map(([k, n]) => [k, n])) };
+    }
+    return editeurs;
   }
   const cheminCve = (id) => {
     const p = id.split("-");
@@ -139,6 +165,43 @@ const V = (() => {
   async function chargerBulletin(ref) {
     const v = encodeURIComponent((await chargerIndex()).maj || jeton);
     return json(`data/certfr/${ref}.json?v=${v}`);
+  }
+
+  // ------------------------------------------------------------------ logo
+  /* Logo personnalisé, choisi depuis le panneau des thèmes. Enregistré dans ce
+     navigateur uniquement (le site public reste neutre), affiché en haut à gauche. */
+  const logo = () => lire(CLES.logo, "");
+  function afficherLogo() {
+    const m = document.querySelector(".marque");
+    if (!m) return;
+    const src = logo();
+    m.classList.toggle("avec-logo", !!src);
+    m.querySelector(".logo-perso")?.remove();
+    if (src) m.prepend(el(`<img class="logo-perso" alt="" src="${echapper(src)}">`));
+  }
+  function choisirLogo(fichier) {
+    return new Promise((ok, ko) => {
+      if (!/^image\//.test(fichier.type)) return ko(new Error("ce fichier n'est pas une image"));
+      const lecteur = new FileReader();
+      lecteur.onerror = () => ko(new Error("lecture impossible"));
+      lecteur.onload = () => {
+        const img = new Image();
+        img.onerror = () => ko(new Error("image illisible"));
+        img.onload = () => {
+          // Réduit l'image (hauteur 96 px) pour tenir dans le stockage du navigateur
+          const h = Math.min(96, img.naturalHeight || 96);
+          const w = Math.round((img.naturalWidth || h) * h / (img.naturalHeight || h));
+          const c = document.createElement("canvas");
+          c.width = w; c.height = h;
+          c.getContext("2d").drawImage(img, 0, 0, w, h);
+          ecrire(CLES.logo, fichier.type === "image/svg+xml" ? lecteur.result : c.toDataURL("image/png"));
+          afficherLogo();
+          ok();
+        };
+        img.src = lecteur.result;
+      };
+      lecteur.readAsDataURL(fichier);
+    });
   }
 
   // ---------------------------------------------------------------- thèmes
@@ -173,6 +236,7 @@ const V = (() => {
       ["cafe", "Café", ["#17120e", "#211a14", "#d9a066"]],
       ["neon", "Néon", ["#120a1c", "#1b1029", "#ff4fd8"]],
       ["terminal", "Terminal", ["#050806", "#0c120e", "#39ff6e"]],
+      ["intranet", "Intranet", ["#071a24", "#0c2430", "#7dc242"]],
     ],
   };
   const themeActuel = () => localStorage.getItem("veille.theme") || "auto";
@@ -189,6 +253,12 @@ const V = (() => {
       ${Object.entries(THEMES).map(([groupe, liste]) => `<h3>${groupe}</h3><div class="theme-grille" role="radiogroup" aria-label="${groupe}">
         ${liste.map(([id, nom, c]) => `<button type="button" class="theme-choix" role="radio" data-theme-id="${id}" aria-checked="false">
           <span class="rond" style="${rond(c)}"></span>${nom}</button>`).join("")}</div>`).join("")}
+      <h3>Logo</h3>
+      <p class="theme-aide">Image affichée en haut à gauche, quel que soit le thème. Enregistrée dans ce navigateur uniquement.</p>
+      <div class="theme-logo">
+        <label class="btn btn-petit">Choisir une image…<input type="file" accept="image/*" data-logo class="visuel-cache"></label>
+        <button type="button" class="btn btn-petit" data-logo-retirer>Retirer le logo</button>
+      </div>
     </div>`);
     const majCoche = () => panneau.querySelectorAll("[data-theme-id]").forEach((b) =>
       b.setAttribute("aria-checked", String(b.dataset.themeId === themeActuel())));
@@ -202,6 +272,14 @@ const V = (() => {
       const b = e.target.closest("[data-theme-id]");
       if (b) { appliquerTheme(b.dataset.themeId); majCoche(); }
       if (e.target.closest("[data-fermer]")) { ouvrir(false); pastille.focus(); }
+      if (e.target.closest("[data-logo-retirer]")) { ecrire(CLES.logo, ""); afficherLogo(); toast("Logo retiré"); }
+    });
+    panneau.querySelector("[data-logo]").addEventListener("change", async (e) => {
+      const f = e.target.files[0];
+      if (!f) return;
+      try { await choisirLogo(f); toast("Logo enregistré dans ce navigateur"); }
+      catch (err) { toast("Logo refusé : " + err.message); }
+      e.target.value = "";
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !panneau.classList.contains("cache")) { ouvrir(false); pastille.focus(); }
@@ -214,7 +292,8 @@ const V = (() => {
 
   // -------------------------------------------------------------- en-tête
   function entete(page) {
-    const liens = [["index", "index.html", "Alertes"], ["selection", "selection.html", "Sélection des produits"]];
+    const liens = [["index", "index.html", "Alertes"], ["tableau", "tableau.html", "Tableau de bord"],
+      ["selection", "selection.html", "Sélection des produits"]];
     const h = el(`<header class="entete"><div class="entete-int">
       <a class="marque" href="index.html">${ICONES.bouclier}<span>Veille CVE</span></a>
       <nav class="nav" aria-label="Navigation principale">${liens.map(([id, href, txt]) =>
@@ -232,6 +311,7 @@ const V = (() => {
       <span><a href="data/rss/global.xml">${ICONES.rss} Flux RSS global</a></span></footer>`);
     document.body.append(pied);
     selecteurTheme();
+    afficherLogo();
     return h;
   }
   function afficherMaj(idx) {
@@ -313,6 +393,7 @@ const V = (() => {
 
   return { CLES, lire, ecrire, selection, definirSelection, suivi, statutDe, definirStatut, repereVisite,
     STATUTS, SEVERITES, SEV_NVD, fmtDate, fmtDateHeure, nombre, echapper, el, toast, ICONES,
-    chargerIndex, chargerCatalogue, chargerAlertes, chargerFiche, chargerBulletin,
+    jourParis, debutSemaine, debutMois, cleTexte, afficherLogo,
+    chargerIndex, chargerCatalogue, chargerAlertes, chargerFiche, chargerBulletin, chargerEditeurs,
     entete, afficherMaj, brancherActualiser, bandeauEtat, badgeSeverite, exporter, importer };
 })();

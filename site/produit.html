@@ -40,7 +40,7 @@
   document.title = `${p.nom} — Veille CVE`;
   document.getElementById("nom").textContent = p.nom;
   document.getElementById("fil-nom").textContent = p.nom;
-  document.getElementById("sous-titre").textContent = `${p.editeur} · ${p.categorie} · ${V.nombre((idx.produits || {})[id] || 0)} alertes sur ${Math.round((idx.retention_jours || 730) / 365)} ans`;
+  document.getElementById("sous-titre").textContent = `${p.editeur} · ${p.categorie} · ${V.nombre((idx.produits || {})[id] || 0)} alertes sur 6 mois`;
   const rss = document.getElementById("lien-rss");
   rss.href = `data/rss/${id}.xml`;
   rss.prepend(V.el(V.ICONES.rss));
@@ -55,7 +55,7 @@
     V.toast(s.has(id) ? `${p.nom} ajouté à votre sélection` : `${p.nom} retiré de votre sélection`);
   });
   V.bandeauEtat(idx, document.getElementById("bandeau"));
-  const liste = Liste.monter({ conteneur: document.getElementById("liste"), produitFixe: id, periodeDefaut: 730 });
+  const liste = Liste.monter({ conteneur: document.getElementById("liste"), produitFixe: id, periodeDefaut: "183" });
   V.brancherActualiser(async (i) => { V.bandeauEtat(i, document.getElementById("bandeau")); await liste.recharger(); });
   await liste.demarrer();
 })();

@@ -11,20 +11,8 @@ from .common import HttpError, erreur, http, iso, log, maintenant
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{modele}:generateContent"
 
-# Consignes partagées avec le site (génération à la demande depuis le navigateur)
+# Consignes envoyées au modèle
 CONSIGNES = (Path(__file__).resolve().parents[2] / "site" / "assets" / "gemini-consignes.txt").read_text(encoding="utf-8")
-
-CONSIGNES_TRADUCTION = """Tu traduis en français des fiches de vulnérabilités (CVE) pour une équipe
-d'exploitation française. Pour chaque élément fourni, renvoie :
-- "titre" : un titre court en français (90 caractères max) qui nomme le type de faille et le
-  produit, ex. « Élévation de privilèges dans le noyau Windows »
-- "description" : la traduction fidèle et complète de "description" en français, sans rien ajouter
-- "action_kev" : la traduction de "action_kev" s'il est présent, sinon chaîne vide
-Garde tels quels les noms de produits, de fonctions, de fichiers, les numéros de version et
-les identifiants. Réponds uniquement avec un objet JSON dont les clés sont les identifiants.
-"""
-
-CHAMPS_TRADUCTION = ("titre", "description", "action_kev")
 
 CHAMPS = ("titre", "resume", "impact", "versions", "correctif", "contournement", "priorite")
 
@@ -32,8 +20,6 @@ CHAMPS = ("titre", "resume", "impact", "versions", "correctif", "contournement",
 # Modèles essayés dans l'ordre quand le précédent est surchargé (503), introuvable (404)
 # ou à court de quota (429). Chaque modèle a son propre quota gratuit.
 MODELES_SECOURS = "gemini-3.5-flash,gemini-3.6-flash,gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-3.1-flash-lite"
-# Traduction : modèles légers d'abord (quotas plus larges, réponses rapides).
-MODELES_TRADUCTION = "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-flash-lite-latest,gemini-3.5-flash,gemini-flash-latest"
 
 
 class QuotaAtteint(Exception):
@@ -80,10 +66,6 @@ class Gemini:
     def generer(self, entrees: list[dict]) -> dict[str, dict]:
         """Un appel pour un lot de CVE. Renvoie {cve_id: fiche}."""
         return self._appel(CONSIGNES, entrees, CHAMPS)
-
-    def traduire(self, entrees: list[dict]) -> dict[str, dict]:
-        """Traduction des titres et descriptions d'un lot de CVE."""
-        return self._appel(CONSIGNES_TRADUCTION, entrees, CHAMPS_TRADUCTION)
 
     def _appel(self, consignes: str, entrees: list[dict], champs) -> dict[str, dict]:
         if self.appels:
@@ -195,40 +177,5 @@ def resumer(g: Gemini, a_traiter: list[tuple[dict, dict]], echeance) -> int:
                 f["modele"] = g.modele
                 f["date"] = iso(maintenant())
                 rec["fiche"] = f
-                faites += 1
-    return faites
-
-
-def entree_traduction(rec: dict) -> dict:
-    e = {"id": rec["id"], "description": (rec.get("description") or "")[:3000]}
-    if rec.get("kev") and rec["kev"].get("action"):
-        e["action_kev"] = rec["kev"]["action"][:800]
-    return e
-
-
-def traduire(g: Gemini, a_traiter: list[tuple[dict, dict]], echeance, max_appels: int, par_lot: int = 40) -> int:
-    """Traduit titres et descriptions NVD, par lots. Renvoie le nombre traduit."""
-    faites = 0
-    debut = g.appels
-    for i in range(0, len(a_traiter), par_lot):
-        if g.appels - debut >= max_appels or echeance.depassee(60):
-            break
-        lot = a_traiter[i:i + par_lot]
-        try:
-            res = g.traduire([e for _, e in lot])
-        except (QuotaAtteint, Indisponible) as e:
-            log(f"Gemini (traduction) : {type(e).__name__}, reprise à la prochaine collecte")
-            break
-        except HttpError as e:
-            log(f"Gemini (traduction) : HTTP {e.code}")
-            break
-        except Exception as e:  # noqa: BLE001
-            log(f"Gemini (traduction) : réponse inutilisable ({e}), lot ignoré")
-            continue
-        for rec, ent in lot:
-            t = res.get(rec["id"])
-            if t and t.get("description"):
-                t["empreinte"] = empreinte(ent)
-                rec["traduction"] = t
                 faites += 1
     return faites

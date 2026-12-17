@@ -29,8 +29,8 @@
       r = await V.chargerFiche(id);
     } catch (err) {
       main.innerHTML = `<div class="vide"><h2>Alerte introuvable</h2>
-        <p>${e(id)} n'est pas (ou plus) dans les données de veille : seules les alertes des 2 dernières années
-        concernant un produit du catalogue sont conservées.</p>
+        <p>${e(id)} n'est pas (ou plus) dans les données de veille : seules les CVE des 6 derniers mois
+        sont conservées.</p>
         ${/^CVE-/.test(id) ? `<p><a href="https://nvd.nist.gov/vuln/detail/${e(id)}" rel="noopener">Voir ${e(id)} sur le site du NVD</a></p>` : ""}
         <a class="btn" href="index.html">Retour aux alertes</a></div>`;
       return;
@@ -41,9 +41,16 @@
     const f = r.fiche || null;
     const c = r.cvss || {};
     const code = V.SEV_NVD[c.severite] || "X";
-    const tr = r.traduction || null;
-    const titre = (f && f.titre) || (tr && tr.titre) || (r.kev && r.kev.nom) || (bulletins[0] && !r.description ? bulletins[0].titre : "") ||
+    const cna = r.cna || {};
+    const titre = (f && f.titre) || (r.kev && r.kev.nom) || cna.titre || (bulletins[0] && !r.description ? bulletins[0].titre : "") ||
       (r.description || r.id).split(/(?<=[.!?])\s/)[0];
+    const eds = await V.chargerEditeurs();
+    const alias = Object.entries((await fetch("alias.json", { cache: "no-cache" }).then((x) => x.json()).catch(() => ({}))).alias || {})
+      .filter(([, ids]) => [].concat(ids).includes(r.id)).map(([n]) => n);
+    // Éditeurs et produits déclarés sur CVE.org, sinon tirés des CPE du NVD
+    const editeursCve = [...new Set([...(cna.aff || []).map(([v]) => v).filter(Boolean),
+      ...(r.cpes || []).map((c) => c.split(":")[3]).filter(Boolean).map((k) => eds.noms.get(V.cleTexte(k)) || k)])].slice(0, 6);
+    const produitsCve = [...new Set((cna.aff || []).map(([v, p]) => p).filter(Boolean))];
     const prods = (r.produits || []).map((p) => cat.parId[p]).filter(Boolean);
     const sel = V.selection();
 
@@ -52,13 +59,14 @@
     <section class="detail-tete">
       <span class="sev sev-${code}">${c.score != null ? Number(c.score).toFixed(1) : "—"}<small>${V.SEVERITES[code]}</small></span>
       <div>
-        <span class="cve">${e(r.id)}</span>
+        <span class="cve">${e(r.id)}</span>${alias.map((n) => ` <span class="nom-faille">${e(n)}</span>`).join("")}
         <h1>${e(titre)}</h1>
         <div class="meta">
           ${f ? `<span class="badge badge-resume" title="Résumé généré par la collecte">✓ Résumé en français</span>`
               : `<span class="badge badge-sans-resume">Sans résumé</span>`}
           ${r.kev ? `<span class="badge badge-kev">Activement exploitée (CISA KEV)</span>` : ""}
           ${prods.map((p) => `<a class="badge badge-produit" href="produit.html?id=${p.id}" style="text-decoration:none">${e(p.nom)}${sel.has(p.id) ? " ✓" : ""}</a>`).join("")}
+          ${prods.length ? "" : editeursCve.slice(0, 3).map((n) => `<a class="badge badge-editeur" href="index.html?periode=183&editeur=${encodeURIComponent(n)}" style="text-decoration:none">${e(n)}</a>`).join("")}
         </div>
         <div class="dates">
           <span>Date de l'alerte : <b>${V.fmtDate(r.date)}</b></span>
@@ -76,7 +84,7 @@
         <p>Cette vulnérabilité figure dans le catalogue de la CISA des failles exploitées par des attaquants
         (ajoutée le ${V.fmtDate(r.kev.ajout)})${r.kev.rancongiciel ? ", y compris dans des campagnes de rançongiciel" : ""}.
         Le correctif est à appliquer en priorité.</p>
-        ${r.kev.action ? `<p><b>Action requise (CISA) :</b> ${e((tr && tr.action_kev) || r.kev.action)}</p>` : ""}
+        ${r.kev.action ? `<p><b>Action requise (CISA) :</b> <span lang="en">${e(r.kev.action)}</span></p>` : ""}
         ${r.kev.echeance ? `<p><b>Échéance fixée aux agences américaines :</b> ${V.fmtDate(r.kev.echeance)}</p>` : ""}</section>`;
     }
 
@@ -95,19 +103,19 @@
         <p style="font-size:.88rem;color:var(--texte-2)">Faut-il patcher ? Oui si l'une des versions concernées est installée chez vous :
         comparez avec vos versions, puis notez votre décision dans le suivi.</p>
       </section>`;
-    } else {
+    } else if (prods.length) {
       html += `<div class="info-site">Le résumé en français de cette alerte sera ajouté automatiquement lors d'une
-        prochaine collecte (toutes les heures, par ordre de priorité). En attendant, voici les textes des sources.</div>`;
+        prochaine collecte (toutes les heures, des plus récentes aux plus anciennes). En attendant, voici les textes des sources.</div>`;
     }
 
     // -------------------------------------------------- textes des sources
     let brut = "";
-    if (r.description && tr && tr.description) {
-      brut += `<div class="source-texte"><h3>Description NVD <span class="badge badge-source">traduction automatique</span></h3>
-        <p>${e(tr.description)}</p>
-        <details class="brut"><summary>Texte original (anglais)</summary><p lang="en">${e(r.description)}</p></details></div>`;
-    } else if (r.description) {
-      brut += `<div class="source-texte"><h3>${r.sans_cve ? "Résumé CERT-FR" : "Description NVD (anglais, traduction à venir)"}</h3><p ${r.sans_cve ? "" : 'lang="en"'}>${e(r.description)}</p></div>`;
+    if (r.description) {
+      brut += `<div class="source-texte"><h3>${r.sans_cve ? "Résumé CERT-FR" : "Description (NVD, en anglais)"}</h3><p ${r.sans_cve ? "" : 'lang="en"'}>${e(r.description)}</p></div>`;
+    }
+    if (produitsCve.length) {
+      brut += `<div class="source-texte"><h3>Produits déclarés par l'éditeur (CVE.org)</h3>
+        <p>${produitsCve.slice(0, 25).map((p) => "• " + e(p)).join("\n")}</p></div>`;
     }
     for (const b of bulletins) {
       brut += `<div class="source-texte"><h3>CERT-FR ${e(b.ref)} — ${e(b.titre)}</h3>
@@ -123,7 +131,7 @@
     }
 
     // ----------------------------------------------- plages de versions NVD
-    const plages = (r.plages || []).filter((p) => (r.produits || []).some((id) => {
+    const plages = (r.plages || []).filter((p) => !prods.length || (r.produits || []).some((id) => {
       const prod = cat.parId[id];
       return prod && (prod.cpe || []).some((pref) => p[0].startsWith(pref.toLowerCase()) || pref.toLowerCase().startsWith(p[0]));
     }));
@@ -180,7 +188,10 @@
         ${c.vecteur ? `<dt>Vecteur</dt><dd class="mono" style="font-size:.78rem">${e(c.vecteur)}</dd>` : ""}
         ${f && f.priorite ? `<dt>Priorité estimée</dt><dd>${e(f.priorite)}</dd>` : ""}
         ${r.cwe && r.cwe.length ? `<dt>Faiblesse</dt><dd>${r.cwe.map((w) => `<a href="https://cwe.mitre.org/data/definitions/${e(w.slice(4))}.html" rel="noopener">${e(w)}</a>`).join(", ")}</dd>` : ""}
-        ${r.statut_nvd ? `<dt>Statut NVD</dt><dd>${e(r.statut_nvd)}</dd>` : ""}
+        ${editeursCve.length ? `<dt>Éditeur</dt><dd>${editeursCve.map(e).join(", ")}</dd>` : ""}
+        ${(r.plateformes || []).length ? `<dt>Plateformes</dt><dd>${[...new Set(r.plateformes.map((c) => c.split(":").slice(4, 5).join("").replace(/_/g, " ")))].slice(0, 12).map(e).join(", ")}</dd>` : ""}
+        ${r.statut_nvd ? `<dt>Statut NVD</dt><dd>${e(r.statut_nvd)}${/Received|Awaiting|Undergoing/.test(r.statut_nvd) ? " (pas encore analysée)" : ""}</dd>` : ""}
+        ${cna.org ? `<dt>Attribuée par</dt><dd>${e(cna.org)}</dd>` : ""}
         ${bulletins.length ? `<dt>CERT-FR</dt><dd>${bulletins.map((b) => `<a href="${e(b.url)}" rel="noopener">${e(b.ref)}</a>`).join("<br>")}</dd>` : ""}
       </dl></section>
     </aside></div>`;
