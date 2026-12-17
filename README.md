@@ -41,7 +41,6 @@ commit), pour que l'historique Git du dépôt ne grossisse pas.
    |---|---|---|
    | `GEMINI_API_KEY` | résumés en français | [Google AI Studio](https://aistudio.google.com/apikey), palier gratuit |
    | `NVD_API_KEY` | collecte NVD plus rapide | [NVD](https://nvd.nist.gov/developers/request-an-api-key), gratuit |
-   | `GEMINI_PRODUITS_PRIORITAIRES` | produits résumés en premier | identifiants du catalogue séparés par des virgules, ex. `fortios,vmware-esxi` (en secret pour ne pas apparaître dans les journaux publics) |
 
    Sans clé Gemini, les fiches affichent les textes bruts des sources.
 
@@ -54,16 +53,15 @@ commit), pour que l'historique Git du dépôt ne grossisse pas.
 
 ### Résumés automatiques
 
-- Chaque collecte horaire rédige de nouveaux résumés, dans la limite du quota gratuit :
-  d'abord les alertes des **produits prioritaires** (secret `GEMINI_PRODUITS_PRIORITAIRES`),
-  puis les failles **activement exploitées**, puis les plus récentes et les plus graves.
+- Chaque collecte horaire rédige de nouveaux résumés, dans la limite du quota gratuit,
+  de l'alerte **la plus récente à la plus ancienne**.
 - Dans les listes, le badge « ✓ Résumé » ou « Sans résumé » indique si la fiche est rédigée.
   En attendant le résumé, la fiche affiche les textes des sources.
 
 La première collecte remonte l'historique sur 2 ans (bulletins CERT-FR un par un, puis NVD).
 Cela prend quelques heures, réparties sur plusieurs collectes. Les alertes récentes
-apparaissent dès la première. Les résumés Gemini sont générés progressivement, les
-plus récents et les plus graves d'abord, dans la limite du palier gratuit.
+apparaissent dès la première. Les résumés Gemini sont générés progressivement, du plus récent au
+plus ancien, dans la limite du palier gratuit.
 
 ### Réglages facultatifs (*Settings → Secrets and variables → Actions → Variables*)
 

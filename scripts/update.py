@@ -285,12 +285,10 @@ def main() -> int:
     g = gemini.Gemini()
     noms = {p.id: p.nom for p in cat.produits}
     if g.actif and not args.sans_reseau:
-        # Ordre : produits prioritaires (variable GEMINI_PRODUITS_PRIORITAIRES), failles
-        # exploitées, puis les plus récentes et les plus graves. GEMINI_JOURS (facultatif)
+        # Ordre : de l'alerte la plus récente à la plus ancienne. GEMINI_JOURS (facultatif)
         # limite l'âge des alertes résumées ; 0 = toutes.
         jours = int(os.environ.get("GEMINI_JOURS", "0") or 0)
         recent = (maintenant() - timedelta(days=jours)).date().isoformat() if jours else ""
-        prio = {x.strip() for x in os.environ.get("GEMINI_PRODUITS_PRIORITAIRES", "").split(",") if x.strip()}
         sans, perimees = [], []
         for r in st.recs.values():
             if recent and r["date"] < recent and not r.get("kev"):
@@ -300,8 +298,7 @@ def main() -> int:
                 sans.append((r, e))
             elif r["fiche"].get("empreinte") != gemini.empreinte(e):
                 perimees.append((r, e))
-        cle = lambda x: (1 if prio & set(x[0]["produits"]) else 0, 1 if x[0].get("kev") else 0,  # noqa: E731
-                         x[0]["date"], (x[0].get("cvss") or {}).get("score", 0))
+        cle = lambda x: (x[0]["date"], (x[0].get("cvss") or {}).get("score", 0))  # noqa: E731
         sans.sort(key=cle, reverse=True)
         perimees.sort(key=cle, reverse=True)
         a_faire = sans + perimees
