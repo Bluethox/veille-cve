@@ -20,6 +20,7 @@
     <input type="search" id="recherche" placeholder="Rechercher un produit ou un éditeur…" autocomplete="off" aria-label="Rechercher un produit">
     <label style="display:inline-flex;gap:6px;align-items:center;font-size:.9rem;color:var(--texte-2)"><input type="checkbox" id="seulement-coches"> Seulement mes produits</label>
     <button class="btn" type="button" id="tout-decocher">Tout décocher</button>
+    <button class="btn" type="button" id="exporter-opml" title="Fichier à importer dans un lecteur RSS (Outlook, Feedly, Thunderbird…)">Exporter mes flux RSS (OPML)</button>
   </div>
   <div id="catalogue"><div class="chargement">Chargement du catalogue…</div></div>
   <p class="sous-titre" style="font-size:.85rem">
@@ -95,6 +96,34 @@
   document.getElementById("tout-decocher").addEventListener("click", () => {
     if (sel.size && confirm("Retirer tous les produits de votre sélection ?")) { sel.clear(); sauver(); }
   });
+  /* OPML : liste des flux RSS des produits cochés, importable d'un coup
+     dans la plupart des lecteurs RSS. */
+  document.getElementById("exporter-opml").addEventListener("click", () => {
+    const prods = cat.produits.filter((p) => sel.has(p.id));
+    if (!prods.length) { V.toast("Cochez d'abord au moins un produit"); return; }
+    const x = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    const site = new URL(".", location.href).href;
+    const opml = `<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Veille CVE — mes produits</title>
+    <dateCreated>${new Date().toUTCString()}</dateCreated>
+  </head>
+  <body>
+    <outline text="Veille CVE" title="Veille CVE">
+${prods.map((p) => `      <outline type="rss" text="${x("Veille CVE — " + p.nom)}" title="${x("Veille CVE — " + p.nom)}" xmlUrl="${x(new URL(`data/rss/${p.id}.xml`, site).href)}" htmlUrl="${x(new URL(`produit.html?id=${p.id}`, site).href)}"/>`).join("\n")}
+    </outline>
+  </body>
+</opml>
+`;
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([opml], { type: "text/x-opml" }));
+    a.download = "veille-cve-flux.opml";
+    a.click();
+    URL.revokeObjectURL(a.href);
+    V.toast(`${prods.length} flux exportés`);
+  });
+
   V.brancherActualiser(async (i) => { Object.assign(idx, i); rendre(); });
   rendre();
 })();

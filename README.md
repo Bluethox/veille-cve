@@ -13,7 +13,8 @@ regroupées, filtrées selon les produits choisis, puis résumées automatiqueme
 - **Thèmes** : pastille en bas à droite pour choisir parmi 26 thèmes clairs et sombres
   (choix mémorisé dans le navigateur).
 - **Flux RSS** : un flux global (`data/rss/global.xml`) et un flux par produit
-  (`data/rss/<produit>.xml`).
+  (`data/rss/<produit>.xml`). Le bouton « Exporter mes flux RSS (OPML) » de la page Sélection
+  télécharge la liste des flux des produits cochés, à importer d'un coup dans un lecteur RSS.
 
 ## Fonctionnement
 
