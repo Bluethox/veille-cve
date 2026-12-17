@@ -104,6 +104,21 @@ def main() -> int:
     limite = debut_execution - timedelta(days=RETENTION_JOURS)
     ech = Echeance(args.minutes)
     sources = etat.setdefault("sources", {})
+
+    # Catalogue modifié (produit ajouté, règles changées) : on reparcourt l'historique
+    # CERT-FR et NVD pour retrouver les alertes passées des nouveaux produits. Les fiches,
+    # résumés et traductions déjà enregistrés sont conservés.
+    empreinte_cat = cat.empreinte()
+    if etat.get("catalogue") != empreinte_cat:
+        if st.recs:
+            log("Catalogue modifié : nouveau parcours de l'historique")
+            e_cf = etat.setdefault("certfr", {})
+            for k in ("historique_fini", "curseurs", "finis", "vus"):
+                e_cf.pop(k, None)
+            e_nvd = etat.setdefault("nvd", {})
+            for k in ("historique_fini", "curseur_historique", "debut_historique"):
+                e_nvd.pop(k, None)
+        etat["catalogue"] = empreinte_cat
     log(f"{len(st.recs)} CVE et {len(st.bulletins)} bulletins en stock ; limite {limite.date()}")
 
     def sauver_etat():

@@ -92,8 +92,9 @@ Modifier `site/catalog.json` et ajouter une entrée :
 - `mode` (facultatif) : `union` ajoute toujours les correspondances CERT-FR (distributions Linux),
   `motscles` se base seulement sur le texte (produits sans CPE propre, comme Hyper-V).
 
-Les nouvelles alertes du produit apparaissent à la collecte suivante. Pour récupérer aussi son
-historique, supprimer la branche `donnees` : la collecte suivante repartira de zéro.
+Quand le catalogue change, la collecte suivante le détecte et reparcourt automatiquement
+l'historique CERT-FR et NVD (environ une heure), pour retrouver les alertes passées du nouveau
+produit. Les résumés et traductions déjà faits sont conservés.
 
 ## Développement local
 

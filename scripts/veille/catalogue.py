@@ -39,6 +39,13 @@ class Catalogue:
             ))
         self.par_id = {p.id: p for p in self.produits}
 
+    def empreinte(self) -> str:
+        """Empreinte des règles de correspondance (change si un produit est ajouté ou modifié)."""
+        import hashlib, json
+        regles = [[p.id, p.mode, p.cpe, [r.pattern for r in p.certfr], [r.pattern for r in p.motscles]]
+                  for p in self.produits]
+        return hashlib.sha256(json.dumps(regles, sort_keys=True).encode()).hexdigest()[:16]
+
     # --- correspondances brutes -------------------------------------------------
     def par_cpe(self, cpes: list[str]) -> list[str]:
         """Produits dont un préfixe CPE correspond à l'une des CPE vulnérables."""
