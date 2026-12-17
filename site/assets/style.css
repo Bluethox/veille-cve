@@ -93,7 +93,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 24px 20px 64px; }
 .tourne svg { animation: tourne 0.9s linear infinite; }
 @keyframes tourne { to { transform: rotate(360deg); } }
 
-input[type="search"], input[type="text"], input[type="number"], select, textarea {
+input[type="search"], input[type="text"], input[type="number"], input[type="password"], select, textarea {
   font: inherit; font-size: .92rem; color: var(--texte); background: var(--surface);
   border: 1px solid var(--bord-fort); border-radius: 6px; padding: 7px 10px; }
 input:focus-visible, select:focus-visible, textarea:focus-visible, .btn:focus-visible, a:focus-visible {
@@ -152,6 +152,8 @@ label.champ { display: flex; flex-direction: column; gap: 4px; font-size: .8rem;
 .sev-X { background: var(--fond); color: var(--texte-3); border: 1px solid var(--bord); }
 .badge { display: inline-flex; align-items: center; gap: 4px; border-radius: 999px; padding: 1px 8px; font-size: .74rem; font-weight: 600; white-space: nowrap; border: 1px solid transparent; }
 .badge-kev { background: var(--kev-fond); color: var(--kev); }
+.badge-resume { background: var(--faible-fond); color: var(--faible); }
+.badge-sans-resume { color: var(--texte-3); border-color: var(--bord); border-style: dashed; font-weight: 500; }
 .badge-nouveau { background: var(--accent-fond); color: var(--accent); }
 .badge-produit { background: var(--fond); color: var(--texte-2); border-color: var(--bord); font-weight: 500; }
 .badge-source { color: var(--texte-3); border-color: var(--bord); font-weight: 500; }

@@ -5,30 +5,14 @@ import hashlib
 import json
 import os
 import time
+from pathlib import Path
 
 from .common import HttpError, erreur, http, iso, log, maintenant
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{modele}:generateContent"
 
-CONSIGNES = """Tu es analyste en cybersécurité dans une équipe d'exploitation française.
-Pour chaque vulnérabilité fournie, rédige une fiche en français, claire et concise,
-UNIQUEMENT à partir des textes sources fournis (description NVD, bulletins CERT-FR,
-avis des éditeurs, catalogue CISA KEV). N'invente aucune version, aucun numéro de
-correctif, aucune commande ni aucun lien. Si une information manque dans les sources,
-écris-le simplement (par exemple « Non précisé dans les sources : consulter l'avis de
-l'éditeur »). Les numéros de version et de KB doivent être recopiés tels quels.
-
-Réponds uniquement avec un objet JSON dont les clés sont les identifiants CVE, et
-dont chaque valeur est un objet avec ces champs (chaînes de caractères) :
-- "titre" : titre court (90 caractères max), ex. « Exécution de code à distance dans FortiOS SSL-VPN »
-- "resume" : 2 à 4 phrases décrivant la faille et le composant touché
-- "impact" : ce qu'un attaquant peut obtenir et les conditions (authentification, accès réseau…)
-- "versions" : versions affectées et versions corrigées si les sources les donnent
-- "correctif" : comment corriger (mise à jour, KB, version à installer), en étapes courtes
-- "contournement" : mesure temporaire si les sources en donnent une, sinon chaîne vide
-- "priorite" : « Critique », « Haute », « Moyenne » ou « Faible », selon le score CVSS,
-  l'exploitation active (KEV) et l'exposition typique du produit
-"""
+# Consignes partagées avec le site (génération à la demande depuis le navigateur)
+CONSIGNES = (Path(__file__).resolve().parents[2] / "site" / "assets" / "gemini-consignes.txt").read_text(encoding="utf-8")
 
 CHAMPS = ("titre", "resume", "impact", "versions", "correctif", "contournement", "priorite")
 

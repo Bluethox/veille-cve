@@ -43,8 +43,23 @@ commit), pour que l'historique Git du dépôt ne grossisse pas.
    | `NVD_API_KEY` | collecte NVD plus rapide | [NVD](https://nvd.nist.gov/developers/request-an-api-key), gratuit |
 
    Sans clé Gemini, les fiches affichent les textes bruts des sources.
+
+   **Coût :** la clé Gemini reste gratuite tant que la facturation n'est pas activée sur son
+   projet Google Cloud (vérifiable dans Google AI Studio, page *API keys* → colonne *Plan* :
+   « Free »). Au-delà du quota gratuit, Google refuse simplement les requêtes (erreur 429) et
+   les résumés reprennent plus tard ; rien n'est facturé.
 3. **Lancer la première collecte** : onglet *Actions → Collecte et publication →
    Run workflow*. Elle se relance ensuite toutes les heures.
+
+### Résumés : collecte et génération à la demande
+
+- La collecte horaire résume les alertes des **90 derniers jours** et toutes les failles
+  **activement exploitées** (KEV), les plus graves et les plus récentes d'abord.
+- Une alerte plus ancienne est résumée **à l'ouverture de sa fiche**, depuis le navigateur.
+  La première fois, la fiche demande la clé Gemini : elle est enregistrée uniquement dans ce
+  navigateur (localStorage), jamais sur le site ni dans le dépôt. Les résumés ainsi générés
+  restent en cache dans le navigateur.
+- Dans les listes, le badge « ✓ Résumé » ou « Sans résumé » indique si la fiche est rédigée.
 
 La première collecte remonte l'historique sur 2 ans (bulletins CERT-FR un par un, puis NVD).
 Cela prend quelques heures, réparties sur plusieurs collectes. Les alertes récentes
@@ -56,6 +71,7 @@ plus récents et les plus graves d'abord, dans la limite du palier gratuit.
 | Variable | Défaut | Rôle |
 |---|---|---|
 | `GEMINI_MODEL` | `gemini-flash-latest` | modèle Gemini utilisé |
+| `GEMINI_JOURS` | `90` | âge maximal des alertes résumées par la collecte |
 | `SITE_URL` | `https://<compte>.github.io/<depot>/` | adresse du site (liens des flux RSS) |
 
 ## Ajouter un produit au catalogue

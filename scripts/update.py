@@ -284,10 +284,15 @@ def main() -> int:
     # --------------------------------------------------------------- Gemini
     g = gemini.Gemini()
     noms = {p.id: p.nom for p in cat.produits}
-    restant = 0
     if g.actif and not args.sans_reseau:
+        # En tâche de fond : seulement les alertes récentes et les failles exploitées.
+        # Les plus anciennes sont résumées à la demande, depuis le navigateur.
+        jours = int(os.environ.get("GEMINI_JOURS", "90") or 90)
+        recent = (maintenant() - timedelta(days=jours)).date().isoformat()
         sans, perimees = [], []
         for r in st.recs.values():
+            if r["date"] < recent and not r.get("kev"):
+                continue
             e = gemini.entree(r, st.bulletins, [noms[p] for p in r["produits"]])
             if not r.get("fiche"):
                 sans.append((r, e))
@@ -301,9 +306,9 @@ def main() -> int:
         for r, _ in a_faire:
             if r.get("fiche"):
                 st.sales.add(r["id"])
-        restant = len(sans) - faites if faites <= len(sans) else 0
         log(f"Gemini : {faites} fiches générées, {len(sans)} sans résumé avant ce passage")
-        sources["gemini"] = {"ok": iso(maintenant()), "modele": g.modele}
+        sources["gemini"] = {"ok": iso(maintenant()), "modele": g.modele, "jours": jours,
+                             "en_attente": max(0, len(sans) - faites)}
 
     st.enregistrer()
 

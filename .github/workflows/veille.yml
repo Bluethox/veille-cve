@@ -42,6 +42,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          GEMINI_JOURS: ${{ vars.GEMINI_JOURS }}
           SITE_URL: ${{ vars.SITE_URL }}
           DUREE_MAX_MINUTES: "40"
         run: python scripts/update.py
