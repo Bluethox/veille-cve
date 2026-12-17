@@ -21,10 +21,19 @@ class QuotaAtteint(Exception):
     pass
 
 
+class Indisponible(Exception):
+    pass
+
+
 class Gemini:
     def __init__(self):
         self.cle = os.environ.get("GEMINI_API_KEY", "").strip()
-        self.modele = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"
+        # Modèle principal puis modèle de secours (quotas gratuits distincts par modèle),
+        # utilisé si le premier est surchargé (503) ou si son quota est épuisé (429).
+        self.modeles = [os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest",
+                        os.environ.get("GEMINI_MODEL_SECOURS", "").strip() or "gemini-flash-lite-latest"]
+        self.modeles = list(dict.fromkeys(m for m in self.modeles if m))
+        self.modele = self.modeles[0]
         self.max_appels = int(os.environ.get("GEMINI_MAX_APPELS", "12") or 12)
         self.par_lot = int(os.environ.get("GEMINI_PAR_LOT", "10") or 10)
         self.pause = float(os.environ.get("GEMINI_PAUSE", "7") or 7)
@@ -44,14 +53,23 @@ class Gemini:
             "contents": [{"role": "user", "parts": [{"text": json.dumps(entrees, ensure_ascii=False)}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
         }
-        try:
-            brut = http(API.format(modele=self.modele),
-                        headers={"x-goog-api-key": self.cle, "Content-Type": "application/json"},
-                        data=json.dumps(corps).encode("utf-8"), timeout=180, essais=2, attente=20)
-        except HttpError as e:
-            if e.code == 429:
-                raise QuotaAtteint(e.body) from None
-            raise
+        while True:
+            try:
+                brut = http(API.format(modele=self.modele),
+                            headers={"x-goog-api-key": self.cle, "Content-Type": "application/json"},
+                            data=json.dumps(corps).encode("utf-8"), timeout=180, essais=3, attente=20)
+                break
+            except HttpError as e:
+                if e.code not in (429, 500, 502, 503, 504, 404):
+                    raise
+                suivant = self.modeles.index(self.modele) + 1
+                if suivant < len(self.modeles):
+                    log(f"Gemini : {self.modele} indisponible (HTTP {e.code}), bascule sur {self.modeles[suivant]}")
+                    self.modele = self.modeles[suivant]
+                    continue
+                if e.code == 429:
+                    raise QuotaAtteint(e.body) from None
+                raise Indisponible(f"HTTP {e.code}") from None
         rep = json.loads(brut)
         texte = ""
         for c in rep.get("candidates") or []:
@@ -116,10 +134,14 @@ def resumer(g: Gemini, a_traiter: list[tuple[dict, dict]], echeance) -> int:
         try:
             fiches = g.generer([e for _, e in lot])
         except QuotaAtteint:
-            log("Gemini : quota atteint, les résumés restants seront faits plus tard")
+            log("Gemini : quota gratuit atteint, les résumés reprendront à la prochaine collecte")
+            break
+        except Indisponible as e:
+            log(f"Gemini : service surchargé ({e}), nouvel essai à la prochaine collecte")
             break
         except HttpError as e:
-            erreur(f"Gemini : {e} {e.body[:200]}")
+            msg = "clé refusée (vérifier GEMINI_API_KEY)" if e.code in (400, 401, 403) else f"HTTP {e.code}"
+            erreur(f"Résumés Gemini : {msg}")
             break
         except Exception as e:  # noqa: BLE001
             log(f"Gemini : réponse inutilisable ({e}), lot ignoré")

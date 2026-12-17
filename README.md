@@ -70,6 +70,7 @@ plus ancien, dans la limite du palier gratuit.
 | Variable | Défaut | Rôle |
 |---|---|---|
 | `GEMINI_MODEL` | `gemini-flash-latest` | modèle Gemini utilisé |
+| `GEMINI_MODEL_SECOURS` | `gemini-flash-lite-latest` | modèle utilisé si le premier est surchargé ou à court de quota |
 | `GEMINI_JOURS` | `0` (toutes) | âge maximal des alertes résumées |
 | `SITE_URL` | `https://<compte>.github.io/<depot>/` | adresse du site (liens des flux RSS) |
 
