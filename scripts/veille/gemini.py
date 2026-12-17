@@ -26,7 +26,7 @@ class Gemini:
         self.cle = os.environ.get("GEMINI_API_KEY", "").strip()
         self.modele = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"
         self.max_appels = int(os.environ.get("GEMINI_MAX_APPELS", "12") or 12)
-        self.par_lot = int(os.environ.get("GEMINI_PAR_LOT", "5") or 5)
+        self.par_lot = int(os.environ.get("GEMINI_PAR_LOT", "10") or 10)
         self.pause = float(os.environ.get("GEMINI_PAUSE", "7") or 7)
         self.appels = 0
 

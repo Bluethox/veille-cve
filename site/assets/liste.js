@@ -133,9 +133,9 @@ const Liste = (() => {
           <div class="meta"><span class="cve">${echapper(a.id)}</span>
             ${prods.map((p) => `<span class="badge badge-produit">${echapper(p.nom)}</span>`).join("")}
             ${a.c ? `<span class="badge badge-source">CERT-FR</span>` : ""}
-            ${a.r || (window.Resume && Resume.ficheLocale(a.id))
+            ${a.r
               ? `<span class="badge badge-resume" title="Résumé en français disponible">✓ Résumé</span>`
-              : `<span class="badge badge-sans-resume" title="Pas encore de résumé : il sera généré à l'ouverture si une clé Gemini est enregistrée">Sans résumé</span>`}
+              : `<span class="badge badge-sans-resume" title="Pas encore de résumé : il sera ajouté lors d'une prochaine collecte">Sans résumé</span>`}
           </div></div>
         <div class="droite"><span>${V.fmtDate(a.d)}</span>
           ${a.k ? `<span class="badge badge-kev" title="Présente dans le catalogue CISA KEV">Exploitée</span>` : ""}

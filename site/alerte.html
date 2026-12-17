@@ -10,7 +10,6 @@
 <body>
 <main id="contenu"><div class="chargement">Chargement de l'alerte…</div></main>
 <script src="assets/commun.js"></script>
-<script src="assets/resume.js"></script>
 <script>
 (async () => {
   V.entete("index");
@@ -38,7 +37,7 @@
     const bulletins = (await Promise.all((r.certfr || []).map((ref) => V.chargerBulletin(ref).catch(() => null)))).filter(Boolean);
     document.title = `${r.id} — Veille CVE`;
 
-    const f = r.fiche || Resume.ficheLocale(r.id);
+    const f = r.fiche || null;
     const c = r.cvss || {};
     const code = V.SEV_NVD[c.severite] || "X";
     const titre = (f && f.titre) || (r.kev && r.kev.nom) || (bulletins[0] && !r.description ? bulletins[0].titre : "") ||
@@ -54,7 +53,7 @@
         <span class="cve">${e(r.id)}</span>
         <h1>${e(titre)}</h1>
         <div class="meta">
-          ${f ? `<span class="badge badge-resume" title="${f.locale ? "Résumé généré dans ce navigateur" : "Résumé généré par la collecte"}">✓ Résumé en français</span>`
+          ${f ? `<span class="badge badge-resume" title="Résumé généré par la collecte">✓ Résumé en français</span>`
               : `<span class="badge badge-sans-resume">Sans résumé</span>`}
           ${r.kev ? `<span class="badge badge-kev">Activement exploitée (CISA KEV)</span>` : ""}
           ${prods.map((p) => `<a class="badge badge-produit" href="produit.html?id=${p.id}" style="text-decoration:none">${e(p.nom)}${sel.has(p.id) ? " ✓" : ""}</a>`).join("")}
@@ -83,8 +82,7 @@
     if (f) {
       html += `<section class="bloc"><h2>Description</h2>
         <div class="avertissement">${V.ICONES.info}<span>Résumé automatique rédigé à partir des sources citées en bas de page
-        (modèle ${e(f.modele || "Gemini")}, ${V.fmtDate(f.date)}${f.locale ? ", généré dans ce navigateur" : ""}). À vérifier dans les sources avant toute action.
-        ${f.locale ? `<button type="button" class="btn btn-petit" id="btn-regenerer" style="margin-left:6px">Régénérer</button>` : ""}</span></div>
+        (modèle ${e(f.modele || "Gemini")}, ${V.fmtDate(f.date)}). À vérifier dans les sources avant toute action.</span></div>
         <p>${e(f.resume)}</p>
         ${f.impact ? `<h3>Impact</h3><p>${e(f.impact)}</p>` : ""}
         ${f.versions ? `<h3>Versions concernées</h3><p>${e(f.versions)}</p>` : ""}
@@ -96,7 +94,8 @@
         comparez avec vos versions, puis notez votre décision dans le suivi.</p>
       </section>`;
     } else {
-      html += `<section class="bloc" id="zone-generation"></section>`;
+      html += `<div class="info-site">Le résumé en français de cette alerte sera ajouté automatiquement lors d'une
+        prochaine collecte (toutes les heures, par ordre de priorité). En attendant, voici les textes des sources.</div>`;
     }
 
     // -------------------------------------------------- textes des sources
@@ -195,46 +194,6 @@
     let tc;
     form.commentaire.addEventListener("input", () => { clearTimeout(tc); tc = setTimeout(sauver, 500); });
 
-    // ------------------------------------- résumé à la demande (navigateur)
-    const noms = (r.produits || []).map((p) => (cat.parId[p] || {}).nom || p);
-    const modele = ((idx.sources || {}).gemini || {}).modele;
-    async function lancer() {
-      const z = document.getElementById("zone-generation");
-      if (z) z.innerHTML = `<h2>Résumé en français</h2><p class="tourne" style="display:flex;gap:8px;align-items:center">${V.ICONES.actualiser} Génération du résumé en cours (quelques secondes)…</p>`;
-      try {
-        await Resume.generer(r, bulletins, noms, modele);
-        await afficher();
-      } catch (err) {
-        if (!z) { V.toast("Échec : " + err.message); return; }
-        z.innerHTML = `<h2>Résumé en français</h2><div class="alerte-site">Le résumé n'a pas pu être généré : ${e(err.message)}</div>
-          <button type="button" class="btn" id="btn-reessayer">Réessayer</button>
-          <button type="button" class="btn" id="btn-retirer-cle">Changer de clé</button>`;
-        document.getElementById("btn-reessayer").onclick = lancer;
-        document.getElementById("btn-retirer-cle").onclick = () => { Resume.definirCle(""); formulaireCle(); };
-      }
-    }
-    function formulaireCle() {
-      const z = document.getElementById("zone-generation");
-      if (!z) return;
-      z.innerHTML = `<h2>Résumé en français</h2>
-        <p>Cette alerte n'a pas encore de résumé : la collecte résume automatiquement les alertes des ${((idx.sources || {}).gemini || {}).jours || 90} derniers jours
-        et les failles exploitées. Les plus anciennes peuvent être résumées tout de suite, à l'ouverture, depuis ce navigateur.</p>
-        <form id="form-cle" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-          <input type="password" id="cle-gemini" placeholder="Clé API Gemini (Google AI Studio)" autocomplete="off" style="flex:1;min-width:240px" required>
-          <button class="btn btn-principal" type="submit">Enregistrer et générer</button>
-        </form>
-        <p style="font-size:.82rem;color:var(--texte-3);margin-top:8px">La clé est enregistrée uniquement dans ce navigateur
-        (jamais sur le site ni dans le dépôt). Les résumés suivants seront alors générés automatiquement à l'ouverture d'une alerte.
-        En attendant, les textes des sources sont affichés ci-dessous.</p>`;
-      document.getElementById("form-cle").addEventListener("submit", (ev) => {
-        ev.preventDefault();
-        Resume.definirCle(document.getElementById("cle-gemini").value);
-        lancer();
-      });
-    }
-    if (!f) Resume.cle() ? lancer() : formulaireCle();
-    const regen = document.getElementById("btn-regenerer");
-    if (regen) regen.onclick = () => { Resume.oublier(r.id); afficher(); };
   }
 
   V.brancherActualiser(afficher);

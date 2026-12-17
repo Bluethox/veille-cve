@@ -43,6 +43,7 @@ jobs:
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           GEMINI_JOURS: ${{ vars.GEMINI_JOURS }}
+          GEMINI_PRODUITS_PRIORITAIRES: ${{ secrets.GEMINI_PRODUITS_PRIORITAIRES }}  # secret : masqué dans les journaux publics
           SITE_URL: ${{ vars.SITE_URL }}
           DUREE_MAX_MINUTES: "40"
         run: python scripts/update.py

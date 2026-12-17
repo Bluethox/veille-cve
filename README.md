@@ -41,6 +41,7 @@ commit), pour que l'historique Git du dépôt ne grossisse pas.
    |---|---|---|
    | `GEMINI_API_KEY` | résumés en français | [Google AI Studio](https://aistudio.google.com/apikey), palier gratuit |
    | `NVD_API_KEY` | collecte NVD plus rapide | [NVD](https://nvd.nist.gov/developers/request-an-api-key), gratuit |
+   | `GEMINI_PRODUITS_PRIORITAIRES` | produits résumés en premier | identifiants du catalogue séparés par des virgules, ex. `fortios,vmware-esxi` (en secret pour ne pas apparaître dans les journaux publics) |
 
    Sans clé Gemini, les fiches affichent les textes bruts des sources.
 
@@ -51,15 +52,13 @@ commit), pour que l'historique Git du dépôt ne grossisse pas.
 3. **Lancer la première collecte** : onglet *Actions → Collecte et publication →
    Run workflow*. Elle se relance ensuite toutes les heures.
 
-### Résumés : collecte et génération à la demande
+### Résumés automatiques
 
-- La collecte horaire résume les alertes des **90 derniers jours** et toutes les failles
-  **activement exploitées** (KEV), les plus graves et les plus récentes d'abord.
-- Une alerte plus ancienne est résumée **à l'ouverture de sa fiche**, depuis le navigateur.
-  La première fois, la fiche demande la clé Gemini : elle est enregistrée uniquement dans ce
-  navigateur (localStorage), jamais sur le site ni dans le dépôt. Les résumés ainsi générés
-  restent en cache dans le navigateur.
+- Chaque collecte horaire rédige de nouveaux résumés, dans la limite du quota gratuit :
+  d'abord les alertes des **produits prioritaires** (secret `GEMINI_PRODUITS_PRIORITAIRES`),
+  puis les failles **activement exploitées**, puis les plus récentes et les plus graves.
 - Dans les listes, le badge « ✓ Résumé » ou « Sans résumé » indique si la fiche est rédigée.
+  En attendant le résumé, la fiche affiche les textes des sources.
 
 La première collecte remonte l'historique sur 2 ans (bulletins CERT-FR un par un, puis NVD).
 Cela prend quelques heures, réparties sur plusieurs collectes. Les alertes récentes
@@ -71,7 +70,7 @@ plus récents et les plus graves d'abord, dans la limite du palier gratuit.
 | Variable | Défaut | Rôle |
 |---|---|---|
 | `GEMINI_MODEL` | `gemini-flash-latest` | modèle Gemini utilisé |
-| `GEMINI_JOURS` | `90` | âge maximal des alertes résumées par la collecte |
+| `GEMINI_JOURS` | `0` (toutes) | âge maximal des alertes résumées |
 | `SITE_URL` | `https://<compte>.github.io/<depot>/` | adresse du site (liens des flux RSS) |
 
 ## Ajouter un produit au catalogue
