@@ -10,6 +10,8 @@ regroupées, filtrées selon les produits choisis, puis résumées automatiqueme
   avec, pour chaque produit, la liste de toutes ses CVE et son flux RSS.
 - **Fiche d'une alerte** : résumé, impact, versions concernées, correctif, contournement,
   suivi (à traiter / patché / non concerné, commentaire) et sources cliquables.
+- **Thèmes** : pastille en bas à droite pour choisir parmi 14 thèmes clairs et sombres
+  (choix mémorisé dans le navigateur).
 - **Flux RSS** : un flux global (`data/rss/global.xml`) et un flux par produit
   (`data/rss/<produit>.xml`).
 

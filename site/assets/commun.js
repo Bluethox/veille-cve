@@ -141,6 +141,65 @@ const V = (() => {
     return json(`data/certfr/${ref}.json?v=${v}`);
   }
 
+  // ---------------------------------------------------------------- thèmes
+  /* [id, nom, [fond, surface, accent]] ; les couleurs servent aux pastilles. */
+  const THEMES = {
+    "Automatique": [["auto", "Système", ["#f6f7f9", "#111418", "#1f5fbf"]]],
+    "Clairs": [
+      ["clair", "Clair", ["#f6f7f9", "#ffffff", "#1f5fbf"]],
+      ["ciel", "Ciel", ["#f0f7fc", "#ffffff", "#0b7bbd"]],
+      ["menthe", "Menthe", ["#f1f8f5", "#ffffff", "#0f7a5c"]],
+      ["lavande", "Lavande", ["#f6f3fc", "#ffffff", "#6b3fc4"]],
+      ["rose", "Rose", ["#fcf4f7", "#ffffff", "#c0306b"]],
+      ["sable", "Sable", ["#faf6ef", "#fffdf9", "#a4561a"]],
+      ["contraste", "Contraste", ["#ffffff", "#000000", "#0040c0"]],
+    ],
+    "Sombres": [
+      ["sombre", "Sombre", ["#111418", "#1a1f25", "#7aa7f0"]],
+      ["ocean", "Océan", ["#0b1622", "#112233", "#4fc3f7"]],
+      ["foret", "Forêt", ["#0f1712", "#16211a", "#6fcf8f"]],
+      ["aubergine", "Aubergine", ["#16111d", "#1f1829", "#c09bf5"]],
+      ["braise", "Braise", ["#1a1210", "#241916", "#ff8f5a"]],
+      ["ardoise", "Ardoise", ["#16181b", "#1f2226", "#b8c0cc"]],
+    ],
+  };
+  const themeActuel = () => localStorage.getItem("veille.theme") || "auto";
+  function appliquerTheme(id) {
+    try { localStorage.setItem("veille.theme", id); } catch (e) { /* stockage indisponible */ }
+    document.documentElement.dataset.theme = id;
+  }
+  function selecteurTheme() {
+    const rond = ([f, s, a]) => `background:conic-gradient(${a} 0 50%, ${s} 50% 75%, ${f} 75% 100%)`;
+    const pastille = el(`<button type="button" class="theme-pastille" aria-haspopup="dialog" aria-expanded="false"
+      title="Changer le thème de l'interface" aria-label="Changer le thème de l'interface"></button>`);
+    const panneau = el(`<div class="theme-panneau cache" role="dialog" aria-label="Thèmes de l'interface">
+      <h2>Thème de l'interface <button type="button" class="btn btn-petit" data-fermer aria-label="Fermer">✕</button></h2>
+      ${Object.entries(THEMES).map(([groupe, liste]) => `<h3>${groupe}</h3><div class="theme-grille" role="radiogroup" aria-label="${groupe}">
+        ${liste.map(([id, nom, c]) => `<button type="button" class="theme-choix" role="radio" data-theme-id="${id}" aria-checked="false">
+          <span class="rond" style="${rond(c)}"></span>${nom}</button>`).join("")}</div>`).join("")}
+    </div>`);
+    const majCoche = () => panneau.querySelectorAll("[data-theme-id]").forEach((b) =>
+      b.setAttribute("aria-checked", String(b.dataset.themeId === themeActuel())));
+    const ouvrir = (oui) => {
+      panneau.classList.toggle("cache", !oui);
+      pastille.setAttribute("aria-expanded", String(oui));
+      if (oui) { majCoche(); panneau.querySelector('[aria-checked="true"]')?.focus(); }
+    };
+    pastille.addEventListener("click", () => ouvrir(panneau.classList.contains("cache")));
+    panneau.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-theme-id]");
+      if (b) { appliquerTheme(b.dataset.themeId); majCoche(); }
+      if (e.target.closest("[data-fermer]")) { ouvrir(false); pastille.focus(); }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !panneau.classList.contains("cache")) { ouvrir(false); pastille.focus(); }
+    });
+    document.addEventListener("click", (e) => {
+      if (!panneau.classList.contains("cache") && !panneau.contains(e.target) && e.target !== pastille) ouvrir(false);
+    });
+    document.body.append(panneau, pastille);
+  }
+
   // -------------------------------------------------------------- en-tête
   function entete(page) {
     const liens = [["index", "index.html", "Alertes"], ["selection", "selection.html", "Sélection des produits"]];
@@ -160,6 +219,7 @@ const V = (() => {
       Données mises à jour toutes les heures.</span>
       <span><a href="data/rss/global.xml">${ICONES.rss} Flux RSS global</a></span></footer>`);
     document.body.append(pied);
+    selecteurTheme();
     return h;
   }
   function afficherMaj(idx) {
