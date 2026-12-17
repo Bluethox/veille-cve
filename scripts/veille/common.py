@@ -1,6 +1,7 @@
 """Outils partagés : HTTP, fichiers JSON, dates, journal."""
 from __future__ import annotations
 
+from http.client import HTTPException
 import json
 import os
 import sys
@@ -56,7 +57,7 @@ def http(url: str, *, headers: dict | None = None, data: bytes | None = None,
             if e.code < 500 and e.code not in (408,):
                 raise HttpError(e.code, url, body) from None
             derniere = HttpError(e.code, url, body)
-        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError, HTTPException) as e:
             derniere = e
         if i < essais - 1:
             time.sleep(attente * (i + 1))

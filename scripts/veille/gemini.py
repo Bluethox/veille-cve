@@ -29,6 +29,13 @@ CHAMPS_TRADUCTION = ("titre", "description", "action_kev")
 CHAMPS = ("titre", "resume", "impact", "versions", "correctif", "contournement", "priorite")
 
 
+# Modèles essayés dans l'ordre quand le précédent est surchargé (503), introuvable (404)
+# ou à court de quota (429). Chaque modèle a son propre quota gratuit.
+MODELES_SECOURS = "gemini-3.5-flash,gemini-3.6-flash,gemini-flash-lite-latest,gemini-3.5-flash-lite,gemini-3.1-flash-lite"
+# Traduction : modèles légers d'abord (quotas plus larges, réponses rapides).
+MODELES_TRADUCTION = "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-flash-lite-latest,gemini-3.5-flash,gemini-flash-latest"
+
+
 class QuotaAtteint(Exception):
     pass
 
@@ -38,18 +45,17 @@ class Indisponible(Exception):
 
 
 class Gemini:
-    def __init__(self):
+    def __init__(self, principal: str = "", secours: str = ""):
         self.cle = os.environ.get("GEMINI_API_KEY", "").strip()
         # Modèle principal puis modèle de secours (quotas gratuits distincts par modèle),
         # utilisé si le premier est surchargé (503) ou si son quota est épuisé (429).
-        secours = os.environ.get("GEMINI_MODEL_SECOURS", "").strip() or \
-            "gemini-flash-lite-latest,gemini-2.5-flash,gemini-2.5-flash-lite"
-        self.modeles = [os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest",
-                        *[m.strip() for m in secours.split(",")]]
+        principal = principal or os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest"
+        secours = secours or os.environ.get("GEMINI_MODEL_SECOURS", "").strip() or MODELES_SECOURS
+        self.modeles = [principal, *[m.strip() for m in secours.split(",")]]
         self.modeles = list(dict.fromkeys(m for m in self.modeles if m))
         self.modele = self.modeles[0]
         self.max_appels = int(os.environ.get("GEMINI_MAX_APPELS", "12") or 12)
-        self.par_lot = int(os.environ.get("GEMINI_PAR_LOT", "10") or 10)
+        self.par_lot = int(os.environ.get("GEMINI_PAR_LOT", "5") or 5)
         self.pause = float(os.environ.get("GEMINI_PAUSE", "7") or 7)
         self.appels = 0
 
@@ -92,7 +98,7 @@ class Gemini:
             try:
                 brut = http(API.format(modele=self.modele),
                             headers={"x-goog-api-key": self.cle, "Content-Type": "application/json"},
-                            data=json.dumps(corps).encode("utf-8"), timeout=180, essais=3, attente=20)
+                            data=json.dumps(corps).encode("utf-8"), timeout=300, essais=2, attente=15)
                 break
             except HttpError as e:
                 if e.code not in (429, 500, 502, 503, 504, 404):

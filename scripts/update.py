@@ -318,7 +318,9 @@ def main() -> int:
             if (r.get("traduction") or {}).get("empreinte") != gemini.empreinte(e):
                 a_traduire.append((r, e))
         a_traduire.sort(key=lambda x: (0 if x[0].get("fiche") else 1, x[0]["date"]), reverse=True)
-        traduites = gemini.traduire(g, a_traduire, ech, int(os.environ.get("GEMINI_MAX_APPELS_TRADUCTION", "12") or 12))
+        modeles_trad = (os.environ.get("GEMINI_MODEL_TRADUCTION", "").strip() or gemini.MODELES_TRADUCTION).split(",")
+        gt = gemini.Gemini(modeles_trad[0].strip(), ",".join(modeles_trad[1:]))
+        traduites = gemini.traduire(gt, a_traduire, ech, int(os.environ.get("GEMINI_MAX_APPELS_TRADUCTION", "12") or 12))
         for r, _ in a_traduire:
             if r.get("traduction"):
                 st.sales.add(r["id"])

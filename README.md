@@ -70,7 +70,8 @@ plus ancien, dans la limite du palier gratuit.
 | Variable | Défaut | Rôle |
 |---|---|---|
 | `GEMINI_MODEL` | `gemini-flash-latest` | modèle Gemini utilisé |
-| `GEMINI_MODEL_SECOURS` | `gemini-flash-lite-latest,gemini-2.5-flash,gemini-2.5-flash-lite` | modèles essayés dans l'ordre si le premier est surchargé ou à court de quota |
+| `GEMINI_MODEL_SECOURS` | `gemini-3.5-flash,gemini-3.6-flash,gemini-flash-lite-latest,…` | modèles essayés dans l'ordre si le précédent est surchargé ou à court de quota |
+| `GEMINI_MODEL_TRADUCTION` | `gemini-3.5-flash-lite,gemini-3.1-flash-lite,…` | modèles utilisés pour traduire titres et descriptions |
 | `GEMINI_JOURS` | `0` (toutes) | âge maximal des alertes résumées |
 | `SITE_URL` | `https://<compte>.github.io/<depot>/` | adresse du site (liens des flux RSS) |
 
