@@ -17,6 +17,8 @@ def titre_de(rec: dict, bulletins: dict) -> str:
     f = rec.get("fiche") or {}
     if f.get("titre"):
         return f["titre"]
+    if (rec.get("traduction") or {}).get("titre"):
+        return rec["traduction"]["titre"]
     if rec.get("kev") and rec["kev"].get("nom"):
         return rec["kev"]["nom"]
     d = (rec.get("description") or "").strip()
@@ -94,7 +96,7 @@ def _flux(titre: str, description: str, lien_site: str, lien_flux: str,
             prefixe.append(f"CVSS {c['score']}")
         t = (f"[{' · '.join(prefixe)}] " if prefixe else "") + f"{r['id']} — {titre_de(r, bulletins)}"
         f = r.get("fiche") or {}
-        corps = f.get("resume") or r.get("description") or ""
+        corps = f.get("resume") or (r.get("traduction") or {}).get("description") or r.get("description") or ""
         noms = ", ".join(produits[p] for p in r["produits"] if p in produits)
         desc = f"<p><b>Produits :</b> {escape(noms)}</p><p>{escape(corps)}</p>"
         if f.get("correctif"):

@@ -104,6 +104,10 @@ def http(url, **kw):
     if "generativelanguage" in url:
         corps = json.loads(kw["data"])
         entrees = json.loads(corps["contents"][0]["parts"][0]["text"])
+        if "traduis" in corps["systemInstruction"]["parts"][0]["text"]:
+            rep = {e["id"]: {"titre": f"Titre traduit {e['id']}", "description": "Description traduite : " + e["description"][:60],
+                             "action_kev": "Appliquer les mesures de l'éditeur." if e.get("action_kev") else ""} for e in entrees}
+            return json.dumps({"candidates": [{"content": {"parts": [{"text": json.dumps(rep)}]}}]}).encode()
         rep = {e["id"]: {"titre": f"Titre simulé {e['id']}", "resume": "Résumé simulé de la faille.",
                          "impact": "Exécution de code.", "versions": "7.0.0 à 7.4.4", "correctif": "Mettre à jour en 7.4.5.",
                          "contournement": "", "priorite": "Haute"} for e in entrees}

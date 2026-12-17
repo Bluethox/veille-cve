@@ -307,8 +307,25 @@ def main() -> int:
             if r.get("fiche"):
                 st.sales.add(r["id"])
         log(f"Gemini : {faites} fiches générées, {len(sans)} sans résumé avant ce passage")
+
+        # Traduction des titres et descriptions NVD (peu coûteux : ~40 alertes par appel),
+        # d'abord les alertes sans résumé, de la plus récente à la plus ancienne.
+        a_traduire = []
+        for r in st.recs.values():
+            if r.get("sans_cve") or not r.get("description"):
+                continue
+            e = gemini.entree_traduction(r)
+            if (r.get("traduction") or {}).get("empreinte") != gemini.empreinte(e):
+                a_traduire.append((r, e))
+        a_traduire.sort(key=lambda x: (0 if x[0].get("fiche") else 1, x[0]["date"]), reverse=True)
+        traduites = gemini.traduire(g, a_traduire, ech, int(os.environ.get("GEMINI_MAX_APPELS_TRADUCTION", "12") or 12))
+        for r, _ in a_traduire:
+            if r.get("traduction"):
+                st.sales.add(r["id"])
+        log(f"Gemini : {traduites} descriptions traduites, {len(a_traduire) - traduites} en attente")
         sources["gemini"] = {"ok": iso(maintenant()), "modele": g.modele, "jours": jours,
-                             "en_attente": max(0, len(sans) - faites)}
+                             "en_attente": max(0, len(sans) - faites),
+                             "a_traduire": max(0, len(a_traduire) - traduites)}
 
     st.enregistrer()
 

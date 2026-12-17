@@ -14,6 +14,18 @@ API = "https://generativelanguage.googleapis.com/v1beta/models/{modele}:generate
 # Consignes partagées avec le site (génération à la demande depuis le navigateur)
 CONSIGNES = (Path(__file__).resolve().parents[2] / "site" / "assets" / "gemini-consignes.txt").read_text(encoding="utf-8")
 
+CONSIGNES_TRADUCTION = """Tu traduis en français des fiches de vulnérabilités (CVE) pour une équipe
+d'exploitation française. Pour chaque élément fourni, renvoie :
+- "titre" : un titre court en français (90 caractères max) qui nomme le type de faille et le
+  produit, ex. « Élévation de privilèges dans le noyau Windows »
+- "description" : la traduction fidèle et complète de "description" en français, sans rien ajouter
+- "action_kev" : la traduction de "action_kev" s'il est présent, sinon chaîne vide
+Garde tels quels les noms de produits, de fonctions, de fichiers, les numéros de version et
+les identifiants. Réponds uniquement avec un objet JSON dont les clés sont les identifiants.
+"""
+
+CHAMPS_TRADUCTION = ("titre", "description", "action_kev")
+
 CHAMPS = ("titre", "resume", "impact", "versions", "correctif", "contournement", "priorite")
 
 
@@ -30,8 +42,10 @@ class Gemini:
         self.cle = os.environ.get("GEMINI_API_KEY", "").strip()
         # Modèle principal puis modèle de secours (quotas gratuits distincts par modèle),
         # utilisé si le premier est surchargé (503) ou si son quota est épuisé (429).
+        secours = os.environ.get("GEMINI_MODEL_SECOURS", "").strip() or \
+            "gemini-flash-lite-latest,gemini-2.5-flash,gemini-2.5-flash-lite"
         self.modeles = [os.environ.get("GEMINI_MODEL", "").strip() or "gemini-flash-latest",
-                        os.environ.get("GEMINI_MODEL_SECOURS", "").strip() or "gemini-flash-lite-latest"]
+                        *[m.strip() for m in secours.split(",")]]
         self.modeles = list(dict.fromkeys(m for m in self.modeles if m))
         self.modele = self.modeles[0]
         self.max_appels = int(os.environ.get("GEMINI_MAX_APPELS", "12") or 12)
@@ -43,13 +57,34 @@ class Gemini:
     def actif(self) -> bool:
         return bool(self.cle)
 
+    def lister_modeles(self) -> None:
+        """Note dans le journal les modèles accessibles avec la clé (aide au diagnostic)."""
+        if getattr(self, "_listes", False):
+            return
+        self._listes = True
+        try:
+            d = json.loads(http("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                                headers={"x-goog-api-key": self.cle}, timeout=30, essais=1))
+            noms = sorted(m["name"].split("/")[-1] for m in d.get("models", [])
+                          if "generateContent" in m.get("supportedGenerationMethods", []))
+            log("Gemini : modèles disponibles : " + ", ".join(noms))
+        except Exception as e:  # noqa: BLE001
+            log(f"Gemini : liste des modèles indisponible ({e})")
+
     def generer(self, entrees: list[dict]) -> dict[str, dict]:
         """Un appel pour un lot de CVE. Renvoie {cve_id: fiche}."""
+        return self._appel(CONSIGNES, entrees, CHAMPS)
+
+    def traduire(self, entrees: list[dict]) -> dict[str, dict]:
+        """Traduction des titres et descriptions d'un lot de CVE."""
+        return self._appel(CONSIGNES_TRADUCTION, entrees, CHAMPS_TRADUCTION)
+
+    def _appel(self, consignes: str, entrees: list[dict], champs) -> dict[str, dict]:
         if self.appels:
             time.sleep(self.pause)
         self.appels += 1
         corps = {
-            "systemInstruction": {"parts": [{"text": CONSIGNES}]},
+            "systemInstruction": {"parts": [{"text": consignes}]},
             "contents": [{"role": "user", "parts": [{"text": json.dumps(entrees, ensure_ascii=False)}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
         }
@@ -67,6 +102,7 @@ class Gemini:
                     log(f"Gemini : {self.modele} indisponible (HTTP {e.code}), bascule sur {self.modeles[suivant]}")
                     self.modele = self.modeles[suivant]
                     continue
+                self.lister_modeles()
                 if e.code == 429:
                     raise QuotaAtteint(e.body) from None
                 raise Indisponible(f"HTTP {e.code}") from None
@@ -86,7 +122,7 @@ class Gemini:
             obj = {o.get("id") or o.get("cve"): o for o in obj if isinstance(o, dict)}
         for cid, fiche in obj.items():
             if isinstance(fiche, dict):
-                res[cid] = {k: str(fiche.get(k) or "").strip() for k in CHAMPS}
+                res[cid] = {k: str(fiche.get(k) or "").strip() for k in champs}
         return res
 
 
@@ -153,5 +189,40 @@ def resumer(g: Gemini, a_traiter: list[tuple[dict, dict]], echeance) -> int:
                 f["modele"] = g.modele
                 f["date"] = iso(maintenant())
                 rec["fiche"] = f
+                faites += 1
+    return faites
+
+
+def entree_traduction(rec: dict) -> dict:
+    e = {"id": rec["id"], "description": (rec.get("description") or "")[:3000]}
+    if rec.get("kev") and rec["kev"].get("action"):
+        e["action_kev"] = rec["kev"]["action"][:800]
+    return e
+
+
+def traduire(g: Gemini, a_traiter: list[tuple[dict, dict]], echeance, max_appels: int, par_lot: int = 40) -> int:
+    """Traduit titres et descriptions NVD, par lots. Renvoie le nombre traduit."""
+    faites = 0
+    debut = g.appels
+    for i in range(0, len(a_traiter), par_lot):
+        if g.appels - debut >= max_appels or echeance.depassee(60):
+            break
+        lot = a_traiter[i:i + par_lot]
+        try:
+            res = g.traduire([e for _, e in lot])
+        except (QuotaAtteint, Indisponible) as e:
+            log(f"Gemini (traduction) : {type(e).__name__}, reprise à la prochaine collecte")
+            break
+        except HttpError as e:
+            log(f"Gemini (traduction) : HTTP {e.code}")
+            break
+        except Exception as e:  # noqa: BLE001
+            log(f"Gemini (traduction) : réponse inutilisable ({e}), lot ignoré")
+            continue
+        for rec, ent in lot:
+            t = res.get(rec["id"])
+            if t and t.get("description"):
+                t["empreinte"] = empreinte(ent)
+                rec["traduction"] = t
                 faites += 1
     return faites

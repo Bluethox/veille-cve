@@ -41,7 +41,8 @@
     const f = r.fiche || null;
     const c = r.cvss || {};
     const code = V.SEV_NVD[c.severite] || "X";
-    const titre = (f && f.titre) || (r.kev && r.kev.nom) || (bulletins[0] && !r.description ? bulletins[0].titre : "") ||
+    const tr = r.traduction || null;
+    const titre = (f && f.titre) || (tr && tr.titre) || (r.kev && r.kev.nom) || (bulletins[0] && !r.description ? bulletins[0].titre : "") ||
       (r.description || r.id).split(/(?<=[.!?])\s/)[0];
     const prods = (r.produits || []).map((p) => cat.parId[p]).filter(Boolean);
     const sel = V.selection();
@@ -75,7 +76,7 @@
         <p>Cette vulnérabilité figure dans le catalogue de la CISA des failles exploitées par des attaquants
         (ajoutée le ${V.fmtDate(r.kev.ajout)})${r.kev.rancongiciel ? ", y compris dans des campagnes de rançongiciel" : ""}.
         Le correctif est à appliquer en priorité.</p>
-        ${r.kev.action ? `<p><b>Action requise (CISA) :</b> ${e(r.kev.action)}</p>` : ""}
+        ${r.kev.action ? `<p><b>Action requise (CISA) :</b> ${e((tr && tr.action_kev) || r.kev.action)}</p>` : ""}
         ${r.kev.echeance ? `<p><b>Échéance fixée aux agences américaines :</b> ${V.fmtDate(r.kev.echeance)}</p>` : ""}</section>`;
     }
 
@@ -101,8 +102,12 @@
 
     // -------------------------------------------------- textes des sources
     let brut = "";
-    if (r.description) {
-      brut += `<div class="source-texte"><h3>${r.sans_cve ? "Résumé CERT-FR" : "Description NVD (anglais)"}</h3><p>${e(r.description)}</p></div>`;
+    if (r.description && tr && tr.description) {
+      brut += `<div class="source-texte"><h3>Description NVD <span class="badge badge-source">traduction automatique</span></h3>
+        <p>${e(tr.description)}</p>
+        <details class="brut"><summary>Texte original (anglais)</summary><p lang="en">${e(r.description)}</p></details></div>`;
+    } else if (r.description) {
+      brut += `<div class="source-texte"><h3>${r.sans_cve ? "Résumé CERT-FR" : "Description NVD (anglais, traduction à venir)"}</h3><p ${r.sans_cve ? "" : 'lang="en"'}>${e(r.description)}</p></div>`;
     }
     for (const b of bulletins) {
       brut += `<div class="source-texte"><h3>CERT-FR ${e(b.ref)} — ${e(b.titre)}</h3>
