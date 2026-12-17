@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produit — Veille CVE</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f5fbf' stroke-width='2.4'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3C/svg%3E">
+</head>
+<body>
+<main>
+  <nav class="fil" aria-label="Fil d'Ariane"><a href="selection.html">Sélection des produits</a> › <span id="fil-nom">Produit</span></nav>
+  <div class="titre-page">
+    <div>
+      <h1 id="nom">Produit</h1>
+      <p class="sous-titre" id="sous-titre"></p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn" type="button" id="btn-suivre"></button>
+      <a class="btn" id="lien-rss" href="#">Flux RSS de ce produit</a>
+    </div>
+  </div>
+  <div id="bandeau"></div>
+  <div id="liste"></div>
+</main>
+<script src="assets/commun.js"></script>
+<script src="assets/liste.js"></script>
+<script>
+(async () => {
+  V.entete("selection");
+  const id = new URLSearchParams(location.search).get("id");
+  const [idx, cat] = await Promise.all([V.chargerIndex(), V.chargerCatalogue()]);
+  V.afficherMaj(idx);
+  const p = cat.parId[id];
+  if (!p) {
+    document.querySelector("main").innerHTML = `<div class="vide"><h2>Produit inconnu</h2><p>Ce produit n'est pas dans le catalogue.</p><a class="btn" href="selection.html">Retour à la sélection</a></div>`;
+    return;
+  }
+  document.title = `${p.nom} — Veille CVE`;
+  document.getElementById("nom").textContent = p.nom;
+  document.getElementById("fil-nom").textContent = p.nom;
+  document.getElementById("sous-titre").textContent = `${p.editeur} · ${p.categorie} · ${V.nombre((idx.produits || {})[id] || 0)} alertes sur ${Math.round((idx.retention_jours || 730) / 365)} ans`;
+  const rss = document.getElementById("lien-rss");
+  rss.href = `data/rss/${id}.xml`;
+  rss.prepend(V.el(V.ICONES.rss));
+  const b = document.getElementById("btn-suivre");
+  const majBouton = () => { b.textContent = V.selection().has(id) ? "✓ Dans ma sélection" : "+ Ajouter à ma sélection"; };
+  majBouton();
+  b.addEventListener("click", () => {
+    const s = V.selection();
+    s.has(id) ? s.delete(id) : s.add(id);
+    V.definirSelection(s);
+    majBouton();
+    V.toast(s.has(id) ? `${p.nom} ajouté à votre sélection` : `${p.nom} retiré de votre sélection`);
+  });
+  V.bandeauEtat(idx, document.getElementById("bandeau"));
+  const liste = Liste.monter({ conteneur: document.getElementById("liste"), produitFixe: id, periodeDefaut: 730 });
+  V.brancherActualiser(async (i) => { V.bandeauEtat(i, document.getElementById("bandeau")); await liste.recharger(); });
+  await liste.demarrer();
+})();
+</script>
+</body>
+</html>

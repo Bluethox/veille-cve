@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alertes — Veille CVE</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="Veille CVE — toutes les alertes" href="data/rss/global.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f5fbf' stroke-width='2.4'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3C/svg%3E">
+</head>
+<body>
+<main>
+  <div class="titre-page">
+    <div>
+      <h1>Alertes de sécurité</h1>
+      <p class="sous-titre">Vulnérabilités qui concernent les produits que vous avez sélectionnés.</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn" href="selection.html">Modifier ma sélection</a>
+      <button class="btn" type="button" id="btn-exporter" title="Télécharger la sélection et le suivi">Exporter le suivi</button>
+      <label class="btn" title="Charger un fichier exporté">Importer le suivi<input type="file" accept="application/json,.json" id="fichier-import" class="visuel-cache"></label>
+    </div>
+  </div>
+  <div id="bandeau"></div>
+  <div id="liste"></div>
+</main>
+<script src="assets/commun.js"></script>
+<script src="assets/liste.js"></script>
+<script>
+(async () => {
+  V.entete("index");
+  const idx = await V.chargerIndex();
+  V.afficherMaj(idx);
+  V.bandeauEtat(idx, document.getElementById("bandeau"));
+  const liste = Liste.monter({ conteneur: document.getElementById("liste"), periodeDefaut: 30 });
+  V.brancherActualiser(async (i) => { V.bandeauEtat(i, document.getElementById("bandeau")); await liste.recharger(); });
+  document.getElementById("btn-exporter").addEventListener("click", V.exporter);
+  document.getElementById("fichier-import").addEventListener("change", async (e) => {
+    const f = e.target.files[0];
+    if (!f) return;
+    try { await V.importer(f); V.toast("Suivi importé"); setTimeout(() => location.reload(), 600); }
+    catch (err) { V.toast("Import impossible : " + err.message); }
+    e.target.value = "";
+  });
+  await liste.demarrer();
+})();
+</script>
+</body>
+</html>

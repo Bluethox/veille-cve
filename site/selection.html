@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sélection des produits — Veille CVE</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f5fbf' stroke-width='2.4'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3C/svg%3E">
+</head>
+<body>
+<main>
+  <div class="titre-page">
+    <div>
+      <h1>Sélection des produits</h1>
+      <p class="sous-titre">Cochez les systèmes et logiciels à surveiller. Votre sélection est enregistrée dans ce navigateur uniquement.</p>
+    </div>
+  </div>
+  <div class="barre-selection">
+    <input type="search" id="recherche" placeholder="Rechercher un produit ou un éditeur…" autocomplete="off" aria-label="Rechercher un produit">
+    <label style="display:inline-flex;gap:6px;align-items:center;font-size:.9rem;color:var(--texte-2)"><input type="checkbox" id="seulement-coches"> Seulement mes produits</label>
+    <button class="btn" type="button" id="tout-decocher">Tout décocher</button>
+  </div>
+  <div id="catalogue"><div class="chargement">Chargement du catalogue…</div></div>
+  <p class="sous-titre" style="font-size:.85rem">
+    Un produit manque ? Ajoutez-le dans le fichier <code>site/catalog.json</code> du dépôt
+    (nom, éditeur, préfixe CPE et mots-clés CERT-FR) : il sera pris en compte à la collecte suivante.
+  </p>
+</main>
+<div class="pied-selection">
+  <span id="compteur"></span>
+  <a class="btn btn-principal" href="index.html">Voir mes alertes</a>
+</div>
+<script src="assets/commun.js"></script>
+<script>
+(async () => {
+  V.entete("selection");
+  const [idx, cat] = await Promise.all([V.chargerIndex(), V.chargerCatalogue()]);
+  V.afficherMaj(idx);
+  const zone = document.getElementById("catalogue");
+  const recherche = document.getElementById("recherche");
+  const seulement = document.getElementById("seulement-coches");
+  const compteur = document.getElementById("compteur");
+  let sel = V.selection();
+  const norm = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+  function rendre() {
+    const q = norm(recherche.value.trim());
+    const categories = [...new Set([...(cat.categories || []), ...cat.produits.map((p) => p.categorie)])];
+    let html = "";
+    for (const c of categories) {
+      const prods = cat.produits.filter((p) => p.categorie === c
+        && (!q || norm(`${p.nom} ${p.editeur} ${p.categorie}`).includes(q))
+        && (!seulement.checked || sel.has(p.id)));
+      if (!prods.length) continue;
+      const tous = prods.every((p) => sel.has(p.id));
+      const nbSel = prods.filter((p) => sel.has(p.id)).length;
+      html += `<section class="categorie">
+        <div class="categorie-tete"><h2>${V.echapper(c)}<span>${nbSel} / ${prods.length} sélectionné(s)</span></h2>
+          <button class="btn btn-petit" type="button" data-categorie="${V.echapper(c)}" data-tout="${tous ? 0 : 1}">${tous ? "Tout décocher" : "Tout cocher"}</button></div>
+        <div class="grille-produits">${prods.map((p) => {
+          const n = (idx.produits || {})[p.id] || 0;
+          return `<div class="produit">
+            <input type="checkbox" id="p-${p.id}" data-id="${p.id}" ${sel.has(p.id) ? "checked" : ""}>
+            <label for="p-${p.id}"><span class="nom">${V.echapper(p.nom)}</span><span class="editeur">${V.echapper(p.editeur)}</span></label>
+            <span class="actions"><span class="compte" title="Alertes sur la période conservée">${V.nombre(n)} CVE</span>
+              <a class="icone-lien" href="produit.html?id=${p.id}" title="Voir toutes les CVE de ${V.echapper(p.nom)}" aria-label="Voir toutes les CVE de ${V.echapper(p.nom)}">${V.ICONES.liste}</a>
+              <a class="icone-lien" href="data/rss/${p.id}.xml" title="Flux RSS de ${V.echapper(p.nom)}" aria-label="Flux RSS de ${V.echapper(p.nom)}">${V.ICONES.rss}</a></span>
+          </div>`;
+        }).join("")}</div></section>`;
+    }
+    zone.innerHTML = html || `<div class="vide"><h2>Aucun produit trouvé</h2><p>Essayez un autre mot-clé.</p></div>`;
+    compteur.textContent = `${sel.size} produit${sel.size > 1 ? "s" : ""} sélectionné${sel.size > 1 ? "s" : ""}`;
+  }
+
+  function sauver() { V.definirSelection(sel); rendre(); }
+
+  zone.addEventListener("change", (e) => {
+    const id = e.target.dataset.id;
+    if (!id) return;
+    e.target.checked ? sel.add(id) : sel.delete(id);
+    sauver();
+    document.getElementById("p-" + id)?.focus();
+  });
+  zone.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-categorie]");
+    if (!b) return;
+    const q = norm(recherche.value.trim());
+    cat.produits.filter((p) => p.categorie === b.dataset.categorie && (!q || norm(`${p.nom} ${p.editeur}`).includes(q)))
+      .forEach((p) => (b.dataset.tout === "1" ? sel.add(p.id) : sel.delete(p.id)));
+    sauver();
+  });
+  recherche.addEventListener("input", rendre);
+  seulement.addEventListener("change", rendre);
+  document.getElementById("tout-decocher").addEventListener("click", () => {
+    if (sel.size && confirm("Retirer tous les produits de votre sélection ?")) { sel.clear(); sauver(); }
+  });
+  V.brancherActualiser(async (i) => { Object.assign(idx, i); rendre(); });
+  rendre();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+name: Collecte et publication
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # toutes les heures
+  workflow_dispatch:        # bouton « Run workflow » dans l'onglet Actions
+  push:
+    branches: [main]
+
+permissions:
+  contents: write   # écrire la branche « donnees »
+  pages: write
+  id-token: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Récupérer les données de la collecte précédente
+        run: |
+          mkdir -p site/data
+          if git ls-remote --exit-code --heads origin donnees >/dev/null; then
+            git fetch --depth=1 origin donnees:refs/remotes/origin/donnees
+            git archive refs/remotes/origin/donnees | tar -x -C site/data
+          else
+            echo "Première collecte : pas encore de données."
+          fi
+
+      - name: Collecter (CERT-FR, NVD, CISA KEV, résumés Gemini)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          DUREE_MAX_MINUTES: "40"
+        run: python scripts/update.py
+
+      - name: Enregistrer les données (branche « donnees », sans historique)
+        if: always()
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd site/data
+          [ -f index.json ] || { echo "Rien à enregistrer"; exit 0; }
+          rm -rf .git
+          git init -q -b donnees
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -qm "Données du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" donnees
+          rm -rf .git
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  publication:
+    needs: collecte
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v4

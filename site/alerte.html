@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alerte — Veille CVE</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f5fbf' stroke-width='2.4'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3C/svg%3E">
+</head>
+<body>
+<main id="contenu"><div class="chargement">Chargement de l'alerte…</div></main>
+<script src="assets/commun.js"></script>
+<script>
+(async () => {
+  V.entete("index");
+  const { echapper: e, el } = V;
+  const id = new URLSearchParams(location.search).get("id") || "";
+  const main = document.getElementById("contenu");
+  const retour = document.referrer && new URL(document.referrer).origin === location.origin
+    && /\/(index|produit)\.html|\/$/.test(new URL(document.referrer).pathname) ? document.referrer : "index.html";
+
+  async function afficher() {
+    const [idx, cat] = await Promise.all([V.chargerIndex(), V.chargerCatalogue()]);
+    V.afficherMaj(idx);
+    let r;
+    try {
+      if (!/^(CVE-\d{4}-\d{4,}|CERTFR-\d{4}-(AVI|ALE)-\d+)$/.test(id)) throw new Error("identifiant invalide");
+      r = await V.chargerFiche(id);
+    } catch (err) {
+      main.innerHTML = `<div class="vide"><h2>Alerte introuvable</h2>
+        <p>${e(id)} n'est pas (ou plus) dans les données de veille : seules les alertes des 2 dernières années
+        concernant un produit du catalogue sont conservées.</p>
+        ${/^CVE-/.test(id) ? `<p><a href="https://nvd.nist.gov/vuln/detail/${e(id)}" rel="noopener">Voir ${e(id)} sur le site du NVD</a></p>` : ""}
+        <a class="btn" href="index.html">Retour aux alertes</a></div>`;
+      return;
+    }
+    const bulletins = (await Promise.all((r.certfr || []).map((ref) => V.chargerBulletin(ref).catch(() => null)))).filter(Boolean);
+    document.title = `${r.id} — Veille CVE`;
+
+    const f = r.fiche || null;
+    const c = r.cvss || {};
+    const code = V.SEV_NVD[c.severite] || "X";
+    const titre = (f && f.titre) || (r.kev && r.kev.nom) || (bulletins[0] && !r.description ? bulletins[0].titre : "") ||
+      (r.description || r.id).split(/(?<=[.!?])\s/)[0];
+    const prods = (r.produits || []).map((p) => cat.parId[p]).filter(Boolean);
+    const sel = V.selection();
+
+    // ---------------------------------------------------------------- en-tête
+    let html = `<nav class="fil" aria-label="Fil d'Ariane"><a href="${e(retour)}">‹ Retour aux alertes</a></nav>
+    <section class="detail-tete">
+      <span class="sev sev-${code}">${c.score != null ? Number(c.score).toFixed(1) : "—"}<small>${V.SEVERITES[code]}</small></span>
+      <div>
+        <span class="cve">${e(r.id)}</span>
+        <h1>${e(titre)}</h1>
+        <div class="meta">
+          ${r.kev ? `<span class="badge badge-kev">Activement exploitée (CISA KEV)</span>` : ""}
+          ${prods.map((p) => `<a class="badge badge-produit" href="produit.html?id=${p.id}" style="text-decoration:none">${e(p.nom)}${sel.has(p.id) ? " ✓" : ""}</a>`).join("")}
+        </div>
+        <div class="dates">
+          <span>Date de l'alerte : <b>${V.fmtDate(r.date)}</b></span>
+          ${r.publie ? `<span>Publiée : <b>${V.fmtDate(r.publie)}</b></span>` : ""}
+          ${r.modifie ? `<span>Modifiée (NVD) : <b>${V.fmtDate(r.modifie)}</b></span>` : ""}
+          ${r.vu_le ? `<span>Détectée par la veille : <b>${V.fmtDateHeure(r.vu_le)}</b></span>` : ""}
+        </div>
+      </div>
+    </section>
+    <div class="colonnes"><div>`;
+
+    // ----------------------------------------------------- KEV (prioritaire)
+    if (r.kev) {
+      html += `<section class="bloc bloc-kev"><h2>Exploitation active confirmée</h2>
+        <p>Cette vulnérabilité figure dans le catalogue de la CISA des failles exploitées par des attaquants
+        (ajoutée le ${V.fmtDate(r.kev.ajout)})${r.kev.rancongiciel ? ", y compris dans des campagnes de rançongiciel" : ""}.
+        Le correctif est à appliquer en priorité.</p>
+        ${r.kev.action ? `<p><b>Action requise (CISA) :</b> ${e(r.kev.action)}</p>` : ""}
+        ${r.kev.echeance ? `<p><b>Échéance fixée aux agences américaines :</b> ${V.fmtDate(r.kev.echeance)}</p>` : ""}</section>`;
+    }
+
+    // -------------------------------------------------------- fiche résumée
+    if (f) {
+      html += `<section class="bloc"><h2>Description</h2>
+        <div class="avertissement">${V.ICONES.info}<span>Résumé automatique rédigé à partir des sources citées en bas de page
+        (modèle ${e(f.modele || "Gemini")}, ${V.fmtDate(f.date)}). À vérifier dans les sources avant toute action.</span></div>
+        <p>${e(f.resume)}</p>
+        ${f.impact ? `<h3>Impact</h3><p>${e(f.impact)}</p>` : ""}
+        ${f.versions ? `<h3>Versions concernées</h3><p>${e(f.versions)}</p>` : ""}
+      </section>
+      <section class="bloc bloc-correctif"><h2>Comment corriger</h2>
+        <p>${e(f.correctif || "Non précisé dans les sources : consulter l'avis de l'éditeur.")}</p>
+        ${f.contournement ? `<h3>Contournement provisoire</h3><p>${e(f.contournement)}</p>` : ""}
+        <p style="font-size:.88rem;color:var(--texte-2)">Faut-il patcher ? Oui si l'une des versions concernées est installée chez vous :
+        comparez avec vos versions, puis notez votre décision dans le suivi.</p>
+      </section>`;
+    } else {
+      html += `<div class="info-site">Le résumé en français n'est pas encore disponible pour cette alerte
+        (il est généré progressivement, à chaque collecte). Voici les textes des sources.</div>`;
+    }
+
+    // -------------------------------------------------- textes des sources
+    let brut = "";
+    if (r.description) {
+      brut += `<div class="source-texte"><h3>${r.sans_cve ? "Résumé CERT-FR" : "Description NVD (anglais)"}</h3><p>${e(r.description)}</p></div>`;
+    }
+    for (const b of bulletins) {
+      brut += `<div class="source-texte"><h3>CERT-FR ${e(b.ref)} — ${e(b.titre)}</h3>
+        ${b.resume ? `<p>${e(b.resume)}</p>` : ""}
+        ${b.risques && b.risques.length ? `<p><b>Risques :</b> ${b.risques.map(e).join(" ; ")}</p>` : ""}
+        ${b.systemes && b.systemes.length ? `<p><b>Systèmes affectés :</b>\n${b.systemes.slice(0, 30).map((s) => "• " + e(s)).join("\n")}${b.systemes.length > 30 ? "\n…" : ""}</p>` : ""}
+        ${b.solution ? `<p><b>Solution :</b> ${e(b.solution)}</p>` : ""}</div>`;
+    }
+    if (brut) {
+      html += f
+        ? `<section class="bloc"><h2>Textes des sources</h2><details class="brut"><summary>Afficher les textes d'origine</summary>${brut}</details></section>`
+        : `<section class="bloc"><h2>Description et solution (sources)</h2>${brut}</section>`;
+    }
+
+    // ----------------------------------------------- plages de versions NVD
+    const plages = (r.plages || []).filter((p) => (r.produits || []).some((id) => {
+      const prod = cat.parId[id];
+      return prod && (prod.cpe || []).some((pref) => p[0].startsWith(pref.toLowerCase()) || pref.toLowerCase().startsWith(p[0]));
+    }));
+    if (plages.length) {
+      const nomCpe = (s) => s.split(":").slice(3, 6).filter((x) => x && x !== "*" && x !== "-").join(" ");
+      html += `<section class="bloc"><h2>Versions vulnérables (NVD)</h2>
+        <table class="plages"><thead><tr><th>Produit (CPE)</th><th>À partir de</th><th>Jusqu'à</th></tr></thead><tbody>
+        ${plages.slice(0, 40).map((p) => `<tr><td class="mono">${e(nomCpe(p[0]))}</td>
+          <td>${p[1] ? e(p[1]) + " (incluse)" : p[2] ? e(p[2]) + " (exclue)" : "—"}</td>
+          <td>${p[3] ? e(p[3]) + " (incluse)" : p[4] ? e(p[4]) + " (exclue, corrigée)" : "—"}</td></tr>`).join("")}
+        </tbody></table></section>`;
+    }
+
+    // ----------------------------------------------------------- sources
+    const sources = [];
+    for (const b of bulletins) sources.push([b.url, `CERT-FR ${b.ref} — ${b.titre}`, "CERT-FR"]);
+    if (!r.sans_cve) {
+      sources.push([`https://nvd.nist.gov/vuln/detail/${r.id}`, `Fiche ${r.id} sur le NVD (NIST)`, "NVD"]);
+      sources.push([`https://www.cve.org/CVERecord?id=${r.id}`, `Fiche ${r.id} sur CVE.org`, "CVE"]);
+    }
+    if (r.kev) sources.push([`https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=${r.id}`, "Catalogue CISA des vulnérabilités exploitées", "CISA KEV"]);
+    const vus = new Set(sources.map((s) => s[0]));
+    for (const b of bulletins) for (const a of b.avis_editeurs || []) {
+      if (!vus.has(a.url)) { vus.add(a.url); sources.push([a.url, a.titre, "Éditeur"]); }
+    }
+    const tagFr = { "Patch": "Correctif", "Vendor Advisory": "Éditeur", "Mitigation": "Contournement", "Exploit": "Exploit", "Third Party Advisory": "Tiers" };
+    const refs = (r.references || []).slice().sort((a, b) => (b.tags || []).includes("Vendor Advisory") - (a.tags || []).includes("Vendor Advisory"));
+    for (const ref of refs) {
+      if (vus.has(ref.url)) continue;
+      vus.add(ref.url);
+      const t = (ref.tags || []).map((x) => tagFr[x]).filter(Boolean)[0] || "Référence";
+      sources.push([ref.url, ref.url, t]);
+    }
+    html += `<section class="bloc sources"><h2>Sources</h2><ol>${sources.map(([u, t, type]) =>
+      `<li><a href="${e(u)}" target="_blank" rel="noopener noreferrer">${e(t)}</a><span class="type">${e(type)}</span></li>`).join("")}</ol></section>`;
+
+    // ------------------------------------------------------ colonne droite
+    const s = V.statutDe(r.id) || {};
+    html += `</div><aside class="lateral">
+      <section class="bloc"><h2>Suivi</h2>
+        <form id="suivi" onsubmit="return false">
+          <div class="choix-statut" role="radiogroup" aria-label="Statut">
+            ${[["", "Sans statut"], ["a_traiter", "À traiter"], ["patche", "Patché"], ["non_concerne", "Non concerné"]].map(([v, t]) =>
+              `<label><input type="radio" name="statut" value="${v}" ${(s.statut || "") === v ? "checked" : ""}> ${t}</label>`).join("")}
+          </div>
+          <label class="champ" for="commentaire">Commentaire</label>
+          <textarea id="commentaire" name="commentaire" placeholder="Serveurs concernés, date du correctif, ticket…">${e(s.commentaire || "")}</textarea>
+          <div class="enregistre" id="enregistre" aria-live="polite"></div>
+        </form>
+        <p style="font-size:.78rem;color:var(--texte-3);margin:6px 0 0">Enregistré dans ce navigateur. Utilisez « Exporter le suivi » sur la page Alertes pour le sauvegarder.</p>
+      </section>
+      <section class="bloc"><h2>Informations</h2><dl class="infos">
+        ${c.score != null ? `<dt>CVSS ${e(c.version)}</dt><dd>${Number(c.score).toFixed(1)} (${V.SEVERITES[code]})</dd>` : ""}
+        ${c.vecteur ? `<dt>Vecteur</dt><dd class="mono" style="font-size:.78rem">${e(c.vecteur)}</dd>` : ""}
+        ${f && f.priorite ? `<dt>Priorité estimée</dt><dd>${e(f.priorite)}</dd>` : ""}
+        ${r.cwe && r.cwe.length ? `<dt>Faiblesse</dt><dd>${r.cwe.map((w) => `<a href="https://cwe.mitre.org/data/definitions/${e(w.slice(4))}.html" rel="noopener">${e(w)}</a>`).join(", ")}</dd>` : ""}
+        ${r.statut_nvd ? `<dt>Statut NVD</dt><dd>${e(r.statut_nvd)}</dd>` : ""}
+        ${bulletins.length ? `<dt>CERT-FR</dt><dd>${bulletins.map((b) => `<a href="${e(b.url)}" rel="noopener">${e(b.ref)}</a>`).join("<br>")}</dd>` : ""}
+      </dl></section>
+    </aside></div>`;
+    main.innerHTML = html;
+
+    // -------------------------------------------------- enregistrement suivi
+    const form = document.getElementById("suivi");
+    const info = document.getElementById("enregistre");
+    let t;
+    const sauver = () => {
+      V.definirStatut(r.id, form.querySelector("input[name=statut]:checked")?.value || "", form.commentaire.value.trim());
+      info.textContent = "Enregistré ✓";
+      clearTimeout(t);
+      t = setTimeout(() => (info.textContent = ""), 1800);
+    };
+    form.addEventListener("change", sauver);
+    let tc;
+    form.commentaire.addEventListener("input", () => { clearTimeout(tc); tc = setTimeout(sauver, 500); });
+  }
+
+  V.brancherActualiser(afficher);
+  await afficher();
+})();
+</script>
+</body>
+</html>

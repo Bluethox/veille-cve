@@ -1,0 +1,4 @@
+# Données générées par la collecte : stockées sur la branche « donnees »
+site/data/
+__pycache__/
+*.pyc
