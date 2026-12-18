@@ -125,9 +125,9 @@ Modifier `site/catalog.json` et ajouter une entrée :
 - `plateforme` (facultatif) : `true` pour un système d'exploitation, afin de retenir aussi les
   failles des logiciels qui tournent dessus.
 
-Quand le catalogue change, la collecte suivante le détecte et reparcourt automatiquement
-l'historique CERT-FR et NVD (environ une heure), pour retrouver les alertes passées du nouveau
-produit. Les résumés déjà faits sont conservés.
+Toutes les CVE étant collectées, un nouveau produit retrouve ses alertes des 6 derniers mois
+dès la collecte suivante, sans nouveau parcours de l'historique. Les résumés en français de ses
+alertes sont ensuite rédigés au fil des collectes.
 
 ## Développement local
 

@@ -111,27 +111,26 @@ def main() -> int:
     ech = Echeance(args.minutes)
     sources = etat.setdefault("sources", {})
 
-    # Catalogue modifié (produit ajouté, règles changées) : on reparcourt l'historique
-    # CERT-FR et NVD pour retrouver les alertes passées des nouveaux produits. Les fiches,
-    # résumés et traductions déjà enregistrés sont conservés.
     empreinte_cat = cat.empreinte()
     if etat.get("schema") != SCHEMA:
+        # Nouveau format de données : parcours complet de l'historique CERT-FR et NVD
         log(f"Nouveau format de données ({SCHEMA}) : parcours complet de l'historique")
-        etat["catalogue"] = None
+        for k in ("historique_fini", "curseurs", "finis", "vus"):
+            etat.setdefault("certfr", {}).pop(k, None)
+        for k in ("historique_fini", "curseur_historique", "debut_historique"):
+            etat.setdefault("nvd", {}).pop(k, None)
         etat["schema"] = SCHEMA
+        etat["catalogue"] = empreinte_cat
         for r in st.recs.values():
             if r.pop("traduction", None) is not None:  # traductions abandonnées
                 st.sales.add(r["id"])
-    if etat.get("catalogue") != empreinte_cat:
-        if st.recs:
-            log("Catalogue modifié : nouveau parcours de l'historique")
-            e_cf = etat.setdefault("certfr", {})
-            for k in ("historique_fini", "curseurs", "finis", "vus"):
-                e_cf.pop(k, None)
-            e_nvd = etat.setdefault("nvd", {})
-            for k in ("historique_fini", "curseur_historique", "debut_historique"):
-                e_nvd.pop(k, None)
-        etat["catalogue"] = empreinte_cat
+
+    # Catalogue modifié (produit ajouté, règles changées) : toutes les CVE et tous les
+    # bulletins CERT-FR sont déjà collectés, les produits sont recalculés à chaque
+    # collecte. On repasse seulement les bulletins enregistrés (sans réseau), pour
+    # rattacher les CVE anciennes qu'ils citent aux nouveaux produits.
+    retraiter_bulletins = etat.get("catalogue") != empreinte_cat and bool(st.recs)
+    etat["catalogue"] = empreinte_cat
     log(f"{len(st.recs)} CVE et {len(st.bulletins)} bulletins en stock ; limite {limite.date()}")
 
     def sauver_etat():
@@ -174,6 +173,12 @@ def main() -> int:
                 r["sans_cve"] = True
                 r["description"] = b["resume"]
                 r["publie"] = b["date"]
+
+    if retraiter_bulletins:
+        log("Catalogue modifié : bulletins CERT-FR repassés avec les nouveaux produits")
+        for b in list(st.bulletins.values()):
+            traiter_bulletin(b)
+        st.enregistrer()
 
     if not args.sans_reseau:
         try:
