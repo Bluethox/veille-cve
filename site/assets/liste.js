@@ -37,6 +37,7 @@ const Liste = (() => {
         sev: u.get("sev") || "",
         statut: u.get("statut") || "",
         kev: u.get("kev") === "1",
+        parc: ["vuln", "installe"].includes(u.get("parc")) ? u.get("parc") : "",
         nouveaux: u.get("nouveaux") === "1",
         page: Math.max(1, Number(u.get("page")) || 1),
         taille: TAILLES.includes(taille) ? taille : 25,
@@ -56,6 +57,7 @@ const Liste = (() => {
       if (etat.sev) u.set("sev", etat.sev);
       if (etat.statut) u.set("statut", etat.statut);
       if (etat.kev) u.set("kev", "1");
+      if (etat.parc) u.set("parc", etat.parc);
       if (etat.nouveaux) u.set("nouveaux", "1");
       if (etat.page > 1) u.set("page", etat.page);
       if (etat.taille !== 25) u.set("taille", etat.taille);
@@ -81,6 +83,9 @@ const Liste = (() => {
           <option value="">Tous</option><option value="aucun">Sans statut</option>
           <option value="a_traiter">À traiter</option><option value="patche">Patché</option>
           <option value="non_concerne">Non concerné</option></select></label>
+        <label class="champ" data-filtre-parc hidden>Notre parc<select name="parc">
+          <option value="">Tout</option><option value="vuln">Vulnérable sur le parc</option>
+          <option value="installe">Produit installé sur le parc</option></select></label>
         <div class="filtres-ligne2">
           <label><input type="checkbox" name="kev"> Activement exploitées uniquement</label>
           <label><input type="checkbox" name="nouveaux"> Nouvelles depuis ma dernière visite</label>
@@ -105,6 +110,7 @@ const Liste = (() => {
       form.sev.value = etat.sev;
       form.statut.value = etat.statut;
       form.kev.checked = etat.kev;
+      form.parc.value = etat.parc;
       form.nouveaux.checked = etat.nouveaux;
       if (cat) form.produit.value = etat.produit;
     }
@@ -166,6 +172,7 @@ const Liste = (() => {
         if (edsOk && !(a.e || []).some((k) => edsOk.has(k))) return false;
         if (sevOk && !sevOk.includes(a.v)) return false;
         if (etat.kev && !a.k) return false;
+        if (etat.parc && !(etat.parc === "vuln" ? a.i === "V" : a.i)) return false;
         if (etat.nouveaux && !(base && a.n > base)) return false;
         if (etat.statut) {
           const s = suivi[a.id] && suivi[a.id].statut;
@@ -201,6 +208,7 @@ const Liste = (() => {
               : `<span class="badge badge-sans-resume" title="Pas encore de résumé : il sera ajouté lors d'une prochaine collecte">Sans résumé</span>`}
           </div></div>
         <div class="droite"><span>${V.fmtDate(a.d)}</span>
+          ${V.badgeParc(a)}
           ${a.k ? `<span class="badge badge-kev" title="Présente dans le catalogue CISA KEV">Exploitée</span>` : ""}
           ${nouveau ? `<span class="badge badge-nouveau">Nouveau</span>` : ""}
           ${s && s.statut ? `<span class="statut statut-${s.statut}">${V.STATUTS[s.statut]}</span>` : ""}
@@ -304,13 +312,14 @@ const Liste = (() => {
       if (t.name === "sev") etat.sev = t.value;
       if (t.name === "statut") etat.statut = t.value;
       if (t.name === "kev") etat.kev = t.checked;
+      if (t.name === "parc") etat.parc = t.value;
       if (t.name === "nouveaux") etat.nouveaux = t.checked;
       etat.page = 1;
       ecrireUrl(false);
       rendre();
     });
     form.querySelector("[data-reinit]").addEventListener("click", () => {
-      Object.assign(etat, { q: "", periode: periodeDefaut, categorie: "", editeur: "", produit: "", sev: "", statut: "", kev: false, nouveaux: false, page: 1 });
+      Object.assign(etat, { q: "", periode: periodeDefaut, categorie: "", editeur: "", produit: "", sev: "", statut: "", kev: false, parc: "", nouveaux: false, page: 1 });
       remplirFormulaire();
       if (cat) remplirProduits();
       ecrireUrl(false);
@@ -355,6 +364,11 @@ const Liste = (() => {
 
     async function demarrer() {
       [cat, eds] = await Promise.all([V.chargerCatalogue(), produitFixe ? eds : V.chargerEditeurs()]);
+      try {
+        const idx = await V.chargerIndex();
+        if (idx.inventaire) form.querySelector("[data-filtre-parc]").hidden = false;
+        else etat.parc = "";
+      } catch (e) { /* index indisponible : pas de filtre parc */ }
       if (!produitFixe) { remplirCategories(); remplirProduits(); remplirEditeurs(); }
       remplirFormulaire();
       await charger();

@@ -20,6 +20,8 @@ class Produit:
     certfr: list[re.Pattern] = field(default_factory=list)
     motscles: list[re.Pattern] = field(default_factory=list)
     plateforme: bool = False   # retenir aussi les CVE où le produit n'est que la plateforme
+    inventaire: list[re.Pattern] = field(default_factory=list)     # noms dans l'inventaire (logiciels)
+    inventaire_os: list[re.Pattern] = field(default_factory=list)  # « nom version » du système
 
 
 class Catalogue:
@@ -39,6 +41,8 @@ class Catalogue:
                 certfr=[re.compile(x, re.I) for x in p.get("certfr", [])],
                 motscles=[re.compile(x, re.I) for x in p.get("motscles", [])],
                 plateforme=bool(p.get("plateforme")),
+                inventaire=[re.compile(x, re.I) for x in p.get("inventaire", [])],
+                inventaire_os=[re.compile(x, re.I) for x in p.get("inventaire_os", [])],
             ))
         self.par_id = {p.id: p for p in self.produits}
         for p in self.produits:

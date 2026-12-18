@@ -80,6 +80,7 @@ const Tableau = (() => {
       if (edsOk && !(a.e || []).some((k) => edsOk.has(k))) return false;
       if (sevOk && !sevOk.includes(a.v)) return false;
       if (f.kevSeul && !a.k) return false;
+      if (f.parcVuln && a.i !== "V") return false;
       if (f.masquerTraitees) {
         const s = suivi[a.id] && suivi[a.id].statut;
         if (s === "patche" || s === "non_concerne") return false;
@@ -97,6 +98,7 @@ const Tableau = (() => {
     if (f.editeurs && !f.editeurs.includes(",")) u.set("editeur", f.editeurs.trim());
     if (f.sev) u.set("sev", f.sev);
     if (f.kevSeul) u.set("kev", "1");
+    if (f.parcVuln) u.set("parc", "vuln");
     return "index.html?" + u;
   }
 
@@ -120,6 +122,7 @@ const Tableau = (() => {
       <span class="tb-texte"><span class="tb-titre">${a.a ? `<span class="nom-faille">${e(a.a)}</span> ` : ""}${e(a.t)}</span>
       <span class="tb-meta"><span class="cve">${e(a.id)}</span> · ${e(qui || "Non classée")} · ${V.fmtDate(a.d)}
       ${a.k ? ` <span class="badge badge-kev">Exploitée</span>` : ""}
+      ${a.i === "V" ? ` ${V.badgeParc(a)}` : ""}
       ${s && s.statut ? ` <span class="statut statut-${s.statut}">${V.STATUTS[s.statut]}</span>` : ""}</span></span></a></li>`;
   }
   function corps(b) {
@@ -192,6 +195,7 @@ const Tableau = (() => {
       </div></fieldset>
       <div class="tb-options">
         <label><input type="checkbox" name="kevSeul" ${f.kevSeul ? "checked" : ""}> Activement exploitées uniquement</label>
+        <label class="option-parc"><input type="checkbox" name="parcVuln" ${f.parcVuln ? "checked" : ""}> Seulement les versions vulnérables installées sur notre parc</label>
         <label><input type="checkbox" name="masquerTraitees" ${f.masquerTraitees ? "checked" : ""}> Masquer les alertes patchées ou non concernées</label>
       </div>
       <div class="tb-boutons"><button class="btn" value="annuler">Annuler</button><button class="btn btn-principal" value="ok">${neuf ? "Ajouter" : "Enregistrer"}</button></div>
@@ -210,7 +214,7 @@ const Tableau = (() => {
           editeurs: form.editeurs.value.trim(),
           categories: [...form.querySelectorAll("[name=categories]:checked")].map((x) => x.value),
           produits: [...form.querySelectorAll("[name=produits]:checked")].map((x) => x.value),
-          kevSeul: form.kevSeul.checked, masquerTraitees: form.masquerTraitees.checked,
+          kevSeul: form.kevSeul.checked, parcVuln: form.parcVuln.checked, masquerTraitees: form.masquerTraitees.checked,
         };
         if (b.type === "compteur" && neuf) { b.w = 3; b.h = 2; }
         const i = config.blocs.findIndex((x) => x.id === b.id);

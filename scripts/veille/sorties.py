@@ -94,6 +94,11 @@ def entree_liste(rec: dict, bulletins: dict, alias: dict | None = None, hotes_ra
         e["c"] = rec["certfr"][:3]
     if rec.get("fiche"):
         e["r"] = 1
+    parc = rec.get("parc")
+    if parc:  # situation sur le parc : V = vulnérable, J = à jour, ? = à vérifier
+        e["i"] = {"vulnerable": "V", "a_jour": "J"}.get(parc["statut"], "?")
+        if parc.get("nb_postes"):
+            e["ip"] = parc["nb_postes"]
     return e
 
 

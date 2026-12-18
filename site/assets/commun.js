@@ -24,13 +24,54 @@ const V = (() => {
   }
   const selection = () => new Set(lire(CLES.selection, []));
   const definirSelection = (ids) => ecrire(CLES.selection, [...ids]);
-  const suivi = () => lire(CLES.suivi, {});
+  /* Suivi (statut + commentaire par alerte).
+     - Version publique : enregistré dans ce navigateur (localStorage).
+     - Serveur interne (« suivi_partage » dans la configuration) : enregistré sur le serveur
+       (/api/suivi), commun à toute l'équipe et à l'écran du bureau. */
+  let suiviServeur = null;      // objet chargé depuis le serveur, ou null en mode navigateur
+  let suiviCharge = 0;
+  const suiviPartage = () => suiviServeur !== null;
+  const suivi = () => suiviServeur || lire(CLES.suivi, {});
   function statutDe(id) { return suivi()[id] || null; }
+  async function api(methode, chemin, corps) {
+    const r = await fetch(`api/${chemin}`, { method: methode, cache: "no-store",
+      headers: corps ? { "Content-Type": "application/json" } : {}, body: corps ? JSON.stringify(corps) : undefined });
+    if (!r.ok) throw new Error(`le serveur de suivi a répondu ${r.status}`);
+    return r.json();
+  }
+  async function chargerSuivi(forcer) {
+    if (suiviServeur && !forcer && Date.now() - suiviCharge < 30000) return;
+    try {
+      const s = await api("GET", "suivi");
+      const premier = suiviServeur === null;
+      suiviServeur = s;
+      suiviCharge = Date.now();
+      // Une seule fois : on verse dans le suivi partagé ce qui avait été noté dans ce navigateur.
+      const local = lire(CLES.suivi, {});
+      if (premier && Object.keys(local).length && !localStorage.getItem("veille.suivi_verse")) {
+        const r = await api("POST", "suivi/import", { suivi: local });
+        localStorage.setItem("veille.suivi_verse", new Date().toISOString());
+        if (r.importes) { suiviServeur = await api("GET", "suivi"); toast(`${r.importes} suivi(s) de ce navigateur ajoutés au suivi partagé`); }
+      }
+    } catch (e) {
+      if (suiviServeur === null) suiviServeur = {};
+      toast(`Suivi partagé indisponible : ${e.message}`);
+    }
+  }
   function definirStatut(id, statut, commentaire) {
-    const s = suivi();
-    if (!statut && !commentaire) delete s[id];
-    else s[id] = { statut: statut || "", commentaire: commentaire || "", maj: new Date().toISOString() };
+    const vide = !statut && !commentaire;
+    const entree = { statut: statut || "", commentaire: commentaire || "", maj: new Date().toISOString() };
+    if (suiviPartage()) {
+      if (vide) delete suiviServeur[id]; else suiviServeur[id] = entree;
+      return api("PUT", `suivi/${encodeURIComponent(id)}`, entree).then((r) => {
+        if (vide) delete suiviServeur[id]; else suiviServeur[id] = { statut: r.statut, commentaire: r.commentaire, maj: r.maj };
+        return r;
+      });
+    }
+    const s = lire(CLES.suivi, {});
+    if (vide) delete s[id]; else s[id] = entree;
     ecrire(CLES.suivi, s);
+    return Promise.resolve(entree);
   }
 
   /* Repère « nouveau » : on garde, pour toute la session de navigation, la date
@@ -110,7 +151,30 @@ const V = (() => {
     if (!r.ok) throw new Error(`${r.status} ${url}`);
     return r.json();
   }
+  /* Réglages du serveur (data/config.json, écrit par la collecte à partir de
+     config/veille.json) : nom, logo, thème et sélection proposés par défaut. Les choix
+     faits dans le navigateur restent prioritaires. */
+  let config = null;
+  async function appliquerConfig() {
+    if (config) return config;
+    config = await json(`data/config.json?t=${jeton}`).catch(() => ({}));
+    const site = config.site || {};
+    if (site.theme && localStorage.getItem("veille.theme") === null) document.documentElement.dataset.theme = site.theme;
+    if (Array.isArray(config.selection_defaut) && config.selection_defaut.length && localStorage.getItem(CLES.selection) === null) {
+      definirSelection(config.selection_defaut);
+    }
+    const nom = document.querySelector(".marque span");
+    if (nom && site.nom) nom.textContent = site.nom;
+    if (site.sous_titre) {
+      const m = document.querySelector(".marque");
+      if (m && !m.querySelector(".sous-titre-site")) m.append(el(`<small class="sous-titre-site">${echapper(site.sous_titre)}</small>`));
+    }
+    if (site.nom) document.title = document.title.replace("Veille CVE", site.nom);
+    afficherLogo();
+    return config;
+  }
   async function chargerIndex(forcer) {
+    if (!config) await appliquerConfig();
     if (forcer) {
       jeton = String(Date.now());
       sessionStorage.setItem("veille.jeton", jeton);
@@ -122,7 +186,12 @@ const V = (() => {
       } catch (e) {
         index = { maj: null, total: 0, mois: [], produits: {}, absent: true };
       }
+      // Résumés automatiques désactivés : on n'annonce pas de résumé « à venir ».
+      document.documentElement.dataset.resumes = index.resumes && index.resumes.actif === false ? "non" : "oui";
+      // Pas d'inventaire configuré (version publique) : pas d'onglet Inventaire.
+      document.documentElement.dataset.inventaire = index.inventaire ? "oui" : "non";
     }
+    if (config && config.suivi_partage) await chargerSuivi(forcer);
     return index;
   }
   async function chargerCatalogue() {
@@ -174,7 +243,7 @@ const V = (() => {
   function afficherLogo() {
     const m = document.querySelector(".marque");
     if (!m) return;
-    const src = logo();
+    const src = logo() || (config && config.site && config.site.logo) || "";
     m.classList.toggle("avec-logo", !!src);
     m.querySelector(".logo-perso")?.remove();
     if (src) m.prepend(el(`<img class="logo-perso" alt="" src="${echapper(src)}">`));
@@ -239,7 +308,7 @@ const V = (() => {
       ["intranet", "Intranet", ["#071a24", "#0c2430", "#7dc242"]],
     ],
   };
-  const themeActuel = () => localStorage.getItem("veille.theme") || "auto";
+  const themeActuel = () => localStorage.getItem("veille.theme") || (config && config.site && config.site.theme) || "auto";
   function appliquerTheme(id) {
     try { localStorage.setItem("veille.theme", id); } catch (e) { /* stockage indisponible */ }
     document.documentElement.dataset.theme = id;
@@ -291,9 +360,36 @@ const V = (() => {
   }
 
   // -------------------------------------------------------------- en-tête
+  /* Bouton « ? » en bas à gauche : documentation dans un panneau, ouverte à la
+     section de la page en cours. */
+  function boutonAide() {
+    const fichier = (location.pathname.split("/").pop() || "index.html").replace(".html", "");
+    const section = { index: "alertes", alerte: "fiche", tableau: "tableau", selection: "selection",
+      produit: "selection", inventaire: "inventaire" }[fichier] || "principe";
+    const bouton = el(`<button type="button" class="aide-bouton" aria-haspopup="dialog" aria-expanded="false"
+      title="Documentation" aria-label="Ouvrir la documentation">?</button>`);
+    const panneau = el(`<div class="aide-panneau cache" role="dialog" aria-label="Documentation">
+      <div class="aide-tete"><b>Documentation</b>
+        <span><a href="aide.html#${section}" target="_blank" rel="noopener">Ouvrir dans un onglet</a>
+        <button type="button" class="btn btn-petit" data-fermer aria-label="Fermer">✕</button></span></div>
+      <iframe title="Documentation" loading="lazy"></iframe></div>`);
+    const cadre = panneau.querySelector("iframe");
+    const ouvrir = (oui) => {
+      if (oui && !cadre.src) cadre.src = `aide.html#${section}`;
+      panneau.classList.toggle("cache", !oui);
+      bouton.setAttribute("aria-expanded", String(oui));
+    };
+    bouton.addEventListener("click", () => ouvrir(panneau.classList.contains("cache")));
+    panneau.querySelector("[data-fermer]").addEventListener("click", () => { ouvrir(false); bouton.focus(); });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !panneau.classList.contains("cache")) { ouvrir(false); bouton.focus(); }
+    });
+    document.body.append(panneau, bouton);
+  }
+
   function entete(page) {
     const liens = [["index", "index.html", "Alertes"], ["tableau", "tableau.html", "Tableau de bord"],
-      ["selection", "selection.html", "Sélection des produits"]];
+      ["selection", "selection.html", "Sélection des produits"], ["inventaire", "inventaire.html", "Inventaire"]];
     const h = el(`<header class="entete"><div class="entete-int">
       <a class="marque" href="index.html">${ICONES.bouclier}<span>Veille CVE</span></a>
       <nav class="nav" aria-label="Navigation principale">${liens.map(([id, href, txt]) =>
@@ -311,6 +407,7 @@ const V = (() => {
       <span><a href="data/rss/global.xml">${ICONES.rss} Flux RSS global</a></span></footer>`);
     document.body.append(pied);
     selecteurTheme();
+    if (page !== "aide") boutonAide();
     afficherLogo();
     return h;
   }
@@ -358,6 +455,14 @@ const V = (() => {
     }
   }
 
+  // Situation de la faille sur notre parc (inventaire WAPT du serveur).
+  function badgeParc(a) {
+    if (a.i === "V") return `<span class="badge badge-parc-vuln" title="Version vulnérable installée sur le parc">Vulnérable${a.ip ? ` : ${a.ip} poste${a.ip > 1 ? "s" : ""}` : ""}</span>`;
+    if (a.i === "J") return `<span class="badge badge-parc-ok" title="Produit installé, toutes les versions sont corrigées">Parc à jour</span>`;
+    if (a.i === "?") return `<span class="badge badge-parc-verif" title="Produit installé, versions impossibles à comparer automatiquement">Parc à vérifier</span>`;
+    return "";
+  }
+
   function badgeSeverite(a) {
     const code = a.v || "X";
     const score = a.s != null ? Number(a.s).toFixed(1) : "—";
@@ -380,8 +485,11 @@ const V = (() => {
       const d = JSON.parse(t);
       if (d.format !== "veille-cve") throw new Error("ce fichier ne vient pas de la veille CVE");
       if (Array.isArray(d.selection)) definirSelection(d.selection);
+      if (d.suivi && typeof d.suivi === "object" && suiviPartage()) {
+        return api("POST", "suivi/import", { suivi: d.suivi }).then(() => chargerSuivi(true)).then(() => d);
+      }
       if (d.suivi && typeof d.suivi === "object") {
-        const s = suivi();
+        const s = lire(CLES.suivi, {});
         for (const [id, v] of Object.entries(d.suivi)) {
           if (!s[id] || (v.maj || "") > (s[id].maj || "")) s[id] = v;
         }
@@ -391,9 +499,9 @@ const V = (() => {
     });
   }
 
-  return { CLES, lire, ecrire, selection, definirSelection, suivi, statutDe, definirStatut, repereVisite,
+  return { CLES, lire, ecrire, selection, definirSelection, suivi, suiviPartage, chargerSuivi, statutDe, definirStatut, repereVisite,
     STATUTS, SEVERITES, SEV_NVD, fmtDate, fmtDateHeure, nombre, echapper, el, toast, ICONES,
     jourParis, debutSemaine, debutMois, cleTexte, afficherLogo,
-    chargerIndex, chargerCatalogue, chargerAlertes, chargerFiche, chargerBulletin, chargerEditeurs,
-    entete, afficherMaj, brancherActualiser, bandeauEtat, badgeSeverite, exporter, importer };
+    chargerIndex, chargerCatalogue, chargerAlertes, chargerFiche, chargerBulletin, chargerEditeurs, json,
+    entete, afficherMaj, brancherActualiser, bandeauEtat, badgeSeverite, badgeParc, exporter, importer };
 })();

@@ -78,6 +78,23 @@
     </section>
     <div class="colonnes"><div>`;
 
+    // ------------------------------------------- notre parc (inventaire WAPT)
+    if (r.parc) {
+      const nomP = (pid) => (cat.parId[pid] || {}).nom || pid;
+      const verdict = { true: ["Vulnérable", "parc-vuln"], false: ["Corrigée", "parc-ok"], null: ["À vérifier", "parc-verif"] };
+      const titres = { vulnerable: "Vulnérable sur notre parc", a_jour: "Notre parc est à jour", a_verifier: "Notre parc : à vérifier" };
+      html += `<section class="bloc bloc-parc bloc-parc-${r.parc.statut}"><h2>${titres[r.parc.statut]}</h2>
+        ${r.parc.statut === "vulnerable" ? `<p><b>${r.parc.nb_postes} poste${r.parc.nb_postes > 1 ? "s" : ""}</b> ont une version vulnérable installée.</p>` : ""}
+        ${r.parc.statut === "a_verifier" ? `<p>Le produit est installé, mais les versions vulnérables publiées ne permettent pas de conclure automatiquement. Comparez les versions ci-dessous avec les sources.</p>` : ""}
+        ${r.parc.statut === "a_jour" ? `<p>Le produit est installé, et toutes les versions présentes sont en dehors des plages vulnérables.</p>` : ""}
+        <table class="tableau-versions"><thead><tr><th>Produit</th><th>Version installée</th><th>Postes</th><th>Verdict</th></tr></thead><tbody>
+        ${r.parc.versions.map(([pid, v, nb, ok]) => `<tr><td>${e(nomP(pid))}</td><td>${e(v || "inconnue")}</td><td>${nb}</td>
+          <td><span class="badge badge-${verdict[ok][1]}">${verdict[ok][0]}</span></td></tr>`).join("")}</tbody></table>
+        ${r.parc.postes && r.parc.postes.length ? `<details class="brut"><summary>Postes vulnérables (${r.parc.nb_postes})</summary>
+          <p class="liste-postes">${r.parc.postes.map(e).join(", ")}${r.parc.nb_postes > r.parc.postes.length ? " …" : ""}</p></details>` : ""}
+        <p class="aide">D'après l'inventaire WAPT relu à chaque collecte. <a href="inventaire.html">Voir l'inventaire</a></p></section>`;
+    }
+
     // ----------------------------------------------------- KEV (prioritaire)
     if (r.kev) {
       html += `<section class="bloc bloc-kev"><h2>Exploitation active confirmée</h2>
@@ -103,7 +120,7 @@
         <p style="font-size:.88rem;color:var(--texte-2)">Faut-il patcher ? Oui si l'une des versions concernées est installée chez vous :
         comparez avec vos versions, puis notez votre décision dans le suivi.</p>
       </section>`;
-    } else if (prods.length) {
+    } else if (prods.length && idx.resumes && idx.resumes.actif) {
       html += `<div class="info-site">Le résumé en français de cette alerte sera ajouté automatiquement lors d'une
         prochaine collecte (toutes les heures, des plus récentes aux plus anciennes). En attendant, voici les textes des sources.</div>`;
     }
@@ -181,7 +198,11 @@
           <textarea id="commentaire" name="commentaire" placeholder="Serveurs concernés, date du correctif, ticket…">${e(s.commentaire || "")}</textarea>
           <div class="enregistre" id="enregistre" aria-live="polite"></div>
         </form>
-        <p style="font-size:.78rem;color:var(--texte-3);margin:6px 0 0">Enregistré dans ce navigateur. Utilisez « Exporter le suivi » sur la page Alertes pour le sauvegarder.</p>
+        <p style="font-size:.78rem;color:var(--texte-3);margin:6px 0 0">${V.suiviPartage()
+          ? `Suivi partagé : visible par toute l'équipe et sur l'écran du bureau.${s.maj ? ` Dernière modification : ${V.fmtDateHeure(s.maj)}.` : ""}
+             <a href="#" id="voir-historique">Historique</a>`
+          : "Enregistré dans ce navigateur. Utilisez « Exporter le suivi » sur la page Alertes pour le sauvegarder."}</p>
+        <ol class="historique-suivi" id="historique-suivi" hidden></ol>
       </section>
       <section class="bloc"><h2>Informations</h2><dl class="infos">
         ${c.score != null ? `<dt>CVSS ${e(c.version)}</dt><dd>${Number(c.score).toFixed(1)} (${V.SEVERITES[code]})</dd>` : ""}
@@ -202,11 +223,26 @@
     const info = document.getElementById("enregistre");
     let t;
     const sauver = () => {
-      V.definirStatut(r.id, form.querySelector("input[name=statut]:checked")?.value || "", form.commentaire.value.trim());
-      info.textContent = "Enregistré ✓";
-      clearTimeout(t);
-      t = setTimeout(() => (info.textContent = ""), 1800);
+      info.textContent = "Enregistrement…";
+      V.definirStatut(r.id, form.querySelector("input[name=statut]:checked")?.value || "", form.commentaire.value.trim())
+        .then(() => {
+          info.textContent = "Enregistré ✓";
+          clearTimeout(t);
+          t = setTimeout(() => (info.textContent = ""), 1800);
+        })
+        .catch((err) => { info.textContent = `Non enregistré : ${err.message}`; });
     };
+    const lienHist = document.getElementById("voir-historique");
+    if (lienHist) lienHist.addEventListener("click", async (ev) => {
+      ev.preventDefault();
+      const ol = document.getElementById("historique-suivi");
+      try {
+        const h = await fetch(`api/suivi/${encodeURIComponent(r.id)}/historique`, { cache: "no-store" }).then((x) => x.json());
+        ol.innerHTML = h.length ? h.map((x) => `<li><b>${V.fmtDateHeure(x.maj)}</b> · ${e(V.STATUTS[x.statut] || "Sans statut")}
+          ${x.commentaire ? `<br><span>${e(x.commentaire)}</span>` : ""}<small> (${e(x.client)})</small></li>`).join("") : "<li>Aucune modification.</li>";
+      } catch (err) { ol.innerHTML = `<li>Historique indisponible.</li>`; }
+      ol.hidden = false;
+    });
     form.addEventListener("change", sauver);
     let tc;
     form.commentaire.addEventListener("input", () => { clearTimeout(tc); tc = setTimeout(sauver, 500); });

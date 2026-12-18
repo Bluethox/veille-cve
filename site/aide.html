@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("veille.theme")||"auto"}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Documentation — Veille CVE</title>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f5fbf' stroke-width='2.4'%3E%3Cpath d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/%3E%3C/svg%3E">
+</head>
+<body class="page-aide">
+<main class="doc">
+  <h1>Documentation</h1>
+  <nav class="doc-sommaire" aria-label="Sommaire">
+    <a href="#principe">Principe</a> · <a href="#alertes">Alertes</a> · <a href="#fiche">Fiche d'une alerte</a> ·
+    <a href="#suivi">Suivi</a> · <span data-si="inventaire"><a href="#parc">Notre parc</a> ·</span> <a href="#tableau">Tableau de bord</a> ·
+    <a href="#selection">Sélection et flux RSS</a> · <span data-si="inventaire"><a href="#inventaire">Inventaire</a> ·</span>
+    <a href="#personnaliser">Personnaliser</a> · <a href="#sources">Sources</a> · <span data-si="serveur"><a href="#admin">Administration</a> ·</span>
+    <a href="#limites">Limites</a>
+  </nav>
+
+  <section id="principe">
+    <h2>Principe</h2>
+    <p>Toutes les heures, la collecte récupère les vulnérabilités publiées (CVE) et les bulletins du CERT-FR,
+    les classe par éditeur et par produit<span data-si="inventaire">, puis les compare aux versions installées sur le parc (inventaire WAPT)</span>.
+    Le site affiche le résultat ; il ne contacte aucun service extérieur.</p>
+    <p>Les alertes des <b>6 derniers mois</b> sont conservées.</p>
+  </section>
+
+  <section id="alertes">
+    <h2>Alertes</h2>
+    <ul>
+      <li><b>Recherche</b> : numéro de CVE, mot du titre, produit, éditeur ou nom de faille (« NemesIIS »).</li>
+      <li><b>Période</b> : aujourd'hui, hier, 7 jours, 30 jours, 90 jours, 6 mois (jours comptés en heure de Paris).</li>
+      <li><b>Périmètre</b> : toutes les CVE, ma sélection de produits, ou le catalogue.</li>
+      <li><b>Filtres</b> : catégorie (« Hors catalogue » pour les CVE sans produit connu), produit, éditeur, sévérité,
+        statut de suivi, failles activement exploitées, nouveautés depuis la dernière visite<span data-si="inventaire">,
+        et <b>Notre parc</b> (vulnérable sur le parc, ou produit installé)</span>.</li>
+      <li><b>Pagination</b> : de 10 à 1000 alertes par page, champ pour aller à une page précise. Les filtres sont dans
+        l'adresse de la page : on peut la partager ou la mettre en favori.</li>
+      <li><b>Actualiser</b> recharge les dernières données (la date en haut à droite indique la dernière collecte).</li>
+    </ul>
+    <h3>Badges</h3>
+    <ul>
+      <li>Pastille colorée : score CVSS et sévérité (Critique, Haute, Moyenne, Faible).</li>
+      <li><span class="badge badge-kev">Exploitée</span> : faille exploitée par des attaquants (catalogue CISA KEV). À traiter en priorité.</li>
+      <li data-si="inventaire"><span class="badge badge-parc-vuln">Vulnérable : 3 postes</span> une version vulnérable est installée ;
+        <span class="badge badge-parc-ok">Parc à jour</span> produit installé, versions corrigées ;
+        <span class="badge badge-parc-verif">Parc à vérifier</span> comparaison impossible automatiquement.</li>
+      <li><span class="badge badge-source">CERT-FR</span> : la CVE est citée par un bulletin du CERT-FR.</li>
+      <li><span class="badge badge-nouveau">Nouveau</span> : apparue depuis votre dernière visite.</li>
+    </ul>
+  </section>
+
+  <section id="fiche">
+    <h2>Fiche d'une alerte</h2>
+    <ul>
+      <li data-si="inventaire"><b>Notre parc</b> : versions installées, nombre de postes et verdict pour chaque version (voir plus bas).</li>
+      <li><b>Exploitation active</b> : encadré violet si la faille figure dans le catalogue CISA KEV.</li>
+      <li><b>Description et correctif</b> : textes des sources (NVD, CERT-FR, éditeur).
+        <span data-si="resumes">Pour les produits du catalogue, un résumé automatique en français (Gemini) est ajouté au fil des
+        collectes, des alertes les plus récentes aux plus anciennes ; il reste à vérifier dans les sources.</span>
+        <span data-si="sans-resumes">Certaines alertes ont un résumé automatique en français, produit avant la mise en service
+        interne : il est signalé comme tel et reste à vérifier.</span></li>
+      <li><b>Versions vulnérables</b> : plages publiées par le NVD (« de 7.0.0 à 7.4.4 »).</li>
+      <li><b>Sources</b> : liens vers le bulletin CERT-FR, la fiche NVD, l'avis de l'éditeur, en bas de page.</li>
+    </ul>
+  </section>
+
+  <section id="suivi">
+    <h2>Suivi</h2>
+    <p>Sur chaque fiche : un statut (<i>À traiter</i>, <i>Patché</i>, <i>Non concerné</i>) et un commentaire
+    (serveurs concernés, ticket, date du correctif…). L'enregistrement est automatique.</p>
+    <p data-si="partage">Le suivi est <b>partagé</b> : toute l'équipe et l'écran du bureau voient les mêmes statuts.
+    Le lien <b>Historique</b> montre les modifications successives. Le thème, la sélection de produits et le tableau de bord
+    restent propres à chaque navigateur.</p>
+    <p data-si="local">Le suivi est enregistré <b>dans votre navigateur</b> uniquement : pensez à l'exporter pour le sauvegarder
+    ou le copier sur un autre poste.</p>
+    <p>« Exporter le suivi » (page Alertes) télécharge une copie au format JSON ; « Importer » la réintègre
+    (la modification la plus récente l'emporte).</p>
+  </section>
+
+  <section id="parc" data-si="inventaire">
+    <h2>Notre parc : comment le verdict est établi</h2>
+    <ol>
+      <li>La collecte relit l'inventaire WAPT (logiciels et systèmes, avec leurs versions) à chaque passage.</li>
+      <li>Chaque logiciel est rattaché à un produit du catalogue d'après son nom.</li>
+      <li>Sa version est comparée aux plages vulnérables publiées par le NVD pour cette CVE.</li>
+    </ol>
+    <p><b>À vérifier</b> signifie que le NVD n'a pas (encore) publié de plage de versions, ou que la version remontée
+    par WAPT est trop imprécise. Dans ce cas, comparez vous-même avec l'avis de l'éditeur, puis notez la décision dans le suivi.</p>
+    <p>Une CVE toute récente n'a souvent pas encore de plages : le verdict s'affine au fil des collectes.</p>
+  </section>
+
+  <section id="tableau">
+    <h2>Tableau de bord</h2>
+    <ul>
+      <li><b>Ajouter un bloc</b> : compteur, liste d'alertes, répartition par sévérité, failles exploitées.</li>
+      <li><b>Régler un bloc</b> (roue dentée) : titre, période (aujourd'hui, cette semaine, ce mois-ci), périmètre,
+        catégories, produits, éditeurs, sévérité,<span data-si="inventaire"> « seulement les versions vulnérables installées sur notre parc »,</span>
+        masquer les alertes patchées ou non concernées.</li>
+      <li><b>Déplacer</b> : glisser l'en-tête du bloc. <b>Redimensionner</b> : tirer le coin en bas à droite.</li>
+      <li><b>Exporter / importer</b> la disposition en JSON, pour la copier sur un autre poste.</li>
+      <li><b>Mode affichage</b> (écran du bureau) : plein écran, horloge, actualisation toutes les 5 minutes.
+        Adresse à ouvrir en kiosque : <code>tableau.html?kiosque=1</code>.</li>
+    </ul>
+  </section>
+
+  <section id="selection">
+    <h2>Sélection des produits et flux RSS</h2>
+    <ul>
+      <li>La page <b>Sélection des produits</b> liste le catalogue par catégorie ; cochez les produits à suivre.
+        Une sélection par défaut est proposée par le serveur.</li>
+      <li>Chaque produit a sa page (toutes ses CVE sur 6 mois) et son <b>flux RSS</b>.</li>
+      <li><b>Exporter mes flux RSS (OPML)</b> crée un fichier à importer d'un coup dans Outlook, Thunderbird ou Feedly.</li>
+    </ul>
+  </section>
+
+  <section id="inventaire" data-si="inventaire">
+    <h2>Inventaire</h2>
+    <p>La page <b>Inventaire</b> montre les produits du catalogue trouvés sur le parc (versions, nombre de postes, liste
+    des postes) et les logiciels non rattachés au catalogue.</p>
+    <p>Pour rattacher ou ignorer un logiciel, l'administrateur ajoute une règle dans
+    <code>config/correspondances.json</code> sur le serveur.</p>
+  </section>
+
+  <section id="personnaliser">
+    <h2>Personnaliser</h2>
+    <p>La pastille en bas à droite ouvre le choix du thème (clairs, sombres, Intranet) et du logo.
+    Ces choix restent dans votre navigateur.</p>
+  </section>
+
+  <section id="sources">
+    <h2>Sources et fréquence</h2>
+    <ul>
+      <li><b>CERT-FR</b> (ANSSI) : alertes et avis de sécurité.</li>
+      <li><b>NVD</b> (NIST) : fiches CVE, scores CVSS, produits et versions vulnérables.</li>
+      <li><b>CVE.org</b> : titre et produits déclarés par l'éditeur, disponibles avant l'analyse du NVD.</li>
+      <li><b>CISA KEV</b> : failles exploitées.</li>
+      <li data-si="inventaire"><b>WAPT</b> : inventaire du parc.</li>
+    </ul>
+    <p>Collecte toutes les heures. Une alerte apparaît donc au plus une heure après sa publication par la source.</p>
+  </section>
+
+  <section id="admin" data-si="serveur">
+    <h2>Administration</h2>
+    <ul>
+      <li>Installation et mises à jour : <code>deploiement/INSTALLATION.md</code> dans le dépôt.</li>
+      <li>Réglages du serveur : <code>config/veille.json</code> (nom, logo, thème, sélection par défaut, inventaire)
+        et <code>.env</code> (mots de passe, clés). Ces fichiers ne sont jamais enregistrés dans Git.</li>
+      <li>Journal de la collecte : <code>docker compose logs -f collecte</code>.</li>
+      <li>À sauvegarder : le dossier <code>suivi/</code> (suivi partagé) et <code>config/</code>.
+        Les données de <code>site/data/</code> se reconstituent par la collecte.</li>
+    </ul>
+  </section>
+
+  <section id="limites">
+    <h2>Limites</h2>
+    <ul>
+      <li>Les textes viennent des sources publiques : pas d'analyse humaine du risque réel.</li>
+      <li>Le rapprochement des noms de logiciels et des versions peut se tromper : en cas de doute, la fiche de l'éditeur fait foi.</li>
+      <li data-si="partage">Pas encore d'identification des utilisateurs : l'historique du suivi indique l'adresse du poste.</li>
+      <li data-si="sans-serveur">Version publique : le catalogue est commun à tous, la sélection et le suivi restent dans votre navigateur.</li>
+    </ul>
+  </section>
+</main>
+<script src="assets/commun.js"></script>
+<script>
+  // Sections affichées selon l'installation : serveur interne (inventaire, suivi partagé)
+  // ou version publique (suivi dans le navigateur, résumés automatiques).
+  document.querySelectorAll("[data-si]").forEach((x) => (x.hidden = true));
+  V.chargerIndex().then(async (idx) => {
+    const cfg = await fetch("data/config.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+    const actifs = {
+      inventaire: !!idx.inventaire,
+      partage: !!cfg.suivi_partage, local: !cfg.suivi_partage,
+      resumes: !!(idx.resumes && idx.resumes.actif), "sans-resumes": !(idx.resumes && idx.resumes.actif),
+      serveur: !!cfg.site, "sans-serveur": !cfg.site,
+    };
+    document.querySelectorAll("[data-si]").forEach((x) => (x.hidden = !actifs[x.dataset.si]));
+    if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+  });
+  // Ouverte dans le panneau d'aide (cadre) : pas d'en-tête ; sinon page normale.
+  if (window.self === window.top) V.entete("aide");
+  else document.body.classList.add("aide-integree");
+</script>
+</body>
+</html>

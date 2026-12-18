@@ -19,6 +19,8 @@ Toutes les CVE publiées ces **6 derniers mois** (NVD, CVE.org), les bulletins d
   avec, pour chaque produit, la liste de toutes ses CVE et son flux RSS.
 - **Fiche d'une alerte** : résumé, impact, versions concernées, correctif, contournement,
   suivi (à traiter / patché / non concerné, commentaire) et sources cliquables.
+- **Documentation** : bouton « ? » en bas à gauche, qui ouvre l'aide à la section de la page
+  en cours (`aide.html`).
 - **Thèmes et logo** : pastille en bas à droite pour choisir parmi 27 thèmes clairs et sombres,
   et pour ajouter un logo affiché en haut à gauche (image enregistrée dans le navigateur
   uniquement, pour que le site public reste neutre).
