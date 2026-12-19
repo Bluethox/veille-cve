@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Safari</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/safari.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Safari</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 4.0] CVE-2026-154224 — Improper verification of source of a communication channel in the passkey handling of Devolutions Password Manager browser extension 2026.3.7.11 and earlier…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154224</link>
+<guid isPermaLink="false">CVE-2026-154224</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Safari&lt;/p&gt;&lt;p&gt;Improper verification of source of a communication channel in the passkey handling of Devolutions Password Manager browser extension 2026.3.7.11 and earlier and Devolutions Password Manager for macOS 2026.3.5 and earlier allows a remote attacker controlling a cross-origin frame on a relying party's page to obtain the victim's passkey assertion via crafted window messages.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132406 — This issue was addressed through improved state management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132406</link>
+<guid isPermaLink="false">CVE-2026-132406</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;This issue was addressed through improved state management. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-132528 — A race condition was addressed with improved locking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132528</link>
+<guid isPermaLink="false">CVE-2026-132528</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A race condition was addressed with improved locking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-145424 — A cross-origin issue was addressed with improved tracking of security origins.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145424</link>
+<guid isPermaLink="false">CVE-2026-145424</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A cross-origin issue was addressed with improved tracking of security origins. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. A malicious website may exfiltrate data cross-origin.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132514 — A type confusion issue was addressed with improved memory handling.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132514</link>
+<guid isPermaLink="false">CVE-2026-132514</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved memory handling. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132517 — A type confusion issue was addressed with improved memory handling.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132517</link>
+<guid isPermaLink="false">CVE-2026-132517</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved memory handling. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-145409 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145409</link>
+<guid isPermaLink="false">CVE-2026-145409</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132452 — A logic issue was addressed with improved checks.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132452</link>
+<guid isPermaLink="false">CVE-2026-132452</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A logic issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may disclose sensitive user information.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-145404 — A type confusion issue was addressed with improved checks.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145404</link>
+<guid isPermaLink="false">CVE-2026-145404</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132519 — An out-of-bounds write issue was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132519</link>
+<guid isPermaLink="false">CVE-2026-132519</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-145405 — An out-of-bounds read was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145405</link>
+<guid isPermaLink="false">CVE-2026-145405</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132415 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132415</link>
+<guid isPermaLink="false">CVE-2026-132415</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-145410 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145410</link>
+<guid isPermaLink="false">CVE-2026-145410</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132515 — A stack overflow was addressed with improved input validation.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132515</link>
+<guid isPermaLink="false">CVE-2026-132515</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A stack overflow was addressed with improved input validation. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132408 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132408</link>
+<guid isPermaLink="false">CVE-2026-132408</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-132513 — The issue was addressed with improved checks.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132513</link>
+<guid isPermaLink="false">CVE-2026-132513</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;The issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may result in the disclosure of process memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-112702 — A type confusion issue was addressed with improved checks.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112702</link>
+<guid isPermaLink="false">CVE-2026-112702</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-132411 — A type confusion issue was addressed with improved state handling.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132411</link>
+<guid isPermaLink="false">CVE-2026-132411</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved state handling. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to unexpected behavior.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-145377 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145377</link>
+<guid isPermaLink="false">CVE-2026-145377</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132512 — An out-of-bounds write issue was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132512</link>
+<guid isPermaLink="false">CVE-2026-132512</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-145407 — An out-of-bounds read was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145407</link>
+<guid isPermaLink="false">CVE-2026-145407</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132509 — An out-of-bounds read was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132509</link>
+<guid isPermaLink="false">CVE-2026-132509</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132525 — A type confusion issue was addressed with improved checks.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132525</link>
+<guid isPermaLink="false">CVE-2026-132525</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-145406 — A type confusion issue was addressed with improved checks.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145406</link>
+<guid isPermaLink="false">CVE-2026-145406</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved checks. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-132374 — A logic issue was addressed with improved checks.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132374</link>
+<guid isPermaLink="false">CVE-2026-132374</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Safari&lt;/p&gt;&lt;p&gt;A logic issue was addressed with improved checks. This issue is fixed in Safari 27.3, macOS Golden Gate 27.3. An app may bypass Gatekeeper checks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132521 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132521</link>
+<guid isPermaLink="false">CVE-2026-132521</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in HomeView Software Version 27.3, Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132520 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132520</link>
+<guid isPermaLink="false">CVE-2026-132520</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145416 — A logic issue was addressed with improved state management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145416</link>
+<guid isPermaLink="false">CVE-2026-145416</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A logic issue was addressed with improved state management. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Maliciously crafted web content may violate iframe sandboxing policy.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-132361 — The issue was addressed with improved memory protection.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132361</link>
+<guid isPermaLink="false">CVE-2026-132361</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Safari&lt;/p&gt;&lt;p&gt;The issue was addressed with improved memory protection. This issue is fixed in Safari 27.3, macOS Golden Gate 27.3. An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-132522 — An out-of-bounds read was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132522</link>
+<guid isPermaLink="false">CVE-2026-132522</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may result in the disclosure of process memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-145397 — An out-of-bounds write issue was addressed with improved memory handling.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145397</link>
+<guid isPermaLink="false">CVE-2026-145397</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds write issue was addressed with improved memory handling. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132518 — An out-of-bounds write issue was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132518</link>
+<guid isPermaLink="false">CVE-2026-132518</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-145498 — Easy SVG Support &lt; 4.2 - Author+ Stored XSS via SMIL Animation Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145498</link>
+<guid isPermaLink="false">CVE-2026-145498</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Safari&lt;/p&gt;&lt;p&gt;The Easy SVG WordPress plugin before 4.2 does not sanitise SVG animation elements that can rewrite a link target, allowing users with the Author role and above to upload SVG files containing JavaScript that runs when a victim using Safari clicks a link in the file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-145499 — Safe SVG &lt; 2.5.2 - Author+ Stored XSS via SMIL Animation Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145499</link>
+<guid isPermaLink="false">CVE-2026-145499</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Safari&lt;/p&gt;&lt;p&gt;The Safe SVG WordPress plugin before 2.5.2 does not properly sanitise SMIL animation elements in uploaded SVG files, allowing users with the Author role and above to upload SVG files containing JavaScript that runs when a victim using Safari clicks a link in the file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-125984 — WP SVG Images &lt; 4.6 - Author+ Stored XSS via SMIL Animation Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125984</link>
+<guid isPermaLink="false">CVE-2026-125984</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Safari&lt;/p&gt;&lt;p&gt;The WP SVG Images WordPress plugin before 4.6 does not properly sanitize SVG animation elements in uploaded SVG files, allowing users in a role granted sanitized SVG upload, such as Author, to store SVG files that execute arbitrary JavaScript when opened and interacted with in WebKit-based browsers such as Safari.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-133756 — HtmlSanitizer Doesn't Check Meta Refresh URLs Whose Time Follows a Vertical Tab or a Unicode Space: Incomplete Fix for CVE-2026-121373</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133756</link>
+<guid isPermaLink="false">CVE-2026-133756</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Mozilla Firefox, Safari&lt;/p&gt;&lt;p&gt;MetaRefreshAttributeSanitizer checks the URL of a &amp;lt;meta http-equiv="refresh"&amp;gt; directive only when its content starts with a refresh time. Since the fix for CVE-2026-121373, only the ASCII whitespace of the HTML specification could come before that time. Chromium-based browsers also skip a vertical tab and the Unicode spaces U+1680, U+2000 to U+200A, U+2028, U+205F and U+3000.
+
+When the time followed one of these characters, the sanitizer returned the value unchanged. Its URL wasn't checked against allowLinkHosts() and allowLinkSchemes(), and Chromium followed it:
+
+$sanitizer-&amp;gt;sanitizeFor('head', "&amp;lt;meta http-equiv=\"refresh\" content=\"\u{3000}0;url=https://evil.example/\"&amp;gt;");
+// returned unchanged, and Chromium redirects to https://evil.example/
+
+The vertical tab is a regression of the fix for CVE-2026-121373, since the expression used before matched it. The Unicode spaces have been accepted since the sanitizer of meta refresh directives exists.
+
+This requires the configuration of CVE-2026-121373: meta elements allowed with their http-equiv and content attributes, for example with allowStaticElements(), and content sanitized with sanitizeFor('head', ...). Firefox and Safari skip only ASCII whitespace there.
+
+The sanitizer now skips controls, Unicode whitespace and invisible characters before the time, so that it checks the URL of these directives too.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 5.5] CVE-2024-27834 — Apple Multiple Products Improper Authentication Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-27834</link>
+<guid isPermaLink="false">CVE-2024-27834</guid>
+<pubDate>Wed, 04 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;The issue was addressed with improved checks. This issue is fixed in Safari 17.5, iOS 16.7.8 and iPadOS 16.7.8, iOS 17.5 and iPadOS 17.5, macOS Sonoma 14.5, tvOS 17.5, watchOS 10.5. An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-121447 — svg-sanitizer before 1.1.0 XSS via animateTransform on Safari</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121447</link>
+<guid isPermaLink="false">CVE-2026-121447</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Safari&lt;/p&gt;&lt;p&gt;svg-sanitizer before 1.1.0 contains a cross-site scripting vulnerability that allows attackers to bypass sanitization by placing javascript: URLs in the animateTransform values attribute. Attackers can upload crafted SVG files whose animateTransform targets the href attribute, executing arbitrary JavaScript when Safari users click the link.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-110505 — Enable SVG, WebP, and ICO Upload &lt; 1.1.6 - Author+ Stored XSS via SMIL Animation Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110505</link>
+<guid isPermaLink="false">CVE-2026-110505</guid>
+<pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Safari&lt;/p&gt;&lt;p&gt;The Enable SVG, WebP, and ICO Upload WordPress plugin before 1.1.6 does not prevent animation elements in uploaded SVG files from changing a link's target to a javascript: URI, which could allow users with the author role and above to bypass its SVG sanitization and perform Stored Cross-Site Scripting attacks that execute in WebKit-based browsers such as Safari.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-28864 — Multiples vulnérabilités dans les produits Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-28864</link>
+<guid isPermaLink="false">CVE-2026-28864</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-20648 — Multiples vulnérabilités dans les produits Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20648</link>
+<guid isPermaLink="false">CVE-2026-20648</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-28991 — Multiples vulnérabilités dans les produits Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-28991</link>
+<guid isPermaLink="false">CVE-2026-28991</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-20649 — Multiples vulnérabilités dans les produits Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20649</link>
+<guid isPermaLink="false">CVE-2026-20649</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-86985 — This issue was addressed with improved input validation.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-86985</link>
+<guid isPermaLink="false">CVE-2026-86985</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;This issue was addressed with improved input validation. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-112693 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112693</link>
+<guid isPermaLink="false">CVE-2026-112693</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected Safari crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-112673 — A type confusion issue was addressed with improved state handling.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112673</link>
+<guid isPermaLink="false">CVE-2026-112673</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved state handling. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-112651 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112651</link>
+<guid isPermaLink="false">CVE-2026-112651</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to arbitrary code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-112621 — An out-of-bounds write issue was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112621</link>
+<guid isPermaLink="false">CVE-2026-112621</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing a maliciously crafted image may result in memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-113949 — A type confusion issue was addressed with improved state management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113949</link>
+<guid isPermaLink="false">CVE-2026-113949</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved state management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-112640 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112640</link>
+<guid isPermaLink="false">CVE-2026-112640</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to memory corruption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-112684 — This issue was addressed through improved state management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112684</link>
+<guid isPermaLink="false">CVE-2026-112684</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;This issue was addressed through improved state management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-112666 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112666</link>
+<guid isPermaLink="false">CVE-2026-112666</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-113901 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113901</link>
+<guid isPermaLink="false">CVE-2026-113901</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-112686 — A race condition was addressed with improved locking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112686</link>
+<guid isPermaLink="false">CVE-2026-112686</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A race condition was addressed with improved locking. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-113903 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113903</link>
+<guid isPermaLink="false">CVE-2026-113903</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to unexpected memory modification.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-112659 — A type confusion issue was addressed with improved memory handling.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112659</link>
+<guid isPermaLink="false">CVE-2026-112659</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A type confusion issue was addressed with improved memory handling. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to arbitrary code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-112680 — An out-of-bounds read was addressed with improved bounds checking.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112680</link>
+<guid isPermaLink="false">CVE-2026-112680</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may result in the disclosure of process memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-112626 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112626</link>
+<guid isPermaLink="false">CVE-2026-112626</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, visionOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to arbitrary code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-112695 — A use-after-free issue was addressed with improved memory management.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112695</link>
+<guid isPermaLink="false">CVE-2026-112695</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A use-after-free issue was addressed with improved memory management. This issue is fixed in Safari 27.2, iOS 26.7.2 and iPadOS 26.7.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. Processing maliciously crafted web content may lead to an unexpected process termination.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-112669 — A race condition was addressed with improved state handling.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112669</link>
+<guid isPermaLink="false">CVE-2026-112669</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;A race condition was addressed with improved state handling. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, tvOS 27.2, watchOS 27.2. Processing maliciously crafted web content may lead to an unexpected Safari crash.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

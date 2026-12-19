@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Zoom</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/zoom.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Zoom</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 9.6] CVE-2026-108186 — Improper Input Validation in Zoom Workplace for Windows may allow an unauthenticated user to conduct an escalation of privilege via network access.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108186</link>
+<guid isPermaLink="false">CVE-2026-108186</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;Improper Input Validation in Zoom Workplace for Windows may allow an unauthenticated user to conduct an escalation of privilege via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-108187 — Origin Validation Error in Zoom Workplace for Windows may allow an unauthenticated user to conduct an escalation of privilege via network access.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108187</link>
+<guid isPermaLink="false">CVE-2026-108187</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;Origin Validation Error in Zoom Workplace for Windows may allow an unauthenticated user to conduct an escalation of privilege via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-53420 — Buffer overflow in a Zoom Phone feature of Zoom Workplace Clients may allow an unauthenticated user to conduct a escalation of privilege via network access.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53420</link>
+<guid isPermaLink="false">CVE-2026-53420</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;Buffer overflow in a Zoom Phone feature of Zoom Workplace Clients may allow an unauthenticated user to conduct a escalation of privilege via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-53418 — Improper Authorization in Handler for Custom URL Scheme in Zoom Workplace for Android before version 7.2.1 may allow an unauthenticated user to conduct an es…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53418</link>
+<guid isPermaLink="false">CVE-2026-53418</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Zoom&lt;/p&gt;&lt;p&gt;Improper Authorization in Handler for Custom URL Scheme in Zoom Workplace for Android before version 7.2.1 may allow an unauthenticated user to conduct an escalation of privilege via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33228 — flatted: Prototype Pollution via parse()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33228</link>
+<guid isPermaLink="false">CVE-2026-33228</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-25535 — jsPDF Affected by Client-Side/Server-Side Denial of Service via Malicious GIF Dimensions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-25535</link>
+<guid isPermaLink="false">CVE-2026-25535</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-1312 — Potential SQL injection via QuerySet.order_by and FilteredRelation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1312</link>
+<guid isPermaLink="false">CVE-2026-1312</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-25679 — Incorrect parsing of IPv6 host literals in net/url</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-25679</link>
+<guid isPermaLink="false">CVE-2026-25679</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-25673 — Potential denial-of-service vulnerability in URLField via Unicode normalization on Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-25673</link>
+<guid isPermaLink="false">CVE-2026-25673</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-30922 — pyasn1 Vulnerable to Denial of Service via Unbounded Recursion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-30922</link>
+<guid isPermaLink="false">CVE-2026-30922</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-2391 — qs's arrayLimit bypass in comma parsing allows denial of service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-2391</link>
+<guid isPermaLink="false">CVE-2026-2391</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-27140 — Code execution vulnerability in SWIG code generation in cmd/go</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-27140</link>
+<guid isPermaLink="false">CVE-2026-27140</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-21226 — Azure Core shared client library for Python Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21226</link>
+<guid isPermaLink="false">CVE-2026-21226</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-25755 — jsPDF has PDF Object Injection via Unsanitized Input in addJS Method</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-25755</link>
+<guid isPermaLink="false">CVE-2026-25755</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-27654 — NGINX ngx_http_dav_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-27654</link>
+<guid isPermaLink="false">CVE-2026-27654</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom, Nginx&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-32280 — Unexpected work during chain building in crypto/x509</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-32280</link>
+<guid isPermaLink="false">CVE-2026-32280</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-28753 — NGINX ngx_mail_proxy_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-28753</link>
+<guid isPermaLink="false">CVE-2026-28753</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom, Nginx&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-35536 — Multiples vulnérabilités dans les produits Splunk</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-35536</link>
+<guid isPermaLink="false">CVE-2026-35536</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-26996 — minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-26996</link>
+<guid isPermaLink="false">CVE-2026-26996</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-1642 — NGINX vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1642</link>
+<guid isPermaLink="false">CVE-2026-1642</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom, Nginx&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42215 — GitPython: Command injection via Git options bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42215</link>
+<guid isPermaLink="false">CVE-2026-42215</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-24133 — jsPDF Affected by Denial of Service (DoS) via Unvalidated BMP Dimensions in BMPDecoder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-24133</link>
+<guid isPermaLink="false">CVE-2026-24133</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-2950 — lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-2950</link>
+<guid isPermaLink="false">CVE-2026-2950</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42284 — GitPython: Unsafe option check validates multi_options before shlex.split transforms it</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42284</link>
+<guid isPermaLink="false">CVE-2026-42284</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-1285 — Potential denial-of-service vulnerability in django.utils.text.Truncator HTML methods</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1285</link>
+<guid isPermaLink="false">CVE-2026-1285</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-21860 — Werkzeug safe_join() allows Windows special device names with compound extensions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21860</link>
+<guid isPermaLink="false">CVE-2026-21860</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-31958 — Tornado has a DoS due to too many multipart parts</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-31958</link>
+<guid isPermaLink="false">CVE-2026-31958</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-27143 — Missing bound checks can lead to memory corruption in safe Go in cmd/compile</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-27143</link>
+<guid isPermaLink="false">CVE-2026-27143</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-6474 — PostgreSQL timeofday() can disclose portions of server memory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6474</link>
+<guid isPermaLink="false">CVE-2026-6474</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, PostgreSQL, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-25940 — jsPDF's PDF Injection in AcroForm module allows Arbitrary JavaScript Execution (RadioButton.createOption and "AS" property)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-25940</link>
+<guid isPermaLink="false">CVE-2026-25940</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41066 — lxml: Default configuration of iterparse() and ETCompatXMLParser() allows XXE to local files</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41066</link>
+<guid isPermaLink="false">CVE-2026-41066</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34518 — AIOHTTP: Cookie and Proxy-Authorization headers leaked on cross-origin redirect</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34518</link>
+<guid isPermaLink="false">CVE-2026-34518</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-2004 — PostgreSQL intarray missing validation of type of input to selectivity estimator executes arbitrary code</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-2004</link>
+<guid isPermaLink="false">CVE-2026-2004</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, PostgreSQL, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42934 — NGINX ngx_http_charset_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42934</link>
+<guid isPermaLink="false">CVE-2026-42934</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom, Nginx&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-27784 — NGINX ngx_http_mp4_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-27784</link>
+<guid isPermaLink="false">CVE-2026-27784</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom, Nginx&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34514 — AIOHTTP: CRLF injection in multipart part content type header construction</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34514</link>
+<guid isPermaLink="false">CVE-2026-34514</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-24737 — jsPDF has a PDF Injection in AcroFormChoiceField which allows Arbitrary JavaScript Execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-24737</link>
+<guid isPermaLink="false">CVE-2026-24737</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-6479 — PostgreSQL SSL/GSS init causes denial of service, via uncontrolled recursion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6479</link>
+<guid isPermaLink="false">CVE-2026-6479</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, PostgreSQL, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34516 — AIOHTTP: Multipart Header Size Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34516</link>
+<guid isPermaLink="false">CVE-2026-34516</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42946 — NGINX ngx_http_scgi_module and ngx_http_uwsgi_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42946</link>
+<guid isPermaLink="false">CVE-2026-42946</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom, Nginx&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-31938 — jsPDF has HTML Injection in New Window paths</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-31938</link>
+<guid isPermaLink="false">CVE-2026-31938</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-27144 — Miscompilation allows memory corruption via CONVNOP-wrapped array copy in cmd/compile</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-27144</link>
+<guid isPermaLink="false">CVE-2026-27144</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-1287 — Potential SQL injection in column aliases via control characters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1287</link>
+<guid isPermaLink="false">CVE-2026-1287</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-40087 — LangChain has incomplete f-string validation in prompt templates</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40087</link>
+<guid isPermaLink="false">CVE-2026-40087</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-2005 — PostgreSQL pgcrypto heap buffer overflow executes arbitrary code</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-2005</link>
+<guid isPermaLink="false">CVE-2026-2005</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, PostgreSQL, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34525 — AIOHTTP: Duplicate Host header accepted</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34525</link>
+<guid isPermaLink="false">CVE-2026-34525</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-1207 — Potential SQL injection via raster lookups on PostGIS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1207</link>
+<guid isPermaLink="false">CVE-2026-1207</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33810 — Case-sensitive excludedSubtrees name constraints cause Auth Bypass in crypto/x509</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33810</link>
+<guid isPermaLink="false">CVE-2026-33810</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44244 — GitPython: Newline injection in config_writer().set_value() enables RCE via core.hooksPath</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44244</link>
+<guid isPermaLink="false">CVE-2026-44244</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34515 — AIOHTTP: UNC SSRF/NTLMv2 Credential Theft/Local File Read in static resource handler on Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34515</link>
+<guid isPermaLink="false">CVE-2026-34515</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34601 — xmldom: XML injection via unsafe CDATA serialization allows attacker-controlled markup insertion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34601</link>
+<guid isPermaLink="false">CVE-2026-34601</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-40460 — NGINX ngx_quic_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40460</link>
+<guid isPermaLink="false">CVE-2026-40460</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom, Nginx&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-31898 — jsPDF has a PDF Object Injection via FreeText color</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-31898</link>
+<guid isPermaLink="false">CVE-2026-31898</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-28277 — LangGraph: Unsafe msgpack deserialization in LangGraph checkpoint loading</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-28277</link>
+<guid isPermaLink="false">CVE-2026-28277</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-32597 — PyJWT accepts unknown `crit` header extensions (RFC 7515 §4.1.11 MUST violation)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-32597</link>
+<guid isPermaLink="false">CVE-2026-32597</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33750 — brace-expansion: Zero-step sequence causes process hang and memory exhaustion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33750</link>
+<guid isPermaLink="false">CVE-2026-33750</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34519 — AIOHTTP: HTTP response splitting via \r in reason phrase</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34519</link>
+<guid isPermaLink="false">CVE-2026-34519</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-28755 — NGINX ngx_stream_ssl_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-28755</link>
+<guid isPermaLink="false">CVE-2026-28755</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom, Nginx&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44243 — GitPython: Path traversal in GitPython reference APIs allows arbitrary file write and delete outside the repository</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44243</link>
+<guid isPermaLink="false">CVE-2026-44243</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33672 — Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33672</link>
+<guid isPermaLink="false">CVE-2026-33672</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

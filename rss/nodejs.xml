@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Node.js</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/nodejs.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Node.js</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 9.4] CVE-2026-152009 — Exécution de code avec privilèges du serveur dans Budibase</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152009</link>
+<guid isPermaLink="false">CVE-2026-152009</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans la plateforme low-code open-source Budibase. Le chargeur de plugins de source de données utilise la fonction require() de Node.js pour charger un plugin dans le processus serveur principal après son téléversement. Cela permet l'exécution de code arbitraire avec les privilèges du serveur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Budibase vers la version 4.0.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-96621 — Déni de service dans l'analyseur d'en-têtes du serveur Haraka</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-96621</link>
+<guid isPermaLink="false">CVE-2026-96621</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le serveur de messagerie Node.js Haraka contient une vulnérabilité liée à l'analyse des en-têtes d'e-mails entrants. L'analyseur utilise une expression régulière non ancrée dont le temps de traitement dans le pire des cas augmente de manière quadratique avec la longueur de l'en-tête. Cette charge bloque la boucle d'événements du worker Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Haraka vers la version 1.4.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-150239 — Injection de commande OS dans rsyncwrapper</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150239</link>
+<guid isPermaLink="false">CVE-2026-150239</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque rsyncwrapper assemble systématiquement l'appel rsync sous forme de chaîne de commande unique et l'exécute via un shell (/bin/sh -c ou cmd.exe /s /c). La fonction d'assainissement escapeSpaces() ne filtre que les espaces sur certaines options spécifiques, tandis que d'autres options (host, port, privateKey, sshCmdArgs) sont interpolées sans aucun échappement, permettant le passage de métacaractères de shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque rsyncwrapper vers la version 4.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-143945 — Corruption de mémoire dans l'analyseur JSON de Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143945</link>
+<guid isPermaLink="false">CVE-2026-143945</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type libération de mémoire après utilisation (use-after-free) a été découverte dans le moteur JavaScript V8 intégré à Node.js lors du traitement de documents JSON malformés et profondément imbriqués. Lorsqu'un tel document est rejeté par la méthode JSON.parse(), les blocs de gestion (HandleScopes) sont fermés dans le désordre, corrompant la mémoire du processus tout en levant une exception SyntaxError. Un attaquant distant non authentifié peut exploiter cette faille en envoyant du contenu JSON malformé pour provoquer un déni de service ou une exécution de code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour Node.js.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-154395 — fastify vulnerable to Denial of Service via stream payloads leaked after an HTTP/2 stream reset</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154395</link>
+<guid isPermaLink="false">CVE-2026-154395</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An issue was discovered in fastify before 5.12.10. When HTTP/2 is enabled (http2: true), a remote unauthenticated client can reset an HTTP/2 stream (RST_STREAM) while a route is still preparing a stream payload. Fastify writes the stream payload to an HTTP/2 response that is already closed; because Node.js never reports a closed HTTP/2 response as finished, Fastify never releases the stream payload, so its resources (an open file descriptor from an fs.ReadStream and buffered data in memory) leak until the process exits. Repeatedly resetting streams on a single connection can exhaust file descriptors (EMFILE) or memory, causing a denial of service. Routes that await asynchronous work in a handler or an async hook (such as preHandler) before sending a stream, a web ReadableStream, or another stream payload are affected, including file routes served with @fastify/static. HTTP/1.x responses are not affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.2] CVE-2026-137201 — node-semver has Regular Expression Denial of Service (ReDoS) in range parsing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137201</link>
+<guid isPermaLink="false">CVE-2026-137201</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;node-semver is the semver parser for node. Prior to versions 5.7.3, 6.3.2, and 7.8.6, parsing a crafted version range containing a long sequence of `v` or `=` characters can cause excessive CPU use in `semver`. Processing time grows quadratically with input length: doubling the input length takes approximately four times as long to process. The impact is denial of service only. Range parsing is synchronous, so a slow parse can block the Node.js event loop and delay other work in the same process. Applications are affected if they pass untrusted range strings to a range-parsing API, such as `new Range()`, `validRange()`, `satisfies()`, `maxSatisfying()`, or `minSatisfying()`, without an appropriate input-length limit. This issue concerns range parsing, not APIs that only parse or compare individual versions. The reported tests showed substantial delays for crafted strings longer than approximately 16,000 characters, including about 1.3 seconds for 32,000 characters and 5 seconds for 64,000 characters. These measurements depend on the runtime and hardware; 16,000 characters is not a guaranteed safe cutoff. Applications that only process trusted ranges, or enforce a sufficiently small range-length limit before parsing, are not exposed to this attack. The fixes in versions 5.7.3, 6.3.2, and 7.8.6 replace the affected regex-based comparator whitespace normalization with a scanner. The existing exported regular expressions are unchanged. As a workaround, reject untrusted range strings that exceed an application-appropriate length limit before calling any range-parsing API. For applications that only need short ranges, a limit of 256 characters is one option. Choose a limit that accommodates legitimate inputs; do not truncate ranges, because truncation can change their meaning.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-151409 — Improper Neutralization of Formula Elements in a CSV File in safe-json-to-csv</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151409</link>
+<guid isPermaLink="false">CVE-2026-151409</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;safe-json-to-csv before 1.0.8 for Node.js does not fully neutralize formula elements in generated CSV and XLSX files (CWE-1236). Values beginning with tab, carriage return, line feed, leading whitespace before =, +, - or @, or full-width equivalents were not escaped. Column headers were not escaped. Passing any options object without sanitize: true disabled escaping. In XLSX output, object values could become formula or hyperlink cells. If an application exports attacker-controlled data with this package, a formula may run when a user opens the file in a spreadsheet application.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-152868 — MJML through 5.4.1 ReDoS via mj-font name in buildFontsTags</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152868</link>
+<guid isPermaLink="false">CVE-2026-152868</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;MJML through 5.4.1 contains a regular expression denial of service vulnerability in buildFontsTags() that interpolates unescaped mj-font name attributes into regular expressions. Attackers supplying MJML templates rendered with mjml2html can set nested-quantifier font names to cause catastrophic backtracking, blocking the Node.js event loop and denying service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-151147 — Pangolin 1.25.0-rc.0 before 1.28.0 ReDoS via Redirect matchPath</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151147</link>
+<guid isPermaLink="false">CVE-2026-151147</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Pangolin 1.25.0-rc.0 before 1.28.0 contains an inefficient regular expression complexity vulnerability in matchesPath() that compiles redirect regex matchPath values without backtracking guards. Attackers with createRedirect or updateRedirect privileges can store nested-quantifier patterns and send unauthenticated crafted paths to block the Node.js event loop, stalling request verification for all organizations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-151499 — Parse Server before 9.12.0-alpha.7 Denial of Service via Many-Key Object Writes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151499</link>
+<guid isPermaLink="false">CVE-2026-151499</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Parse Server before 9.12.0-alpha.7 contains a denial of service vulnerability that allows unauthenticated attackers to block the Node.js event loop by sending object writes with many keys. Attackers can submit requests with many dot notation keys during user sign-up or to classes with triggers or LiveQuery, stalling the server for seconds to minutes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151519 — Axios 1.16.1 before 1.21.0 NO_PROXY Bypass via HTTPS Redirect Agent Reuse</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151519</link>
+<guid isPermaLink="false">CVE-2026-151519</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Axios from 1.16.1 before 1.21.0 contains a proxy-policy bypass in the Node.js HTTP adapter that reuses a stale CONNECT-tunneling agent in options.agents.https after HTTPS redirects. Remote origins can return a redirect to a NO_PROXY-excluded HTTPS host, causing the proxy to observe its hostname and port and block or delay the request.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-151517 — Axios from 1.0.0 before 1.21.0 Denial of Service via AxiosTransformStream Rate Limiting</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151517</link>
+<guid isPermaLink="false">CVE-2026-151517</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Axios from 1.0.0 before 1.21.0 contains an event-loop starvation vulnerability in the Node.js HTTP adapter that allows malicious servers to cause denial of service when maxRate is below 2 bytes per second. Attackers can return a response chunk of at least 101 bytes that AxiosTransformStream repeatedly reschedules via process.nextTick, halting timers, signals, and unrelated requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-150226 — image-size before 2.1.0 Denial of Service via Quadratic-Complexity PNM Parsing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150226</link>
+<guid isPermaLink="false">CVE-2026-150226</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;image-size prior to 2.1.0 contains a denial of service vulnerability in the PNM parser, where the header handlers decode the entire input as a string, split it into lines, and consume them with repeated Array.prototype.shift() calls. Because each shift() is linear in the remaining number of lines, a crafted PNM file containing many short comment lines is processed in quadratic time. Attackers who can supply image data to an application that passes it to imageSize() can block the Node.js event loop and exhaust CPU with a small crafted file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151510 — Axios before 0.35.0 and 1.21.0 maxBodyLength Bypass via String Streams</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151510</link>
+<guid isPermaLink="false">CVE-2026-151510</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Axios 0.20.0 before 0.35.0 and 1.0.0 before 1.21.0 undercount request body size on the default redirect-capable Node.js HTTP/1 transport, because follow-redirects enforces maxBodyLength using UTF-16 code units while Node.js writes UTF-8 bytes. Attackers whose multibyte text an application relays through a string-emitting stream can push roughly three times the configured byte limit to the destination before rejection, consuming excess bandwidth or upload quota.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-151516 — Axios before 0.35.0 and 1.21.0 Memory Exhaustion DoS via toFormData Serializer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151516</link>
+<guid isPermaLink="false">CVE-2026-151516</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Axios 0.27.0 before 0.35.0 and 1.0.0 before 1.21.0 contains an uncontrolled resource consumption vulnerability in the default toFormData visitor and utils.toArray, which trust an unbounded numeric length for values of top-level keys ending in []. Attackers who influence objects an application passes to multipart, URL-encoded, or query serialization can supply a small object such as {length: 50000000} to exhaust heap memory, crashing Node.js processes or freezing browsers.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-150225 — image-size before 2.1.0 Denial of Service via Quadratic-Complexity JPG Parsing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150225</link>
+<guid isPermaLink="false">CVE-2026-150225</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;image-size prior to 2.1.0 contains a denial of service vulnerability in the JPG parser, where JPG.calculate() advances through the input by calling slice() on the remaining buffer for each skipped byte and block. When the input is a Uint8Array, each slice() copies the rest of the buffer, so parsing a crafted JPG with a long run of non-marker bytes takes time quadratic in the input size. Attackers who can supply image data to an application that passes it to imageSize() can block the Node.js event loop and exhaust CPU with a small crafted file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-151513 — Axios from 0.25.0 before 0.35.0 Credential Leak via Subdomain Redirects</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151513</link>
+<guid isPermaLink="false">CVE-2026-151513</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Axios 0.25.0 before 0.35.0 and 1.0.0 before 1.21.0 forwards caller-supplied Authorization and Cookie headers when its Node.js HTTP adapter follows a redirect to a strict subdomain, because the follow-redirects dependency treats subdomains as credential-safe. Attackers who control or observe a subdomain and induce a trusted host to redirect there can capture bearer tokens, API credentials, or cookie values.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151512 — Axios 0.30.2 before 0.35.0 maxContentLength Bypass via data: URL Base64 Flag</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151512</link>
+<guid isPermaLink="false">CVE-2026-151512</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Axios 0.30.2 before 0.35.0 and 1.12.0 before 1.21.0 contains a resource allocation vulnerability in the Node.js HTTP adapter because the data: URL size estimator matches ;base64 case-insensitively anywhere in the metadata, while fromDataURI() decodes base64 only for an exact trailing ;base64 token. Attackers who can supply crafted data: URLs containing parameters such as ;BASE64=x can bypass maxContentLength, causing Axios to allocate and return decoded bodies larger than the configured limit.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-150606 — nvm reads files outside its alias directory through backslash-separated .. in an alias name on Git Bash, MSYS2, and Cygwin</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150606</link>
+<guid isPermaLink="false">CVE-2026-150606</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.40.8 through 0.41.0, the fix for CVE-2026-94185 (GHSA-8grh-q73j-ffrc) rejects alias names and versions containing a `..` component, but recognizes only `/` as a separator. On Git Bash (MSYS2) and Cygwin, the runtime also treats `\` as a path separator, so a repository's `.nvmrc` containing `..\..\.npmrc` makes `nvm use`, `nvm which`, and `nvm run` print the first non-comment line of a file outside the alias directory, such as an npm token in `~/.npmrc`, to the terminal or a CI log. Linux, macOS, and WSL are not affected. Version 0.42.0 also rejects `..` components separated by `\`.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-130026 — nvm writes outside its install directory when extracting a malicious mirror's archive with tar --strip-components</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130026</link>
+<guid isPermaLink="false">CVE-2026-130026</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm extracts downloaded node.js and io.js archives, binary and source, with `tar --strip-components 1` (on OpenBSD, an equivalent `-s` name rewrite). Tars without an `openat2`-based extraction jail, including upstream GNU tar through 1.35 and busybox tar, check a member name for a leading `/` before the first component is stripped, so a member named `node-vX.Y.Z-linux-x64//home/user/.bashrc` is written to `/home/user/.bashrc`, and a hard link whose target is named the same way links a file outside the install directory into the install tree, where a later write through the in-tree name reaches the outside file; busybox tar also follows hard link targets containing `..` or passing through an earlier symlink member. nvm reports a successful install, and the written files survive `nvm uninstall`. Exploitation requires the victim to install from a hostile mirror (a compromised mirror or CDN, a network man-in-the-middle, or a maliciously configured `NVM_NODEJS_ORG_MIRROR`/`NVM_IOJS_ORG_MIRROR`) that serves both the archive and a matching `SHASUMS256.txt`. Such a mirror can already run code as the user through the archive's own `npm`, which nvm runs during install, so this defeats the containment of writes to `$NVM_DIR` rather than granting new privileges. bsdtar/libarchive (the macOS default), GNU tar builds carrying the CVE-2025-45582 `openat2` backport, and Windows installs, which use `unzip`, are not affected. Version 0.42.0 extracts archives without rewriting member names, leaving path checks to tar, refuses archives that contain hard links, and then moves the single top-level directory into place.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-150602 — A project .npmrc configures the npm that nvm runs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150602</link>
+<guid isPermaLink="false">CVE-2026-150602</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.14.0 through 0.41.0, nvm runs npm in the current directory, where npm applies the `.npmrc` of the project that directory belongs to. A repository or archive that contains an `.npmrc` can therefore configure npm when the user runs nvm commands inside it, without running any of its code: `nvm debug`, and `nvm use` with npm 8.11 through 10.5, let it choose the directory npm writes its debug log to; with npm 11 that log quotes attacker-chosen text, which runs as a command in the next interactive bash on systems whose `~/.bashrc` sources every file in `~/.bashrc.d`, and `nvm debug` can be made to print lines of another file the user can read; and with npm 7.0 through 8.2, which apply a project `.npmrc` even to global commands, `nvm install-latest-npm`, `nvm install --latest-npm`, `nvm reinstall-packages`, and the installation of `$NVM_DIR/default-packages` install packages from a registry the project chooses, running their install scripts. `install.sh` also ran the system npm in the current directory. Version 0.42.0 runs npm from `/`.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.1] CVE-2026-150604 — nvm reads a file swapped in for .nvmrc after its symlink check</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150604</link>
+<guid isPermaLink="false">CVE-2026-150604</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In version 0.41.0, `nvm_process_nvmrc` checks that `.nvmrc` is not a symbolic link and then opens the path again to read it. Another local user who can write the directory containing the victim's `.nvmrc` can replace it with a symlink between the two steps, so that the target file's content is handled as a regular `.nvmrc`: shown on the victim's terminal and passed as a version to `find` and `sed`, whose arguments every local user can read (`ps`, `/proc/&amp;lt;pid&amp;gt;/cmdline`). Files with a single line that is not a comment and contains no `=`, such as a one-entry credentials file, are exposed. Exploitation requires another account on the same machine; systems that mount `/proc` with `hidepid` do not expose other users' process arguments. Version 0.42.0 reads `.nvmrc` once, and uses content that is not a version or an existing alias only after confirming that the file it read, matched by device and inode number, is the only link at that path.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.1] CVE-2026-150601 — nvm exposes mirror URL credentials to other local users through downloader arguments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150601</link>
+<guid isPermaLink="false">CVE-2026-150601</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.3.0 through 0.40.4 and 0.40.8 through 0.41.0, when `NVM_NODEJS_ORG_MIRROR` or `NVM_IOJS_ORG_MIRROR` contains credentials (`https://user:password@host/...`), nvm passes the full URL, password included, to curl or wget as a command-line argument for every index, checksum, and archive download. Every local user can read a process's arguments (`ps`, `/proc/&amp;lt;pid&amp;gt;/cmdline`), so another local user can read the mirror credentials. Exploitation requires another account on the same machine; systems that mount `/proc` with `hidepid` do not expose other users' process arguments. Versions 0.40.5 through 0.40.7 rejected mirror URLs with credentials. Version 0.42.0 passes such a URL to curl in the configuration it reads from standard input, and to GNU Wget with `--input-file=-`; a URL containing whitespace or a control character, and any URL given to another wget, such as BusyBox's, which accepts a URL only as an argument, is still passed as an argument.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.8] CVE-2026-150607 — nvm use runs executables from a directory inside an installed version named by a version containing a slash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150607</link>
+<guid isPermaLink="false">CVE-2026-150607</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.22.2 through 0.41.0, nvm accepts a version containing `/`, such as `v20.0.0/lib/node_modules/foo` in `.nvmrc`, as naming a directory inside an installed node.js version. When that directory contains `bin/node`, as a repository that was `npm link`ed globally can, `nvm use` puts its `bin` first on `PATH`, so the `node` and `npm` the user then runs are the repository's own files; from 0.25.0, `nvm use` also runs that `npm` itself. Exploitation requires the user to have globally linked a package whose contents the attacker controls. Version 0.42.0 rejects a version containing a path separator, `.`, or `..`.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.4] CVE-2026-150605 — nvm --save writes through a symlink swapped in for .nvmrc after its symlink check</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150605</link>
+<guid isPermaLink="false">CVE-2026-150605</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.40.0 through 0.41.0, `nvm use --save` and `nvm install --save` (or `-w`) check that `.nvmrc` in the current directory is not a symbolic link and then write it with `tee`, which follows symlinks. Another local user who can write the victim's current directory, such as a group-writable shared project directory, can replace `.nvmrc` with a symlink between the two steps, so that nvm replaces the contents of any file the victim can write, such as `~/.ssh/authorized_keys` or a shell startup file, with a version string. The attacker chooses the file but not what is written. Sticky world-writable directories such as `/tmp` are protected on Linux by `fs.protected_symlinks`. Version 0.42.0 writes `.nvmrc` in a private temporary directory and renames it into place, which replaces a symlink instead of following it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.1] CVE-2026-150600 — nvm exposes a symlinked .nvmrc's content to other local users through process arguments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150600</link>
+<guid isPermaLink="false">CVE-2026-150600</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.40.0 through 0.41.0, nvm parses `.nvmrc` with external commands that receive part of its content as command-line arguments: the duplicate-key check passes each key (the text before a line's first `=`) to `grep`, and `nvm_is_valid_version` passes prerelease-shaped text to `awk`; in pdksh (OpenBSD's `/bin/sh`) and mksh, which have no `printf` builtin, nvm's internal output also runs `/usr/bin/printf` with the content as an argument. Every local user can read a process's arguments (`ps`, `/proc/&amp;lt;pid&amp;gt;/cmdline`), so another local user who can place a `.nvmrc` symlink in a directory where the victim runs nvm (or only sources `nvm.sh`, when no default alias exists) can read the file it points to, such as a private key or token, although 0.41.0 never prints a symlinked `.nvmrc`'s content. The README's zsh and fish auto-switch examples passed `.nvmrc` content to nvm commands the same way, and the fish example, through `bass`, ran it as bash code. Exploitation requires another account on the same machine; systems that mount `/proc` with `hidepid` do not expose other users' process arguments. Version 0.42.0 parses `.nvmrc` with shell builtins only and prints with `print` in pdksh and mksh, and its README examples get the version from `nvm_process_nvmrc`; users of the zsh or fish examples must also update their copy.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-150603 — nvm install can use an archive rewritten after its checksum passed, by an earlier install's download</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150603</link>
+<guid isPermaLink="false">CVE-2026-150603</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, nvm downloads each node.js or io.js archive to a fixed path derived from its name, verifies its checksum there, and then uses it. curl opens its output file only when the response body begins, so the download of an earlier, still running `nvm install` of the same version can open that path after a later install has removed it, and write into it after the later install's checksum has passed, while the archive is extracted. The substituted archive is installed and run, and stays in the cache that `nvm install --offline` uses without a checksum. Exploitation requires an attacker who controls the archive downloads but not `SHASUMS256.txt`, such as a mirror (`NVM_NODEJS_ORG_MIRROR`) that serves archives from a different CDN, redirect target, or caching proxy than its checksums, and two overlapping installs of the same version, which the install lock in 0.40.7 and later prevents unless it was removed by `nvm cache clear`, taken over as stale, or deleted by hand. Version 0.42.0 downloads each archive into a new private temporary directory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-150608 — nvm's install script clones nvm from a local path in the current directory named like the source URL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150608</link>
+<guid isPermaLink="false">CVE-2026-150608</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Node Version Manager (nvm) is a POSIX-compliant shell function for managing multiple node.js versions. In versions 0.2.0 through 0.41.0, `install.sh` installs nvm with git into a new directory by running `git clone` with the source URL. git first looks for a clone source as a path relative to the current directory, so when the installer runs in a directory containing a repository or bundle at the path the URL also names, such as `https:/github.com/nvm-sh/nvm.git` inside an untrusted checkout or extracted archive, that content is installed as nvm and runs in every shell that loads nvm. Version 0.42.0 initializes the repository and adds the source URL as its remote, which git always treats as a URL.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-147697 — fastify vulnerable to Denial of Service via uncaught exceptions on handlerTimeout with pending hooks</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147697</link>
+<guid isPermaLink="false">CVE-2026-147697</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;fastify is a fast and low overhead web framework for Node.js. In versions 5.8.0 through 5.12.8, when fastify is configured with a nonzero handlerTimeout, a request whose lifecycle is still running when the timeout fires can crash the server: if an onError hook is still running, if a callback-style onSend or preSerialization hook completes after the timeout response was sent, or if the route handler completes while the timeout's own onError hooks run, fastify raises an uncaught exception that terminates the Node.js process and interrupts any other in-flight requests. An unauthenticated client can trigger this on any route where the handler or one of these hooks can run longer than the timeout, and a pending onSend hook could also make the timeout response carry the handler's original payload. The default handlerTimeout of 0 is not affected. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, set handlerTimeout to 0, which disables the affected timeout path.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-18407 — node-wkhtmltopdf 0.3.0 through 0.4.0 command injection via shell parsing of option names</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18407</link>
+<guid isPermaLink="false">CVE-2026-18407</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Node.js&lt;/p&gt;&lt;p&gt;node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and, on macOS and Linux, join the resulting arguments into a command interpreted by a shell. An attacker who can cause a consuming application to pass an attacker-controlled options object can use shell metacharacters in an option name to execute commands with the Node.js process privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-135218 — fastify vulnerable to Denial of Service via memory amplification from tiny request body chunks</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135218</link>
+<guid isPermaLink="false">CVE-2026-135218</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, fastify keeps every received request body chunk in memory until the body is complete, while bodyLimit only counts bytes and not chunks, so a client that sends a body in very small pieces, for example one byte per chunk with chunked transfer encoding, makes the server retain about 200 times the body size for bodies under the default 1 MiB limit, and about 30 times in versions before 5.12.6. Because requestTimeout and connectionTimeout default to 0, the client can keep these bodies pending indefinitely, so a few unauthenticated connections to any route that accepts a body can exhaust the heap and crash the process. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, set requestTimeout or connectionTimeout to a nonzero value and lower bodyLimit where large bodies are not needed, or run behind a reverse proxy that buffers the request body before forwarding it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-150447 — parse-nested-form-data from 1.0.0 before 1.1.0 Inefficient Algorithmic Complexity via parseFormData</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150447</link>
+<guid isPermaLink="false">CVE-2026-150447</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;parse-nested-form-data from 1.0.0 before 1.1.0 contains an inefficient algorithmic complexity vulnerability in parseFormData that allows unauthenticated remote attackers to block the Node.js event loop. Attackers can submit a form field name with a large array index, forcing sparse array compaction via flat and splice to stall the server and deny service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-147708 — fastify vulnerable to header validation bypass via header schemas with a registered $id</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147708</link>
+<guid isPermaLink="false">CVE-2026-147708</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;fastify is a fast and low overhead web framework for Node.js. In versions through 5.12.8, when a route's headers schema is a schema object registered with addSchema and carrying a root $id, fastify compiles the registered schema instead of its case-normalized copy, so header names written in canonical mixed case are checked against the lowercased request headers provided by Node.js and the constraints defined for those headers, such as required properties and dependencies, are not enforced. An unauthenticated client can send requests that violate the header schema and bypass any authorization logic that relies on it. Header schemas that also contain an external $ref are still not normalized and emit the documented FSTSEC002 warning. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, do not pass a registered schema object directly as a route's headers schema, and instead inline the header schema or write its header names in lowercase.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133326 — fastify vulnerable to authentication bypass via an early client disconnect during an async hook</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133326</link>
+<guid isPermaLink="false">CVE-2026-133326</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;fastify is a fast and low overhead web framework for Node.js. In versions 5.0.0 through 5.12.8, when an async hook rejects a request by sending a response, such as an authentication hook returning a 401, and a later async hook that performs I/O still holds the response, fastify treats the reply as sent as soon as the client disconnects, even though nothing was written, and continues the request lifecycle so the protected route handler runs. An unauthenticated attacker can make a protected handler perform its side effects, such as deleting or writing data, by sending a request and closing the connection immediately, without receiving any response. The end-of-life 4.x line is also affected and does not receive a fix. The issue is fixed in fastify 5.12.9, and users should upgrade to 5.12.9 or later. As a workaround, avoid async onSend or preSerialization hooks and other I/O that hold the response on routes guarded by an async authentication hook, or re-check the authorization decision inside the route handler.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-150442 — tedious from 0.0.5 before 20.4.1 Infinite Loop via ENVCHANGE PACKET_SIZE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150442</link>
+<guid isPermaLink="false">CVE-2026-150442</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server, Node.js&lt;/p&gt;&lt;p&gt;tedious from 0.0.5 before 20.4.1 contains an infinite loop vulnerability that allows malicious servers to hang clients by sending an unvalidated ENVCHANGE PACKET_SIZE token. Attackers impersonating a SQL Server can send a packet size of 8 or less during login, so the loop in OutgoingMessageStream._write() never ends. This blocks the Node.js event loop or exhausts the heap, denying service to the client process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-150002 — tinyhttp @tinyhttp/send before 2.2.13 Denial of Service via sendFile() Directory Path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150002</link>
+<guid isPermaLink="false">CVE-2026-150002</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Tinyhttp @tinyhttp/send before 2.2.13 contains an uncaught exception vulnerability in sendFile() that allows unauthenticated remote attackers to crash the Node.js server process. Attackers can request a directory name such as '.' through res.sendFile(), triggering an unhandled EISDIR stream error that terminates the process and denies service to all clients.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-150301 — Hono 4.8.0 before 4.13.23 TrieRouter Prototype Pollution via __proto__ Method</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150301</link>
+<guid isPermaLink="false">CVE-2026-150301</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Hono 3.11.7 before 4.1.2, 4.8.0 before 4.13.23, and 5.0.0-rc.0 through 5.0.0-rc.1 contain a prototype pollution vulnerability in TrieRouter, which looks up route handlers by HTTP method name on a plain object, allowing a __proto__ method to add an enumerable property to Object.prototype. Unauthenticated attackers can send a single request with __proto__ as the method over HTTP/2 on Node.js or through the Method Override Middleware to make later responses, including JSON responses, fail until the process restarts.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-85722 — tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85722</link>
+<guid isPermaLink="false">CVE-2026-85722</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;tinyhttp is a minimal, fast web framework for Node.js intended as an Express alternative. Prior to 2.2.6, the @tinyhttp/send res.sendFile() and res.download() functions validate upward traversal only when the root option is supplied. An application that constructs an absolute path from attacker-controlled input without root can therefore pass .. segments that escape the intended directory and disclose any file readable by the Node.js process. This issue is fixed in 2.2.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-85989 — tinyhttp: Open Redirect via Backslash Preservation in  @tinyhttp/res</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85989</link>
+<guid isPermaLink="false">CVE-2026-85989</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;tinyhttp is a minimal, fast web framework for Node.js intended as an Express alternative. From 2.2.11 until 2.2.13, the @tinyhttp/res setLocationHeader function used by res.redirect() and res.location() in packages/res/src/headers.ts leaves a backslash delimiter in the authority portion of a URL unencoded. When attacker-controlled URLs reach either response method, clients that interpret a backslash as a slash-like delimiter can navigate to a different host than an allowlist or string check expects, enabling an open redirect and phishing. This issue is fixed in 2.2.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-149505 — SvelteKit adapter-node 6.0.0-next.12 before 6.0.6 Denial of Service via Redirect Location Header</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149505</link>
+<guid isPermaLink="false">CVE-2026-149505</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;SvelteKit @sveltejs/adapter-node from 6.0.0-next.12 before 6.0.6 contains a denial of service vulnerability that allows remote attackers to crash the server by triggering an invalid Location header. Attackers can request a prerendered page path containing non-Latin-1 characters without its trailing slash, causing an uncaught Node.js exception that terminates the server process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-71484 — ContractCase: Unauthenticated Local gRPC Plugin Load RCE via Unsanitized dynamic import()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71484</link>
+<guid isPermaLink="false">CVE-2026-71484</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;ContractCase is a contract testing framework. From 0.16.0 until 0.30.0 in the case-connector package, and from 0.19.0 until 0.30.0 in the Java contract-case package, the default case-connector execution path starts a gRPC server without authentication in packages/case-connector/src/connectors/grpc/contract-case-stream.mts using ServerCredentials.createInsecure(). The server binds to IPv6 loopback [::1], with 127.0.0.1 as a fallback, and announces the port on standard output. The ContractDefinition and ContractVerification stream handlers accept LOAD_PLUGIN messages, and packages/case-connector/src/connectors/grpc/contractDefinition.ts extracts caller-controlled moduleNames without sanitization. The values pass through loadPlugin.ts and plugins.ts to BoundaryPluginLoader.loadPlugins() in packages/case-connector/src/connectors/case-boundary/internals/BoundaryPluginLoader.ts, where import() accepts module specifiers without an allowlist, scheme check, or path validation. On Node.js 16 and later, a local attacker able to reach the running server's loopback port can supply a data: URI to execute arbitrary JavaScript during ECMAScript module evaluation, before plugin-interface validation. Execution has the victim process's full operating-system privileges, enabling access to files, environment and memory secrets, file modification or deletion, and persistence or further attacks. No special configuration or further victim interaction after server startup is required; the attack is local despite the advisory's remote-code-execution terminology. This issue is fixed in 0.30.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-148718 — plist (npm) 5.0.1 through 5.1.1 Quadratic Memory Amplification via parseBinary</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148718</link>
+<guid isPermaLink="false">CVE-2026-148718</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;plist (npm) versions 5.0.1 through 5.1.1 contain a denial-of-service vulnerability in the binary property list parser where the offset table is validated for bounds but not for duplicate entries, allowing multiple distinct object indices to alias a single offset describing a large array and bypassing the index-keyed cache introduced to fix CVE-2026-124078. Attackers can craft a small malicious bplist file of a few tens of kilobytes that triggers quadratic (O(S squared)) memory growth during parsing via parseBinary, exhausting the Node.js heap and crashing the process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-42330 — FastGPT: Remote Code Execution (RCE) via Arbitrary Code Execution in Sandbox with Root Privileges</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42330</link>
+<guid isPermaLink="false">CVE-2026-42330</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;FastGPT is an open-source LLM platform for building AI applications on a knowledge base. Prior to 4.18.0, the agent-sandbox component executed user-submitted Node.js and Python code as root (uid 0) without restricting operating-system process APIs such as child_process. A user who can submit sandbox code can execute arbitrary operating-system commands with root privileges inside the sandbox container, allowing them to read or modify any file in the container, alter startup scripts for persistence, or terminate sandbox processes. This issue is fixed in version 4.18.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-135499 — JSONPath Plus before 11.0.1 Safe Eval Sandbox Escape RCE via Nested Filter Expression</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135499</link>
+<guid isPermaLink="false">CVE-2026-135499</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;JSONPath Plus (jsonpath-plus) before 11.0.1 contains a sandbox escape vulnerability in the default safe evaluator that allows attackers who can supply JSONPath expressions to execute arbitrary JavaScript in the embedding Node.js process. Attackers can use a nested filter expression to obtain the Object constructor, retrieve Function through a property descriptor, install it as the RegExp Symbol.match handler, and trigger it through native string matching to run arbitrary code with the privileges of the host process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-143936 — Node.js is vulnerable to HTTP/2 memory exhaustion via inbound DATA that bypasses maxSessionMemory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143936</link>
+<guid isPermaLink="false">CVE-2026-143936</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An incomplete fix for CVE-2026-123868 in Node.js HTTP/2 session memory accounting lets a remote peer make a single session retain far more inbound data than maxSessionMemory allows. Http2Session::OnStreamAfterWrite restarts reading from the socket after any completed write, such as the acknowledgement of a PING frame, without checking the inbound data already queued against the maxSessionMemory budget, which undoes the backpressure added by the original fix. In addition, DATA chunks handed to a stream, or to the compatibility request, that is in reading mode but whose application does not consume them were not charged to the budget at all. A remote, unauthenticated client can send many small DATA frames on streams the application does not drain and force http2.createServer() and http2.createSecureServer() servers to buffer one Buffer view per frame until the process exhausts its memory. This vulnerability affects Node.js 26.x and 24.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-143946 — Node.js is vulnerable to a Permission Model bypass in fs.readFile() and fs.writeFile() via a Buffer path changed between check and use</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143946</link>
+<guid isPermaLink="false">CVE-2026-143946</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;A time-of-check to time-of-use race in the Node.js Permission Model lets code read and write files outside the paths granted by --allow-fs-read and --allow-fs-write. The one-round-trip fast paths of fs.readFile(), fs.writeFile() and their fs.promises variants, implemented by the native ReadFileJob and WriteFileJob, copy the path twice from the same JavaScript value: the copy stored at construction is the one later opened on the thread pool, while only a second copy taken in run() is checked against the permission grants. When the path is a Buffer or Uint8Array, its bytes can change between the two copies, for example through a pending fs.read() into the same buffer, so the check covers an allowed path while the file actually opened is outside the grant. Code running under the Permission Model can therefore read the contents of, or create, truncate and write, files it was not granted access to, without any additional permission. This vulnerability affects Node.js 26.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-143941 — Node.js is vulnerable to a use-after-free in HTTP/2 respondWithFD() via a stream reset during an in-flight file read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143941</link>
+<guid isPermaLink="false">CVE-2026-143941</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;A use-after-free in Node.js HTTP/2 file responses lets a remote, unauthenticated client crash a server that uses stream.respondWithFD(). FileHandle::ReadStart() hands the in-flight read to the libuv thread pool, but the read only refers to its FileHandle through a raw pointer, and the FileHandle is a weak object kept alive by its JavaScript wrapper. When the client resets the stream with RST_STREAM while that read is still pending, the JavaScript object becomes unreachable and the FileHandle is garbage collected, freeing the uv_fs_t request that libuv still holds. When the read completes, libuv dereferences the freed request and the process terminates with a segmentation fault. The attack works over TLS and cleartext HTTP/2 with default settings. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.3] CVE-2026-123873 — Node.js is vulnerable to a Permission Model bypass via v8.setHeapSnapshotNearHeapLimit() writing heap snapshots outside --allow-fs-write</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123873</link>
+<guid isPermaLink="false">CVE-2026-123873</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;A Permission Model bypass in Node.js lets code write a heap snapshot outside the directories granted by --allow-fs-write. v8.setHeapSnapshotNearHeapLimit() registers a callback that writes a .heapsnapshot file into --diagnostic-dir, or the current working directory by default, when the V8 heap approaches its limit. The destination is resolved only when the callback fires, and Environment::HeapSnapshotNearHeapLimitCallback() wrote the file without checking it against the filesystem write grants, so a permission check done when the callback was registered no longer applied if the destination changed afterwards, for example after process.chdir(). Code running under the Permission Model can therefore make Node.js write a snapshot of the complete JavaScript heap, including any secrets held in memory, to a location it was not granted write access to. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-143937 — Node.js is vulnerable to a TLS-PSK authentication bypass via session resumption across sockets sharing a SecureContext</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143937</link>
+<guid isPermaLink="false">CVE-2026-143937</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;A TLS session resumption flaw in Node.js lets a client authenticated with one TLS-PSK identity resume its session on a different server socket that would reject that identity. The hardening for CVE-2026-123872 disables session resumption on direct server TLSSocket instances that share a SecureContext without a sessionIdContext only when peer certificates are verified, so servers that authenticate clients through a pskCallback were not covered. When several server sockets share one SecureContext, and therefore its ticket keys, but apply different pskCallback policies, a remote client holding a low-privilege PSK for one service can obtain a session ticket there and resume it on another service, skipping that service's PSK check and reaching data and operations it was not authorized for. Exploitation requires this specific deployment, with a shared SecureContext, per-socket PSK policies and no sessionIdContext. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-143884 — Node.js is vulnerable to HTTP/2 session and socket exhaustion via a peer protocol error after GOAWAY</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143884</link>
+<guid isPermaLink="false">CVE-2026-143884</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An incomplete fix for CVE-2026-123865 in Node.js HTTP/2 session handling lets a remote peer keep sessions and their sockets open indefinitely, leading to resource exhaustion. After a GOAWAY has been sent through session.goaway(), session.close() or a graceful close started by a peer GOAWAY, or while a stream that the peer reset is still held by the application, nghttp2 can terminate the session on its own when the peer then commits a protocol error. Http2Session::HasStreamsAbandonedByNghttp2() does not detect this case, so the error is never reported and Node.js stops reading from the socket, which means the peer closing the TCP connection is never noticed either. A remote, unauthenticated attacker can repeat this against http2.createServer() servers, and a malicious server can do the same to http2.connect() clients, leaking one session, its streams and its socket per connection until memory or file descriptors are exhausted. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-144277 — Node.js is vulnerable to TLS hostname verification bypass via resuming a session from a connection that failed checkServerIdentity</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144277</link>
+<guid isPermaLink="false">CVE-2026-144277</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An incomplete fix for CVE-2026-48934 in Node.js TLS lets a client skip hostname verification by resuming a session that was obtained from a connection whose server identity check failed. When a client connects with rejectUnauthorized set to false and the server certificate does not match the requested servername, the connection still completes and the resulting session is bound to the claimed servername. If the application later passes that session to tls.connect() with rejectUnauthorized set to true and the same servername, the handshake is resumed, checkServerIdentity is not run again because the session is reused, and the socket is reported as authorized for a peer that never proved that identity. An attacker that can present a certificate from a trusted CA for a different name to the first connection can then be accepted as the intended server on the later verified connection, and read the data the client sends. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.2] CVE-2026-144275 — Node.js is vulnerable to proxy credential disclosure via unparsable proxy URLs in ERR_PROXY_INVALID_CONFIG messages</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144275</link>
+<guid isPermaLink="false">CVE-2026-144275</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An incomplete fix for CVE-2026-123871 in Node.js proxy support lets proxy credentials reach error messages when the proxy URL cannot be parsed. The fallback in redactProxyUrl() only removed credentials found between a literal // and an @ with no / in between, so an unencoded /, \, ? or # or a line break in the credentials, an http:/ or http:\\ separator, or a missing scheme left the username and password, in full or in part, in ERR_PROXY_INVALID_CONFIG messages, and ProxyConfig.href was not always redacted in ERR_PROXY_TUNNEL messages. With NODE_USE_ENV_PROXY, a proxy URL that only the fetch dispatcher rejects also printed the raw value on stderr before user code runs. The proxy URL comes from the environment or the application, but these messages reach a much wider audience, such as stderr, container logs and log aggregation services. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-143948 — Node.js is vulnerable to a denial of service via a PEM public key with encryption headers that makes crypto prompt for a pass phrase</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143948</link>
+<guid isPermaLink="false">CVE-2026-143948</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL, Node.js&lt;/p&gt;&lt;p&gt;A denial of service in Node.js crypto lets a remote attacker block the event loop by supplying a PEM public key that carries Proc-Type: 4,ENCRYPTED and DEK-Info headers. When parsing PUBLIC KEY, RSA PUBLIC KEY and CERTIFICATE PEM data, TryParsePublicKeyInner() in deps/ncrypto passed no password callback to OpenSSL, so OpenSSL fell back to PEM_def_callback(), which prints a pass phrase prompt and synchronously reads from the terminal or stdin. Applications that pass untrusted key material to crypto.createPublicKey(), crypto.verify(), Verify#verify(), crypto.publicEncrypt(), crypto.publicDecrypt() or crypto.encapsulate() hang as soon as such a key is parsed whenever stdin is an idle pipe, which is the child_process.spawn() default, or a terminal or console is attached, and try/catch does not help because the read never returns. A single small request is enough to make the whole process unresponsive. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-143943 — Node.js is vulnerable to TLS server identity spoofing via a bracketed IPv6 hostname matched against DNS SANs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143943</link>
+<guid isPermaLink="false">CVE-2026-143943</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An incomplete fix for CVE-2026-106072 in Node.js TLS hostname verification lets a certificate that only carries a DNS name authenticate an IPv6 endpoint. tls.checkServerIdentity() classifies a host as an IP address with net.isIP(), but a bracketed IPv6 literal such as [::1], which is what new URL().hostname returns, is never recognized as an IP, so it is matched against the certificate DNS names instead of its IP address SANs. A certificate containing a DNS name of [::1] and no IP address SAN is therefore accepted for that host, while the correct certificate carrying the IP address SAN is refused. An attacker able to present such a certificate, typically issued by a private or internal CA, can impersonate the IPv6 server to clients that pass the bracketed hostname to https.request() or tls.connect() and read or modify their traffic. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-143949 — Node.js is vulnerable to a net.Server blockList bypass via transferring the server to a Worker</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143949</link>
+<guid isPermaLink="false">CVE-2026-143949</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An authorization bypass in Node.js net lets clients from blocked addresses reach a TCP server whose blockList stops being enforced after the server is transferred to a Worker. A net.Server created with the blockList option rejects listed peers in onconnection() before a socket is created or the connection event is emitted, but when a listening server is transferred with worker.postMessage(..., [server]), Server.prototype[kTransfer] copies the other construction-time options without the block list, and the server rebuilt in the receiving Worker has none. Every connection is then accepted, including from addresses the application explicitly blocked, and reaches the application's connection handler without any error or warning. An application that relies on blockList to restrict which network peers can connect therefore silently fails open once it moves its listening server to a Worker. This vulnerability affects Node.js 26.x and 24.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-143940 — Node.js is vulnerable to a client certificate revocation bypass via a certificate-less SNI context that sets only crl</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143940</link>
+<guid isPermaLink="false">CVE-2026-143940</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;A client certificate revocation bypass in Node.js TLS lets a client present a revoked certificate to a hostname whose SNI context is meant to reject it. When a server registers an SNI context without a server certificate that sets only a certificate revocation list, for example server.addContext(host, { crl }), TLSWrap::CertCbDone skips that context entirely because it has neither a certificate nor its own CA list, so the CRL is never applied. The fix for CVE-2026-123867 started applying the CA of certificate-less SNI contexts but did not cover contexts that set only crl. A remote client holding a certificate signed by a trusted CA but listed on that CRL is accepted for the host and reported as authorized even with requestCert and rejectUnauthorized enabled, under both TLS 1.2 and TLS 1.3. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-143947 — Node.js is vulnerable to an mTLS authorization bypass via external TLS session cache resumption across SNI contexts</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143947</link>
+<guid isPermaLink="false">CVE-2026-143947</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL, Node.js&lt;/p&gt;&lt;p&gt;A client certificate authorization bypass in Node.js TLS lets a client authenticated for one SNI hostname resume its session on another hostname served by the same server that does not trust its certificate. When a server implements the documented external session cache through the 'newSession' and 'resumeSession' events, loadSession() passes the cached session returned by the application to OpenSSL before the SNI context of the new connection is selected, and the cached session carries no binding to the hostname it was created for. On a server that hosts several hostnames with server.addContext(), each with its own client CA, and requires client certificates, a client holding a valid certificate for one tenant can obtain a TLS 1.2 session there, reconnect with the SNI name of another tenant and resume it, and is reported as authorized for that tenant, reaching resources a fresh handshake would refuse. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-144276 — Node.js is vulnerable to a certificate pinning bypass via http.request() with an https.Agent reusing connections or TLS sessions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144276</link>
+<guid isPermaLink="false">CVE-2026-144276</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An incomplete fix for CVE-2026-58040 in Node.js HTTPS lets a server certificate that fails a per-request checkServerIdentity callback be accepted when the request is made through http.request() with an explicit https.Agent. The fix for CVE-2026-58040 marks requests that carry their own checkServerIdentity so that the agent does not hand them a reused socket or resume a cached TLS session, but the mark was only set inside https.request(), so a request created with http.request({ protocol: 'https:', agent, checkServerIdentity }) reached the same agent unmarked. Such a request could be served on a kept-alive socket or a resumed session established by an earlier request without the check, and the callback was never run. An attacker able to intercept the connection with a certificate that chains to a trusted CA but fails the application's pin can therefore read responses intended for the pinned server. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-143938 — Node.js is vulnerable to a per-host mTLS authorization bypass via an SNI context with an empty ca list falling back to the default CA</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143938</link>
+<guid isPermaLink="false">CVE-2026-143938</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;An incomplete fix for CVE-2026-123867 in Node.js TLS lets a client authorized for the default hostname complete mutual TLS to a protected hostname that is configured to trust no client CA. The documentation states that a supplied ca option replaces the default CA list, so server.addContext(host, { ca: [] }) on an SNI context without a server certificate is meant to trust no client certificate at all. Because the list is empty, no CA certificate is added and the context is never marked as having its own trust store, so the handshake keeps the default context's client CA. A remote client holding a certificate signed by the default CA can select the protected hostname through SNI, is reported as authorized even with requestCert and rejectUnauthorized enabled, and can reach data meant for that host. Exploitation requires a server configured with an empty ca list on a certificate-less SNI context. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-143942 — Node.js is vulnerable to mTLS client identity impersonation via TLS 1.2 renegotiation leaving socket.authorized set</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143942</link>
+<guid isPermaLink="false">CVE-2026-143942</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;A client certificate validation flaw in Node.js TLS lets a client keep socket.authorized set to true after switching to an untrusted certificate. onServerSocketSecure() in lib/internal/tls/wrap.js runs for every server handshake, including TLS 1.2 renegotiation, and sets authorized to true when the client certificate is valid, but never resets it to false when a later certificate fails verification. On a server configured with requestCert, a ca and rejectUnauthorized set to false, which checks authorized together with the certificate identity to authenticate users, a client that first connects with any certificate issued by the trusted CA can renegotiate with a certificate for any other identity, issued by an untrusted CA, and still be reported as authorized, impersonating that user. This vulnerability affects Node.js 26.x, 24.x, and 22.x.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Oracle Database</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/oracle-database.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Oracle Database</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 9.9] CVE-2026-127506 — Vulnerability in the Oracle Text component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127506</link>
+<guid isPermaLink="false">CVE-2026-127506</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33,   21.3-21.24 and   23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Text. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-127508 — Vulnerability in the XML Database component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127508</link>
+<guid isPermaLink="false">CVE-2026-127508</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise XML Database.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of XML Database and  unauthorized read access to a subset of XML Database accessible data. CVSS 3.1 Base Score 7.1 (Confidentiality and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-127507 — Vulnerability in the XML Database component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127507</link>
+<guid isPermaLink="false">CVE-2026-127507</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-114819 — Vulnerability in the Oracle Text component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114819</link>
+<guid isPermaLink="false">CVE-2026-114819</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.24 and  23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Text. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-114848 — Vulnerability in the Oracle Text component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114848</link>
+<guid isPermaLink="false">CVE-2026-114848</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.33, 21.3-21.24 and  23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Text. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-114822 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114822</link>
+<guid isPermaLink="false">CVE-2026-114822</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise RDBMS.  While the vulnerability is in RDBMS, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-114820 — Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114820</link>
+<guid isPermaLink="false">CVE-2026-114820</guid>
+<pubDate>Sat, 24 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database, Java (Oracle JDK, OpenJDK)&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: JSSE).  Supported versions that are affected are Oracle Java SE: 8u511-b32, 8u511-perf-b32, 11.0.33.0.2, 17.0.21.0.2, 21.0.13.0.2, 25.0.5.0.2, 27.0.1.0.2; Oracle GraalVM for JDK: 17.0.21.0.2 and  21.0.13.0.2; Oracle GraalVM Enterprise Edition: 21.3.20.0.2. Easily exploitable vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition accessible data as well as  unauthorized access to critical data or complete access to all Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition accessible data. Note: This vulnerability can be exploited by using APIs in the specified Component, e.g., through a web service which supplies data to the APIs. This vulnerability also applies to Java deployments, typically in clients running sandboxed Java Web Start applications or sandboxed Java applets, that load and run untrusted code (e.g., code that comes from the internet) and rely on the Java sandbox for security. CVSS 3.1 Base Score 9.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-101529 — Vulnerability in the Oracle Enterprise Manager for Oracle Database product of Oracle Enterprise Manager (component: Data Guard Management).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101529</link>
+<guid isPermaLink="false">CVE-2026-101529</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Enterprise Manager for Oracle Database product of Oracle Enterprise Manager (component: Data Guard Management).  Supported versions that are affected are 13.5 and  24.1. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Enterprise Manager for Oracle Database.  While the vulnerability is in Oracle Enterprise Manager for Oracle Database, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Enterprise Manager for Oracle Database. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-101528 — Vulnerability in the Oracle Enterprise Manager for Oracle Database product of Oracle Enterprise Manager (component: Data Guard Management).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101528</link>
+<guid isPermaLink="false">CVE-2026-101528</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Enterprise Manager for Oracle Database product of Oracle Enterprise Manager (component: Data Guard Management).  Supported versions that are affected are 13.5 and  24.1. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Enterprise Manager for Oracle Database.  While the vulnerability is in Oracle Enterprise Manager for Oracle Database, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Enterprise Manager for Oracle Database. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-91615 — Vulnerability in the Java VM component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91615</link>
+<guid isPermaLink="false">CVE-2026-91615</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Java VM component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Difficult to exploit vulnerability allows low privileged attacker having None privilege with network access via SOCKS5 to compromise Java VM.  While the vulnerability is in Java VM, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Java VM accessible data. CVSS 3.1 Base Score 6.3 (Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-91563 — Vulnerability in the Oracle OLAP component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91563</link>
+<guid isPermaLink="false">CVE-2026-91563</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle OLAP component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having DBMS_AW privilege with network access via Oracle Net to compromise Oracle OLAP.  Successful attacks of this vulnerability can result in takeover of Oracle OLAP. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-40542 — Apache HttpClient: SCRAM-SHA-256 mutual authentication bypass may cause the client to accept authentication without proper mutual authentication verification</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40542</link>
+<guid isPermaLink="false">CVE-2026-40542</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-101512 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101512</link>
+<guid isPermaLink="false">CVE-2026-101512</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having None privilege with network access via HTTP to compromise RDBMS.  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all RDBMS accessible data. CVSS 3.1 Base Score 6.5 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-91568 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91568</link>
+<guid isPermaLink="false">CVE-2026-91568</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise RDBMS.  While the vulnerability is in RDBMS, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all RDBMS accessible data. CVSS 3.1 Base Score 7.7 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.7] CVE-2026-73964 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73964</link>
+<guid isPermaLink="false">CVE-2026-73964</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32 and  21.3-21.23. Easily exploitable vulnerability allows high privileged attacker having Query Optimizer privilege with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in  unauthorized read access to a subset of RDBMS accessible data. CVSS 3.1 Base Score 2.7 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-91503 — Vulnerability in the VPD component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91503</link>
+<guid isPermaLink="false">CVE-2026-91503</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the VPD component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having Create Table privilege with network access via Oracle Net to compromise VPD.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all VPD accessible data as well as  unauthorized access to critical data or complete access to all VPD accessible data. CVSS 3.1 Base Score 8.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-91499 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91499</link>
+<guid isPermaLink="false">CVE-2026-91499</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having DBMS_VECTOR privilege with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.4] CVE-2026-101510 — Vulnerability in the Oracle Net Services component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101510</link>
+<guid isPermaLink="false">CVE-2026-101510</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Net Services component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows high privileged attacker having None privilege with logon to the infrastructure where Oracle Net Services executes to compromise Oracle Net Services.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle Net Services. CVSS 3.1 Base Score 4.4 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-91479 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91479</link>
+<guid isPermaLink="false">CVE-2026-91479</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the RDBMS executes to compromise RDBMS.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of RDBMS. CVSS 3.1 Base Score 6.5 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-27820 — Apache HttpComponents: PSL (Public Suffix List) validation bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-27820</link>
+<guid isPermaLink="false">CVE-2025-27820</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-103253 — n8n before 1.123.80, 2.39.6, and 2.40.1 SQL Injection via Oracle Database Drop Table</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-103253</link>
+<guid isPermaLink="false">CVE-2026-103253</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;n8n versions before 1.123.80, from 2.0.0 before 2.39.6, and from 2.40.0 before 2.40.1 contain an SQL injection vulnerability in the Oracle Database node's Delete Table Drop operation. Attackers can inject single quotes in the table or schema fields to append arbitrary SQL statements and execute DDL or DML commands against the connected database with the credential's privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-83068 — Vulnerability in the Oracle Enterprise Manager for Oracle Database product of Oracle Enterprise Manager (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83068</link>
+<guid isPermaLink="false">CVE-2026-83068</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Enterprise Manager for Oracle Database product of Oracle Enterprise Manager (component: Core).   The supported version that is affected is 24.1. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle Enterprise Manager for Oracle Database.  While the vulnerability is in Oracle Enterprise Manager for Oracle Database, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle Enterprise Manager for Oracle Database accessible data. CVSS 3.1 Base Score 7.7 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-83351 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83351</link>
+<guid isPermaLink="false">CVE-2026-83351</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-83349 — Vulnerability in the Oracle Net Services component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83349</link>
+<guid isPermaLink="false">CVE-2026-83349</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Net Services component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise Oracle Net Services.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle Net Services. CVSS 3.1 Base Score 7.5 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-83271 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83271</link>
+<guid isPermaLink="false">CVE-2026-83271</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having Execute on DBMS_REDEFINITION privilege with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-83160 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83160</link>
+<guid isPermaLink="false">CVE-2026-83160</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having Create Table privilege with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-83272 — Vulnerability in the Oracle Text component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83272</link>
+<guid isPermaLink="false">CVE-2026-83272</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Text component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Difficult to exploit vulnerability allows low privileged attacker having Create Index privilege with network access via Oracle Net to compromise Oracle Text.  While the vulnerability is in Oracle Text, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle Text. CVSS 3.1 Base Score 8.5 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-83156 — Vulnerability in the Oracle XML Developers Kit component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83156</link>
+<guid isPermaLink="false">CVE-2026-83156</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle XML Developers Kit component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Difficult to exploit vulnerability allows low privileged attacker having XDKC privilege with network access via Oracle Net to compromise Oracle XML Developers Kit.  Successful attacks of this vulnerability can result in takeover of Oracle XML Developers Kit. CVSS 3.1 Base Score 7.5 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-83333 — Vulnerability in the Oracle Net Services component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83333</link>
+<guid isPermaLink="false">CVE-2026-83333</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Net Services component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise Oracle Net Services.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle Net Services. CVSS 3.1 Base Score 7.5 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-83347 — Vulnerability in the Oracle Net Services component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83347</link>
+<guid isPermaLink="false">CVE-2026-83347</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Net Services component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via TCPS to compromise Oracle Net Services.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle Net Services. CVSS 3.1 Base Score 6.5 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-83350 — Vulnerability in the Oracle Net Services component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83350</link>
+<guid isPermaLink="false">CVE-2026-83350</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Net Services component of Oracle Database Server.  Supported versions that are affected are 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise Oracle Net Services.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle Net Services. CVSS 3.1 Base Score 7.5 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-83088 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83088</link>
+<guid isPermaLink="false">CVE-2026-83088</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having Authenticated User privilege with network access via Oracle Net to compromise RDBMS.  While the vulnerability is in RDBMS, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of RDBMS. CVSS 3.1 Base Score 7.7 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-83348 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83348</link>
+<guid isPermaLink="false">CVE-2026-83348</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows low privileged attacker having Create DB Link privilege with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-71062 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71062</link>
+<guid isPermaLink="false">CVE-2026-71062</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.3. Difficult to exploit vulnerability allows low privileged attacker having Authenticated User privilege with network access via Oracle Net to compromise RDBMS.  While the vulnerability is in RDBMS, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 8.5 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-71102 — Vulnerability in the Portable Clusterware component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71102</link>
+<guid isPermaLink="false">CVE-2026-71102</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Portable Clusterware component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Portable Clusterware.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Portable Clusterware accessible data and unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Portable Clusterware. CVSS 3.1 Base Score 9.1 (Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-71064 — Vulnerability in the Portable Clusterware component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71064</link>
+<guid isPermaLink="false">CVE-2026-71064</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Portable Clusterware component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Portable Clusterware executes to compromise Portable Clusterware.  While the vulnerability is in Portable Clusterware, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Portable Clusterware. CVSS 3.1 Base Score 9.6 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-71100 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71100</link>
+<guid isPermaLink="false">CVE-2026-71100</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in  unauthorized read access to a subset of RDBMS accessible data. CVSS 3.1 Base Score 5.3 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-71063 — Vulnerability in the Portable Clusterware component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71063</link>
+<guid isPermaLink="false">CVE-2026-71063</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Portable Clusterware component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32, 21.3-21.23 and  23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the Portable Clusterware executes to compromise Portable Clusterware.  While the vulnerability is in Portable Clusterware, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Portable Clusterware. CVSS 3.1 Base Score 9.6 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-31789 — Heap Buffer Overflow in Hexadecimal Conversion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-31789</link>
+<guid isPermaLink="false">CVE-2026-31789</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, OpenSSL, MySQL, Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34181 — PKCS#12 Files with PBMAC1 Are Accepted with Short HMAC Keys</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34181</link>
+<guid isPermaLink="false">CVE-2026-34181</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, OpenSSL, MySQL, Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42770 — FFC-DH Peer Validation Uses Attacker-Supplied q</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42770</link>
+<guid isPermaLink="false">CVE-2026-42770</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, OpenSSL, MySQL, Microsoft SQL Server, Oracle Database, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-28388 — NULL Pointer Dereference When Processing a Delta CRL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-28388</link>
+<guid isPermaLink="false">CVE-2026-28388</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, OpenSSL, MySQL, Microsoft SQL Server, Oracle Database, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-28389 — Possible NULL Dereference When Processing CMS KeyAgreeRecipientInfo</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-28389</link>
+<guid isPermaLink="false">CVE-2026-28389</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Zoom, .NET Framework / .NET, OpenSSL, MySQL, Microsoft SQL Server, Oracle Database, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42764 — NULL Pointer Dereference in QUIC Server Initial Packet Handling</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42764</link>
+<guid isPermaLink="false">CVE-2026-42764</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, OpenSSL, MySQL, Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42769 — Trust-Anchor Substitution via cert/issuer Typo in CMP rootCaKeyUpdate</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42769</link>
+<guid isPermaLink="false">CVE-2026-42769</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, OpenSSL, MySQL, Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-4738 — GDAL Bundled zlib (inftree9.c) Pointer Offset Optimization Undefined Behavior Allows Heap Corruption or Remote Code Execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-4738</link>
+<guid isPermaLink="false">CVE-2026-4738</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-28387 — Potential Use-after-free in DANE Client Code</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-28387</link>
+<guid isPermaLink="false">CVE-2026-28387</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, OpenSSL, MySQL, Microsoft SQL Server, Oracle Database, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-7962 — Multiples vulnérabilités dans Oracle Database Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-7962</link>
+<guid isPermaLink="false">CVE-2025-7962</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server, Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-61211 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61211</link>
+<guid isPermaLink="false">CVE-2026-61211</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31 and  23.4.0-23.26.2. Easily exploitable vulnerability allows low privileged attacker having Execute DBMS_CLOUD privilege with network access via Oracle Net to compromise RDBMS.  While the vulnerability is in RDBMS, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-60175 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60175</link>
+<guid isPermaLink="false">CVE-2026-60175</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31, 21.3-21.22 and  23.4.0-23.26.2. Easily exploitable vulnerability allows low privileged attacker having Authenticated User privilege with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in takeover of RDBMS. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-47040 — Vulnerability in the Oracle Net Services component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47040</link>
+<guid isPermaLink="false">CVE-2026-47040</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Net Services component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31, 21.3-21.22 and  23.4.0-23.26.2. Easily exploitable vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise Oracle Net Services.  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle Net Services accessible data and unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle Net Services. CVSS 3.1 Base Score 9.1 (Confidentiality and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-47060 — Vulnerability in the JDBC component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47060</link>
+<guid isPermaLink="false">CVE-2026-47060</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the JDBC component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31, 21.3-21.22 and  23.4.0-23.26.2. Easily exploitable vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise JDBC.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all JDBC accessible data. CVSS 3.1 Base Score 6.5 (Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-47039 — Vulnerability in the Java VM component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47039</link>
+<guid isPermaLink="false">CVE-2026-47039</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the Java VM component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31, 21.3-21.22 and  23.4.0-23.26.2. Easily exploitable vulnerability allows low privileged attacker having Create Session privilege with network access via Oracle Net to compromise Java VM.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Java VM accessible data. CVSS 3.1 Base Score 6.5 (Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-47045 — Vulnerability in the JDBC component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47045</link>
+<guid isPermaLink="false">CVE-2026-47045</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the JDBC component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31, 21.3-21.22 and  23.4.0-23.26.2. Easily exploitable vulnerability allows high privileged attacker having None privilege with network access via Oracle Net to compromise JDBC.  Successful attacks require human interaction from a person other than the attacker. Successful attacks of this vulnerability can result in takeover of JDBC. CVSS 3.1 Base Score 6.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-46975 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-46975</link>
+<guid isPermaLink="false">CVE-2026-46975</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31, 21.3-21.22 and  23.4.0-23.26.2. Easily exploitable vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise RDBMS.  While the vulnerability is in RDBMS, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized update, insert or delete access to some of RDBMS accessible data. CVSS 3.1 Base Score 5.8 (Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.7] CVE-2026-47038 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47038</link>
+<guid isPermaLink="false">CVE-2026-47038</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31, 21.3-21.22 and  23.4.0-23.26.2. Easily exploitable vulnerability allows high privileged attacker having None privilege with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in  unauthorized update, insert or delete access to some of RDBMS accessible data. CVSS 3.1 Base Score 2.7 (Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-47046 — Vulnerability in the RDBMS component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47046</link>
+<guid isPermaLink="false">CVE-2026-47046</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the RDBMS component of Oracle Database Server.  Supported versions that are affected are 23.4.0-23.26.2. Easily exploitable vulnerability allows unauthenticated attacker with network access via Oracle Net to compromise RDBMS.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of RDBMS as well as  unauthorized update, insert or delete access to some of RDBMS accessible data. CVSS 3.1 Base Score 8.2 (Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-47061 — Vulnerability in the JDBC component of Oracle Database Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47061</link>
+<guid isPermaLink="false">CVE-2026-47061</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle Database&lt;/p&gt;&lt;p&gt;Vulnerability in the JDBC component of Oracle Database Server.  Supported versions that are affected are 19.3-19.31, 21.3-21.22 and  23.4.0-23.26.2. Difficult to exploit vulnerability allows unauthenticated attacker with access to the physical communication segment attached to the hardware where the JDBC executes to compromise JDBC.  Successful attacks require human interaction from a person other than the attacker and while the vulnerability is in JDBC, attacks may significantly impact additional products (scope change). Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all JDBC accessible data. CVSS 3.1 Base Score 5.6 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:A/AC:H/PR:N/UI:R/S:C/C:H/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-45446 — Incorrect Tag Processing for Empty Messages in AES-GCM-SIV and AES-SIV modes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-45446</link>
+<guid isPermaLink="false">CVE-2026-45446</guid>
+<pubDate>Mon, 22 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Microsoft 365 (Office, Outlook, Teams, Copilot…), .NET Framework / .NET, OpenSSL, MySQL, Microsoft SQL Server, Oracle Database, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34183 — Unbounded Memory Growth in the QUIC PATH_CHALLENGE Handler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34183</link>
+<guid isPermaLink="false">CVE-2026-34183</guid>
+<pubDate>Mon, 22 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Kubernetes, Microsoft 365 (Office, Outlook, Teams, Copilot…), .NET Framework / .NET, OpenSSL, MySQL, Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

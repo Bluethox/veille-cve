@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Bitwarden / Vaultwarden</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/bitwarden.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Bitwarden / Vaultwarden</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 2.1] CVE-2026-144661 — Bitwarden Browser Extension WebAuthn RP ID Validation Accepts Sibling Subdomains</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144661</link>
+<guid isPermaLink="false">CVE-2026-144661</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Bitwarden browser extension before 2026.2.0 contains an origin validation error in isValidRpId() in libs/common/src/platform/services/fido2/domain-utils.ts, which accepted a WebAuthn relying party ID for an origin when both shared a registrable domain and the origin's subdomain merely ended with the RP ID's subdomain, without requiring a dot boundary. Fido2ClientService used this check before creating or asserting passkeys, so a page on a sibling host such as evilaccounts.example.com could request passkey registration or authentication for the RP ID accounts.example.com. Attackers who control such a sibling host can get the extension to create or use passkeys belonging to another relying party under the same domain, removing the client-side half of WebAuthn origin binding; whether this leads to account access depends on whether the relying party verifies the origin in clientDataJSON.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-123717 — [Eclipse CSI - otterdog] OS Command Injection and Arbitrary Code Execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123717</link>
+<guid isPermaLink="false">CVE-2026-123717</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;OS command injection in the pass and bitwarden credential providers in Eclipse Foundation Eclipse Otterdog through 1.7.1 allows a user able to modify an organization configuration to execute arbitrary commands with the privileges of the operator running otterdog, including access to their credential vault, via a crafted secret reference (pass:&amp;lt;path&amp;gt; or bitwarden:&amp;lt;item&amp;gt;@&amp;lt;field&amp;gt;) or credential identifier that is resolved when otterdog apply is run.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-119414 — Bitwarden Server before 2026.10.1 Authorization Bypass via POST /api/ciphers/create</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119414</link>
+<guid isPermaLink="false">CVE-2026-119414</guid>
+<pubDate>Fri, 30 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Bitwarden Server before 2026.10.1 on Entity Framework backends contains an authorization bypass vulnerability that allows organization members to add ciphers to collections they cannot edit. Attackers can call POST /api/ciphers/create, where a nulled UserId is treated as administrative, to inject vault items synced to read-only or inaccessible collections' members.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-116678 — Vaultwarden: Icon endpoint SSRF fix bypass via second-stage favicon IP literal URLs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116678</link>
+<guid isPermaLink="false">CVE-2026-116678</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Vaultwarden is a Bitwarden-compatible server written in Rust. Prior to version 1.37.0, the Vaultwarden icon downloader validates the initial icon host and DNS results but passes favicon URLs parsed from attacker-controlled HTML to get_page_with_referer() without applying should_block_host() to the second-stage host. This flaw bypasses the remediation for CVE-2026-47160, which covered decimal, hexadecimal, octal, and IPv4-mapped IPv6 host normalization, because the second-stage IP-literal favicon fetch does not invoke the custom DNS resolver. A remote unauthenticated attacker can provide a public page whose favicon uses an IP-literal URL, allowing the Vaultwarden server to reach loopback or private and internal addresses. The issue affects instances with internal icon downloading enabled and can expose internal responses that resemble supported images or reveal reachability through timing, status, and cache behavior. This issue is fixed in version 1.37.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-101878 — Bitwarden Server 2025.6.0 &lt; 2025.6.0 Authentication Bypass via SSO Identifier Truncation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101878</link>
+<guid isPermaLink="false">CVE-2026-101878</guid>
+<pubDate>Tue, 29 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden, Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Bitwarden Server 2025.6.0 before 2026.5.0 declares the @ExternalId parameter of the User_ReadBySsoUserOrganizationIdExternalId stored procedure as NVARCHAR(50) while the column it queries stores NVARCHAR(300), silently truncating the SSO login identifier on SQL Server deployments and allowing a user whose identity-provider identifier begins with another organization member's full 50-character identifier to authenticate as that member and obtain a victim-scoped access token.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-95814 — Vaultwarden through 1.37.3 Authorization Bypass via Missing Status Check</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-95814</link>
+<guid isPermaLink="false">CVE-2026-95814</guid>
+<pubDate>Tue, 22 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Vaultwarden through 1.37.3 omits organization membership status validation from three cipher access-restriction queries, allowing revoked and not-yet-confirmed members to retain read, write, delete, and attachment access to organization ciphers. Attackers with revoked or pending membership can exploit missing status filters in get_user_collections_access_flags, get_group_collections_access_flags, and is_in_full_access_group to access protected cipher data server-side.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-71959 — Bitwarden Server &lt; 2026.7.2 Audit Log Injection via POST /collect</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71959</link>
+<guid isPermaLink="false">CVE-2026-71959</guid>
+<pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Bitwarden Server before 2026.7.2 does not verify that the caller is a member of the organization identified in a POST /collect request body, allowing any authenticated user to write forged, arbitrarily backdated entries into any organization's audit log.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-47164 — Vaultwarden: SSO Email Auto-Link Can Bind an Existing Local Account to an Attacker-Controlled IdP Identity</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47164</link>
+<guid isPermaLink="false">CVE-2026-47164</guid>
+<pubDate>Wed, 15 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Vaultwarden is a Bitwarden-compatible server written in Rust. Prior to 1.36.0, Vaultwarden's SSO login flow checked the IdP email_verified claim only for new-user creation and not when SSO_SIGNUPS_MATCH_EMAIL=true linked an IdP identity to an existing local account, allowing an attacker-controlled IdP identity asserting a victim email address to bind to and authenticate as that account. This issue is fixed in version 1.36.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-47159 — Vaultwarden: Authentication Flow Information Disclosure in SSO Discovery Allows Organization Enumeration and Pre-Validation Token Exposure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47159</link>
+<guid isPermaLink="false">CVE-2026-47159</guid>
+<pubDate>Wed, 15 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Vaultwarden is a Bitwarden-compatible server written in Rust. Prior to 1.36.0, Vaultwarden's SSO discovery and pre-validation flow returned organization-related SSO metadata including organizationIdentifier values for arbitrary email addresses and allowed a valid pre-validation JWT to be obtained with only the discovered identifier, enabling SSO-enabled organization enumeration and authentication workflow abuse. This issue is fixed in version 1.36.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-47158 — Vaultwarden: CSRF in SSO Authorization Flow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47158</link>
+<guid isPermaLink="false">CVE-2026-47158</guid>
+<pubDate>Wed, 15 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Vaultwarden is a Bitwarden-compatible server written in Rust. Prior to 1.36.0, Vaultwarden's SSO authorization flow did not bind the OAuth state parameter accepted by /connect/authorize to the initiating browser session, allowed attacker-controlled PKCE parameters, and left SsoAuth records intact after failed token exchange, allowing an unauthenticated attacker to induce IdP authentication and redeem tokens for a fully authenticated session. This issue is fixed in version 1.36.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-47160 — Vaultwarden: Server-side request forgery (SSRF) via Icon Endpoint Decimal/Hex/Octal IP Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47160</link>
+<guid isPermaLink="false">CVE-2026-47160</guid>
+<pubDate>Wed, 15 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Vaultwarden is a Bitwarden-compatible server written in Rust. Prior to 1.36.0, Vaultwarden's /icons/{domain}/icon.png endpoint used src/http_client.rs checks including should_block_address() and post_resolve() that missed decimal, hexadecimal, and octal IP representations, allowing SSRF through the icon-fetching HTTP client for blind internal network or port discovery. This issue is fixed in version 1.36.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-60104 — Bitwarden Server &lt; 2026.6.0 Authorization Bypass via Admin Auth Request</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60104</link>
+<guid isPermaLink="false">CVE-2026-60104</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Bitwarden Server before 2026.6.0 does not verify that the email in a POST /auth-requests/admin-request body belongs to the authenticated caller, allowing a low-privileged organization member to obtain another user's vault key and a victim-scoped access token by creating a Trusted Device Encryption authentication request, bound to an attacker-controlled public key, that is readable from an unauthenticated endpoint once approved resulting in disclosure of the victim's vault key and account takeover.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-57520 — Bitwarden Server &lt; 2026.5.0 Privilege Escalation via Bulk User Remove Endpoint</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57520</link>
+<guid isPermaLink="false">CVE-2026-57520</guid>
+<pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Bitwarden Server before 2026.5.0 contains a privilege escalation vulnerability that allows authenticated Custom users with ManageUsers permission to remove Admin accounts from an organization by exploiting a missing role hierarchy check in the bulk user-remove endpoint. Attackers can supply Admin organization-user IDs in a bulk DELETE request to bypass the guard enforced on the single-user removal path, effectively removing one or more Admin accounts from an organization.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-57522 — Bitwarden Server &lt; 2026.5.0 JSON Injection via Webhook Templates</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57522</link>
+<guid isPermaLink="false">CVE-2026-57522</guid>
+<pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Bitwarden Server before 2026.5.0 contains a JSON injection vulnerability in IntegrationTemplateProcessor.ReplaceTokens(), which substitutes user-controlled values into event-integration templates without JSON encoding. When an organization has configured an event integration whose template references a user-controlled token (such as #ActingUserName# or #UserName#, populated from a member's display name), an authenticated member can set their display name to JSON metacharacters and inject arbitrary key-value pairs into the rendered payloads delivered to webhook, SIEM, Slack, Teams, or Datadog endpoints, making injected fields indistinguishable from legitimate template output.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-57521 — Bitwarden Server &lt; 2026.5.0 Broken Access Control via PreviewInvoiceController</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57521</link>
+<guid isPermaLink="false">CVE-2026-57521</guid>
+<pubDate>Thu, 25 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Bitwarden / Vaultwarden&lt;/p&gt;&lt;p&gt;Bitwarden Server before 2026.5.0 contains a broken access control vulnerability that allows any authenticated user to access arbitrary organization billing data by supplying an arbitrary organizationId to the PreviewInvoiceController endpoints without membership or authorization checks. Attackers can exploit the missing ManageOrganizationBillingRequirement on the preview invoice endpoints to retrieve Stripe-computed tax totals, subscription status, and billing details derived from any target organization's real customer and subscription data.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

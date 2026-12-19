@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Microsoft Hyper-V</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/hyper-v.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Microsoft Hyper-V</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.0] CVE-2026-146233 — KVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146233</link>
+<guid isPermaLink="false">CVE-2026-146233</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KVM: x86/mmu: Flush all TLB entries, not a precise range, when yielding
+
+Flush *all* TLB entries, not just the currently visible range of GFNs, when
+yielding and dropping mmu_lock the shadow MMU, as a pending flush may cover
+a bigger range than what is currently in scope, e.g. from a different
+memslot or from a different page-table level.  Flushing only the range of
+GFNs that are directly relevant to the current slot+level result in KVM
+failing to TLB flush entries for previously-zapped SPTEs when running on
+Hyper-V (the only time the range-based flushing is used).
+
+[sean: split to separate patch, write changelog, rewrite comment, add more reporters]&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-144367 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144367</link>
+<guid isPermaLink="false">CVE-2026-144367</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-122275 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122275</link>
+<guid isPermaLink="false">CVE-2026-122275</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-125605 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125605</link>
+<guid isPermaLink="false">CVE-2026-125605</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Off-by-one error in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-116713 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116713</link>
+<guid isPermaLink="false">CVE-2026-116713</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Null pointer dereference in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-126520 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126520</link>
+<guid isPermaLink="false">CVE-2026-126520</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-119973 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119973</link>
+<guid isPermaLink="false">CVE-2026-119973</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-116709 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116709</link>
+<guid isPermaLink="false">CVE-2026-116709</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-144370 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144370</link>
+<guid isPermaLink="false">CVE-2026-144370</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-134161 — Windows Hyper-V Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134161</link>
+<guid isPermaLink="false">CVE-2026-134161</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Null pointer dereference in Windows Hyper-V allows an authorized attacker to deny service locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-127945 — Windows Hyper-V Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127945</link>
+<guid isPermaLink="false">CVE-2026-127945</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Uncontrolled resource consumption in Windows Hyper-V allows an authorized attacker to deny service locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-122277 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122277</link>
+<guid isPermaLink="false">CVE-2026-122277</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-116711 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116711</link>
+<guid isPermaLink="false">CVE-2026-116711</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122212 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122212</link>
+<guid isPermaLink="false">CVE-2026-122212</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-144366 — Windows Hyper-V Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144366</link>
+<guid isPermaLink="false">CVE-2026-144366</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-118121 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118121</link>
+<guid isPermaLink="false">CVE-2026-118121</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-125611 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125611</link>
+<guid isPermaLink="false">CVE-2026-125611</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122218 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122218</link>
+<guid isPermaLink="false">CVE-2026-122218</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122278 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122278</link>
+<guid isPermaLink="false">CVE-2026-122278</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-122767 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122767</link>
+<guid isPermaLink="false">CVE-2026-122767</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Improper link resolution before file access ('link following') in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-128282 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128282</link>
+<guid isPermaLink="false">CVE-2026-128282</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-122272 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122272</link>
+<guid isPermaLink="false">CVE-2026-122272</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122214 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122214</link>
+<guid isPermaLink="false">CVE-2026-122214</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-144369 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144369</link>
+<guid isPermaLink="false">CVE-2026-144369</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-126507 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126507</link>
+<guid isPermaLink="false">CVE-2026-126507</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122216 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122216</link>
+<guid isPermaLink="false">CVE-2026-122216</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122201 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122201</link>
+<guid isPermaLink="false">CVE-2026-122201</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.0] CVE-2026-144371 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144371</link>
+<guid isPermaLink="false">CVE-2026-144371</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-129197 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129197</link>
+<guid isPermaLink="false">CVE-2026-129197</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;No cwe for this issue in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-122689 — Windows Hyper-V Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122689</link>
+<guid isPermaLink="false">CVE-2026-122689</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Buffer over-read in Windows Hyper-V allows an authorized attacker to deny service locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-128272 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128272</link>
+<guid isPermaLink="false">CVE-2026-128272</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122677 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122677</link>
+<guid isPermaLink="false">CVE-2026-122677</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-122978 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122978</link>
+<guid isPermaLink="false">CVE-2026-122978</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122209 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122209</link>
+<guid isPermaLink="false">CVE-2026-122209</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Release of invalid pointer or reference in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-125610 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125610</link>
+<guid isPermaLink="false">CVE-2026-125610</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-144368 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144368</link>
+<guid isPermaLink="false">CVE-2026-144368</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-129199 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129199</link>
+<guid isPermaLink="false">CVE-2026-129199</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-127969 — Windows Hyper-V Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127969</link>
+<guid isPermaLink="false">CVE-2026-127969</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to deny service locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-145330 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145330</link>
+<guid isPermaLink="false">CVE-2026-145330</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-144372 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144372</link>
+<guid isPermaLink="false">CVE-2026-144372</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-126517 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126517</link>
+<guid isPermaLink="false">CVE-2026-126517</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122805 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122805</link>
+<guid isPermaLink="false">CVE-2026-122805</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.5] CVE-2026-124150 — Windows Hyper-V Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124150</link>
+<guid isPermaLink="false">CVE-2026-124150</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Interpretation conflict in Windows Hyper-V allows an authorized attacker to bypass a security feature over an adjacent network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-118284 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118284</link>
+<guid isPermaLink="false">CVE-2026-118284</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122203 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122203</link>
+<guid isPermaLink="false">CVE-2026-122203</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-135327 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135327</link>
+<guid isPermaLink="false">CVE-2026-135327</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-128280 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128280</link>
+<guid isPermaLink="false">CVE-2026-128280</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-118281 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118281</link>
+<guid isPermaLink="false">CVE-2026-118281</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Improper handling of length parameter inconsistency in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-128290 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128290</link>
+<guid isPermaLink="false">CVE-2026-128290</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-144365 — Windows Hyper-V Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144365</link>
+<guid isPermaLink="false">CVE-2026-144365</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use of uninitialized resource in Windows Hyper-V allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-125601 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125601</link>
+<guid isPermaLink="false">CVE-2026-125601</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122200 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122200</link>
+<guid isPermaLink="false">CVE-2026-122200</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-125609 — Windows Hyper-V Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125609</link>
+<guid isPermaLink="false">CVE-2026-125609</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-122217 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122217</link>
+<guid isPermaLink="false">CVE-2026-122217</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Improper authentication in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-103566 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-103566</link>
+<guid isPermaLink="false">CVE-2026-103566</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143139 — hv_sock: Report no unread data before a channel is available</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143139</link>
+<guid isPermaLink="false">CVE-2026-143139</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+hv_sock: Report no unread data before a channel is available
+
+The Hyper-V transport is assigned before the asynchronous VMBus channel
+offer completes.  Its zero-initialized hvsock therefore has a NULL chan
+until hvs_open_connection() associates the channel with the socket.
+
+SIOCINQ can query the assigned transport while the socket is connecting,
+or after connect() fails once the transport has been assigned.  Unlike
+poll(), that path does not check stream_is_active() before calling the
+transport's stream_has_data callback.  hvs_stream_has_data() then passes
+the NULL channel to hvs_channel_readable_payload(), and any user in the
+guest can trigger an oops:
+
+  BUG: kernel NULL pointer dereference, address: 0000000000000178
+  RIP: 0010:hvs_stream_has_data+0x23/0x120
+  Call Trace:
+   &amp;lt;TASK&amp;gt;
+   ? vsock_ioctl+0x74/0xf0
+   sock_do_ioctl+0x42/0xf0
+   sock_ioctl+0x27d/0x310
+   do_vfs_ioctl+0x700/0x810
+   __x64_sys_ioctl+0x7d/0xf0
+
+Return zero unread bytes when no channel is available, before accessing
+the receive state or ring.  Leave the existing channel-backed receive
+handling unchanged.
+
+The oops was reproduced on an unmodified v7.4-rc1 kernel in a WSL2
+guest with a small user-space program, available on request.  With this
+patch, the program reports zero unread bytes and the kernel logs nothing.
+Other vsock_test cases were not run, as most of them need a host-side
+peer.
+
+AI assistance was used to identify the issue and develop the fix.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-139226 — Drivers: hv: Run VMBus kexec cleanup from syscore shutdown</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139226</link>
+<guid isPermaLink="false">CVE-2026-139226</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Drivers: hv: Run VMBus kexec cleanup from syscore shutdown
+
+ARM64 Hyper-V guests do not run the VMBus kexec cleanup before
+secondary CPUs are stopped. Consequently, the old VMBus connection
+and SynIC state remain active when the kexec kernel starts.
+
+Run the VMBus kexec handler from the existing VMBus syscore shutdown
+callback. syscore_shutdown() runs after device shutdown and before
+machine shutdown, while all CPUs needed by the SynIC CPU hotplug
+teardown are still available. Guard the callback with
+kexec_is_in_progress() so normal restart, halt, and poweroff paths are
+unchanged.
+
+Use the same path on x86 and remove the architecture-specific handler
+pointer and the weak setup/remove interfaces. VMBus teardown now
+precedes hv_stimer_global_cleanup() on x86.
+
+The new x86 ordering relies on commit be0cfab740e5 ("clocksource:
+hyper-v: Remove support for stimer interrupts in message mode"), which
+removed the synthetic timer's dependency on VMBus message delivery.
+Older kernels that retain message-mode stimer interrupts must preserve
+the existing x86 ordering and therefore require an ARM64-specific
+backport.
+
+Document the VMBus cleanup path and its position in shutdown ordering.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-113856 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113856</link>
+<guid isPermaLink="false">CVE-2026-113856</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-95913 — Windows Hyper-V Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-95913</link>
+<guid isPermaLink="false">CVE-2026-95913</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-119826 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119826</link>
+<guid isPermaLink="false">CVE-2026-119826</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2022, Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

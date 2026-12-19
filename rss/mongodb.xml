@@ -1,0 +1,465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — MongoDB</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/mongodb.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant MongoDB</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.1] CVE-2026-155369 — Injection NoSQL dans Rocket.Chat</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155369</link>
+<guid isPermaLink="false">CVE-2026-155369</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection NoSQL affecte Rocket.Chat. En fournissant des objets opérateurs MongoDB (tels que $ne ou $regex) dans le paramètre integrationId, le contrôle d'appartenance est contourné lors de l'exécution de findOneAndUpdate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Rocket.Chat vers la version 9.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-155000 — Injection de lien et exécution de code dans l'intégration MongoDB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155000</link>
+<guid isPermaLink="false">CVE-2026-155000</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Un défaut de neutralisation des caractères spéciaux dans du texte fourni de l'extérieur permet à un point de terminaison distant de contrôler le contenu d'une notification d'éditeur de code, incluant l'intégration d'un lien cliquable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-155002 — Neutralisation incorrecte de caractères dans l'URL de MongoDB Compass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155002</link>
+<guid isPermaLink="false">CVE-2026-155002</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Compass ne neutralise pas correctement les caractères de substitution spéciaux pouvant apparaître dans la partie hôte d'une URL de connexion avant sa reconstruction. Cela permet à un lien de connexion contrefait d'activer silencieusement des options de connexion qui contournent la politique de contrôle.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-150267 — Sessions Encrypted with SodiumMarshaller Are Stored in Plaintext When PHP Only Updates Their Timestamp</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150267</link>
+<guid isPermaLink="false">CVE-2026-150267</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, Redis&lt;/p&gt;&lt;p&gt;Apps can encrypt their sessions by decorating the session.marshaller service with SodiumMarshaller. When they used a native session handler, the session data was stored in plaintext each time PHP only updated the timestamp of the session.
+
+MarshallingSessionHandler::updateTimestamp() passed the data to the inner handler without marshalling it. StrictSessionHandler::updateTimestamp() then called write() with this data. FrameworkBundle's session.handler.native and session.handler.native_file services use StrictSessionHandler, and so do file:// DSNs. PHP calls updateTimestamp() instead of write() when session.lazy_write is on and the session data didn't change. session.lazy_write is on by default, and most requests don't change the session.
+
+Since 5.4.54, 6.4.45, 7.4.18 and 8.1.6, the next request fails to decrypt the plaintext and drops the session. Before these versions, SodiumMarshaller returned the data that it could not decrypt as is. The session then kept working, and stayed in plaintext until a request changed it.
+
+The Redis, Memcached, PDO and MongoDB handlers only refresh the expiration time in updateTimestamp(), so they're not affected.
+
+MarshallingSessionHandler::updateTimestamp() now marshalls the data like write() does. Empty data is still passed unchanged, so that the inner handler can destroy the session.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-149601 — Session Handlers That Don't Lock Let a Concurrent Request Recreate a Session Destroyed by a Logout</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149601</link>
+<guid isPermaLink="false">CVE-2026-149601</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, Redis&lt;/p&gt;&lt;p&gt;RedisSessionHandler, MemcachedSessionHandler and MongoDbSessionHandler don't lock the session while a request runs, and neither does PdoSessionHandler with the LOCK_NONE lock mode. Their writes create the session when it's missing. When a request reads the session before a logout and saves it after, the save recreates the session under the same ID. Whoever has that ID is then logged in again.
+
+An attacker who stole a session ID, for example from a cookie, can then keep using the session after the victim logs out. Any request with that ID that is in flight during the logout works, and the attacker can send such requests in a loop. The session is saved when its data changed, which happens on every request that starts in a new second with the default metadata_update_threshold of 0. The native file handler isn't affected, nor is PdoSessionHandler with its default locking, since the logout waits for the other request.
+
+When the session existed at read time, these handlers now update it without creating it. That's SET ... XX for Redis, replace() for Memcached, no upsert for MongoDB, and only UPDATE for PDO. When a session expires during a request, the last write of that request is now dropped instead of recreating the session.
+
+This only covers the sessions that a logout destroys. With invalidate_session: false, the logout keeps the session, and a concurrent request can still write the token back into it. During a migration with MigratingSessionHandler, the handler that only receives writes can still recreate the session in the new store.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-93663 — Apache Grails Data MongoDB BSON, Apache Grails Data MongoDB Core: GORM for MongoDB query operator injection via Map criterion values</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93663</link>
+<guid isPermaLink="false">CVE-2026-93663</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Improper Neutralization of Special Elements in Data Query Logic (NoSQL operator injection) in GORM for MongoDB query handling (grails-data-mongodb-bson and grails-data-mongodb-core) in Apache Grails 7.0.0 through 7.0.16, 7.1.0-RC1 through 7.1.6, 7.2.0 through 7.2.3, and 8.0.0-M1 through 8.0.0-M6 on all platforms allows an unauthenticated remote attacker to change the meaning of GORM queries, including bypassing equality lookups that applications use for authentication or authorization decisions and inferring stored values through operators such as $regex via a nested request parameter that supplies a Map containing MongoDB operator keys (for example ?token.$ne=x) as a criterion value to findWhere, findAllWhere, a criteria query, the where DSL or a dynamic finder.
+
+Users are recommended to upgrade to version 7.0.17, 7.1.7, 7.2.4 or 8.0.0, which fix this issue.
+
+Earlier GORM for MongoDB releases distributed separately from Apache Grails are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-113635 — Apache Grails Data Mapping Core, Apache Grails Data Hibernate 5 Core, Apache Grails Data Hibernate 7 Core: GORM tenant isolation bypass via a tenant resolver that returns null</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113635</link>
+<guid isPermaLink="false">CVE-2026-113635</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows an unauthenticated remote attacker to create records in any tenant where the application binds request data to a multi-tenant domain object and, in 8.0.0-M6 through 8.0.0 with GORM for MongoDB, GORM for Neo4j or the in-memory datastore, to read the data of every tenant via a request for which the application's TenantResolver returns null, as one that reads the tenant from the logged-in user does for an anonymous request, which GORM did not treat as a missing tenant.
+
+Users are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.
+
+Earlier GORM releases distributed separately from Apache Grails, from GORM 6.0.4 (Grails 3.2.3) on, are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-113636 — Apache Grails Data Mapping Core: GORM tenant isolation bypass via lookups by id on MongoDB, the in-memory datastore and Neo4j</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113636</link>
+<guid isPermaLink="false">CVE-2026-113636</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Authorization Bypass Through User-Controlled Key (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy lookups by id (grails-datamapping-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows a remote attacker who is a user of one tenant to read the instances of other tenants and, where the application updates or deletes the instance it looked up, to change or delete them via an id passed to get, read, exists, load or proxy on GORM for MongoDB and the in-memory datastore, or to getAll on the in-memory datastore and, in 8.0.0-M6 through 8.0.0, GORM for Neo4j, which looked the instance up by its key without restricting it to the current tenant. GORM for Hibernate is not affected.
+
+Users are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.
+
+Earlier GORM releases distributed separately from Apache Grails, from GORM for MongoDB 6.0.0 (Grails 3.2.0) on, are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-113467 — Apache Grails Data Mapping Core, Apache Grails Data Hibernate 5 Core, Apache Grails Data Hibernate 7 Core: GORM tenant isolation turned off by a resolved tenant id of "DEFAULT"</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113467</link>
+<guid isPermaLink="false">CVE-2026-113467</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-data-hibernate5-core and grails-data-hibernate7-core) in Apache Grails 7.0.0 through 7.0.17, 7.1.0-RC1 through 7.1.7, 7.2.0 through 7.2.4, and 8.0.0-M1 through 8.0.0 on all platforms allows a remote attacker to read the data of every tenant through GORM for Hibernate and, where the application binds request data to a multi-tenant domain object, to create records in other tenants or move records there via a request that the application's TenantResolver resolves to the name of the default connection source, "DEFAULT" in Grails 7 and "default" in Grails 8, which GORM treated as running without a tenant, for example a request for the host DEFAULT.example.com (default.example.com in Grails 8) or for a host name without a dot with SubDomainTenantResolver. In 8.0.0-M6 through 8.0.0, with a numeric tenant id, GORM for MongoDB, GORM for Neo4j and the in-memory datastore read and wrote the tenant 0 instead.
+
+Users are recommended to upgrade to version 7.0.18, 7.1.8, 7.2.5 or 8.0.1, which fix this issue.
+
+Earlier GORM releases distributed separately from Apache Grails, from GORM 6.0.0 (Grails 3.2.0) on, are end of life, also affected, and will not receive a fix; users should upgrade to a supported Grails line.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-149921 — Improper input validation in GridFS file operations in the MongoDB Python Driver</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149921</link>
+<guid isPermaLink="false">CVE-2026-149921</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;The MongoDB Python Driver's GridFS file API does not validate the type of a caller-supplied file name before using it to build a database query. An application that forwards an externally supplied value into the affected file-management operations may have that value treated as query criteria instead of a name, which can result in unintended modification or removal of stored file data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-147642 — Budibase before 4.0.0 Filesystem Oracle via MongoDB connectionString URI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147642</link>
+<guid isPermaLink="false">CVE-2026-147642</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Budibase before 4.0.0 passes the MongoDB datasource connectionString to the MongoDB driver without validation, allowing the tlsCertificateKeyFile and tlsCAFile URI options to reference arbitrary server file paths, due to an incomplete fix for CVE-2026-73409. An authenticated builder, including a workspace-scoped builder, can call POST /api/datasources/verify and use distinct error messages to learn whether a file exists and whether it is PEM-formatted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-144747 — Comparisons with a nil parameter match null and missing fields in mongodb_ecto</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144747</link>
+<guid isPermaLink="false">CVE-2026-144747</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Incorrect Comparison vulnerability in elixir-mongo mongodb_ecto allows an unauthenticated remote attacker to reach records whose field is null or missing by omitting a value, or sending null, where the application compares that field with a request-derived parameter. mongodb_ecto translates an Ecto == comparison into the MongoDB filter {field: value} and in into {field: {"$in": values}} without handling nil, and MongoDB matches documents where the field is null or does not exist for both. The same Ecto query on the SQL adapters compares with NULL and matches no rows.
+
+Ecto rejects nil for == with a bare ^value, but not when the value is wrapped in type/2, inside an in ^list or in a fragment, so these reach the adapter. A password reset handler that looks up a user with where: u.reset_token == type(^token, :string) matches every user without a reset token when the request omits the token, which allows account takeover.
+
+This issue affects mongodb_ecto: from 0.1.0 onward.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141645 — BSONColumn negative-length integer wraparound leads to heap buffer overflow and server crash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141645</link>
+<guid isPermaLink="false">CVE-2026-141645</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A heap buffer overflow caused by integer wraparound in the MongoDB Server's decompression of compressed time-series column data may allow an authenticated user with basic read-write privileges on a database to overwrite server heap memory. The server process then terminates, making the server unavailable to all clients until it is restarted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141617 — Forged "control.count" with mismatched BSONColumn measurement count crashes mongod</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141617</link>
+<guid isPermaLink="false">CVE-2026-141617</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A crafted BSON document containing a time-series bucket with a forged control.count field can cause a mongod process crash when processed through the SBE (Slot-Based Execution) time-series decompression path. An authenticated user with basic read-write privileges can insert a bucket document where the control.count value does not match the actual number of measurements encoded in the BSONColumn data, and then trigger decompression via an aggregation pipeline. When the slow decompression path is exercised, an unconditionally fatal invariant check detects the count mismatch and aborts the mongod process, resulting in a denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-141606 — Customer query constants visible via skipped literal redaction in minMaxScaler query-stats shapes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141606</link>
+<guid isPermaLink="false">CVE-2026-141606</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A flaw in MongoDB's $minMaxScaler window function serialization allows user-supplied numeric constants to bypass the literal redaction mechanism used by the query stats subsystem. When query stats collection is active, the ExpressionMinMaxScaler serialize method writes raw min and max parameter values directly into the query stats store instead of replacing them with type placeholders as required by the redaction contract. These unredacted constants are subsequently returned by the $queryStats aggregation stage, including in HMAC-anonymized output intended to contain fully anonymized query shapes. Reading this data requires administrative privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-141629 — CPU exhaustion via quadratic JSON-pointer unescaping in encrypt-schema keyId</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141629</link>
+<guid isPermaLink="false">CVE-2026-141629</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An inefficient algorithmic complexity issue in the query filter parsing path of MongoDB Server may allow a user authenticated with only basic read privileges to cause excessive CPU consumption by submitting a specially formed query. The resulting work cannot be cancelled by normal operator controls and continues after the client disconnects, which may reduce the performance available to other users of the affected server process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-141621 — Duplicate BSON field names — writer updates one element, oplog applier updates all; replicas diverge or the set loses its primary</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141621</link>
+<guid isPermaLink="false">CVE-2026-141621</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A document containing repeated top-level field names can be stored by a user holding ordinary write privileges on a replica set. Because the replicated change record identifies the field by name only, the members of the set apply it inconsistently. This may result in members of the set holding different data for the same record, and may cause members to shut down and the set to stop accepting writes until an operator intervenes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141625 — Low-privilege collStats roles can read arbitrary protected data and logical-time HMAC keys, enabling unauthenticated signed clock manipulation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141625</link>
+<guid isPermaLink="false">CVE-2026-141625</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An inconsistency in how an aggregation stage specification is read by the permission check and by the query execution path may allow a user with only basic monitoring-level database privileges to cause the server to return the contents of collections that user is not permitted to read, including internal server collections. The information returned may include stored authentication material and internal signing keys, and possession of such a key may allow a party with network access to submit a signed logical-time value that the server accepts.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-147583 — Pre-auth remote crash of MongoDB Server mongod</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147583</link>
+<guid isPermaLink="false">CVE-2026-147583</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A NULL pointer dereference in the MongoDB Server command reply handling can be triggered by an unauthenticated network client on a mongod node where sharding is not initialized, such as a standalone or replica-set member. This may cause the server process to terminate, making it unavailable until it restarts.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-147580 — Incorrect authorization in aggregation view handling in MongoDB Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147580</link>
+<guid isPermaLink="false">CVE-2026-147580</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An incorrect authorization issue in the aggregation framework of MongoDB Server may allow a user holding only read access to a restricted view of a collection to receive data the view is defined to withhold. The issue arises when certain nested sub-pipelines are processed on a routed query path, causing the view definition not to be applied during execution even though access was authorized against the view. This may result in unintended access to data from the underlying collection by a user with basic read privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-141605 — Unauthorized data read via reordered hybrid search pipelines bypassing view filters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141605</link>
+<guid isPermaLink="false">CVE-2026-141605</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A flaw in MongoDB Server's aggregation framework allows an authenticated user to bypass view definition filters when using $rankFusion or $scoreFusion pipeline stages. Due to an ordering inconsistency between how sub-pipelines are classified during view resolution and how they are processed during execution, a crafted aggregation request can cause the view's filter to be silently dropped. This allows unauthorized read access to documents in the underlying collection that should be restricted by the view definition.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-141619 — mongot slow query log bypasses redactClientLogData and records content in cleartext</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141619</link>
+<guid isPermaLink="false">CVE-2026-141619</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A configured log-redaction setting is not applied to one portion of the records written by the server's slow-operation reporting for search-related operations, so content returned to the server by the search backend is recorded in cleartext while neighbouring fields on the same record are masked. A user with basic database read privileges can cause such a record to be written, and a party authorized to read server logs or profiling data may then observe unredacted content. This may result in unintended access to information that the redaction setting is expected to mask.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141615 — splitVector and analyzeShardKey return stored values to roles without find</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141615</link>
+<guid isPermaLink="false">CVE-2026-141615</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An incorrect authorization weakness in MongoDB Server's sharding administration commands may allow an authenticated user holding certain cluster- or sharding-management privileges, but no read privilege on the target data, to obtain literal stored field values from collections they are not authorized to read. Exploitation requires valid credentials and network access to the deployment. The issue affects confidentiality only; data integrity and availability are not impacted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141626 — Server-wide crash via positional-update ordering mismatch double-applying an array element</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141626</link>
+<guid isPermaLink="false">CVE-2026-141626</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An inconsistent ordering comparison in the document update execution path of MongoDB Server can cause the same array element to be processed twice, triggering an internal consistency check that terminates the server process. A user authenticated with ordinary write privileges on a single collection may be able to cause the server to become unavailable by issuing one update request.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141607 — Type confusion via unguarded receiver in RegExp toJSON of embedded JS engine</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141607</link>
+<guid isPermaLink="false">CVE-2026-141607</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Server contains a type confusion weakness in its embedded JavaScript engine's handling of method receiver validation. An authenticated user with read access can exercise this weakness through server-side JavaScript evaluation to cause a denial of service via server process crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-141622 — Authentication material of other users returned in diagnostic command output</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141622</link>
+<guid isPermaLink="false">CVE-2026-141622</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Server does not mark authentication material carried inside the initial connection handshake as sensitive, so that material can be returned in clear text through diagnostic command output. A user holding a cluster monitoring privilege may obtain another user's authentication credential and reuse it. This may result in unintended access to information and in the other user's privileges being obtained.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141642 — $lookup into a view whose definition $unionWith's another view does not apply the inner view</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141642</link>
+<guid isPermaLink="false">CVE-2026-141642</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An incorrect authorization issue in the MongoDB Server aggregation engine can cause a view's filtering stages to be skipped when the view is reached indirectly through another view. An authenticated user with basic read privileges on such a view may then see documents and fields that the view is meant to hide, resulting in unintended access to data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141639 — Server crash via validate collHash and verify-override combination in WiredTiger validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141639</link>
+<guid isPermaLink="false">CVE-2026-141639</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A combination of options accepted by a database maintenance command in MongoDB Server is not consistently checked against the validation behaviour that is finally selected, allowing an internal consistency check in the storage engine layer to be reached. A user holding only database-scoped maintenance privileges may cause the server process to terminate, which may make the server unavailable until it is restarted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141634 — `indexStats`-only user reads protected documents through `$facet` fusion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141634</link>
+<guid isPermaLink="false">CVE-2026-141634</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Server may incorrectly compute the privileges required by certain aggregation pipelines, so that a read of collection data performed by a later stage of the pipeline is never covered by an authorization check. An authenticated user holding only collection metadata privileges may therefore obtain document contents they are not authorized to read, which may result in unintended access to data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141641 — $rankFusion with several inputs in a localField/foreignField $lookup on a view skips the view for all but the first input</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141641</link>
+<guid isPermaLink="false">CVE-2026-141641</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An authorization flaw in the MongoDB Server aggregation framework can let an authenticated user who may read only a view also read documents and fields that the view is set up to hide in its underlying collection. This may result in unintended access to data that a database view was configured to restrict.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141613 — Persistent server crash via uncapped multikey index key generation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141613</link>
+<guid isPermaLink="false">CVE-2026-141613</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A missing resource-consumption limit in MongoDB Server's index key generation path allows an authenticated user with ordinary read-write privileges on their own database to cause unbounded memory allocation while an index is being built over data they control. The resulting memory exhaustion terminates the server process, and in replicated deployments the affected operation is retried automatically after restart, producing a repeating outage that requires operator intervention to clear. There is no impact on the confidentiality or integrity of data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-147581 — Missing authentication for a diagnostic command in MongoDB Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147581</link>
+<guid isPermaLink="false">CVE-2026-147581</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A missing authentication check for a diagnostic command in MongoDB Server lets an unauthenticated party with network access to the server tie up server threads and connection slots for a duration it chooses. The tied-up resources stay held after the party disconnects. This may make the server unavailable to new connections, including administrative ones, until an operator intervenes or the server is restarted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-141609 — Use-after-free write via failed shared-cache pool creation in the WiredTiger storage engine</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141609</link>
+<guid isPermaLink="false">CVE-2026-141609</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A use-after-free flaw exists in the WiredTiger storage engine component of MongoDB Server. An authenticated user with administrative privileges can cause an internal data structure to be freed without clearing a global reference, allowing subsequent operations to dereference freed memory. This can result in a server crash, impacting availability, and writes of controlled values into freed heap memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-141633 — Double free in document validator expression handling can corrupt server memory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141633</link>
+<guid isPermaLink="false">CVE-2026-141633</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A race condition in the MongoDB Server document validation and aggregation expression handling may allow a user with basic database write privileges to cause memory to be released more than once when concurrent write operations are processed. This may result in corruption of server process memory and may cause the server to become unavailable.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-141638 — Sensitive plaintext sent to server via benign dollar-expr resetting the intent-to-encrypt flag</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141638</link>
+<guid isPermaLink="false">CVE-2026-141638</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A logic error in the query analysis component used for automatic client-side field level encryption and Queryable Encryption can cause some queries on encrypted fields to be reported as needing no encryption. As a result, the value of an encrypted field may be sent to the database server unencrypted. Someone with administrative access to server logs, the profiler, or current operations could then see data that was meant to stay hidden from the server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-141640 — Wrong query results via collator-less rewrite of $expr/$in under non-simple collation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141640</link>
+<guid isPermaLink="false">CVE-2026-141640</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Server may apply incorrect string comparison semantics when the query optimizer internally rewrites a filter, so the rewritten form ignores the collation that the request or the collection specified. An authenticated user with basic read privileges may receive incorrect query results. In deployments that rely on such filters to restrict which rows a reader can see, this may result in unintended access to data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141646 — Time series create with collation {locale: "simple"} segfaults in Collation::toBSON</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141646</link>
+<guid isPermaLink="false">CVE-2026-141646</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A NULL pointer dereference in the MongoDB Server time series collection creation path allows an authenticated user with permission to create or insert into a collection to crash the server process. This may cause the server to become unavailable to all connected clients until it is restarted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-141635 — User able to read every row a view's $match excludes, with every field, holding one find grant on that view</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141635</link>
+<guid isPermaLink="false">CVE-2026-141635</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An incorrect authorization weakness in the MongoDB Server query planner may allow a user who holds only read access to a restricted, filtered result definition to receive records that the definition was configured to omit. Specific, supported, non-default data configuration on the server is required for the condition to arise. This may result in unintended access to data by an authenticated user with limited read privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-147582 — Unauthenticated logical time updates can make MongoDB Server sharded clusters unavailable</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147582</link>
+<guid isPermaLink="false">CVE-2026-147582</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A missing authentication check in the sharding component of MongoDB Server lets an unauthenticated client set internal logical time values that only cluster members should set. A client with network access to a shard or config server can send these values. This may make routed reads, writes and administrative operations unavailable for all users. Service returns only when all nodes are stopped and restarted together, and in some cases only after a manual repair. Replica sets that are not part of a sharded cluster, and standalone mongod instances, are not affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141627 — Full server crash via constant-folded non-string timezone during query plan compilation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141627</link>
+<guid isPermaLink="false">CVE-2026-141627</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A flaw in the query engine's plan compilation for aggregation pipelines allows an unexpected value type to reach an internal consistency check. A user with only basic read privileges can submit a single aggregation request that causes the server process to terminate, which may make the database unavailable to all clients served by that process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-141630 — $merge interprets operator-shaped source values as query operators, allowing unintended writes to a target collection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141630</link>
+<guid isPermaLink="false">CVE-2026-141630</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Server does not neutralize special elements in document values that are used to build the record-matching filter of an aggregation write stage. A user who holds write access only to a source collection may be able to influence which records a separate, higher-privileged aggregation job modifies or replaces in a target collection. This may result in unintended modification or removal of data that the user is not authorized to write.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141628 — Server crash via $function in profile filter triggering null context dereference</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141628</link>
+<guid isPermaLink="false">CVE-2026-141628</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Server may be subject to a null pointer dereference in its database profiling and slow-query filtering component. A user holding profiling-configuration privileges on a single database can store a filter whose later evaluation relies on an internal context that is no longer set, which may cause the server process to terminate and become unavailable.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-141647 — Use-after-free heap write via interrupted document lookup in search aggregation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141647</link>
+<guid isPermaLink="false">CVE-2026-141647</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A use-after-free in the search aggregation document lookup component of MongoDB Server may allow an authenticated user with read access to a view to cause the server process to terminate when a query is interrupted. This requires a deployment with search enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-141618 — Certificate-embedded X.509 roles bypass inherited authentication restrictions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141618</link>
+<guid isPermaLink="false">CVE-2026-141618</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A logic flaw in the MongoDB Server authorization component can cause connection-source restrictions attached to a database role to not be applied when that role is supplied to the server inside a client certificate rather than read from a stored account. A party that holds a client certificate and key issued by a certificate authority the server trusts, where the certificate names such a role, may therefore use that role and any roles it inherits from network locations the restriction was meant to exclude. This may result in unintended access to or unintended modification of data governed by those roles.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141636 — Server-wide memory exhaustion via unbounded session array in endSessions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141636</link>
+<guid isPermaLink="false">CVE-2026-141636</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A missing limit on the size of client-supplied input to a server session management component may allow a user with basic database access, after authenticating, to cause the server to retain an ever-growing amount of data in memory and to perform unbounded background cleanup work. This may cause the server to consume excessive memory and processing resources and become unavailable.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-141644 — Unauthenticated remote crash via unchecked return value in X.509 distinguished-name parsing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141644</link>
+<guid isPermaLink="false">CVE-2026-141644</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An unchecked return value in the server's X.509 distinguished-name parsing, reached during X.509 certificate authentication, lets an unauthenticated party with network access cause the server process to terminate. This affects servers that use X.509-capable cluster authentication and accept client connections without a certificate. It may cause the server to become unavailable.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-141643 — Heap use-after-free when serializing $collStats inside a $unionWith sub-pipeline defined in a view</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141643</link>
+<guid isPermaLink="false">CVE-2026-141643</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A use-after-free in the MongoDB Server aggregation pipeline lets an authenticated user with basic read privileges make the server read memory that has already been freed. This may cause the mongod process to terminate unexpectedly, making the server unavailable until it is restarted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-141620 — applyOps renameCollection with a BinData-UUID `dropTarget` drops any collection in any database, including system collections</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141620</link>
+<guid isPermaLink="false">CVE-2026-141620</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;An incorrect authorization weakness in an administrative database command interface of MongoDB Server may permit a user holding certain cluster-level administrative privileges to remove collections in databases for which they hold no permissions, including internal ones that are normally protected from removal. This may result in unintended loss of data and may leave the deployment unable to authenticate any account until an operator intervenes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-141604 — MongoDB $indexOfArray Constant Array Optimization Causes Unbounded Memory Growth and mongod OOM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141604</link>
+<guid isPermaLink="false">CVE-2026-141604</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A flaw in MongoDB's aggregation framework allows an authenticated user to cause unbounded server-side memory growth by sending a crafted aggregation pipeline. Specifically, certain array-processing expressions eagerly build in-memory lookup structures during query optimization when operating on large constant arrays, without enforcing memory limits. This can exhaust mongod process memory, leading to an out-of-memory condition and server termination, resulting in denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-141616 — Cross-user $function argument access and result tampering</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141616</link>
+<guid isPermaLink="false">CVE-2026-141616</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Server may not fully isolate the server-side JavaScript environment used by the aggregation framework between operations run on behalf of different users on a shard. A user with basic authenticated access, holding no collection privileges, may be able to observe values that another user supplies to server-side JavaScript and to change the results returned to that user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-141637 — Server-wide CPU-exhaustion DoS via colliding session IDs flooding the logical session cache</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141637</link>
+<guid isPermaLink="false">CVE-2026-141637</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A weakness in how MongoDB Server derives lookup keys for client-supplied session identifiers allows a user with only an authenticated connection, and no assigned privileges, to cause disproportionate processing cost in a shared server-side cache. This may result in reduced performance for other clients of the same server process, and may require operator intervention to complete a requested shutdown.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-141631 — Heap address recoverable through nondeterministic ICU collation index keys</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141631</link>
+<guid isPermaLink="false">CVE-2026-141631</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;A flaw in the ICU collation code included in MongoDB Server can cause bytes from adjacent heap memory to be stored in collated index keys. This occurs only for certain strings and depends on the heap layout of the server process. An authenticated user who can read a collection with a collated index may be able to recover a process heap address from the index keys. The same flaw can also cause queries that use a collated index to omit matching documents after a server restart.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-85281 — express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85281</link>
+<guid isPermaLink="false">CVE-2026-85281</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;express-restify-mongoose is a library for exposing Mongoose databases through REST APIs. Prior to 9.0.13, HTTP query parameters parsed by src/middleware/prepareQuery.ts can contain arbitrary MongoDB operators because src/getQuerySchema.ts checks $regex but does not filter other operators, and src/buildQuery.ts passes the query to Mongoose .where(). An attacker who can reach an endpoint can supply $where, or $function and $accumulator in aggregation contexts, to execute server-side JavaScript, potentially exhausting database resources or inferring data through boolean predicates. Applications may add their own authentication. This issue is fixed in version 9.0.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-142597 — Mongoose: sanitizeProjection does not strip projection expressions, allowing field values to be read under other keys</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142597</link>
+<guid isPermaLink="false">CVE-2026-142597</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. Prior to 6.13.14, 7.8.14, 8.24.10, and 9.12.2, applications that pass user-controlled projections to select(), find(filter, projection), or query projection options can expose fields when sanitizeProjection converts only strings and passes object or array expressions through to MongoDB. Expressions can copy protected field values under another key, including through nested objects and $slice, or reveal index and sort keys through $meta. A $function expression can execute server-side JavaScript and consume CPU when MongoDB permits it. Separately, an $elemMatch projection cast error can cause the entire projection to be dropped, returning fields excluded by select: false even when sanitizeProjection is not enabled. The vulnerability is fixed in versions 6.13.14, 7.8.14, 8.24.10, and 9.12.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1682 — De multiples vulnérabilités ont été découvertes dans MongoDB.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1682</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1682</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, PHP&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-144571 — Payload 3.86.0 before 3.94.2 and 4.0.0-beta.1 before 4.0.0-beta.12 Field Access Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144571</link>
+<guid isPermaLink="false">CVE-2026-144571</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Payload 3.86.0 before 3.94.2 and 4.0.0-beta.1 before 4.0.0-beta.12 contains an access control bypass in the MongoDB adapter that allows authenticated users to modify fields denied by field-level access.update. Attackers can send update request bodies with top-level '$' operator keys like $inc, which Mongoose applies directly, to alter protected document fields.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-145153 — LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 Metadata Filter Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145153</link>
+<guid isPermaLink="false">CVE-2026-145153</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MariaDB, MongoDB&lt;/p&gt;&lt;p&gt;LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping. Attackers who control loosely typed filter values, such as nested Lists or Maps from request JSON or LLM tool output, can inject SQL or query operators in pgvector, MariaDB, Milvus, MongoDB Atlas, or Chroma stores to read other tenants' documents or delete rows via removeAll.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1670 — Une vulnérabilité a été découverte dans MongoDB PHP Driver.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1670</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1670</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, PHP&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 0.0] CVE-2026-142608 — Mongoose: Plain objects with a forged _bsontype bypass ObjectId and String casting, leaking and replaying data from other command</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142608</link>
+<guid isPermaLink="false">CVE-2026-142608</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.3.5 until 6.13.13, Mongoose treats a plain object with an own _bsontype property as a BSON value, allowing forged ObjectID values to replay an identifier from a preceding database command when that command has a compatible layout and buffer offset, or to store and disclose other command-buffer fragments, while forged BSONRegExp values bypass String-path filtering. Applications that pass request-derived values into ObjectId or String queries and writes can consequently read, modify, or delete documents accessed by another request under the compatible-layout condition, store and disclose fragments such as reset codes or API keys without that identifier-replay condition, or execute unintended regular-expression matches even when sanitizeFilter or common MongoDB sanitizers are enabled. This issue is fixed in version 6.13.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-144282 — Insufficiently Protected Credentials in MongoDB Spark Connector Catalog Metadata</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144282</link>
+<guid isPermaLink="false">CVE-2026-144282</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;The MongoDB Spark Connector has an insufficiently protected credentials weakness in its catalog table metadata. When the connection string with embedded credentials is set on the catalog, a Spark SQL user with basic privileges can read table metadata and see that connection string in plaintext. The result may be unintended disclosure of the configured database username and password.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

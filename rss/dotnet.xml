@@ -1,0 +1,437 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — .NET Framework / .NET</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/dotnet.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant .NET Framework / .NET</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 4.4] CVE-2026-124706 — Injection de script dans Progress Telerik UI via les options d'URL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124706</link>
+<guid isPermaLink="false">CVE-2026-124706</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Une vulnérabilité réside dans Progress Telerik UI for ASP.NET Core et Telerik UI for ASP.NET MVC. L'initialiseur JavaScript côté serveur intègre des valeurs textuelles pour les options d'URL sans appliquer d'encodage spécifique aux chaînes JavaScript. Si l'application utilise des URL contrôlées par un tiers, du code malveillant peut être injecté dans le script d'initialisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-124707 — Cross-Site Scripting (XSS) dans Progress Telerik UI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124707</link>
+<guid isPermaLink="false">CVE-2026-124707</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans Progress Telerik UI for ASP.NET Core et Telerik UI for ASP.NET MVC. Lors du traitement des modèles côté client, notamment avec ToClientTemplate() et les paramètres de grille, l'application effectue un décodage HTML de contenus préalablement encodés. Dans une application intégrant des données contrôlées par un tiers, ce comportement permet de transformer du contenu encodé en balises actives exécutables.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-118738 — .NET Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118738</link>
+<guid isPermaLink="false">CVE-2026-118738</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;External control of file name or path in .NET Core allows an unauthorized attacker to perform spoofing locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-133295 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133295</link>
+<guid isPermaLink="false">CVE-2026-133295</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133292 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133292</link>
+<guid isPermaLink="false">CVE-2026-133292</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-139922 — Microsoft QUIC Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139922</link>
+<guid isPermaLink="false">CVE-2026-139922</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-133284 — .NET Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133284</link>
+<guid isPermaLink="false">CVE-2026-133284</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Improper check for certificate revocation in .NET allows an unauthorized attacker to bypass a security feature over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-133302 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133302</link>
+<guid isPermaLink="false">CVE-2026-133302</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136570 — .NET Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136570</link>
+<guid isPermaLink="false">CVE-2026-136570</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Allocation of resources without limits or throttling in .NET allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136572 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136572</link>
+<guid isPermaLink="false">CVE-2026-136572</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-125462 — Azure Storage Library Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125462</link>
+<guid isPermaLink="false">CVE-2026-125462</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Cross-site request forgery (csrf) in Azure Storage Library allows an unauthorized attacker to bypass a security feature over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-133296 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133296</link>
+<guid isPermaLink="false">CVE-2026-133296</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Uncontrolled resource consumption in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-133299 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133299</link>
+<guid isPermaLink="false">CVE-2026-133299</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Deadlock in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-133287 — .NET Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133287</link>
+<guid isPermaLink="false">CVE-2026-133287</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Insufficiently protected credentials in .NET allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-133293 — .NET Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133293</link>
+<guid isPermaLink="false">CVE-2026-133293</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Use after free in .NET allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-133297 — ASP.NET Core Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133297</link>
+<guid isPermaLink="false">CVE-2026-133297</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in ASP.NET Core allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-133291 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133291</link>
+<guid isPermaLink="false">CVE-2026-133291</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133298 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133298</link>
+<guid isPermaLink="false">CVE-2026-133298</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136567 — NuGet Client Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136567</link>
+<guid isPermaLink="false">CVE-2026-136567</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;External control of file name or path in NuGet Client allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136568 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136568</link>
+<guid isPermaLink="false">CVE-2026-136568</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136580 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136580</link>
+<guid isPermaLink="false">CVE-2026-136580</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Use after free in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-136581 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136581</link>
+<guid isPermaLink="false">CVE-2026-136581</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Allocation of resources without limits or throttling in ASP.NET Core allows an authorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133289 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133289</link>
+<guid isPermaLink="false">CVE-2026-133289</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133285 — .NET Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133285</link>
+<guid isPermaLink="false">CVE-2026-133285</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Improper handling of length parameter inconsistency in .NET allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-135352 — Microsoft QUIC Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135352</link>
+<guid isPermaLink="false">CVE-2026-135352</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-128145 — .NET Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128145</link>
+<guid isPermaLink="false">CVE-2026-128145</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in .NET allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133290 — ASP.NET Core Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133290</link>
+<guid isPermaLink="false">CVE-2026-133290</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Authentication bypass by spoofing in ASP.NET Core allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-133301 — .NET Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133301</link>
+<guid isPermaLink="false">CVE-2026-133301</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Protection mechanism failure in .NET allows an unauthorized attacker to bypass a security feature over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-133288 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133288</link>
+<guid isPermaLink="false">CVE-2026-133288</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142748</link>
+<guid isPermaLink="false">CVE-2026-142748</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-129511 — Apache log4net: Best-fit encoding in FileAppender lets fullwidth text forge XML log events</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129511</link>
+<guid isPermaLink="false">CVE-2026-129511</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Improper Output Neutralization for Logs vulnerability in the FileAppender, RollingFileAppender, UdpAppender and SmtpAppender of Apache log4net.
+
+Characters the configured encoding could not represent were converted by that encoding's best-fit fallback, which turns fullwidth characters such as U+FF1C, U+FF1E and U+FF02 into &amp;lt;, &amp;gt; and ". The conversion happened after XmlLayout or XmlLayoutSchemaLog4J had escaped the text, so a party whose data reaches a log message could forge complete log events in an XML log, for example a fake audit entry. On .NET Framework this needs no configuration where the ANSI code page is single-byte, since that is the default encoding; on .NET it needs a configured single-byte encoding such as ISO-8859-1. This is the best-fit conversion described by the WorstFit research.
+
+This issue affects Apache log4net: from 1.2.9 before 3.6.0.
+
+Users are recommended to upgrade to version 3.6.0, which fixes the issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-106154 — Uncontrolled Recursion in Telerik UI for ASP.NET Core FilterParser</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106154</link>
+<guid isPermaLink="false">CVE-2026-106154</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;In Progress® Telerik® UI for ASP.NET Core versions `2015.1.318` through `2026.3.1015`, the server-side FilterParser processes nested expressions in untrusted filter parameters through recursive parsing without a recursion-depth limit, while FilterLexer does not enforce an input-length limit. An unauthenticated remote attacker can exploit this if the application exposes an endpoint using DataSourceRequest model binding that is reachable without authentication. Deeply nested filters can trigger parsing errors during model binding or cause `StackOverflowException`. This issue is fixed in version `2026.4.1111`.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-106140 — Deserialization of Untrusted Data in Telerik Reporting Report Designers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106140</link>
+<guid isPermaLink="false">CVE-2026-106140</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;In Progress® Telerik® Reporting prior to version 20.3.26.1110, a deserialization of untrusted data vulnerability in the .NET Framework report designers allows a local attacker with low privileges to execute arbitrary code in the context of the designer process when the user performs certain editing operations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-106156 — Uncontrolled Resource Consumption in Telerik UI for ASP.NET Core Server-side Aggregation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106156</link>
+<guid isPermaLink="false">CVE-2026-106156</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;In Progress® Telerik® UI for ASP.NET Core versions `2015.1.318` through `2026.3.811`, repeated server-side aggregation requests, with or without grouping, cause dynamic assemblies and load contexts to be retained, resulting in accumulating process memory consumption. An unauthenticated remote attacker can exploit this if the application exposes an aggregation endpoint that is reachable without authentication. Repeated requests can cause memory growth that may exhaust available resources and affect application availability. Disabling grouping in the client-side interface does not prevent direct requests containing these descriptors. The issue is fixed in version `2026.3.1015`.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-126129 — The Auth0 ASP.NET Core Authentication SDK incorrectly determines a session's OIDC Back-Channel Logout status, which may result in a logged-out session being…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126129</link>
+<guid isPermaLink="false">CVE-2026-126129</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;The Auth0 ASP.NET Core Authentication SDK incorrectly determines a session's OIDC Back-Channel Logout status, which may result in a logged-out session being accepted for access to protected endpoints.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-118747 — .NET Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118747</link>
+<guid isPermaLink="false">CVE-2026-118747</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in .NET allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-118745 — Visual Studio Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118745</link>
+<guid isPermaLink="false">CVE-2026-118745</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-114159 — Visual Studio Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114159</link>
+<guid isPermaLink="false">CVE-2026-114159</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-109475 — .NET Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109475</link>
+<guid isPermaLink="false">CVE-2026-109475</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in .NET allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-109476 — ASP.NET Core Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109476</link>
+<guid isPermaLink="false">CVE-2026-109476</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Improper encoding or escaping of output in ASP.NET Core allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-114149 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114149</link>
+<guid isPermaLink="false">CVE-2026-114149</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Uncontrolled resource consumption in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-118748 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118748</link>
+<guid isPermaLink="false">CVE-2026-118748</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-114157 — ASP.NET Core Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114157</link>
+<guid isPermaLink="false">CVE-2026-114157</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in ASP.NET Core allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-105544 — .NET VSTest Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105544</link>
+<guid isPermaLink="false">CVE-2026-105544</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Improper access control in .NET VSTest CLI allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-118741 — ASP.NET Core Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118741</link>
+<guid isPermaLink="false">CVE-2026-118741</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Improper authentication in ASP.NET Core allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-114150 — ASP.NET Core Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114150</link>
+<guid isPermaLink="false">CVE-2026-114150</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Use of uninitialized resource in ASP.NET Core allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-118746 — .NET Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118746</link>
+<guid isPermaLink="false">CVE-2026-118746</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Not failing securely ('failing open') in .NET allows an unauthorized attacker to bypass a security feature over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-114156 — ASP.NET Core Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114156</link>
+<guid isPermaLink="false">CVE-2026-114156</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Improper input validation in ASP.NET Core allows an unauthorized attacker to bypass a security feature over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-114152 — Visual Studio Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114152</link>
+<guid isPermaLink="false">CVE-2026-114152</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-114158 — Visual Studio Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114158</link>
+<guid isPermaLink="false">CVE-2026-114158</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Visual Studio allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-118749 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118749</link>
+<guid isPermaLink="false">CVE-2026-118749</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-109478 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109478</link>
+<guid isPermaLink="false">CVE-2026-109478</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-114155 — .NET Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114155</link>
+<guid isPermaLink="false">CVE-2026-114155</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Time-of-check time-of-use (toctou) race condition in .NET allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.0] CVE-2026-114146 — ASP.NET Core Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114146</link>
+<guid isPermaLink="false">CVE-2026-114146</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Incorrect authorization in ASP.NET Core allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-114154 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114154</link>
+<guid isPermaLink="false">CVE-2026-114154</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Uncontrolled resource consumption in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-120796 — .NET Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120796</link>
+<guid isPermaLink="false">CVE-2026-120796</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in .NET allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-109481 — ASP.NET Core Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109481</link>
+<guid isPermaLink="false">CVE-2026-109481</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Cross-site request forgery (csrf) in ASP.NET Core allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-114147 — ASP.NET Core Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114147</link>
+<guid isPermaLink="false">CVE-2026-114147</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Missing release of memory after effective lifetime in ASP.NET Core allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-114151 — Visual Studio Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114151</link>
+<guid isPermaLink="false">CVE-2026-114151</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Visual Studio allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-12075 — Multiples vulnérabilités dans les produits VMware</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12075</link>
+<guid isPermaLink="false">CVE-2026-12075</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

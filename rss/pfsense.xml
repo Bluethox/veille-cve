@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — pfSense</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/pfsense.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant pfSense</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.8] CVE-2026-92182 — Netgate pfSense CE XMLRPC Incorrect Authorization Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92182</link>
+<guid isPermaLink="false">CVE-2026-92182</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE XMLRPC Incorrect Authorization Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of Netgate pfSense. Authentication is required to exploit this vulnerability.
+
+The specific flaw exists within the XMLRPC endpoint. The issue results from incorrect authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to execute code within the context of the root. Was ZDI-CAN-32353.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-113779 — pfSense REST API package Vulnerable to Privilege Escalation via Scoped HA Settings Sync Permission</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113779</link>
+<guid isPermaLink="false">CVE-2026-113779</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;The pfSense REST API package is an unofficial, open-source REST and GraphQL API for pfSense CE and pfSense Plus firewalls. A privilege escalation vulnerability in pfSense-pkg-RESTAPI prior to version 2.9.0 allows authenticated accounts holding the dedicated settings sync permission to modify REST API configuration secrets. This enables a non-administrative user to elevate their privileges to a full administrator. pfSense-pkg-RESTAPI 2.9.0 patches the issue. Access to the HA settings sync endpoint now strictly requires full administrative privileges (`page-all`). The sub-administrative sync privilege has been removed in versions v2.9.0 and later. In addition to correcting the access control boundary, version 2.9.0 includes the following hardening measures: opt-in default and format and validation modernization. As a workaround, one may mitigate exposure by taking either or all of the following steps. Revoke Scoped Permissions: Remove the `api-v2-system-restapi-settings-sync-post` privilege from all non-administrative users. Apply ACLs: Configure REST API Access Control Lists (ACLs) and/or firewall rules to restrict access to API endpoints exclusively to trusted administrator and HA peer IP addresses.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-110908 — Netgate pfSense FRR package (pfSense-pkg-frr) 2.0.2_1 and source revision 2.1.2_1 contain an OS command injection vulnerability in the FRR status filter.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110908</link>
+<guid isPermaLink="false">CVE-2026-110908</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense FRR package (pfSense-pkg-frr) 2.0.2_1 and source revision 2.1.2_1 contain an OS command injection vulnerability in the FRR status filter. An authenticated WebGUI user with only the page-status-frr privilege can supply a filter value that breaks out of a single-quoted sed expression into which escapeshellarg() output is concatenated. Shell command substitution is then evaluated by a popen() pipeline, allowing attacker-selected commands to execute as root. There are updated FRR packages for pfSense Plus 26.07/26.03.1 and CE 2.9.0/2.8.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-111227 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 CRLF Injection via services_unbound_acls.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111227</link>
+<guid isPermaLink="false">CVE-2026-111227</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE through 2.9.0 and Plus through 26.07 contains a CRLF injection vulnerability in services_unbound_acls.php that allows authenticated users with the DNS Resolver: Access Lists privilege to inject Unbound configuration directives. Attackers can embed CR/LF characters in the aclname or aclaction fields written to access_lists.conf to add local-data, local-zone, or forward-zone directives and control DNS answers served to LAN clients.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-111214 — Netgate pfSense CE 2.7.0 through 2.9.0 and Plus through 26.07 OS Command Injection via interfaces_qinq_edit.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111214</link>
+<guid isPermaLink="false">CVE-2026-111214</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE 2.7.0 through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability that allows authenticated users with QinQ edit privilege to run commands by storing an unvalidated parent interface name. Attackers can save a crafted 'if' value, then edit the QinQ entry so it is interpolated into ifconfig shell commands, executing commands as root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-111217 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 OS Command Injection via CARP VHID</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111217</link>
+<guid isPermaLink="false">CVE-2026-111217</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability that allows authenticated users with Virtual IP edit privileges to execute commands as root by storing an unvalidated CARP VHID. Attackers can supply a VHID containing shell metacharacters that executes via interface_ipalias_configure() ifconfig calls or get_carp_interface_status() when CARP status is rendered.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-111222 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 php.ini Injection via Timezone Setting</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111222</link>
+<guid isPermaLink="false">CVE-2026-111222</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE through 2.9.0 and Plus through 26.07 contains a php.ini injection vulnerability that allows authenticated users with General Setup privileges to inject directives by submitting an unvalidated timezone value. Attackers can embed a quote and newline to add auto_prepend_file pointing at /var/db/zoneinfo, executing PHP as root after php.ini is regenerated at boot or php-fpm restart.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-111223 — Netgate pfSense CE 2.7.0 through 2.9.0 and Plus through 26.07 Command Injection via IPsec Mobile Login Banner</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111223</link>
+<guid isPermaLink="false">CVE-2026-111223</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE 2.7.0 through 2.9.0 and Plus through 26.07 contains a configuration injection vulnerability that allows authenticated users with IPsec Mobile privileges to execute commands as root via the login_banner field. Attackers can submit a single-line banner containing '}' to escape the unquoted strongswan.conf attr value and define charon.start-scripts entries that charon executes as root on restart.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-111228 — Netgate pfSense CE 2.7.1 through 2.9.0 and Plus through 26.07 CRLF Injection via services_unbound_advanced.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111228</link>
+<guid isPermaLink="false">CVE-2026-111228</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE from 2.7.1 through 2.9.0 and Plus through 26.07 contains a CRLF injection vulnerability in services_unbound_advanced.php that allows authenticated users with DNS Resolver: Advanced privilege to inject Unbound directives. Attackers can embed CR/LF characters in the unvalidated sock_queue_timeout parameter, which is written raw into unbound.conf, to override local records and forwarding for all clients.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-111225 — Netgate pfSense CE 2.5.0 through 2.9.0 and Plus through 26.07 OS Command Injection via openvpn.learn-address.sh</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111225</link>
+<guid isPermaLink="false">CVE-2026-111225</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE 2.5.0 through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability in openvpn.learn-address.sh that allows authenticated VPN clients to execute commands as the unbound user. Attackers can embed shell metacharacters in the certificate common name or username, which is interpolated unquoted into su -c strings, when DNS Resolver client registration is enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-111233 — Netgate pfSense CE 2.7.1 through 2.9.0 and Plus through 26.07 Reflected XSS via firewall_rules.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111233</link>
+<guid isPermaLink="false">CVE-2026-111233</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE 2.7.1 through 2.9.0 and Plus through 26.07 contains a reflected cross-site scripting vulnerability in firewall_rules.php that allows remote attackers to inject script via the unencoded if parameter. When the non-default Require Firewall Interface option is enabled, attackers can lure users with firewall rules privileges into opening a crafted GET link to execute script in the WebGUI with their privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-111220 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 Crontab Injection via PPP Periodic Reset ptpid</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111220</link>
+<guid isPermaLink="false">CVE-2026-111220</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;pfSense CE through 2.9.0 and Plus through 26.07 contains a crontab injection vulnerability in interfaces_ppps_edit.php that allows authenticated users to execute commands as root by injecting newlines into the ptpid or reset hour/minute fields. Attackers holding the 'WebCfg - Interfaces: PPPs: Edit' privilege can submit crafted POST values that configure_cron() writes unescaped into /etc/crontab, running arbitrary root commands on schedule.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-111218 — Netgate pfSense CE 2.7.0 through 2.9.0 and Plus through 26.07 OS Command Injection via Traffic Shaper Limiters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111218</link>
+<guid isPermaLink="false">CVE-2026-111218</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE 2.7.0 through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability that allows authenticated users with Traffic Shaper Limiters privileges to execute root commands by tampering with the limiter number field. Attackers can submit a malicious hidden 'number' value when editing a limiter, then delete it so delete_queue() passes the unquoted value to dnctl via /bin/sh as root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-111230 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 Local File Read via Dynamic DNS Update URL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111230</link>
+<guid isPermaLink="false">CVE-2026-111230</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE through 2.9.0 and Plus through 26.07 contains a local file read vulnerability that allows users with the Dynamic DNS client privilege to read files as root by setting a file:// custom Update URL in services_dyndns_edit.php. Attackers can set a non-matching Result Match string so _checkStatus() logs file contents such as /conf/config.xml or /etc/master.passwd to the system log.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-111232 — Netgate pfSense CE 2.3.0 through 2.9.0 and Plus through 26.07 Stored XSS via Separator Color</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111232</link>
+<guid isPermaLink="false">CVE-2026-111232</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE 2.3.0 through 2.9.0 and Plus through 26.07 contains a stored cross-site scripting vulnerability that allows authenticated users with Firewall: Rules or NAT: Port Forward privileges to inject scripts via the separator color field. Attackers can submit a crafted separator[] color value that display_separator() renders unencoded into class attributes, executing in administrators' browsers to perform WebGUI actions with their privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-111219 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 Command Injection via PPPoE Server Username</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111219</link>
+<guid isPermaLink="false">CVE-2026-111219</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE through 2.9.0 and Plus through 26.07 contains a newline injection vulnerability in services_pppoe_edit.php that allows privileged users to inject mpd.secret entries via unvalidated username POST fields. Attackers with the PPPoE Server Edit privilege can add a line whose secret begins with '!', making mpd5 run commands as root when a PPPoE client authenticates.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-111215 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 OS Command Injection via Wireless Parent Interface</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111215</link>
+<guid isPermaLink="false">CVE-2026-111215</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability that allows authenticated users to execute commands as root by supplying a crafted wireless parent interface name. Attackers with limited Wireless Edit or Interface Assignments privileges can submit values like ath0;&amp;lt;cmd&amp;gt; via interfaces_wireless_edit.php or interfaces_assign.php, which interface_wireless_clone() interpolates unescaped into an ifconfig shell command.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-111224 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 OS Command Injection via openvpn.connect_async.sh</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111224</link>
+<guid isPermaLink="false">CVE-2026-111224</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense, OpenVPN&lt;/p&gt;&lt;p&gt;pfSense CE through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability in the OpenVPN openvpn.connect_async.sh script that allows authenticated VPN users to execute commands as root via crafted usernames. Attackers authenticated through RADIUS or LDAP can use usernames containing single quotes and shell metacharacters to break out of the eval'd pfctl anchor name on connect or disconnect.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-111226 — Netgate pfSense CE 2.4.5 through 2.9.0 and Plus through 26.07 OS Command Injection via system_advanced_admin.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111226</link>
+<guid isPermaLink="false">CVE-2026-111226</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;pfSense CE 2.4.5 through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability that allows authenticated WebGUI users with Advanced Admin Access privilege to execute commands as root via Login Protection settings. Attackers can submit sshguard threshold, block time, or detection time values containing newlines or $(...) that are written unvalidated to sshguard.conf and sourced as root on restart.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-111216 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 OS Command Injection via Gateway Monitor IP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111216</link>
+<guid isPermaLink="false">CVE-2026-111216</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Netgate pfSense CE through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability that allows authenticated users with gateway edit privileges to execute commands as root by injecting shell metacharacters into an IPv6 link-local zone index. Attackers can set a gateway Monitor IP whose unvalidated zone carries a payload, which start_dpinger() passes unescaped to the dpinger shell command when monitoring is applied.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-78902 — Cross Site Scripting vulnerability in Netgate pfSense 26.03.1-RELEASE allows an attacker to execute arbitrary code via the pfBlockerNG package</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-78902</link>
+<guid isPermaLink="false">CVE-2026-78902</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Cross Site Scripting vulnerability in Netgate pfSense 26.03.1-RELEASE allows an attacker to execute arbitrary code via the pfBlockerNG package&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-97730 — In Netgate pfSense Plus before 26.07 and pfSense CE before 2.9.0, a Local File Inclusion (LFI) vulnerability in the Dashboard (index.php) widget sequence dat…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-97730</link>
+<guid isPermaLink="false">CVE-2026-97730</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;In Netgate pfSense Plus before 26.07 and pfSense CE before 2.9.0, a Local File Inclusion (LFI) vulnerability in the Dashboard (index.php) widget sequence data handling allows an authenticated attacker to execute arbitrary PHP code. To exploit this, an attacker with privileges to modify Dashboard settings and write arbitrary files to the pfSense firewall system (e.g., /tmp/test.widget.php) can submit a crafted widget sequence value containing a path traversal payload (e.g., ../../../../../../../../../../../tmp/test). The Dashboard will subsequently read and execute the arbitrary PHP file as if it were a standard widget.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1181 — Une vulnérabilité a été découverte dans Netgate pfSense.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1181</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1181</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans Netgate pfSense. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-38961 — Cross-Site Scripting (XSS) vulnerability in the RSS Widget of Netgate pfSense Plus (versions 26.03, 25.11.1) and pfSense CE (version 2.8.1) allows remote aut…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-38961</link>
+<guid isPermaLink="false">CVE-2026-38961</guid>
+<pubDate>Fri, 04 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Cross-Site Scripting (XSS) vulnerability in the RSS Widget of Netgate pfSense Plus (versions 26.03, 25.11.1) and pfSense CE (version 2.8.1) allows remote authenticated attackers to inject arbitrary JavaScript via malicious content in an RSS feed title. The injected script executes in the browser of any authenticated user who views the dashboard, due to insufficient sanitization of feed title data before rendering in the widget.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-78849 — Cross Site Scripting vulnerability in Netgate pfSense Plus software versions &lt;= 26.03 pfSense CE software versions &lt;= 2.8.1 allows a remote attacker to execu…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-78849</link>
+<guid isPermaLink="false">CVE-2026-78849</guid>
+<pubDate>Fri, 04 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;Cross Site Scripting vulnerability in Netgate pfSense Plus software versions &amp;lt;= 26.03 pfSense CE software versions &amp;lt;= 2.8.1 allows a remote attacker to execute arbitrary code via the captive_portal_status.widget.php file&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-56126 — pfSense Plus &lt; 26.07 / CE &lt; 2.9.0 Stored XSS via status_monitoring.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-56126</link>
+<guid isPermaLink="false">CVE-2026-56126</guid>
+<pubDate>Fri, 14 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;pfSense Plus before 26.07 and CE before 2.9.0 allow authenticated users with the Status: Monitoring privilege to inject arbitrary JavaScript via graph configuration parameters in /status_monitoring.php. Multiple POST parameters including graph-left, graph-right, time-period, resolution, start-date, end-date, start-time, end-time, graph-type, invert, and refresh-interval are concatenated and written to the global pfSense XML configuration without sanitization, then echoed unsanitized into a JavaScript string context on page render. Because the setting is stored in the global configuration, the payload executes in the browser of every user who visits the Status: Monitoring page.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-56127 — pfSense Plus &lt; 26.07 / CE &lt; 2.9.0 Stored XSS via firewall_rules_edit.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-56127</link>
+<guid isPermaLink="false">CVE-2026-56127</guid>
+<pubDate>Fri, 14 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;pfSense Plus before 26.07 and CE before 2.9.0 allow authenticated users with the Firewall: Rules: Edit privilege to inject arbitrary JavaScript via the descr parameter in /firewall_rules_edit.php. The firewall rule description is stored in the pfSense XML configuration with only backslash-escaping applied and no HTML sanitization, then rendered without encoding in the firewall log table in /status_logs_filter.php. The payload executes in the browser of any user with the Status: Logs: Firewall privilege who views the affected log entries.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-56128 — pfSense Plus &lt; 26.07 / CE &lt; 2.9.0 Stored XSS via firewall_schedule_edit.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-56128</link>
+<guid isPermaLink="false">CVE-2026-56128</guid>
+<pubDate>Fri, 14 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;pfSense Plus before 26.07 and CE before 2.9.0 allow authenticated users with the Firewall: Schedules: Edit privilege to inject arbitrary JavaScript via the descr parameter in /firewall_schedule_edit.php. The schedule description is stored without HTML sanitization and subsequently inserted into an HTML attribute value in /firewall_rules.php with only single-quote escaping applied, permitting double-quote breakout. The payload executes in the browser of any user with the Firewall: Rules privilege who views the rules list with the affected schedule attached.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-67189 — pfSense Plus/CE Stored XSS via Traffic Graphs PTR Record</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-67189</link>
+<guid isPermaLink="false">CVE-2026-67189</guid>
+<pubDate>Fri, 14 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense&lt;/p&gt;&lt;p&gt;pfSense Plus before 26.07 and pfSense CE through 2.8.1 contain a stored cross-site scripting vulnerability in the Traffic Graphs top-talkers feature, where PTR records returned by reverse DNS lookups are incorporated without sanitization into AJAX responses and rendered as HTML through a DOM sink in the administrator interface. An attacker who controls a PTR record and generates sufficient traffic to appear as a top talker can execute arbitrary JavaScript in an administrator's browser, gaining access to the authenticated session context and same-origin access to the firewall management interface, enabling account creation and arbitrary OS command execution.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

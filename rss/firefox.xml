@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Mozilla Firefox</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/firefox.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Mozilla Firefox</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.8] CVE-2026-151049 — Invalid pointer in the Layout: Generated Content, Lists, and Counters component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151049</link>
+<guid isPermaLink="false">CVE-2026-151049</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Mozilla Firefox&lt;/p&gt;&lt;p&gt;Invalid pointer in the Layout: Generated Content, Lists, and Counters component. This vulnerability was fixed in Firefox 162.0.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-150689 — yet-another-react-lightbox from 3.4.0 before 3.33.2 DOM XSS via Download Plugin</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150689</link>
+<guid isPermaLink="false">CVE-2026-150689</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Mozilla Firefox&lt;/p&gt;&lt;p&gt;yet-another-react-lightbox from 3.4.0 before 3.33.2 contains a DOM-based cross-site scripting vulnerability in the Download plugin's saveAs() function, which assigns slide download URLs to anchor hrefs without scheme validation. Attackers who control a slide URL can set a javascript: URL that executes in the application's origin in Firefox when victims click Download, exposing DOM, non-HttpOnly cookies and storage.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-87005 — linux-entra-sso: Origin Validation Error in linux-entra-sso Firefox SSO URL filter allows attacker to exfiltrate Entra ID PRT SSO cookie via look-alike domain</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-87005</link>
+<guid isPermaLink="false">CVE-2026-87005</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;linux-entra-sso is a browser plugin for Linux to SSO on Microsoft Entra ID. Prior to 1.10.2, the onBeforeSendHeaders handler in platform/firefox/js/platform-firefox.js uses startsWith to compare request URLs with Platform.SSO_URL for login.microsoftonline.com instead of validating the parsed origin. After a victim grants the Firefox extension host access covering an attacker-controlled look-alike origin and navigates to it, the prefix check accepts the request, passes the attacker's URL to broker.acquirePrtSsoCookie(), and injects the returned Entra ID PRT SSO cookie into the outbound request to the attacker-controlled server. The cookie can be replayed against the legitimate Microsoft login service to obtain access and ID tokens for applications the victim has consented to. The Chrome adapter uses an anchored domain filter and is unaffected, while Thunderbird does not currently expose the arbitrary-origin permission path needed to reach the flawed check. This issue is fixed in versions 1.10.2 and 1.11.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147079 — Use-after-free in the Layout: Text and Fonts component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147079</link>
+<guid isPermaLink="false">CVE-2026-147079</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Layout: Text and Fonts component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147051 — Use-after-free in the DOM: Navigation component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147051</link>
+<guid isPermaLink="false">CVE-2026-147051</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the DOM: Navigation component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-147133 — Mitigation bypass in the DOM: Security component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147133</link>
+<guid isPermaLink="false">CVE-2026-147133</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Mitigation bypass in the DOM: Security component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-147068 — Sandbox escape due to use-after-free in the IPC component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147068</link>
+<guid isPermaLink="false">CVE-2026-147068</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Sandbox escape due to use-after-free in the IPC component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147092 — Privilege escalation in the WebExtensions component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147092</link>
+<guid isPermaLink="false">CVE-2026-147092</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Privilege escalation in the WebExtensions component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-147136 — Frame poisoning due to invalid pointer in the Layout component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147136</link>
+<guid isPermaLink="false">CVE-2026-147136</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Frame poisoning due to invalid pointer in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-147063 — Same-origin policy bypass in the DOM: Navigation component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147063</link>
+<guid isPermaLink="false">CVE-2026-147063</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Same-origin policy bypass in the DOM: Navigation component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-147041 — Sandbox escape due to incorrect boundary conditions in the Console component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147041</link>
+<guid isPermaLink="false">CVE-2026-147041</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Sandbox escape due to incorrect boundary conditions in the Console component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147103 — Information disclosure in the Session Restore component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147103</link>
+<guid isPermaLink="false">CVE-2026-147103</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Information disclosure in the Session Restore component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147084 — Incorrect boundary conditions in the Memory Allocator component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147084</link>
+<guid isPermaLink="false">CVE-2026-147084</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Incorrect boundary conditions in the Memory Allocator component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147070 — Privilege escalation in the Safe Browsing component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147070</link>
+<guid isPermaLink="false">CVE-2026-147070</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Privilege escalation in the Safe Browsing component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147085 — Use-after-free in the JavaScript: GC component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147085</link>
+<guid isPermaLink="false">CVE-2026-147085</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the JavaScript: GC component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147139 — Privilege escalation in the Machine Learning: General component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147139</link>
+<guid isPermaLink="false">CVE-2026-147139</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Privilege escalation in the Machine Learning: General component. This vulnerability was fixed in Firefox ESR 153.9 and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147044 — Invalid pointer in the Layout component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147044</link>
+<guid isPermaLink="false">CVE-2026-147044</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Invalid pointer in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147067 — Use-after-free in the JavaScript: GC component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147067</link>
+<guid isPermaLink="false">CVE-2026-147067</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the JavaScript: GC component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147140 — Use-after-free in the Audio/Video: cubeb component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147140</link>
+<guid isPermaLink="false">CVE-2026-147140</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Audio/Video: cubeb component. This vulnerability was fixed in Firefox ESR 153.9 and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147075 — Use-after-free in the Networking component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147075</link>
+<guid isPermaLink="false">CVE-2026-147075</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Networking component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147031 — Incorrect boundary conditions in the Web Audio component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147031</link>
+<guid isPermaLink="false">CVE-2026-147031</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Incorrect boundary conditions in the Web Audio component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-147130 — Mitigation bypass in the CSS Parsing and Computation component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147130</link>
+<guid isPermaLink="false">CVE-2026-147130</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Mitigation bypass in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147100 — Incorrect boundary conditions in the DOM: Editor component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147100</link>
+<guid isPermaLink="false">CVE-2026-147100</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Incorrect boundary conditions in the DOM: Editor component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147050 — Privilege escalation due to incorrect boundary conditions in the Networking: HTTP component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147050</link>
+<guid isPermaLink="false">CVE-2026-147050</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Privilege escalation due to incorrect boundary conditions in the Networking: HTTP component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147138 — Denial-of-service in the Networking: HTTP component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147138</link>
+<guid isPermaLink="false">CVE-2026-147138</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Denial-of-service in the Networking: HTTP component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147060 — Use-after-free in the Graphics: WebRender component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147060</link>
+<guid isPermaLink="false">CVE-2026-147060</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Graphics: WebRender component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147032 — Use-after-free in the SVG component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147032</link>
+<guid isPermaLink="false">CVE-2026-147032</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the SVG component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-147045 — Privilege escalation in the Graphics: WebRender component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147045</link>
+<guid isPermaLink="false">CVE-2026-147045</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Privilege escalation in the Graphics: WebRender component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147034 — Incorrect boundary conditions in the SVG component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147034</link>
+<guid isPermaLink="false">CVE-2026-147034</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Incorrect boundary conditions in the SVG component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147108 — Incorrect boundary conditions in the JavaScript Engine: JIT component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147108</link>
+<guid isPermaLink="false">CVE-2026-147108</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Incorrect boundary conditions in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147049 — Incorrect boundary conditions in the DOM: Editor component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147049</link>
+<guid isPermaLink="false">CVE-2026-147049</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Incorrect boundary conditions in the DOM: Editor component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-147112 — Same-origin policy bypass in the Networking: HTTP component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147112</link>
+<guid isPermaLink="false">CVE-2026-147112</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Same-origin policy bypass in the Networking: HTTP component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147033 — Use-after-free in the JavaScript Engine component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147033</link>
+<guid isPermaLink="false">CVE-2026-147033</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the JavaScript Engine component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147086 — Sandbox escape due to race condition, use-after-free in the Networking: HTTP component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147086</link>
+<guid isPermaLink="false">CVE-2026-147086</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Sandbox escape due to race condition, use-after-free in the Networking: HTTP component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147040 — Use-after-free in the CSS Parsing and Computation component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147040</link>
+<guid isPermaLink="false">CVE-2026-147040</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the CSS Parsing and Computation component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147069 — Use-after-free in the Layout component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147069</link>
+<guid isPermaLink="false">CVE-2026-147069</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-147105 — Same-origin policy bypass in the Reader Mode component in Firefox for Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147105</link>
+<guid isPermaLink="false">CVE-2026-147105</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Same-origin policy bypass in the Reader Mode component in Firefox for Android. This vulnerability was fixed in Firefox 162.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147039 — Use-after-free in the DOM: Service Workers component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147039</link>
+<guid isPermaLink="false">CVE-2026-147039</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the DOM: Service Workers component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147106 — Information disclosure in the Crash Reporting component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147106</link>
+<guid isPermaLink="false">CVE-2026-147106</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Information disclosure in the Crash Reporting component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-147111 — Site isolation issue in the DOM: Navigation component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147111</link>
+<guid isPermaLink="false">CVE-2026-147111</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Site isolation issue in the DOM: Navigation component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147046 — Use-after-free in the Layout component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147046</link>
+<guid isPermaLink="false">CVE-2026-147046</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147062 — Site isolation issue in the Graphics: CanvasWebGL component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147062</link>
+<guid isPermaLink="false">CVE-2026-147062</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Site isolation issue in the Graphics: CanvasWebGL component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147081 — Invalid pointer in the SVG component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147081</link>
+<guid isPermaLink="false">CVE-2026-147081</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Invalid pointer in the SVG component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-147113 — Site isolation issue in the WebExtensions component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147113</link>
+<guid isPermaLink="false">CVE-2026-147113</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Site isolation issue in the WebExtensions component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147109 — Use-after-free in the Audio/Video component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147109</link>
+<guid isPermaLink="false">CVE-2026-147109</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Audio/Video component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147077 — Invalid pointer in the JavaScript Engine component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147077</link>
+<guid isPermaLink="false">CVE-2026-147077</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Invalid pointer in the JavaScript Engine component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147025 — Incorrect boundary conditions in the Networking: Cache component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147025</link>
+<guid isPermaLink="false">CVE-2026-147025</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Incorrect boundary conditions in the Networking: Cache component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147141 — Information disclosure in the Toolkit component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147141</link>
+<guid isPermaLink="false">CVE-2026-147141</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Information disclosure in the Toolkit component. This vulnerability was fixed in Firefox ESR 153.9, Firefox 161.0.1, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147076 — Use-after-free in the Layout component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147076</link>
+<guid isPermaLink="false">CVE-2026-147076</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147057 — Incorrect boundary conditions in the JavaScript Engine: JIT component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147057</link>
+<guid isPermaLink="false">CVE-2026-147057</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Incorrect boundary conditions in the JavaScript Engine: JIT component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-147088 — Mitigation bypass in the Networking: HTTP component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147088</link>
+<guid isPermaLink="false">CVE-2026-147088</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Mitigation bypass in the Networking: HTTP component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-147055 — Sandbox escape due to invalid pointer in the Storage: IndexedDB component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147055</link>
+<guid isPermaLink="false">CVE-2026-147055</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Sandbox escape due to invalid pointer in the Storage: IndexedDB component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147078 — Use-after-free in the Layout component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147078</link>
+<guid isPermaLink="false">CVE-2026-147078</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147038 — Use-after-free in the Layout component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147038</link>
+<guid isPermaLink="false">CVE-2026-147038</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Use-after-free in the Layout component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147094 — Privilege escalation due to incorrect boundary conditions in the Audio/Video component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147094</link>
+<guid isPermaLink="false">CVE-2026-147094</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Privilege escalation due to incorrect boundary conditions in the Audio/Video component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147095 — Privilege escalation due to use-after-free in the Machine Learning: On Device component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147095</link>
+<guid isPermaLink="false">CVE-2026-147095</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Privilege escalation due to use-after-free in the Machine Learning: On Device component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-147117 — Site isolation issue in the Graphics: WebRender component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147117</link>
+<guid isPermaLink="false">CVE-2026-147117</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Site isolation issue in the Graphics: WebRender component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147128 — Information disclosure in the DOM: Push Subscriptions component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147128</link>
+<guid isPermaLink="false">CVE-2026-147128</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Information disclosure in the DOM: Push Subscriptions component. This vulnerability was fixed in Firefox 162, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147026 — Uninitialized memory in the Graphics: CanvasWebGL component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147026</link>
+<guid isPermaLink="false">CVE-2026-147026</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Uninitialized memory in the Graphics: CanvasWebGL component. This vulnerability was fixed in Firefox 162, Firefox ESR 115.47, Firefox ESR 153.9, Thunderbird 162, and Thunderbird 153.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-147089 — Sandbox escape in the DOM: Workers component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147089</link>
+<guid isPermaLink="false">CVE-2026-147089</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Mozilla Firefox&lt;/p&gt;&lt;p&gt;Sandbox escape in the DOM: Workers component. This vulnerability was fixed in Firefox 162 and Thunderbird 162.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

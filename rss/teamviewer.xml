@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — TeamViewer</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/teamviewer.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant TeamViewer</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.0] CVE-2026-146958 — Heap-based Buffer Overflow in TeamViewer Audio Driver for Windows Allows Local Privilege Escalation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146958</link>
+<guid isPermaLink="false">CVE-2026-146958</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;A heap-based buffer overflow vulnerability
+in the TeamViewer Audio kernel driver, included in TeamViewer Full Client and Host for Windows prior version 15.85, allows a local authenticated
+attacker with low privileges to perform an attacker-controlled write to kernel
+memory and potentially escalate privileges to NT AUTHORITY\SYSTEM. By changing
+the stream format and submitting specially crafted stream data, an attacker can
+overwrite adjacent kernel heap structures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-146956 — Symlink Path Traversal in TeamViewer for macOS Clipboard File Transfer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146956</link>
+<guid isPermaLink="false">CVE-2026-146956</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, TeamViewer&lt;/p&gt;&lt;p&gt;Improper
+symbolic link handling in the clipboard file transfer functionality of
+TeamViewer for macOS prior version 15.85 allows a remote attacker controlling a
+connected endpoint to write files outside the intended destination directory.
+Successful exploitation requires an active TeamViewer session with clipboard
+synchronization enabled and the victim to paste specially crafted clipboard
+content into a local folder. The resulting file writes occur with the
+privileges of the logged-in user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 10.0] CVE-2026-125690 — Critical RCE Vulnerability in Teamviewer Clients</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125690</link>
+<guid isPermaLink="false">CVE-2026-125690</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, TeamViewer&lt;/p&gt;&lt;p&gt;Multiple
+security weaknesses in affected TeamViewer Clients, including improper
+authentication validation and memory corruption vulnerabilities, could be
+exploited in combination by an unauthenticated remote attacker. An attacker
+with knowledge of a target device's TeamViewer ID could exploit the
+vulnerability chain to bypass authentication checks and achieve remote code
+execution without requiring user interaction or approval of a remote session. On
+affected systems, successful exploitation could result in arbitrary code
+execution with SYSTEM/root privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-125689 — Out-of-bounds write in TeamViewer Full Client</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125689</link>
+<guid isPermaLink="false">CVE-2026-125689</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;An out-of-bounds write vulnerability in TeamViewer Full Client prior to version 15.84 has been identified in the viewer-side frame decoding functionality. A remote attacker may exploit improper validation of attacker-controlled data to write beyond the bounds of an allocated memory buffer. Successful exploitation could result in a crash, memory corruption, or potentially arbitrary code execution. User interaction is required to establish a remote session.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-125686 — Local Privilege Escalation via Untrusted Pointer Dereference in TeamViewer Audio Driver in TeamViewer Full Client and Host for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125686</link>
+<guid isPermaLink="false">CVE-2026-125686</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;Improper validation of user-supplied pointers and uninitialized output data in the TeamViewer Audio kernel driver (TV_Audio.sys) in TeamViewer Full Client and Host for Windows from version 15.80 prior to version 15.84 allows a local authenticated attacker with low privileges to disclose kernel memory addresses and write to arbitrary kernel memory via crafted IOCTL requests, resulting in privilege escalation to NT AUTHORITY\SYSTEM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-92373 — Improper IPC Access Control in TeamViewer Remote Management - Backup Add-on Allows Local Privilege Escalation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92373</link>
+<guid isPermaLink="false">CVE-2026-92373</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;Improper access control in the local inter-process communication (IPC) interface of TeamViewer Remote Management Backup Add-on for Windows prior to version 26.11.1 allows a local low-privileged user to invoke privileged restore operations. Insufficient authentication and authorization checks in the IPC interface may allow an attacker to write files to arbitrary locations with NT AUTHORITY\SYSTEM privileges. This can be leveraged to execute arbitrary code with SYSTEM privileges, resulting in local privilege escalation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-111586 — Symlink-Based Path Traversal in TeamViewer File Transfer Allows Arbitrary File Write</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111586</link>
+<guid isPermaLink="false">CVE-2026-111586</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;Improper limitation of a pathname to a restricted directory in the remote file transfer functionality of TeamViewer Full Client and TeamViewer Host for Linux prior to version 15.84 allows a malicious remote session participant to write attacker-controlled files outside the user-selected destination directory. Exploitation requires the victim to connect to an attacker-controlled TeamViewer client. Insufficient validation of symbolic link targets and intermediate path components causes subsequent file writes to follow the received link. Successful exploitation may lead to arbitrary code execution with the privileges of the affected user. The vulnerability does not itself grant elevated privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-125688 — Out-of-Bounds Write in Screen-Image Decoder of TeamViewer Full Client for Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125688</link>
+<guid isPermaLink="false">CVE-2026-125688</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;An out-of-bounds write in the screen-image decoder of TeamViewer Full Client for Linux prior to version 15.84 allows a remote attacker to corrupt heap memory and potentially execute arbitrary code in the context of the current user. Exploitation requires the user to open a specially crafted session recording (.tvs) file or to connect to an attacker-controlled device in a remote control session.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-125687 — Local Privilege Escalation via Improper Access Control in Service IPC in TeamViewer Full Client and Host for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125687</link>
+<guid isPermaLink="false">CVE-2026-125687</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;Improper access control in the local inter-process communication (IPC) interface of the TeamViewer Service (TeamViewer_Service.exe) in TeamViewer Full Client and Host for Windows prior to version 15.84 allows a local authenticated attacker with low privileges to manipulate the log directory configuration and escalate privileges to NT AUTHORITY\SYSTEM. Successful exploitation requires local access to the affected system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-92376 — Local Privilege Escalation via IPC Broker Impersonation in TeamViewer Remote Management Monitoring for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92376</link>
+<guid isPermaLink="false">CVE-2026-92376</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;Improper authentication in the
+inter-process communication (IPC) mechanism of TeamViewer Remote Management
+Monitoring for Windows prior to version 26.10.1 allows a local authenticated
+attacker with low privileges to impersonate the IPC broker and cause the
+Monitoring service to execute arbitrary code with NT AUTHORITY\SYSTEM
+privileges, resulting in local privilege escalation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-111584 — Local Privilege Escalation via Race Condition in TeamViewer Patch Management for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111584</link>
+<guid isPermaLink="false">CVE-2026-111584</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;A race condition in the installation
+process of TeamViewer Remote Management - Patch Management for Windows prior to
+version 26.9.1 allows a local authenticated attacker with low privileges to
+execute arbitrary code with elevated privileges by replacing the service
+executable in an insufficiently protected temporary directory during Patch
+Management activation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-92377 — Local Privilege Escalation via DLL Sideloading in TeamViewer Patch Management for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92377</link>
+<guid isPermaLink="false">CVE-2026-92377</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;Improper access control in the Patch
+Management update mechanism of TeamViewer Full Client and Host for Windows
+prior to version 15.82 allows a local authenticated attacker with low
+privileges to supply a signed executable through a forged IPC response and
+cause it to load a malicious DLL from a user-writable temporary directory.
+Successful exploitation results in arbitrary code execution with NT
+AUTHORITY\SYSTEM privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-111583 — Local Privilege Escalation during Advanced Asset Management Installation in TeamViewer Client for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111583</link>
+<guid isPermaLink="false">CVE-2026-111583</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;Improper access control in the installer
+staging directory used by TeamViewer Full Client and Host prior to version
+15.82 for Windows during installation of Advanced Asset Management allows a
+local authenticated user with low privileges to execute arbitrary commands as
+SYSTEM. An attacker can place a crafted installer options file that is
+processed by the Advanced Asset Management installer during service activation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-92375 — Local privilege escalation via improper IPC access control in TeamViewer Remote Management Monitoring</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92375</link>
+<guid isPermaLink="false">CVE-2026-92375</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;An improper access control vulnerability in
+the IPC communication between TeamViewer Full Client or Host prior to version
+15.83 and the Remote Management Monitoring component prior to version 26.10.1
+allows a local authenticated attacker with low privileges to execute scripts as
+SYSTEM/root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-111585 — Integer Overflow in TeamViewer Remote Control Screen Decompression Leading to Heap-Based Buffer Overflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111585</link>
+<guid isPermaLink="false">CVE-2026-111585</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;An integer overflow in the remote-control
+screen processing component of TeamViewer clients (Full Client, Portable and Remote
+Control App) prior to version 15.83 may allow a malicious remote host to cause
+a denial of service or, depending on the platform, potentially execute
+arbitrary code with the privileges of the viewer process. Exploitation requires
+a user to establish a remote-control session to an attacker-controlled or
+compromised host.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-92374 — Privilege Escalation via Insecure Package Handling in TeamViewer Full Client and Host for macOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92374</link>
+<guid isPermaLink="false">CVE-2026-92374</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, TeamViewer&lt;/p&gt;&lt;p&gt;A time-of-check time-of-use (TOCTOU) race condition combined with improper symbolic link handling in the privileged helper of TeamViewer Full Client and Host prior to version 15.83 for macOS allows a local attacker with low privileges to bypass installer package verification and install a malicious package. Successful exploitation can lead to local privilege escalation to root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-92372 — Out-of-bounds Write in TeamViewer Full Client for Linux and macOS Allows Remote Code Execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92372</link>
+<guid isPermaLink="false">CVE-2026-92372</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, TeamViewer&lt;/p&gt;&lt;p&gt;An out-of-bounds write vulnerability in the
+screen-image decoder of TeamViewer Full Client for Linux and macOS prior to
+version 15.83 allows a remote attacker to execute arbitrary code by supplying
+crafted screen-image data during a remote-control session. The vulnerability
+can also be exploited by persuading a user to open a specially crafted
+TeamViewer session recording (.tvs). Missing destination bounds checking in the
+decoder allows crafted screen-image data to cause an out-of-bounds write to the
+image buffer. Exploitation requires user interaction.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-111582 — Local Privilege Escalation via DLL Hijacking in TeamViewer Monitoring for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111582</link>
+<guid isPermaLink="false">CVE-2026-111582</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;A DLL loading vulnerability in the
+TeamViewer Remote Management Monitoring installer for Windows prior to version 26.10.1
+allows a local authenticated attacker with low privileges to execute arbitrary
+code with elevated privileges. Exploitation requires user interaction.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-92368 — Heap-Based Buffer Overflow in TeamViewer Session Recording Playback Leads to Remote Code Execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92368</link>
+<guid isPermaLink="false">CVE-2026-92368</guid>
+<pubDate>Tue, 29 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, TeamViewer&lt;/p&gt;&lt;p&gt;TeamViewer Full Client and Host for Linux and macOS prior version 15.82 contain a heap-based buffer overflow vulnerability in the processing of .tvs session recording files. A size mismatch during decompression of recorded session data can result in out-of-bounds heap writes. By convincing a user to open a specially crafted session recording through the "Play or convert recorded session…" feature, an attacker may achieve arbitrary code execution with the privileges of the current user&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-19743 — Improper Limitation of a Pathname to a Restricted Directory (Path Traversal) in TeamViewer Desktop Clients</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19743</link>
+<guid isPermaLink="false">CVE-2026-19743</guid>
+<pubDate>Tue, 29 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, TeamViewer&lt;/p&gt;&lt;p&gt;Improper path validation in the local IPC service of TeamViewer Full Client and Host on Windows, Linux, and macOS prior to version 15.82 allows a local authenticated user with low privileges to perform arbitrary file writes with elevated privileges (NT AUTHORITY/SYSTEM \ root). By sending crafted IPC commands to the local service daemon, an attacker could manipulate file paths, leading to local privilege escalation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-92369 — Time-of-check Time-of-use (TOCTOU) Race Condition in TeamViewer Windows Installer Rollback Mechanism Leads to Local Privilege Escalation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92369</link>
+<guid isPermaLink="false">CVE-2026-92369</guid>
+<pubDate>Tue, 29 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;TeamViewer Full Client and Host prior to version 15.82 on Windows contain a TOCTOU race condition in the installer rollback mechanism. A local low-privileged attacker can replace rollback backup files stored in a user-writable temporary directory before they are restored by an elevated installer, resulting in privilege escalation to NT AUHORITY/SYSTEM. Exploitation requires successful timing of the race condition and a rollback during installation or update.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-92370 — Remote Session Access Control Bypass Leading to Remote Code Execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92370</link>
+<guid isPermaLink="false">CVE-2026-92370</guid>
+<pubDate>Tue, 29 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, TeamViewer&lt;/p&gt;&lt;p&gt;An improper access control vulnerability in TeamViewer Full Client, Host, and related affected modules on Windows, Linux, and macOS allows an authenticated remote attacker to bypass user-configured permission settings during session establishment. By modifying access control parameters for restricted features, an attacker can perform actions that were explicitly denied by the victim's configuration. This may result in unauthorized actions and potentially lead to remote code execution on the target system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-92371 — Local Privilege Escalation via Improper Link Resolution in Cloud Session Recording</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92371</link>
+<guid isPermaLink="false">CVE-2026-92371</guid>
+<pubDate>Tue, 29 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;TeamViewer Full Client and Host for Linux prior version 15.82 contains an improper path validation vulnerability in the Cloud Session Recording (CSR) functionality. By exploiting a race condition during path validation and subsequent file access, a local authenticated attacker may cause privileged file operations in unintended locations on the affected system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-19042 — Command Injection in TeamViewer Desktop Client for Linux through Chat Link Handling</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19042</link>
+<guid isPermaLink="false">CVE-2026-19042</guid>
+<pubDate>Wed, 26 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; TeamViewer&lt;/p&gt;&lt;p&gt;A command injection vulnerability in TeamViewer Full
+Client and Host for Linux prior to version 15.81.5 allows a remote attacker to
+execute arbitrary commands in the context of the current user via a specially
+crafted URL sent through the out-of-session chat feature. Exploitation requires
+user interaction by clicking the malicious link.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-16444 — Improper Validation of File Paths in TeamViewer Desktop Clients</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16444</link>
+<guid isPermaLink="false">CVE-2026-16444</guid>
+<pubDate>Wed, 26 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, TeamViewer&lt;/p&gt;&lt;p&gt;Improper
+neutralization of path traversal sequences in TeamViewer Desktop Clients prior
+Version 15.81.5 allows an authenticated remote session participant to write files
+to unintended locations on the local file system via file transfer or virtual
+file clipboard mechanisms. An attacker can leverage this behavior to achieve
+arbitrary file write and potentially execute code with the privileges of the
+affected user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-12703 — Bypass of 2FA for Connections via Unattended Access in TeamViewer for macOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12703</link>
+<guid isPermaLink="false">CVE-2026-12703</guid>
+<pubDate>Wed, 29 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, TeamViewer&lt;/p&gt;&lt;p&gt;TeamViewer Full Client and Host for macOS before version 15.80 contain a business logic error that can allow an authenticated attacker to bypass a configured 2FA for Connections approval flow via Unattended Access and establish a remote connection to an affected macOS host.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

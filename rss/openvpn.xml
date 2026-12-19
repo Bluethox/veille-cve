@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — OpenVPN</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/openvpn.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant OpenVPN</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 5.2] CVE-2026-142125 — Improper privilege management in the DNS script hook handling in OpenVPN 2.7_alpha1 through 2.7.9 on POSIX platforms allows local unprivileged users to execu…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142125</link>
+<guid isPermaLink="false">CVE-2026-142125</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Improper privilege management in the DNS script hook handling in OpenVPN 2.7_alpha1 through 2.7.9 on POSIX platforms allows local unprivileged users to execute arbitrary code with elevated privileges via a crafted temporary file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-135412 — Inefficient algorithmic complexity in the certificate verification error path in OpenVPN version 2.6.0 through 2.6.23 and 2.7_alpha1 through 2.7.9 built agai…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135412</link>
+<guid isPermaLink="false">CVE-2026-135412</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in the certificate verification error path in OpenVPN version 2.6.0 through 2.6.23 and 2.7_alpha1 through 2.7.9 built against Mbed TLS v3.x allows remote unauthenticated attackers to cause a denial of service via a crafted certificate.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-142094 — OpenVPN version 2.4.0 through 2.7.9 allows adjacent-network attackers to cause a denial of service via a crafted UDP datagram using an improper source address.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142094</link>
+<guid isPermaLink="false">CVE-2026-142094</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN version 2.4.0 through 2.7.9 allows adjacent-network attackers to cause a denial of service via a crafted UDP datagram using an improper source address.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-142346 — InHand Networks IR302/IR305/IR315 Authenticated Command Injection via OpenVPN Tunnel Name</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142346</link>
+<guid isPermaLink="false">CVE-2026-142346</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;InHand Networks IR302 prior to 3.5.120 and IR305 and IR315 prior to 1.0.130 contain an OS command injection vulnerability in the OpenVPN configuration function that allows authenticated attackers with configuration privileges to execute arbitrary commands as root. Attackers can place shell command substitution in an OpenVPN tunnel name, which is written unquoted into the tunnel hook command line and executed as root when an enabled tunnel restarts.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-60049 — Arbitrary file write via OpenVPN key upload</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60049</link>
+<guid isPermaLink="false">CVE-2026-60049</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;A high privileged remote attacker can perform path traversal attack on the devices backend OpenVPN key upload functionality leading to arbitrary file write. This can result in a total loss of integrity and availability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-93356 — Advantech WISE-6610 before 1.2.6 Root Command Injection via Management-Page Selectors</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93356</link>
+<guid isPermaLink="false">CVE-2026-93356</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Advantech WISE-6610 firmware before 1.2.6 contains an OS command injection vulnerability in several web management pages (Wi-Fi Basic Settings, Wi-Fi Statistics, Custom Script, LTE SIM and OpenVPN) that allows any authenticated user, including the built-in read-only account, to execute arbitrary commands as root. The WLAN, LTE, SIM, script or tunnel index supplied in the page request is inserted without validation into shell commands that run while the page is rendered, and viewing these pages does not require write permission.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-93359 — Advantech WISE-6610 before 1.2.6 Root Command Injection via OpenVPN Extra Options</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93359</link>
+<guid isPermaLink="false">CVE-2026-93359</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Advantech WISE-6610 firmware before 1.2.6 contains an OS command injection vulnerability in the OpenVPN settings that allows authenticated users with write access to execute arbitrary commands as root. The Extra Options value is saved without validation and later expanded, unquoted, into a shell script that the OpenVPN service executes as root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-108043 — Command injection and arbitrary file write via unvalidated server-supplied VPN configuration</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108043</link>
+<guid isPermaLink="false">CVE-2026-108043</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;An unauthenticated remote attacker who controls the server responses (e.g. through a man-in-the-middle position or a compromised server) can inject arbitrary OpenVPN options into the command line of openvpn.exe and write server-controlled files to arbitrary paths, which leads to code execution in the context of the logged-in user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-134896 — An improper input validation vulnerability in the OpenVPN client of ADM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134896</link>
+<guid isPermaLink="false">CVE-2026-134896</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;An improper input validation vulnerability in the OpenVPN client configuration import feature of ADM allows authenticated administrative users to execute arbitrary operating system commands via a crafted .ovpn profile.
+Affected products and versions include: from ADM 4.1.0 through ADM 4.3.3.RY62 as well as from ADM 5.0.0 through ADM 5.1.4.RM62.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-115342 — Argument injection in OpenVPN version 2.4.0 through 2.6.23 and 2.7_alpha1 through 2.7.8 on Windows allows local authenticated users to bypass interactive ser…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115342</link>
+<guid isPermaLink="false">CVE-2026-115342</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Argument injection in OpenVPN version 2.4.0 through 2.6.23 and 2.7_alpha1 through 2.7.8 on Windows allows local authenticated users to bypass interactive service option validation and add arbitrary configuration options via a crafted command line.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-121720 — OpenVPN 2.4.0 through 2.6.23 and 2.7_alpha1 through 2.7.8 on Windows allows local authenticated users to execute arbitrary code via a privileged service usin…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121720</link>
+<guid isPermaLink="false">CVE-2026-121720</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN 2.4.0 through 2.6.23 and 2.7_alpha1 through 2.7.8 on Windows allows local authenticated users to execute arbitrary code via a privileged service using user-controlled environment variables.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-129099 — Cudy TR3000 before 2.5.42 Root RCE via OpenVPN Configuration Import</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129099</link>
+<guid isPermaLink="false">CVE-2026-129099</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Cudy TR3000 before 2.5.42 contains a remote code execution vulnerability that allows authenticated administrators to run root commands by importing a malicious OpenVPN client configuration. Attackers can include tls-verify or ipchange directives, which the incomplete denylist does not filter, to execute commands as root when the router connects to an attacker-controlled VPN endpoint.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-75578 — Cudy TR3000 before 2.5.42 Command Injection via OpenVPN Client Configuration Upload</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-75578</link>
+<guid isPermaLink="false">CVE-2026-75578</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Cudy TR3000 before 2.5.42 contains a command injection vulnerability in luci/model/cbi/vpn/openvpn/client.lua, which embeds the shellquote()-quoted remote host token of an uploaded OpenVPN configuration inside an already single-quoted sed program run by os.execute(), so the nested quotes terminate the outer quote. Authenticated administrators can upload an .ovpn file whose remote host token contains a semicolon to execute arbitrary commands as root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-75576 — Cudy TR3000 before 2.5.42 Command Injection via VPN Configuration Upload Filename</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-75576</link>
+<guid isPermaLink="false">CVE-2026-75576</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Cudy TR3000 before 2.5.42 contains a command injection vulnerability that allows authenticated administrators to execute commands as root via an unvalidated multipart filename in the CBI FileUpload handler. Attackers can upload a valid OpenVPN configuration file through the VPN client config page with a filename containing $() shell substitution, which is passed through Lua %q to /bin/sh -c.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-129101 — Cudy TR3000 before 2.5.42 Authenticated RCE via vpn.set_conf Mass Assignment</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129101</link>
+<guid isPermaLink="false">CVE-2026-129101</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Cudy TR3000 before 2.5.42 contains a mass assignment vulnerability in the vpn.set_conf App RPC method that allows authenticated administrators to inject arbitrary OpenVPN server options. Attackers can set enabled=1 and a malicious up option in the openvpns object, which the openvpn-hotplug wrapper executes via /bin/sh as root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-129100 — Cudy TR3000 before 2.5.42 Root RCE via OpenVPN Key Upload Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129100</link>
+<guid isPermaLink="false">CVE-2026-129100</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Cudy TR3000 before 2.5.42 contains a remote code execution vulnerability that allows authenticated administrators to execute commands as root by uploading crafted OpenVPN private or tls-auth keys. Attackers can close the inline key block with &amp;lt;/key&amp;gt;, inject directives such as tls-verify that bypass the .ovpn denylist, and have OpenVPN execute the hook as root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-97350 — Local Privilege Escalation via OpenVPN Configuration and Proxy Settings in Securepoint SSL VPN Client v2 for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-97350</link>
+<guid isPermaLink="false">CVE-2026-97350</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Securepoint SSL VPN Client v2 on Windows contains vulnerabilities in the handling of OpenVPN configurations and proxy settings that allow non-privileged local users to influence operations performed with NT AUTHORITY\SYSTEM privileges.
+
+
+
+Two attack vectors have been identified:
+
+  *  
+
+Improper authorization of configuration checksum updates: The privileged service does not properly validate the authorization of connecting clients when updating the checksum of an OpenVPN configuration. This allows a non-privileged local user to modify an OpenVPN configuration and set a valid checksum without administrator privileges. The modified configuration is subsequently processed with NT AUTHORITY\SYSTEM privileges.
+
+
+  *  
+
+Argument injection via proxy settings: The client does not properly validate or sanitize proxy settings before passing them as arguments to OpenVPN. A non-privileged local user can inject additional arguments through the proxy settings, influencing the execution of OpenVPN with NT AUTHORITY\SYSTEM privileges. This attack vector does not require direct communication with the privileged service or modification of the protected OpenVPN configuration.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-57154 — OPNsense: Configuration line injection via multiple GUI text fields</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57154</link>
+<guid isPermaLink="false">CVE-2026-57154</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OPNsense is a FreeBSD based firewall and routing platform. Prior to 26.1.11 and 26.4.1p1, authenticated Web UI or API users with delegated access to affected settings can submit CR or LF characters in fields expected to contain one line, causing generated privileged service configuration files to contain additional attacker-controlled directives or policy lines. The confirmed Dnsmasq path includes dhcp_boot.filename, dhcp_boot.servername, dhcp_boot.address, and dhcp_options.value, which are rendered into /usr/local/etc/dnsmasq.conf; access through page-services-dnsforwarder covers api/dnsmasq/*. Related affected fields span OpenVPN, DHCPv6, Unbound, IPsec, NTP, PPP or MPD, Monit, firewall, sudo, WebGUI, and System General configuration. Applying or restarting the affected service can alter behavior beyond the delegated setting, create service-side files, cross RBAC boundaries, or cause denial of service. Line injection through Monit mail password and adjacent Monit text fields into /usr/local/etc/monitrc demonstrated root command execution. Arbitrary shell command execution was not confirmed for the Dnsmasq path. This issue is fixed in versions 26.1.11 and 26.4.1p1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-120281 — WAVLINK WN536AX6-A OpenVPN protocol.csp strcpy stack-based overflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120281</link>
+<guid isPermaLink="false">CVE-2026-120281</guid>
+<pubDate>Mon, 02 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;A vulnerability was found in WAVLINK WN536AX6-A V260507. This affects the function strcpy of the file /protocol.csp of the component OpenVPN Handler. The manipulation of the argument openvpn_ip results in stack-based buffer overflow. The attack may be launched remotely. The exploit has been made public and could be used. The vendor was contacted early about this disclosure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-120231 — WAVLINK WN553X1-B OpenVPN CLI ioos sub_416568 os command injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120231</link>
+<guid isPermaLink="false">CVE-2026-120231</guid>
+<pubDate>Sun, 01 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;A vulnerability was determined in WAVLINK WN553X1-B V260403_2.0.0. The affected element is the function sub_416568 of the file /bin/ioos of the component OpenVPN CLI Handler. This manipulation of the argument file_id causes os command injection. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-115402 — OpenVPN ovpn-dco-win 0.6.5 through 2.8.13 allows unprivileged local users to cause a denial of service (system crash) via a race condition in the TCP connect…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115402</link>
+<guid isPermaLink="false">CVE-2026-115402</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN ovpn-dco-win 0.6.5 through 2.8.13 allows unprivileged local users to cause a denial of service (system crash) via a race condition in the TCP connect path.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-106017 — Improper certificate validation in the OpenVPN 3 Core library version 3.4 through 3.11.7 allows attackers to circumvent extended key usage restrictions.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106017</link>
+<guid isPermaLink="false">CVE-2026-106017</guid>
+<pubDate>Thu, 22 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Improper certificate validation in the OpenVPN 3 Core library version 3.4 through 3.11.7 allows attackers to circumvent extended key usage restrictions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-58393 — OPNsense: OpenVPN Client Specific Override common_name allows path traversal in generated CSO files</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58393</link>
+<guid isPermaLink="false">CVE-2026-58393</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OPNsense is a FreeBSD based firewall and routing platform. Prior to version 26.1.11, the OpenVPN Client Specific Override common_name field accepts path traversal sequences and openvpn_csc_conf_write() concatenates the value into /var/etc/openvpn-csc/&amp;lt;vpnid&amp;gt;/&amp;lt;common_name&amp;gt; without normalization or a basename check. The affected event handlers are client_connect.php and user_pass_verify.php. An authenticated user with Client Specific Override privileges can store the traversal value, and a matching OpenVPN client-connect or authentication event causes a generated CSO file to be written outside the intended directory. The file content is generated OpenVPN configuration rather than arbitrary bytes, and practical exploitation requires the attacker to cause a matching common name or username to be processed. This issue is fixed in version 26.1.11.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-58390 — OPNsense: Stored XSS to root RCE via OpenVPN client common_name in status views</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58390</link>
+<guid isPermaLink="false">CVE-2026-58390</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OPNsense is a FreeBSD based firewall and routing platform. Prior to version 26.1.11, the OpenVPN connection-status dashboard widget in src/opnsense/www/js/widgets/OpenVPNClients.js and the connection-status view place a client common_name into data-common-name attributes without quote-safe encoding. Exploitation requires an OpenVPN server configured with username-as-common-name and RADIUS or LDAP authentication, plus the ability to provision or self-register a valid backend username containing a double quote; deployments where the same administrator controls both the identity backend and firewall do not cross a separate trust boundary. An authenticated client using that username can close the attribute and add an event handler, while the local user database is not affected because its username validator rejects quotes. Script executes in an administrator's session when the administrator opens the dashboard or connection-status page and the injected event is triggered; the demonstrated payload used pointer movement over the client row rather than unconditional page-load execution. The advisory demonstrates that the script can read config.xml, invoke privileged APIs, reset the root password, and obtain root command execution. This issue is fixed in version 26.1.11.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-111224 — Netgate pfSense CE through 2.9.0 and Plus through 26.07 OS Command Injection via openvpn.connect_async.sh</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111224</link>
+<guid isPermaLink="false">CVE-2026-111224</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; pfSense, OpenVPN&lt;/p&gt;&lt;p&gt;pfSense CE through 2.9.0 and Plus through 26.07 contains an OS command injection vulnerability in the OpenVPN openvpn.connect_async.sh script that allows authenticated VPN users to execute commands as root via crafted usernames. Attackers authenticated through RADIUS or LDAP can use usernames containing single quotes and shell metacharacters to break out of the eval'd pfctl anchor name on connect or disconnect.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-105390 — Improper synchronization in the OpenVPN ovpn-dco-win for Windows versions 0.6.5 through 1.3.5 and 2.4.0 through 2.8.7 allows local attackers to trigger a dea…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105390</link>
+<guid isPermaLink="false">CVE-2026-105390</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Improper synchronization in the OpenVPN ovpn-dco-win for Windows versions 0.6.5 through 1.3.5 and 2.4.0 through 2.8.7 allows local attackers to trigger a deadlock via a crafted write to the ovpn-dco device, causing the host to become unresponsive.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-88964 — An integer underflow in OpenVPN version 2.7_alpha3 through 2.7.7 on Windows and Android allows remote authenticated servers to cause a denial of service or m…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88964</link>
+<guid isPermaLink="false">CVE-2026-88964</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, OpenVPN&lt;/p&gt;&lt;p&gt;An integer underflow in OpenVPN version 2.7_alpha3 through 2.7.7 on Windows and Android allows remote authenticated servers to cause a denial of service or memory disclosure via crafted domain search options&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-84471 — The fix for CVE-2026-12996 was incomplete.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84471</link>
+<guid isPermaLink="false">CVE-2026-84471</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;The fix for CVE-2026-12996 was incomplete. A use-after-free in OpenVPN 2.6.0 through 2.6.22 and 2.7_alpha1 through 2.7.7 allows remote authenticated peers to potentially cause a denial of service or leak memory via crafted packets during TLS session promotion or expiry.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-84790 — OpenVPN 2.7_alpha1 through 2.7.7 allows remote authenticated users to impersonate others via a crafted certificate subject field</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84790</link>
+<guid isPermaLink="false">CVE-2026-84790</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN 2.7_alpha1 through 2.7.7 allows remote authenticated users to impersonate others via a crafted certificate subject field&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-101859 — RaspAP raspap-webgui OpenVPN Configuration del_ovpncfg.php escapeshellcmd os command injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101859</link>
+<guid isPermaLink="false">CVE-2026-101859</guid>
+<pubDate>Tue, 29 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;A vulnerability has been found in RaspAP raspap-webgui up to 3.5.5. Affected by this vulnerability is the function escapeshellcmd of the file ajax/openvpn/del_ovpncfg.php of the component OpenVPN Configuration Handler. Such manipulation of the argument cfg_id leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-81738 — OpenVPN 2.5.0 through 2.7.6 on Windows using the tap-windows6 driver allows attackers to trigger an out-of-bounds write via crafted DOMAIN-SEARCH entries</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81738</link>
+<guid isPermaLink="false">CVE-2026-81738</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN 2.5.0 through 2.7.6 on Windows using the tap-windows6 driver allows attackers to trigger an out-of-bounds write via crafted DOMAIN-SEARCH entries&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.8] CVE-2026-82312 — OpenVPN 2.0.0 through 2.6.22 and 2.7_alpha1 through 2.7.6 on Windows allows local authenticated users to cause a denial of service via a NULL DACL on named I…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82312</link>
+<guid isPermaLink="false">CVE-2026-82312</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN 2.0.0 through 2.6.22 and 2.7_alpha1 through 2.7.6 on Windows allows local authenticated users to cause a denial of service via a NULL DACL on named IPC objects&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-84226 — OpenVPN version 2.5.0 through 2.6.22 and 2.7_alpha1 through 2.7.6 on Windows allows local authenticated users to perform a binary planting attack during netw…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84226</link>
+<guid isPermaLink="false">CVE-2026-84226</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN version 2.5.0 through 2.6.22 and 2.7_alpha1 through 2.7.6 on Windows allows local authenticated users to perform a binary planting attack during network configuration steps&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-82325 — A use-after-free vulnerability in the OpenVPN ovpn-dco-win driver version 2.5.0 through 2.8.6 allows local authenticated users to cause a system crash via cr…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82325</link>
+<guid isPermaLink="false">CVE-2026-82325</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;A use-after-free vulnerability in the OpenVPN ovpn-dco-win driver version 2.5.0 through 2.8.6 allows local authenticated users to cause a system crash via crafted control messages&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-78221 — An incorrect buffer size calculation in the Windows Interactive Service in OpenVPN 2.7_alpha1 through 2.7.6 allows local authenticated users to cause memory…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-78221</link>
+<guid isPermaLink="false">CVE-2026-78221</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;An incorrect buffer size calculation in the Windows Interactive Service in OpenVPN 2.7_alpha1 through 2.7.6 allows local authenticated users to cause memory corruption or disclose sensitive information via crafted NRPT inputs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-78043 — The Windows Interactive Service in OpenVPN 2.7_alpha1 through 2.7.6 allows local authenticated users to bypass the trusted configuration directory constraint…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-78043</link>
+<guid isPermaLink="false">CVE-2026-78043</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;The Windows Interactive Service in OpenVPN 2.7_alpha1 through 2.7.6 allows local authenticated users to bypass the trusted configuration directory constraint and load arbitrary configuration files via specially crafted paths&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-84256 — An argument parsing issue in OpenVPN 2.1_rc10 through 2.6.22 and 2.7_alpha1 through 2.7.7 on Windows allows remote authenticated users to execute arbitrary c…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84256</link>
+<guid isPermaLink="false">CVE-2026-84256</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;An argument parsing issue in OpenVPN 2.1_rc10 through 2.6.22 and 2.7_alpha1 through 2.7.7 on Windows allows remote authenticated users to execute arbitrary commands via a crafted certificate subject&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-81830 — The Windows interactive service in OpenVPN 2.4.0 through 2.6.22 allows local authenticated users to bypass the trusted configuration directory constraint via…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81830</link>
+<guid isPermaLink="false">CVE-2026-81830</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;The Windows interactive service in OpenVPN 2.4.0 through 2.6.22 allows local authenticated users to bypass the trusted configuration directory constraint via incorrect file path validation&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-84732 — Retransmissions of ACK packet ID in OpenVPN through 2.6.22 and 2.7.6 allow remote unauthenticated attackers to cause a denial of service via crafted inputs t…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84732</link>
+<guid isPermaLink="false">CVE-2026-84732</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Retransmissions of ACK packet ID in OpenVPN through 2.6.22 and 2.7.6 allow remote unauthenticated attackers to cause a denial of service via crafted inputs that trigger a timeout integer overflow&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-73973 — Linuxfabrik Monitoring Plugins: Arbitrary root file disclosure via unconfined --filename in logfile plugin (sudoers LPE)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73973</link>
+<guid isPermaLink="false">CVE-2026-73973</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;Linuxfabrik Monitoring Plugins provides monitoring plugins for Icinga, Nagios, and related systems. Prior to version 7.0.0, check-plugins/logfile/logfile accepted a free-form --filename path and opened it as root when invoked through the shipped nagios or icinga sudoers allowlist, without confining the resolved path to /var/log. An attacker who controls the monitoring account can select a root-readable file such as /etc/shadow and use --warning-regex . while leaving SUPPRESS_OUTPUT false, causing each nonempty line to be collected in warn_matches and returned through lib.base.oao(). The vulnerable flow passes the expanded scan_path directly to open(), and neither real-path containment nor an allowlist protects the sink. The same fix also confines mysql-logfile and openvpn-client-list paths, allows only documented log roots, and resolves symlinks and parent-directory traversal before checking containment. This issue is fixed in version 7.0.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-63650 — OpenVPN 2.7_alpha1 through 2.7.5 using mbedTLS allows remote authenticated users to be misidentified by ignoring the configured X.509 username identity looku…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63650</link>
+<guid isPermaLink="false">CVE-2026-63650</guid>
+<pubDate>Sat, 15 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN 2.7_alpha1 through 2.7.5 using mbedTLS allows remote authenticated users to be misidentified by ignoring the configured X.509 username identity lookup field&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.1] CVE-2026-63649 — The Windows interactive service in OpenVPN 2.4.0 through 2.6.21 and 2.7_alpha1 through 2.7.5 allows local authenticated users to bypass the trusted configura…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63649</link>
+<guid isPermaLink="false">CVE-2026-63649</guid>
+<pubDate>Sat, 15 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;The Windows interactive service in OpenVPN 2.4.0 through 2.6.21 and 2.7_alpha1 through 2.7.5 allows local authenticated users to bypass the trusted configuration directory constraint and load arbitrary configuration files via crafted options that bypass whitelist checks&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-72841 — luci-app-openvpn Path Traversal RCE via instance_name2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-72841</link>
+<guid isPermaLink="false">CVE-2026-72841</guid>
+<pubDate>Fri, 14 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;luci-app-openvpn fails to properly validate the instance_name2 parameter during file upload, allowing authenticated users to perform path traversal and write arbitrary files outside the intended directory. Attackers can upload malicious payloads to gain persistent root code execution by placing SSH keys in system directories accessible on reboot.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-40215 — Multiples vulnérabilités dans Stormshield Network Security</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40215</link>
+<guid isPermaLink="false">CVE-2026-40215</guid>
+<pubDate>Fri, 14 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-35058 — Multiples vulnérabilités dans Stormshield Network Security</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-35058</link>
+<guid isPermaLink="false">CVE-2026-35058</guid>
+<pubDate>Fri, 14 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-71993 — MSI Radix AXE6600 v781521 Command Injection via openvpn function</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71993</link>
+<guid isPermaLink="false">CVE-2026-71993</guid>
+<pubDate>Sun, 09 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;MSI Radix AXE6600 router firmware version v781521 contains a command injection vulnerability in the openvpn function that allows remote attackers to execute arbitrary commands on the affected device. Attackers can exploit the macfilter function to inject malicious commands and obtain root privileges on the underlying system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-13379 — The Windows interactive service in OpenVPN 2.7_alpha1 through 2.7.4 allows remote attackers to cause persistent DNS state pollution or a service crash via a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13379</link>
+<guid isPermaLink="false">CVE-2026-13379</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;The Windows interactive service in OpenVPN 2.7_alpha1 through 2.7.4 allows remote attackers to cause persistent DNS state pollution or a service crash via a crafted search domain during the disconnection process&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-12932 — A memory leak in the tls-crypt-v2 client key extraction in OpenVPN 2.5.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote attackers to cause a denia…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12932</link>
+<guid isPermaLink="false">CVE-2026-12932</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;A memory leak in the tls-crypt-v2 client key extraction in OpenVPN 2.5.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote attackers to cause a denial of service (memory exhaustion) via a flood of crafted packets&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-12996 — A use-after-free in OpenVPN 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote authenticated peers to potentially cause a denial of service or l…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12996</link>
+<guid isPermaLink="false">CVE-2026-12996</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), OpenVPN&lt;/p&gt;&lt;p&gt;A use-after-free in OpenVPN 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote authenticated peers to potentially cause a denial of service or leak memory via crafted packets during TLS session promotion or expiry&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-13117 — An incomplete guard in OpenVPN 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote authenticated peers to trigger a use-after-free during TLS ses…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13117</link>
+<guid isPermaLink="false">CVE-2026-13117</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;An incomplete guard in OpenVPN 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote authenticated peers to trigger a use-after-free during TLS session promotion, potentially leading to a denial of service or memory leakage&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-11771 — OpenVPN version 2.1.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows attackers via an off-by-one buffer write in the NTLM proxy authentication to potenti…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-11771</link>
+<guid isPermaLink="false">CVE-2026-11771</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN version 2.1.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows attackers via an off-by-one buffer write in the NTLM proxy authentication to potentially cause a crash via a crafted NTLM response from a malicious proxy server&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-15204 — TOTOLINK X5000R OpenVPN Export cstecgi.cgi exportOvpn path traversal</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-15204</link>
+<guid isPermaLink="false">CVE-2026-15204</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;A vulnerability was detected in TOTOLINK X5000R 9.1.0cu.2415_B20250515/9.1.0cu.2350_B20230313. Affected by this vulnerability is the function exportOvpn of the file /web/cgi-bin/cstecgi.cgi of the component OpenVPN Export. The manipulation results in path traversal. The attack may be launched remotely.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2025-3110 — OpenVPN Access Server 2.7.2 through 3.1.0 accepts bare line-feed sequences inside HTTP header values, allowing remote attackers to perform HTTP request smugg…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-3110</link>
+<guid isPermaLink="false">CVE-2025-3110</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN Access Server 2.7.2 through 3.1.0 accepts bare line-feed sequences inside HTTP header values, allowing remote attackers to perform HTTP request smuggling when deployed behind a reverse proxy&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-13698 — A memory leak in OpenVPN version 2.5.0 through 2.5.11, 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote attackers with a valid tls-crypt-v2 cl…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13698</link>
+<guid isPermaLink="false">CVE-2026-13698</guid>
+<pubDate>Mon, 06 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;A memory leak in OpenVPN version 2.5.0 through 2.5.11, 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote attackers with a valid tls-crypt-v2 client key to potentially cause a denial of service&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-13122 — OpenVPN version 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote attackers to cause a denial of service via a malformed authentication token t…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13122</link>
+<guid isPermaLink="false">CVE-2026-13122</guid>
+<pubDate>Mon, 06 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;OpenVPN version 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote attackers to cause a denial of service via a malformed authentication token that triggers a reachable assertion when external-auth is enabled&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-58000 — luci-proto-openvpn - Command Injection via cl_meta Parameter in generateKey</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58000</link>
+<guid isPermaLink="false">CVE-2026-58000</guid>
+<pubDate>Mon, 29 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenVPN&lt;/p&gt;&lt;p&gt;luci-proto-openvpn through 0.11.1, fixed in commit e4ff45e, contains a command injection vulnerability in the generateKey ubus method where the cl_meta parameter is interpolated into a shell command without proper escaping or quoting. An authenticated LuCI user with OpenVPN protocol configuration access can inject arbitrary shell metacharacters into cl_meta to execute commands as root via the popen function.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

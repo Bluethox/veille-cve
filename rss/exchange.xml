@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Microsoft Exchange Server</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/exchange.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Microsoft Exchange Server</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.8] CVE-2026-118155 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118155</link>
+<guid isPermaLink="false">CVE-2026-118155</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-132577 — Microsoft Exchange Server Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132577</link>
+<guid isPermaLink="false">CVE-2026-132577</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Allocation of resources without limits or throttling in Microsoft Exchange Server allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-132573 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132573</link>
+<guid isPermaLink="false">CVE-2026-132573</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-132571 — Microsoft Exchange Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132571</link>
+<guid isPermaLink="false">CVE-2026-132571</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper verification of cryptographic signature in Microsoft Exchange Server allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-139917 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139917</link>
+<guid isPermaLink="false">CVE-2026-139917</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132570 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132570</link>
+<guid isPermaLink="false">CVE-2026-132570</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-132578 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132578</link>
+<guid isPermaLink="false">CVE-2026-132578</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-132569 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132569</link>
+<guid isPermaLink="false">CVE-2026-132569</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-139921 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139921</link>
+<guid isPermaLink="false">CVE-2026-139921</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132576 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132576</link>
+<guid isPermaLink="false">CVE-2026-132576</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-132575 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132575</link>
+<guid isPermaLink="false">CVE-2026-132575</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-118158 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118158</link>
+<guid isPermaLink="false">CVE-2026-118158</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-132572 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132572</link>
+<guid isPermaLink="false">CVE-2026-132572</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.3] CVE-2026-145693 — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145693</link>
+<guid isPermaLink="false">CVE-2026-145693</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-118157 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118157</link>
+<guid isPermaLink="false">CVE-2026-118157</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Weak authentication in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-118151 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118151</link>
+<guid isPermaLink="false">CVE-2026-118151</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;External control of file name or path in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-118154 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118154</link>
+<guid isPermaLink="false">CVE-2026-118154</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Reliance on untrusted inputs in a security decision in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-118150 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118150</link>
+<guid isPermaLink="false">CVE-2026-118150</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Authorization bypass through user-controlled key in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-118207 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118207</link>
+<guid isPermaLink="false">CVE-2026-118207</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper input validation in Microsoft Exchange Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-118208 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118208</link>
+<guid isPermaLink="false">CVE-2026-118208</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper access control in Microsoft Exchange Server allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-118153 — Microsoft Exchange Server Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118153</link>
+<guid isPermaLink="false">CVE-2026-118153</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Inefficient algorithmic complexity in Microsoft Exchange Server allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-118149 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118149</link>
+<guid isPermaLink="false">CVE-2026-118149</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper control of generation of code ('code injection') in Microsoft Exchange Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-118152 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118152</link>
+<guid isPermaLink="false">CVE-2026-118152</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Cross-site request forgery (csrf) in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-21413 — Multiples vulnérabilités dans les produits Microsoft</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21413</link>
+<guid isPermaLink="false">CVE-2026-21413</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux, Android, Microsoft SharePoint, Microsoft Exchange Server, Microsoft SQL Server&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-87696 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-87696</link>
+<guid isPermaLink="false">CVE-2026-87696</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper verification of cryptographic signature in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-70571 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-70571</link>
+<guid isPermaLink="false">CVE-2026-70571</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-87692 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-87692</link>
+<guid isPermaLink="false">CVE-2026-87692</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Exchange Server allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-70279 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-70279</link>
+<guid isPermaLink="false">CVE-2026-70279</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-87695 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-87695</link>
+<guid isPermaLink="false">CVE-2026-87695</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Inclusion of functionality from untrusted control sphere in Microsoft Exchange Server allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-77910 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77910</link>
+<guid isPermaLink="false">CVE-2026-77910</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-110249 — Denial-of-service in the Exchange email component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110249</link>
+<guid isPermaLink="false">CVE-2026-110249</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Thunderbird, Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;A malicious, compromised, or MITM-controlled Exchange server can return a single well-formed SOAP response containing an element with enough attributes to keep Thunderbird's main thread CPU-bound for seconds to hours. This vulnerability was fixed in Thunderbird 158 and Thunderbird 153.5.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-96940 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-96940</link>
+<guid isPermaLink="false">CVE-2026-96940</guid>
+<pubDate>Fri, 02 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Weak authentication in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-55007 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55007</link>
+<guid isPermaLink="false">CVE-2026-55007</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Double free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-69361 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-69361</link>
+<guid isPermaLink="false">CVE-2026-69361</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Server-side request forgery (ssrf) in Microsoft Exchange Server allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-69641 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-69641</link>
+<guid isPermaLink="false">CVE-2026-69641</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Missing authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-69382 — Microsoft Exchange Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-69382</link>
+<guid isPermaLink="false">CVE-2026-69382</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Use of a broken or risky cryptographic algorithm in Microsoft Exchange Server allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-69378 — Microsoft Exchange Server Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-69378</link>
+<guid isPermaLink="false">CVE-2026-69378</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Uncontrolled recursion in Microsoft Exchange Server allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-69356 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-69356</link>
+<guid isPermaLink="false">CVE-2026-69356</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-69380 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-69380</link>
+<guid isPermaLink="false">CVE-2026-69380</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Missing authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-69375 — Microsoft Exchange Server Tampering Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-69375</link>
+<guid isPermaLink="false">CVE-2026-69375</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Authorization bypass through user-controlled key in Microsoft Exchange Server allows an authorized attacker to perform tampering over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-69355 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-69355</link>
+<guid isPermaLink="false">CVE-2026-69355</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;External control of file name or path in Microsoft Exchange Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-62913 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62913</link>
+<guid isPermaLink="false">CVE-2026-62913</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Exchange Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-62914 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62914</link>
+<guid isPermaLink="false">CVE-2026-62914</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-65813 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-65813</link>
+<guid isPermaLink="false">CVE-2026-65813</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Server-side request forgery (ssrf) in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-62912 — Microsoft Exchange Server Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62912</link>
+<guid isPermaLink="false">CVE-2026-62912</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Exchange Server allows an authorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-62911 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62911</link>
+<guid isPermaLink="false">CVE-2026-62911</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Authentication bypass by capture-replay in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-62910 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62910</link>
+<guid isPermaLink="false">CVE-2026-62910</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper control of resource identifiers ('resource injection') in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-62915 — Microsoft Exchange Server Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62915</link>
+<guid isPermaLink="false">CVE-2026-62915</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Missing authorization in Microsoft Exchange Server allows an authorized attacker to bypass a security feature over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-55008 — Microsoft Exchange Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55008</link>
+<guid isPermaLink="false">CVE-2026-55008</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-55009 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55009</link>
+<guid isPermaLink="false">CVE-2026-55009</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Exchange Server allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-55006 — Microsoft Exchange Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55006</link>
+<guid isPermaLink="false">CVE-2026-55006</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Insufficient granularity of access control in Microsoft Exchange Server allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-55005 — Microsoft Exchange Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55005</link>
+<guid isPermaLink="false">CVE-2026-55005</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft Exchange Server&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Exchange Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

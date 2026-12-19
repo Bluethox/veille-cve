@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Cisco IOS / IOS XE</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/cisco-ios.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Cisco IOS / IOS XE</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 4.3] CVE-2026-20308 — Cisco IOS XE Software Web-Based Management Interface Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20308</link>
+<guid isPermaLink="false">CVE-2026-20308</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;A vulnerability in the web-based management interface of Cisco IOS XE Software could allow an authenticated, remote attacker with low privileges to perform a denial of service (DoS) attack against an affected device.
+
+This vulnerability is due to insufficient input validation. An attacker could exploit this vulnerability by sending crafted input to the web-based management interface of an affected device. A successful exploit could allow the attacker to cause the web-based management interface to become unresponsive.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-20311 — Cisco IOS XE Software Web UI Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20311</link>
+<guid isPermaLink="false">CVE-2026-20311</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;A vulnerability in the web-based management interface of Cisco IOS XE Software could allow an authenticated, remote attacker with low privileges to cause a denial of service (DoS) condition on an affected device.
+
+This vulnerability is due to insufficient error handling in the web-based management interface. An attacker could exploit this vulnerability by authenticating with a malformed certificate. A successful exploit could allow the attacker to cause the affected device to reload, resulting in a DoS condition.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20263 — Cisco IOS XE Software Blocks Extensible Exchange Protocol Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20263</link>
+<guid isPermaLink="false">CVE-2026-20263</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;A vulnerability in the Blocks Extensible Exchange Protocol (BEEP) feature of Cisco IOS XE Software could allow an unauthenticated, remote attacker to cause a denial of service (DoS) condition on an affected device.
+
+This vulnerability is due to improper handling when parsing a specific BEEP SOAP request. An attacker could exploit this vulnerability by sending a specific BEEP SOAP request to an affected device. A successful exploit could allow the attacker to cause the device to reload unexpectedly, resulting in a DoS condition.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20269 — Cisco IOS XE Software Security Hardening Release</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20269</link>
+<guid isPermaLink="false">CVE-2026-20269</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco IOS XE Software engineering team has conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20269 are related to issues with improper control of a resource through its lifetime that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-664.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20301 — Cisco IOS Software and IOS XE Software Extensible Messaging Client Protocol Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20301</link>
+<guid isPermaLink="false">CVE-2026-20301</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;A vulnerability in the Extensible Messaging Client Protocol (XMCP), also referred to as the External Client protocol, of Cisco IOS Software and Cisco IOS XE Software could allow an unauthenticated, remote attacker to cause a denial of service (DoS) condition on an affected device.
+
+This vulnerability is due to improper handling of malformed XMCP packets. An attacker could exploit this vulnerability by sending a malformed XMCP packet to an affected device. A successful exploit could allow the attacker to cause the affected device to reload unexpectedly, resulting in a DoS condition. The attacker does not need the XMCP client username to exploit this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-20124 — Cisco IOS XE Software SNMP Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20124</link>
+<guid isPermaLink="false">CVE-2026-20124</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;A vulnerability in the Simple Network Management Protocol (SNMP) subsystem of Cisco IOS XE Software could allow an authenticated, remote attacker to cause an affected device to reload, resulting in a denial of service (DoS) condition.
+
+This vulnerability is due to improper error handling when parsing SNMP requests. This vulnerability affects all versions of SNMP &amp;amp;mdash; Versions 1, 2c, and 3. An attacker could exploit this vulnerability by sending a malformed SNMP request to an affected device. A successful exploit could allow the attacker to cause the device to reload unexpectedly. The attacker must have the SNMPv1 or v2c read-only or read-write community string or valid SNMPv3 user credentials on the affected device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.0] CVE-2026-20267 — Cisco IOS XE Software Security Hardening Release</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20267</link>
+<guid isPermaLink="false">CVE-2026-20267</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco IOS XE Software engineering team has conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20267 are related to improper access control issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-284.&amp;amp;nbsp;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20270 — Cisco IOS XE Software Security Hardening Release</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20270</link>
+<guid isPermaLink="false">CVE-2026-20270</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco IOS XE Software engineering team has conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20270 are related to incorrect calculation issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-682.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20271 — Cisco IOS XE Software Security Hardening Release</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20271</link>
+<guid isPermaLink="false">CVE-2026-20271</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco IOS XE Software engineering team has conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20271 are related to insufficient control flow management issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-691.
+&amp;amp;nbsp;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20273 — Cisco IOS XE Software Security Hardening Release</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20273</link>
+<guid isPermaLink="false">CVE-2026-20273</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco IOS XE Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20273 are related to improper input validation issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-20.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20268 — Cisco IOS XE Software Security Hardening Release</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20268</link>
+<guid isPermaLink="false">CVE-2026-20268</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco IOS XE Software engineering team has conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20268 are related to issues with improper restriction of operations within the bounds of a memory buffer that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-119.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-20272 — Cisco IOS XE Software Security Hardening Release</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20272</link>
+<guid isPermaLink="false">CVE-2026-20272</guid>
+<pubDate>Wed, 05 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco IOS XE Software engineering team has conducted a comprehensive internal security review. This review resulted in software hardening releases that address multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20272 are related to issues with improper neutralization of special elements that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-74.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.1] CVE-2008-4128 — Cisco IOS Cross-Site Request Forgery Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2008-4128</link>
+<guid isPermaLink="false">CVE-2008-4128</guid>
+<pubDate>Mon, 13 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco IOS / IOS XE&lt;/p&gt;&lt;p&gt;Multiple cross-site request forgery (CSRF) vulnerabilities in the HTTP Administration component in Cisco IOS 12.4 on the 871 Integrated Services Router allow remote attackers to execute arbitrary commands via (1) a certain "show privilege" command to the /level/15/exec/- URI, and (2) a certain "alias exec" command to the /level/15/exec/-/configure/http URI.  NOTE: some of these details are obtained from third party information.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

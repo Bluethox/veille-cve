@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Microsoft SQL Server</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/sql-server.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Microsoft SQL Server</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.2] CVE-2026-150442 — tedious from 0.0.5 before 20.4.1 Infinite Loop via ENVCHANGE PACKET_SIZE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150442</link>
+<guid isPermaLink="false">CVE-2026-150442</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server, Node.js&lt;/p&gt;&lt;p&gt;tedious from 0.0.5 before 20.4.1 contains an infinite loop vulnerability that allows malicious servers to hang clients by sending an unvalidated ENVCHANGE PACKET_SIZE token. Attackers impersonating a SQL Server can send a packet size of 8 or less during login, so the loop in OutgoingMessageStream._write() never ends. This blocks the Node.js event loop or exhausts the heap, denying service to the client process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-149457 — NocoDB 2026.06.1 before 2026.08.1 SSRF via Database Integration Host IPv6 Transition Addresses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149457</link>
+<guid isPermaLink="false">CVE-2026-149457</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, Microsoft SQL Server&lt;/p&gt;&lt;p&gt;NocoDB from 2026.06.1 before 2026.08.1 contains a server-side request forgery vulnerability that allows authenticated users to reach internal targets by supplying database integration hosts in NAT64, 6to4, or Teredo form. Attackers with integration configuration permission can bypass the externalDbSsrf.ts host guard in PostgreSQL, MySQL, and SQL Server integrations to connect to loopback services, internal databases, and cloud metadata endpoints.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-77595 — ElyraSQL: Unbounded recursion in query and JSON parsing allows denial-of-service (worker-stack overflow aborts the entire server)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77595</link>
+<guid isPermaLink="false">CVE-2026-77595</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;ElyraSQL is a robust, MySQL-compatible SQL server written in Rust. Prior to 1.1.3, ElyraSQL can abort the entire single-process server when it handles either deeply nested flat SQL expressions or deeply nested JSON supplied to JSON functions. Flat infix and prefix operator chains can create a left-deep abstract syntax tree whose evaluation or destruction exhausts a worker thread stack, while JSON_VALID, JSON_EXTRACT, and JSON_TYPE can recurse through JSON parsing and value destruction with the same result. The issue is exploitable without authentication in the default open-auth development mode and by any authenticated user when authentication is configured; committed data remains intact after restart, so the impact is availability only. This issue is fixed in version 1.1.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133377 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133377</link>
+<guid isPermaLink="false">CVE-2026-133377</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-58648 — Microsoft SQL Server Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58648</link>
+<guid isPermaLink="false">CVE-2026-58648</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Uncontrolled resource consumption in SQL Server allows an authorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-134074 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134074</link>
+<guid isPermaLink="false">CVE-2026-134074</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-134113 — Microsoft SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134113</link>
+<guid isPermaLink="false">CVE-2026-134113</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Use after free in SQL Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-133392 — SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133392</link>
+<guid isPermaLink="false">CVE-2026-133392</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-134112 — SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134112</link>
+<guid isPermaLink="false">CVE-2026-134112</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Insertion of sensitive information into log file in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-134102 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134102</link>
+<guid isPermaLink="false">CVE-2026-134102</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-142762 — SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142762</link>
+<guid isPermaLink="false">CVE-2026-142762</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Untrusted search path in SQL Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-134115 — SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134115</link>
+<guid isPermaLink="false">CVE-2026-134115</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Use after free in SQL Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-134092 — SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134092</link>
+<guid isPermaLink="false">CVE-2026-134092</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.7] CVE-2026-133378 — SQL Server Tampering Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133378</link>
+<guid isPermaLink="false">CVE-2026-133378</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements in output used by a downstream component ('injection') in SQL Server allows an authorized attacker to perform tampering over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-124236 — Microsoft SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124236</link>
+<guid isPermaLink="false">CVE-2026-124236</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-124243 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124243</link>
+<guid isPermaLink="false">CVE-2026-124243</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-134085 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134085</link>
+<guid isPermaLink="false">CVE-2026-134085</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper authorization in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-134091 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134091</link>
+<guid isPermaLink="false">CVE-2026-134091</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Creation of temporary file in directory with insecure permissions in SQL Server allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-134082 — Azure SQL Managed Instance Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134082</link>
+<guid isPermaLink="false">CVE-2026-134082</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Authentication bypass by spoofing in Azure SQL Managed Instance allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-133389 — SQL Server Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133389</link>
+<guid isPermaLink="false">CVE-2026-133389</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Integer overflow or wraparound in SQL Server allows an authorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-124244 — Microsoft SQL Server Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124244</link>
+<guid isPermaLink="false">CVE-2026-124244</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in SQL Server allows an authorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-134105 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134105</link>
+<guid isPermaLink="false">CVE-2026-134105</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in SQL Server allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-134084 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134084</link>
+<guid isPermaLink="false">CVE-2026-134084</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Reliance on untrusted inputs in a security decision in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-134083 — SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134083</link>
+<guid isPermaLink="false">CVE-2026-134083</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in SQL Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-133380 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133380</link>
+<guid isPermaLink="false">CVE-2026-133380</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-142763 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142763</link>
+<guid isPermaLink="false">CVE-2026-142763</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper input validation in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-126521 — Azure Arc SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126521</link>
+<guid isPermaLink="false">CVE-2026-126521</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Uncontrolled search path element in Azure Arc SQL Server allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-134108 — Microsoft SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134108</link>
+<guid isPermaLink="false">CVE-2026-134108</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper restriction of xml external entity reference ('xxe') in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-144356 — Microsoft SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144356</link>
+<guid isPermaLink="false">CVE-2026-144356</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-134096 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134096</link>
+<guid isPermaLink="false">CVE-2026-134096</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-142756 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142756</link>
+<guid isPermaLink="false">CVE-2026-142756</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-134071 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134071</link>
+<guid isPermaLink="false">CVE-2026-134071</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-124247 — Microsoft SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124247</link>
+<guid isPermaLink="false">CVE-2026-124247</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-66823 — Microsoft SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66823</link>
+<guid isPermaLink="false">CVE-2026-66823</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Privilege chaining in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-134072 — Microsoft SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134072</link>
+<guid isPermaLink="false">CVE-2026-134072</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper access control in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-134080 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134080</link>
+<guid isPermaLink="false">CVE-2026-134080</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-124237 — Microsoft SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124237</link>
+<guid isPermaLink="false">CVE-2026-124237</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Out-of-bounds write in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-124238 — Microsoft SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124238</link>
+<guid isPermaLink="false">CVE-2026-124238</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-134117 — SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134117</link>
+<guid isPermaLink="false">CVE-2026-134117</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Generation of error message containing sensitive information in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-134099 — SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134099</link>
+<guid isPermaLink="false">CVE-2026-134099</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Buffer over-read in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133379 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133379</link>
+<guid isPermaLink="false">CVE-2026-133379</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-124239 — Microsoft SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124239</link>
+<guid isPermaLink="false">CVE-2026-124239</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-134081 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134081</link>
+<guid isPermaLink="false">CVE-2026-134081</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-134107 — SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134107</link>
+<guid isPermaLink="false">CVE-2026-134107</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Use after free in SQL Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-134093 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134093</link>
+<guid isPermaLink="false">CVE-2026-134093</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-144354 — SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144354</link>
+<guid isPermaLink="false">CVE-2026-144354</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-124241 — Microsoft SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124241</link>
+<guid isPermaLink="false">CVE-2026-124241</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-133283 — SQL Server Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133283</link>
+<guid isPermaLink="false">CVE-2026-133283</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Untrusted pointer dereference in SQL Server allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-134090 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134090</link>
+<guid isPermaLink="false">CVE-2026-134090</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-133381 — SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133381</link>
+<guid isPermaLink="false">CVE-2026-133381</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-134073 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134073</link>
+<guid isPermaLink="false">CVE-2026-134073</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-142732 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142732</link>
+<guid isPermaLink="false">CVE-2026-142732</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-142758 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142758</link>
+<guid isPermaLink="false">CVE-2026-142758</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-142733 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142733</link>
+<guid isPermaLink="false">CVE-2026-142733</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Improper input validation in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-142757 — Microsoft SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142757</link>
+<guid isPermaLink="false">CVE-2026-142757</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-134087 — SQL Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134087</link>
+<guid isPermaLink="false">CVE-2026-134087</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-142744 — SQL Server ODBC driver Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142744</link>
+<guid isPermaLink="false">CVE-2026-142744</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Untrusted pointer dereference in SQL Server ODBC driver allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-134137 — SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134137</link>
+<guid isPermaLink="false">CVE-2026-134137</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Access of resource using incompatible type ('type confusion') in SQL Server allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-134141 — SQL Server Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134141</link>
+<guid isPermaLink="false">CVE-2026-134141</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-67634 — Microsoft SQL Server Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-67634</link>
+<guid isPermaLink="false">CVE-2026-67634</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

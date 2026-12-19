@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/openssh.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant OpenSSH</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 9.8] CVE-2026-125570 — Microsoft OpenSSH for Windows Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125570</link>
+<guid isPermaLink="false">CVE-2026-125570</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, OpenSSH&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in OpenSSH for Windows allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-110480 — Apache Camel: Camel-SSH Host Key Verification Bypass via Substring Matching of known_hosts Entries</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110480</link>
+<guid isPermaLink="false">CVE-2026-110480</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Incorrect Comparison and Authentication Bypass by Spoofing vulnerability in Apache Camel SSH component.
+
+
+
+This issue affects Apache Camel: from 2.20.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel's camel-ssh component, the ResourceBasedSSHKeyVerifier used when a knownHostsResource is configured selected the server's trusted key by matching the connecting host against known_hosts entries with substring comparison and first-match-wins, instead of OpenSSH host-pattern semantics applied to the configured connection host. As a result the public key listed for a different but textually overlapping entry could be accepted when validating the server the client connects to, so host-key verification could confirm the wrong server's identity even with strict checking (failOnUnknownHost=true) enabled. This is fixed in 4.18.6, 4.22.3 and 4.24.0, which match the configured host with OpenSSH-compatible patterns (globbing, negation, hashed and revoked entries, all lines considered) and fail closed on an unreadable resource or entry.
+
+
+
+Upgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-47811 — salt-ssh ProxyCommand filter bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47811</link>
+<guid isPermaLink="false">CVE-2026-47811</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-59362 — Spring Integration SFTP Revoked known_hosts Entry Does Not Veto Server Key Acceptance</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59362</link>
+<guid isPermaLink="false">CVE-2026-59362</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;If an administrator marks a compromised SFTP server key as @revoked in the known_hosts resource but the original (non-revoked) line for that key is still present, Spring Integration continues to accept the compromised key. An attacker who has stolen that server's private key can therefore continue to impersonate the SFTP server despite the revocation.
+
+ ResourceKnownHostsServerKeyVerifier accepts a server key if any matching known_hosts entry is not revoked. Under OpenSSH semantics, a @revoked marker is an explicit deny that must take precedence over any other matching entry.
+
+ An application is affected if it uses setKnownHostsResource() with a known_hosts file containing both a @revoked entry and a residual non-revoked entry for the same host key, and the attacker can intercept the application's outbound SFTP connection while holding the compromised private key.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-32728 — Multiples vulnérabilités dans les produits NetApp</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-32728</link>
+<guid isPermaLink="false">CVE-2025-32728</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.1] CVE-2026-123158 — OpenBSD OpenSSH Unexpected Status Code or Return Value Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123158</link>
+<guid isPermaLink="false">CVE-2026-123158</guid>
+<pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-94140 — Rex versions through 1.16.1 for Perl accept an unknown SSH host key for remote rsync transfers because sync hardcodes StrictHostKeyChecking=no</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-94140</link>
+<guid isPermaLink="false">CVE-2026-94140</guid>
+<pubDate>Thu, 22 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Rex versions through 1.16.1 for Perl accept an unknown SSH host key for remote rsync transfers because sync hardcodes StrictHostKeyChecking=no.
+
+Every remote branch of sync builds its ssh command with that option, for password authentication, for private-key authentication and for the fallback. The ssh options a caller sets through set_openssh_opt reach the OpenSSH transport but not this command, so there is no configuration that restores host key checking for the transfer.
+
+An attacker who can redirect the connection before the real host key is known presents their own and the transfer proceeds: under password authentication sync sends the connection password to that server, an upload writes the selected local files to it, and a download writes what it returns to the local destination.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.9] CVE-2026-105429 — NetBird client SSH config Match line injection via peer FQDN or hostname allows local command execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105429</link>
+<guid isPermaLink="false">CVE-2026-105429</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Android, OpenSSH&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements in the NetBird client SSH configuration manager (client/ssh/config/manager.go) in NetBird versions 0.60.0 through 0.74.6 allows a malicious or compromised peer to execute arbitrary commands on other NetBird client hosts. The client writes a system-wide OpenSSH drop-in file (/etc/ssh/ssh_config.d/99-netbird.conf, or the equivalent under %PROGRAMDATA%\ssh\ssh_config.d on Windows) that embeds each peer FQDN or hostname inside a double-quoted Match host directive without escaping. A peer name containing a double quote breaks out of the quoted context and injects arbitrary SSH configuration directives, including exec commands, which run locally as any user on the host the next time that user runs ssh. Desktop clients on Linux, macOS, Windows and FreeBSD are affected; the Android and iOS apps are not. The issue is fixed in version 0.74.7, which accepts a peer FQDN or hostname only if it is a valid DNS name.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-109786 — In fail2ban 0.10.5 through 1.1.1 before ddd879d, the sshd filter (config/filter.d/sshd.conf) accepts an "on &lt;token&gt;" suffix after the host address.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109786</link>
+<guid isPermaLink="false">CVE-2026-109786</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;In fail2ban 0.10.5 through 1.1.1 before ddd879d, the sshd filter (config/filter.d/sshd.conf) accepts an "on &amp;lt;token&amp;gt;" suffix after the host address. Because OpenSSH logs the offered username verbatim, a remote unauthenticated attacker can use a username such as "x VICTIM-SOURCE-IP-ADDRESS on" to make fail2ban associate failed login attempts with an arbitrary source IP address and ban it (e.g., to block logins from a legitimate user). The default filter mode is affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.9] CVE-2026-106589 — In sshd in OpenSSH through 10.6, in certain environments such as QNX 6 and SCO OpenServer 5, sshd-session can unexpectedly have root privileges.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106589</link>
+<guid isPermaLink="false">CVE-2026-106589</guid>
+<pubDate>Wed, 07 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;In sshd in OpenSSH through 10.6, in certain environments such as QNX 6 and SCO OpenServer 5, sshd-session can unexpectedly have root privileges. This is related to the GatewayPorts and StreamLocalForwarding configuration options, and lack of support for file-descriptor passing and unprivileged allocation of PTY devices.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-106588 — In sshd in OpenSSH through 10.6, use of the macOS 27 (or later) SDK has the side effect of loss of sandboxing, which is potentially unexpected.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106588</link>
+<guid isPermaLink="false">CVE-2026-106588</guid>
+<pubDate>Wed, 07 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, OpenSSH&lt;/p&gt;&lt;p&gt;In sshd in OpenSSH through 10.6, use of the macOS 27 (or later) SDK has the side effect of loss of sandboxing, which is potentially unexpected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-106583 — In ssh in OpenSSH before 10.6, a $ or \ character can occur in a command-line username, leading to injection.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106583</link>
+<guid isPermaLink="false">CVE-2026-106583</guid>
+<pubDate>Wed, 07 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In ssh in OpenSSH before 10.6, a $ or \ character can occur in a command-line username, leading to injection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.3] CVE-2026-106587 — In sshd in OpenSSH before 10.6, the value "none" for a configuration option is sometimes interpreted as a filename but was intended to mean that a feature is…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106587</link>
+<guid isPermaLink="false">CVE-2026-106587</guid>
+<pubDate>Wed, 07 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In sshd in OpenSSH before 10.6, the value "none" for a configuration option is sometimes interpreted as a filename but was intended to mean that a feature is disabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1271 — De multiples vulnérabilités ont été découvertes dans OpenSSH.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1271</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1271</guid>
+<pubDate>Wed, 07 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans OpenSSH. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-106555 — In sshd in OpenSSH before 10.6, GSSAPIAuthentication authentication state can incorrectly be persisted across authentication attempts.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106555</link>
+<guid isPermaLink="false">CVE-2026-106555</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In sshd in OpenSSH before 10.6, GSSAPIAuthentication authentication state can incorrectly be persisted across authentication attempts.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-106553 — In sshd in OpenSSH before 10.6, credentials can incorrectly persist after failure of a GSSAPIAuthentication authentication attempt.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106553</link>
+<guid isPermaLink="false">CVE-2026-106553</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In sshd in OpenSSH before 10.6, credentials can incorrectly persist after failure of a GSSAPIAuthentication authentication attempt.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-106586 — In sshd in OpenSSH before 10.6, the restrict keyword (in authorized_keys) was supposed to be applicable to tunnel forwarding but was not, a different vulnera…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106586</link>
+<guid isPermaLink="false">CVE-2026-106586</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In sshd in OpenSSH before 10.6, the restrict keyword (in authorized_keys) was supposed to be applicable to tunnel forwarding but was not, a different vulnerability than CVE-2026-73283.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-106552 — In sftp in OpenSSH before 10.6, a server can trigger directory traversal (causing files to be written to unintended locations) during a recursive copy operat…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106552</link>
+<guid isPermaLink="false">CVE-2026-106552</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In sftp in OpenSSH before 10.6, a server can trigger directory traversal (causing files to be written to unintended locations) during a recursive copy operation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.3] CVE-2026-106584 — In ssh-keygen in OpenSSH before 10.6, certificates could have incorrect expiration times because of Daylight Saving mishandling.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106584</link>
+<guid isPermaLink="false">CVE-2026-106584</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In ssh-keygen in OpenSSH before 10.6, certificates could have incorrect expiration times because of Daylight Saving mishandling. There can be a slightly more severe effect on users in certain Antarctic locations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-106582 — In sshd and ssh in OpenSSH before 10.6, an LZ77 dictionary coder can be used even though this is contraindicated by the arXiv 2609.07709 "Crossing the Stream…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106582</link>
+<guid isPermaLink="false">CVE-2026-106582</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In sshd and ssh in OpenSSH before 10.6, an LZ77 dictionary coder can be used even though this is contraindicated by the arXiv 2609.07709 "Crossing the Streams" findings.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-106585 — In sshd and ssh in OpenSSH before 10.6, there is no check for whether the maximum packet length is exceeded during decompression of highly compressed data.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106585</link>
+<guid isPermaLink="false">CVE-2026-106585</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, OpenSSH&lt;/p&gt;&lt;p&gt;In sshd and ssh in OpenSSH before 10.6, there is no check for whether the maximum packet length is exceeded during decompression of highly compressed data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-17508 — Password-based KDF cost parameters honoured unbounded from untrusted input across the remaining PBE entry points</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-17508</link>
+<guid isPermaLink="false">CVE-2026-17508</guid>
+<pubDate>Fri, 02 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;In Bouncy Castle for Java before 1.86, several password-based key derivation entry points ran the KDF with cost parameters taken from the untrusted input being processed, without bounding them, so a small input could dictate an arbitrary amount of work before any password or integrity check could reject it. The affected paths are the RFC 9579 PBMAC1 MAC calculator builders, which took the PBKDF2 iteration count and derived-key length straight out of PBMAC1Params (JcePBMac1CalculatorBuilder, and PKCS12PBEUtils.createPBMac1Calculator reached from PKCS12PfxPdu.isMacValid); the scrypt parallelization parameter p in the PKCS#8 and PKCS#12 cost guards, which bounded only the cost parameter N and the block size r even though the scratch buffer scales with r times p, so the configured memory ceiling could be evaded entirely; the raw JCA PBKDF2 provider (org.bouncycastle.jcajce.provider.symmetric.PBEPBKDF2); and the bcrypt round count read from an encrypted OpenSSH v1 private key's own kdfoptions. Each now bounds the parameter before deriving, in line with the caps already applied elsewhere in the tree, with the OpenSSH round count configurable through the new org.bouncycastle.openssh.max_rounds property. This completes the bounding begun in 1.85 for the PKCS#8 / PBES2 decryptors (CVE-2026-15055). This issue also affects Bouncy Castle for Java LTS before 2.73.13, and Bouncy Castle for Java FIPS (BC-FJA) before bcpkix-fips 1.0.13 (1.0.X series), 2.0.13 (2.0.X series) and 2.1.13 (2.1.X series).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-93994 — Apache MINA SSHD: Repeated-publickey policy bypass on server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93994</link>
+<guid isPermaLink="false">CVE-2026-93994</guid>
+<pubDate>Wed, 30 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Apache MINA SSHD is a Java library for client-side and server-side SSH. SSH servers can be configured to require multi-authentication schemes, for instance two different public keys, not just one. In OpenSSH, this would be done by setting in sshd_config AuthenticationMethods "publickey,publickey". Apache MINA SSHD provides an equivalent configuration mechanism.
+
+
+
+
+In Apache MINA SSHD versions up to 2.19.0 and 3.0.0-M1 to 3.0.0-M5 the server code in component sshd-core does not enforce that the two public keys presented are different. A user can thus successfully authenticate with only one of the two key pairs required by presenting this single key twice. This is a partial authentication bypass.
+
+
+
+
+
+
+Users are recommended to upgrade to version 2.20.0 or 3.0.0-M6, which fix this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-94029 — Apache MINA SSHD: Memory exhaustion in SFTP v6 check-file-name/check-file-handle extension</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-94029</link>
+<guid isPermaLink="false">CVE-2026-94029</guid>
+<pubDate>Wed, 30 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Server-side memory exhaustion in Apache MINA SSHD 1.0.0 to 2.19.0 and 3.0.0-M1 to 3.0.0-M5, component sshd-sftp, in the SFTP v6 check-file-name/check-file-handle extension. Apache MINA SSHD is a Java library for client-side and server-side SSH.
+
+
+
+
+Using a very small "block size" (for instance 256, which is the minimum) on a huge file generates many (file size / block size) hashes. The resulting SFTP reply message was accumulated fully in memory server-side, which could, with a suitably large (possibly sparse) file exhaust the server-side memory, taking down the server.
+
+
+
+
+Users are recommended to upgrade to version 2.20.0 or 3.0.0-M6, which fix this issue by imposing a maximum limit on the size of the reply. Many SFTP implementations have a general limit on the size of SFTP messages anyway; typically 256kB as in OpenSSH or also in Apache MINA SSHD.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.5] CVE-2026-73281 — In ssh-agent in OpenSSH before 10.5, some operations can occur remotely but were intended to occur only locally, including operations that add tokens or use…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73281</link>
+<guid isPermaLink="false">CVE-2026-73281</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;In ssh-agent in OpenSSH before 10.5, some operations can occur remotely but were intended to occur only locally, including operations that add tokens or use keys. This is caused by misinteraction between agent locking and the session-bind@openssh.com extension.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.5] CVE-2026-73283 — In sshd in OpenSSH before 10.5, the restrict keyword (in authorized_keys) was supposed to be applicable to tunnel forwarding but was not.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73283</link>
+<guid isPermaLink="false">CVE-2026-73283</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;In sshd in OpenSSH before 10.5, the restrict keyword (in authorized_keys) was supposed to be applicable to tunnel forwarding but was not.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-73282 — In ssh in OpenSSH before 10.5, a use-after-free for realloc data can occur if a certain pair of remote-forwarding operations are concurrent.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73282</link>
+<guid isPermaLink="false">CVE-2026-73282</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;In ssh in OpenSSH before 10.5, a use-after-free for realloc data can occur if a certain pair of remote-forwarding operations are concurrent.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-0997 — De multiples vulnérabilités ont été découvertes dans OpenSSH.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-0997</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-0997</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans OpenSSH. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-35387 — Multiples vulnérabilités dans les produits HPE Aruba Networking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-35387</link>
+<guid isPermaLink="false">CVE-2026-35387</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-45695 — Kopia: Unauthenticated RCE via SSH ProxyCommand Injection when --insecure --without-password is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-45695</link>
+<guid isPermaLink="false">CVE-2026-45695</guid>
+<pubDate>Thu, 16 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, OpenSSH&lt;/p&gt;&lt;p&gt;Kopia is a cross-platform backup tool for Windows, macOS, and Linux with fast incremental backups, client-side end-to-end encryption, compression, and data deduplication. Prior to 0.23.0, Kopia's HTTP server started with --without-password accepts unauthenticated requests to /api/v1/repo/exists and forwards attacker-supplied SFTP storage configuration to blob.NewStorage, where externalSSH: true and sshArguments containing -oProxyCommand=&amp;lt;cmd&amp;gt; can cause exec.CommandContext("ssh") to invoke the command through OpenSSH. This issue is fixed in version 0.23.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-11525 — undici vulnerable to Set-Cookie SameSite attribute downgrade via permissive substring matching</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-11525</link>
+<guid isPermaLink="false">CVE-2026-11525</guid>
+<pubDate>Wed, 15 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-59998 — sshd in OpenSSH before 10.4 has an undocumented security-relevant behavior: GSSAPIStrictAcceptorCheck has no value if the server is in Windows Active Directory.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59998</link>
+<guid isPermaLink="false">CVE-2026-59998</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;sshd in OpenSSH before 10.4 has an undocumented security-relevant behavior: GSSAPIStrictAcceptorCheck has no value if the server is in Windows Active Directory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-60001 — sshd in OpenSSH before 10.4 does not always honor the minimum authentication delay.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60001</link>
+<guid isPermaLink="false">CVE-2026-60001</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;sshd in OpenSSH before 10.4 does not always honor the minimum authentication delay.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-59996 — scp in OpenSSH before 10.4 may place a file in the parent directory of an intended directory when the copy occurs between two remote destinations.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59996</link>
+<guid isPermaLink="false">CVE-2026-59996</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;scp in OpenSSH before 10.4 may place a file in the parent directory of an intended directory when the copy occurs between two remote destinations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-60000 — sshd in OpenSSH before 10.4 allows remote attackers to cause a denial of service (resource consumption from excessive authentication attempts) because MaxAut…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60000</link>
+<guid isPermaLink="false">CVE-2026-60000</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;sshd in OpenSSH before 10.4 allows remote attackers to cause a denial of service (resource consumption from excessive authentication attempts) because MaxAuthTries was mishandled for GSSAPIAuthentication.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-59997 — internal-sftp in sshd in OpenSSH before 10.4 recognizes only the first 9 command-line arguments, which can be important if a later command-line argument woul…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59997</link>
+<guid isPermaLink="false">CVE-2026-59997</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;internal-sftp in sshd in OpenSSH before 10.4 recognizes only the first 9 command-line arguments, which can be important if a later command-line argument would have helped to ensure the intended security properties of an SFTP connection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-59999 — In sshd in OpenSSH before 10.4, DisableForwarding=yes was supposed to take precedence over PermitTunnel=yes, but did not.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59999</link>
+<guid isPermaLink="false">CVE-2026-59999</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, OpenSSH&lt;/p&gt;&lt;p&gt;In sshd in OpenSSH before 10.4, DisableForwarding=yes was supposed to take precedence over PermitTunnel=yes, but did not.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-60002 — ssh in OpenSSH before 10.4 can have a use-after-free when a server changes its host key during a key re-exchange.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60002</link>
+<guid isPermaLink="false">CVE-2026-60002</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, OpenSSH&lt;/p&gt;&lt;p&gt;ssh in OpenSSH before 10.4 can have a use-after-free when a server changes its host key during a key re-exchange. (This outcome occurs only on the client side.)&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-59995 — sftp in OpenSSH before 10.4 does not properly constrain the location of downloaded files when "sftp server:/path ." is used with an attacker-controlled server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59995</link>
+<guid isPermaLink="false">CVE-2026-59995</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, OpenSSH&lt;/p&gt;&lt;p&gt;sftp in OpenSSH before 10.4 does not properly constrain the location of downloaded files when "sftp server:/path ." is used with an attacker-controlled server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-0836 — De multiples vulnérabilités ont été découvertes dans OpenSSH.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-0836</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-0836</guid>
+<pubDate>Mon, 06 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans OpenSSH. Certaines d'entre elles permettent à un attaquant de provoquer un contournement de la politique de sécurité, un déni de service et un problème de sécurité non spécifié par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-55655 — Openssh: local mitm of x11 forwarding via abstract unix socket pre-binding in red hat enterprise linux openssh client versions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55655</link>
+<guid isPermaLink="false">CVE-2026-55655</guid>
+<pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, OpenSSH&lt;/p&gt;&lt;p&gt;A flaw was found in OpenSSH. A local unprivileged attacker on a Linux client host can hijack client-side X11 forwarding connections. This is possible by pre-binding the preferred abstract X socket name when X11 forwarding is enabled and a local UNIX-domain X socket is used. A successful attack can compromise the confidentiality of forwarded X11 traffic, including sensitive window contents and input, and may allow some manipulation of the forwarded session.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-55654 — Openssh: heap out-of-bounds read in red hat enterprise linux versions of openssh gssapi indicator cleanup due to missing null sentinel termination</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55654</link>
+<guid isPermaLink="false">CVE-2026-55654</guid>
+<pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, OpenSSH&lt;/p&gt;&lt;p&gt;A flaw was found in OpenSSH. This vulnerability, a heap out-of-bounds read, occurs during the cleanup of GSSAPI (Generic Security Service Application Programming Interface) indicators when a trailing NULL termination is missing in the auth-indicators array. A remote attacker, under specific configurations involving GSSAPI authentication and a Kerberos environment, could exploit this to cause the SSH authentication path to crash or abort. This leads to a denial of service (DoS), impacting the availability of the SSH service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-55653 — Openssh: double free in red hat enterprise linux versions of openssh dh-gex client path during fips known-group validation leads to client-side denial of service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55653</link>
+<guid isPermaLink="false">CVE-2026-55653</guid>
+<pubDate>Tue, 23 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, OpenSSH&lt;/p&gt;&lt;p&gt;A flaw was found in OpenSSH. A malicious SSH server can exploit a double free vulnerability in the Diffie-Hellman Group Exchange (DH-GEX) client path. This occurs during FIPS (Federal Information Processing Standards) mode known-group validation when the client processes attacker-controlled DH-GEX group parameters. Successful exploitation leads to client-side process termination, resulting in a Denial of Service (DoS).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-35385 — In OpenSSH before 10.3, a file downloaded by scp may be installed setuid or setgid, an outcome contrary to some users' expectations, if the download is perfo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-35385</link>
+<guid isPermaLink="false">CVE-2026-35385</guid>
+<pubDate>Fri, 19 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, OpenSSH&lt;/p&gt;&lt;p&gt;In OpenSSH before 10.3, a file downloaded by scp may be installed setuid or setgid, an outcome contrary to some users' expectations, if the download is performed as root with -O (legacy scp protocol) and without -p (preserve mode).&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

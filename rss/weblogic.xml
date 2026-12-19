@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Oracle WebLogic Server</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/weblogic.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Oracle WebLogic Server</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.8] CVE-2026-127484 — Vulnerability in the Enterprise Manager for Fusion Middleware product of Oracle Enterprise Manager (component: Weblogic Discovery).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127484</link>
+<guid isPermaLink="false">CVE-2026-127484</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Enterprise Manager for Fusion Middleware product of Oracle Enterprise Manager (component: Weblogic Discovery).  Supported versions that are affected are 13.5 and  24.1. Easily exploitable vulnerability allows low privileged attacker with network access via HTTPS to compromise Enterprise Manager for Fusion Middleware.  Successful attacks of this vulnerability can result in takeover of Enterprise Manager for Fusion Middleware. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2021-44832 — Apache Log4j2 vulnerable to RCE via JDBC Appender when attacker controls configuration</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-44832</link>
+<guid isPermaLink="false">CVE-2021-44832</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server, Apache Log4j&lt;/p&gt;&lt;p&gt;Apache Log4j2 versions 2.0-beta7 through 2.17.0 (excluding security fix releases 2.3.2 and 2.12.4) are vulnerable to a remote code execution (RCE) attack when a configuration uses a JDBC Appender with a JNDI LDAP data source URI when an attacker has control of the target LDAP server. This issue is fixed by limiting JNDI data source names to the java protocol in Log4j2 versions 2.17.1, 2.12.4, and 2.3.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-91416 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91416</link>
+<guid isPermaLink="false">CVE-2026-91416</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).   The supported version that is affected is 12.2.1.4.0. Difficult to exploit vulnerability allows high privileged attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle WebLogic Server accessible data as well as  unauthorized access to critical data or complete access to all Oracle WebLogic Server accessible data. CVSS 3.1 Base Score 5.9 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-91583 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91583</link>
+<guid isPermaLink="false">CVE-2026-91583</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-91469 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91469</link>
+<guid isPermaLink="false">CVE-2026-91469</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle WebLogic Server accessible data as well as  unauthorized read access to a subset of Oracle WebLogic Server accessible data and unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle WebLogic Server. CVSS 3.1 Base Score 9.4 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-91456 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91456</link>
+<guid isPermaLink="false">CVE-2026-91456</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via SOAP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 10.0] CVE-2026-91569 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91569</link>
+<guid isPermaLink="false">CVE-2026-91569</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebLogic Server.  While the vulnerability is in Oracle WebLogic Server, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 10.0 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-91470 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91470</link>
+<guid isPermaLink="false">CVE-2026-91470</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-91585 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91585</link>
+<guid isPermaLink="false">CVE-2026-91585</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via TCP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-114862 — Vulnerability in the PeopleSoft Enterprise PeopleTools product of Oracle PeopleSoft (component: Weblogic).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114862</link>
+<guid isPermaLink="false">CVE-2026-114862</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the PeopleSoft Enterprise PeopleTools product of Oracle PeopleSoft (component: Weblogic).  Supported versions that are affected are 8.61-8.63. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise PeopleSoft Enterprise PeopleTools.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all PeopleSoft Enterprise PeopleTools accessible data as well as  unauthorized access to critical data or complete access to all PeopleSoft Enterprise PeopleTools accessible data. CVSS 3.1 Base Score 9.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-91570 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91570</link>
+<guid isPermaLink="false">CVE-2026-91570</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-87346 — Vulnerability in the Oracle HTTP Server product of Oracle Fusion Middleware (component: Oracle Weblogic Server Proxy Plug-in for Oracle HTTP Server).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-87346</link>
+<guid isPermaLink="false">CVE-2026-87346</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle HTTP Server product of Oracle Fusion Middleware (component: Oracle Weblogic Server Proxy Plug-in for Oracle HTTP Server).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Difficult to exploit vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle HTTP Server.  While the vulnerability is in Oracle HTTP Server, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle HTTP Server accessible data as well as  unauthorized access to critical data or complete access to all Oracle HTTP Server accessible data. CVSS 3.1 Base Score 8.7 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41838 — Spring Framework Predictable Session ID in WebSocket Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41838</link>
+<guid isPermaLink="false">CVE-2026-41838</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41852 — Spring Framework Arbitrary Method Invocation in SpEL Expressions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41852</link>
+<guid isPermaLink="false">CVE-2026-41852</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-87300 — Vulnerability in the Oracle Weblogic Server Proxy Plug-in product of Oracle Fusion Middleware (component: WebLogic Server Proxy Plug-In for Third-Party Web S…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-87300</link>
+<guid isPermaLink="false">CVE-2026-87300</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Weblogic Server Proxy Plug-in product of Oracle Fusion Middleware (component: WebLogic Server Proxy Plug-In for Third-Party Web Servers).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0 and  14.1.2.0.0. Difficult to exploit vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Weblogic Server Proxy Plug-in.  While the vulnerability is in Oracle Weblogic Server Proxy Plug-in, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Weblogic Server Proxy Plug-in accessible data as well as  unauthorized access to critical data or complete access to all Oracle Weblogic Server Proxy Plug-in accessible data. CVSS 3.1 Base Score 8.7 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-91323 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91323</link>
+<guid isPermaLink="false">CVE-2026-91323</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41855 — Spring Framework Unsafe Deserialization via Jackson JMS Converters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41855</link>
+<guid isPermaLink="false">CVE-2026-41855</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-87302 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-87302</link>
+<guid isPermaLink="false">CVE-2026-87302</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle WebLogic Server accessible data as well as  unauthorized access to critical data or complete access to all Oracle WebLogic Server accessible data. CVSS 3.1 Base Score 9.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-91502 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91502</link>
+<guid isPermaLink="false">CVE-2026-91502</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via TLS to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in  unauthorized update, insert or delete access to some of Oracle WebLogic Server accessible data as well as  unauthorized read access to a subset of Oracle WebLogic Server accessible data and unauthorized ability to cause a partial denial of service (partial DOS) of Oracle WebLogic Server. CVSS 3.1 Base Score 7.3 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41841 — Spring Framework Information Disclosure via Static Resource Cache in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41841</link>
+<guid isPermaLink="false">CVE-2026-41841</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-83379 — Vulnerability in the Oracle Weblogic Server Proxy Plug-in product of Oracle Fusion Middleware (component: WebLogic Server Proxy Plug-In for Third-Party Web S…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83379</link>
+<guid isPermaLink="false">CVE-2026-83379</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle Weblogic Server Proxy Plug-in product of Oracle Fusion Middleware (component: WebLogic Server Proxy Plug-In for Third-Party Web Servers).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0 and  14.1.2.0.0. Difficult to exploit vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle Weblogic Server Proxy Plug-in.  While the vulnerability is in Oracle Weblogic Server Proxy Plug-in, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle Weblogic Server Proxy Plug-in accessible data as well as  unauthorized access to critical data or complete access to all Oracle Weblogic Server Proxy Plug-in accessible data. CVSS 3.1 Base Score 8.7 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41839 — Spring Framework Escalation via Session Fixation in WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41839</link>
+<guid isPermaLink="false">CVE-2026-41839</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41850 — Spring Framework Algorithmic Denial of Service via SpEL Expressions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41850</link>
+<guid isPermaLink="false">CVE-2026-41850</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41845 — Spring Framework Cross-site Scripting via JavaScriptUtils</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41845</link>
+<guid isPermaLink="false">CVE-2026-41845</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41848 — Spring Framework Denial of Service via AntPathMatcher</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41848</link>
+<guid isPermaLink="false">CVE-2026-41848</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41854 — Spring Framework Server-Side Request Forgery via UriComponentsBuilder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41854</link>
+<guid isPermaLink="false">CVE-2026-41854</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41851 — Spring Framework Denial of Service via Unbounded Cache in SpEL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41851</link>
+<guid isPermaLink="false">CVE-2026-41851</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-101515 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Centralized Thirdparty Jars).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101515</link>
+<guid isPermaLink="false">CVE-2026-101515</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Centralized Thirdparty Jars).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Difficult to exploit vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle WebLogic Server accessible data. CVSS 3.1 Base Score 5.9 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41844 — Spring Framework Open Redirect in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41844</link>
+<guid isPermaLink="false">CVE-2026-41844</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41842 — Spring Framework Denial of Service via Versioned Resources in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41842</link>
+<guid isPermaLink="false">CVE-2026-41842</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41846 — Spring Framework Cross-site Scripting via JSP Form Tags</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41846</link>
+<guid isPermaLink="false">CVE-2026-41846</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41843 — Spring Framework Path Traversal via Versioned Static Resources in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41843</link>
+<guid isPermaLink="false">CVE-2026-41843</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-83399 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83399</link>
+<guid isPermaLink="false">CVE-2026-83399</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41840 — Multiples vulnérabilités dans Oracle Weblogic</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41840</link>
+<guid isPermaLink="false">CVE-2026-41840</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41853 — Spring Framework Multipart Request Smuggling in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41853</link>
+<guid isPermaLink="false">CVE-2026-41853</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Oracle WebLogic Server, Spring Framework&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2023-43622 — Apache HTTP Server: DoS in HTTP/2 with initial windows size 0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-43622</link>
+<guid isPermaLink="false">CVE-2023-43622</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server, Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 10.0] CVE-2026-83021 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Web Container).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83021</link>
+<guid isPermaLink="false">CVE-2026-83021</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Web Container).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle WebLogic Server.  While the vulnerability is in Oracle WebLogic Server, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 10.0 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-83038 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-83038</link>
+<guid isPermaLink="false">CVE-2026-83038</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: TopLink Integration).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle WebLogic Server.  While the vulnerability is in Oracle WebLogic Server, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-70757 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-70757</link>
+<guid isPermaLink="false">CVE-2026-70757</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-70748 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-70748</link>
+<guid isPermaLink="false">CVE-2026-70748</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-70756 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-70756</link>
+<guid isPermaLink="false">CVE-2026-70756</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 10.0] CVE-2026-21962 — Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in Improper Access Control Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21962</link>
+<guid isPermaLink="false">CVE-2026-21962</guid>
+<pubDate>Mon, 24 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle HTTP Server, Oracle Weblogic Server Proxy Plug-in product of Oracle Fusion Middleware (component: Weblogic Server Proxy Plug-in for Apache HTTP Server, Weblogic Server Proxy Plug-in for IIS).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTP to compromise Oracle HTTP Server, Oracle Weblogic Server Proxy Plug-in.  While the vulnerability is in Oracle HTTP Server, Oracle Weblogic Server Proxy Plug-in, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle HTTP Server, Oracle Weblogic Server Proxy Plug-in accessible data as well as  unauthorized access to critical data or complete access to all Oracle HTTP Server, Oracle Weblogic Server Proxy Plug-in accessible data. Note: Affected version for Weblogic Server Proxy Plug-in for IIS is 12.2.1.4.0 only. CVSS 3.1 Base Score 10.0 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2024-20931 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-20931</link>
+<guid isPermaLink="false">CVE-2024-20931</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0 and  14.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle WebLogic Server accessible data. CVSS 3.1 Base Score 7.5 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE] CVE-2023-21839 — Oracle WebLogic Server Unspecified Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-21839</link>
+<guid isPermaLink="false">CVE-2023-21839</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-60977 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: WLS Core Components).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60977</link>
+<guid isPermaLink="false">CVE-2026-60977</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: WLS Core Components).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0 and  14.1.2.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via RMI to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-60698 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60698</link>
+<guid isPermaLink="false">CVE-2026-60698</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-60672 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60672</link>
+<guid isPermaLink="false">CVE-2026-60672</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-60696 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60696</link>
+<guid isPermaLink="false">CVE-2026-60696</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-60679 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60679</link>
+<guid isPermaLink="false">CVE-2026-60679</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Difficult to exploit vulnerability allows low privileged attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 7.5 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-60702 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60702</link>
+<guid isPermaLink="false">CVE-2026-60702</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  While the vulnerability is in Oracle WebLogic Server, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 9.9 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-60699 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60699</link>
+<guid isPermaLink="false">CVE-2026-60699</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  While the vulnerability is in Oracle WebLogic Server, attacks may significantly impact additional products (scope change).  Successful attacks of this vulnerability can result in  unauthorized access to critical data or complete access to all Oracle WebLogic Server accessible data. CVSS 3.1 Base Score 8.6 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-60680 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60680</link>
+<guid isPermaLink="false">CVE-2026-60680</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all Oracle WebLogic Server accessible data and unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of Oracle WebLogic Server. CVSS 3.1 Base Score 8.1 (Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-60415 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60415</link>
+<guid isPermaLink="false">CVE-2026-60415</guid>
+<pubDate>Tue, 18 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0, 14.1.1.0.0, 14.1.2.0.0 and  15.1.1.0.0. Difficult to exploit vulnerability allows unauthenticated attacker with network access via T3, IIOP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 8.1 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34478 — Apache Log4j Core: Log injection in Rfc5424Layout due to silent configuration incompatibility</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34478</link>
+<guid isPermaLink="false">CVE-2026-34478</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, Oracle WebLogic Server, MySQL, Apache Log4j&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34480 — Apache Log4j Core: Silent log event loss in XmlLayout due to unescaped XML 1.0 forbidden characters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34480</link>
+<guid isPermaLink="false">CVE-2026-34480</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, Oracle WebLogic Server, MySQL, Apache Log4j&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34477 — Apache Log4j Core: verifyHostName attribute silently ignored in TLS configuration, allowing hostname verification bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34477</link>
+<guid isPermaLink="false">CVE-2026-34477</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, Oracle WebLogic Server, MySQL, Apache Log4j&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34481 — Apache Log4j JSON Template Layout: Improper serialization of non-finite floating-point values in JsonTemplateLayout</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34481</link>
+<guid isPermaLink="false">CVE-2026-34481</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, Oracle WebLogic Server, MySQL, Apache Log4j&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-5598 — Non-constant time comparisons risk private key leakage in FrodoKEM.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-5598</link>
+<guid isPermaLink="false">CVE-2026-5598</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server, Apache Log4j&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-7962 — Multiples vulnérabilités dans Oracle Database Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-7962</link>
+<guid isPermaLink="false">CVE-2025-7962</guid>
+<pubDate>Thu, 23 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server, Oracle Database&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-60207 — Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-60207</link>
+<guid isPermaLink="false">CVE-2026-60207</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Oracle WebLogic Server&lt;/p&gt;&lt;p&gt;Vulnerability in the Oracle WebLogic Server product of Oracle Fusion Middleware (component: Core).  Supported versions that are affected are 12.2.1.4.0 and  14.1.2.0.0. Easily exploitable vulnerability allows low privileged attacker with network access via HTTP to compromise Oracle WebLogic Server.  Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.1 Base Score 8.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

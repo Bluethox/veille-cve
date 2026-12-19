@@ -1,0 +1,773 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/postgresql.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant PostgreSQL</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 9.1] CVE-2026-153824 — Contournement de liaison de canal dans Eclipse Vert.x PostgreSQL Client</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153824</link>
+<guid isPermaLink="false">CVE-2026-153824</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Dans Eclipse Vert.x, l'option ChannelBinding.REQUIRE n'est pas appliquée en dehors du chemin d'authentification SCRAM dans le client PostgreSQL. Un attaquant en position d'homme du milieu (MitM) peut exploiter cette faille pour usurper l'identité du serveur PostgreSQL et obtenir le mot de passe en clair ou une réponse MD5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-151446 — Postgrex accepts AuthenticationOk without the SCRAM server signature when channel binding is required</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151446</link>
+<guid isPermaLink="false">CVE-2026-151446</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Missing Critical Step in Authentication vulnerability in elixir-ecto postgrex allows an attacker in the network path to impersonate a PostgreSQL server to a client that sets channel_binding: :require.
+
+When the server sends AuthenticationOk, Postgrex.Protocol.auth_recv/3 in lib/postgrex/protocol.ex checks only that the client selected SCRAM-SHA-256-PLUS. It does not check that the server sent AuthenticationSASLFinal and that Postgrex.SCRAM.verify_server/3 accepted the server signature. A server that answers the client final message with AuthenticationOk completes the handshake without proof that it knows the password verifier or the channel binding data. The client then sends its queries to that server and accepts the results. An application is affected when it relies on channel binding to authenticate the server, for example with ssl: [verify: :verify_none].
+
+This issue affects postgrex: from 0.23.0 before 0.23.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-122268 — PgCat leaks session state between clients when backend connection cleanup is skipped</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122268</link>
+<guid isPermaLink="false">CVE-2026-122268</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;In PgCat releases through 1.2.0, certain PostgreSQL client messages can end an authenticated client's handling while it holds a backend connection. PgCat may return that connection to the pool before completing cleanup. The next client in the same database and user pool can inherit an open transaction and session state, including role settings and prepared statements. An authenticated attacker can use this behavior to expose or alter data in applications that rely on session settings for tenant isolation. Both session and transaction pooling are affected. The issue was fixed in PgCat 1.2.1. Builds from the affected main branches that report version 1.3.0 are also vulnerable.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-145685 — PgBouncer stack buffer overflow in SCRAM client-final-message</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145685</link>
+<guid isPermaLink="false">CVE-2026-145685</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;The fix for CVE-2026-6665 in PgBouncer 1.25.2 was incomplete. A malicious PostgreSQL server that sends a SCRAM server-first-message with a long nonce can still cause a stack buffer overflow of up to 45 bytes in PgBouncer 1.25.2 through 1.26.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-150269 — PgCat client-declared message length allows authenticated memory-exhaustion denial of service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150269</link>
+<guid isPermaLink="false">CVE-2026-150269</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PgCat releases through 1.2.1 allocate memory based on a client-declared PostgreSQL message length before the message body arrives. A remote authenticated client can exhaust the pooler's memory and terminate sessions across all pools. Version 1.2.1 limits the declared length, but accepted lengths can still cause memory exhaustion. In releases through 1.2.0, pre-authentication message reads may also cause PgCat to abort on hosts with memory overcommit disabled or with a tight address-space limit. The advisory reports this pre-authentication variant as untested. Version 1.2.2 fixes the authenticated issue by growing the receive buffer as message bytes arrive.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-152713 — Denial of Service in symfony/ux-calendar-link via an Endless Loop When Folding Malformed UTF-8</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152713</link>
+<guid isPermaLink="false">CVE-2026-152713</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Malformed UTF-8 in the text of an event can make the pages that render its .ics link end with a fatal error. 74 consecutive UTF-8 continuation bytes (0x80 to 0xBF) in the title, description, location, URL or reminder description are enough. Each render then uses the whole memory_limit and about 3 seconds of CPU. When the text is stored, the page stays broken for every visitor until the event is fixed.
+
+IcsBuilder::fold() cuts the long lines of an ICS file with mb_strcut(). In a run of 74 or more continuation bytes, mb_strcut() returns an empty chunk. The loop then never advanced, and appended line breaks until PHP ran out of memory.
+
+Applications are not affected when malformed UTF-8 can't reach the event. For example, a Length constraint refuses it, and PostgreSQL or MySQL in strict mode refuse to store it.
+
+Malformed UTF-8 is now replaced before the line is folded.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-139965 — CPU exhaustion via a large decimal exponent in Postgrex numeric encoding</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139965</link>
+<guid isPermaLink="false">CVE-2026-139965</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Improper Validation of Specified Quantity in Input vulnerability in elixir-ecto postgrex allows an attacker to exhaust CPU time via a Decimal query parameter with a large exponent.
+
+Postgrex.Extensions.Numeric.encode_numeric/1 in lib/postgrex/extensions/numeric.ex computes the power of ten for the exponent and the full digit list of the value before it checks that the value fits a PostgreSQL numeric. The work grows quadratically with the exponent, and an out-of-range value raises DBConnection.EncodeError only after the work is done. An application is affected when it passes a Decimal struct with an attacker-controlled exponent as a query parameter. The parser of decimal 3.0 and later rejects such exponents, so the struct must come from an earlier decimal version or from code that builds the struct without the parser, such as a deserializer.
+
+This issue affects postgrex: from 0.13.0-rc.0 before 0.23.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-151726 — PdoSessionHandler Drops the TLS Options of PostgreSQL URLs, Sending the Password in Clear to an Attacker on the Network Path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151726</link>
+<guid isPermaLink="false">CVE-2026-151726</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PdoSessionHandler accepts a database URL, like the DATABASE_URL that Doctrine DBAL uses, and turns it into a PDO DSN. For PostgreSQL, it ignored the query string of the URL. The sslmode, sslrootcert, sslcert, sslkey, sslcrl and gssencmode options were then dropped silently. For example, pgsql://app:secret@db.example/app?sslmode=verify-full&amp;amp;sslrootcert=/etc/ca.pem became pgsql:host=db.example;dbname=app;.
+
+libpq then used its default mode, prefer. In this mode, libpq doesn't verify the certificate of the server, and connects without TLS when the server refuses TLS. An attacker on the network path between the application and PostgreSQL could refuse TLS or present any certificate. They then got the password of the database and could read and change the session data. Doctrine DBAL keeps these options for the same URL, so the connections of the application looked protected.
+
+Applications are affected when they configure PdoSessionHandler with a PostgreSQL URL that sets these options, for example with framework.session.handler_id: '%env(DATABASE_URL)%'.
+
+PdoSessionHandler now keeps the sslmode, sslrootcert, sslcert, sslkey, sslcrl and gssencmode options of PostgreSQL URLs, like Doctrine DBAL. A server that doesn't satisfy the requested mode now fails the connection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-143876 — One unstorable event drops a batch of AshAuthentication audit log entries</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143876</link>
+<guid isPermaLink="false">CVE-2026-143876</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Insufficient Logging vulnerability in team-alembic ash_authentication allows an unauthenticated attacker to keep authentication events, including failed sign-ins, out of the audit log.
+
+With write batching enabled, which is the default, AshAuthentication.AuditLogResource.Batcher wrote all queued audit events with one bulk create and cleared the queue whatever the result. An event the data layer refuses, such as a value containing a NUL byte on PostgreSQL, failed the whole insert, so every other event queued with it was lost. One such request per batch window erases the audit trail for that window. On 5.0 release candidates, strategies configured with brute_force_strategy {:audit_log, ...} count failed attempts from the audit log, so an attacker who knows a user's identity can keep guessing that user's one-time password or other code without being rate limited.
+
+This issue affects ash_authentication: from 4.12.0 before 4.15.4 and from 5.0.0-rc.0 before 5.0.0-rc.22.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-150649 — Letta through 0.16.8 Default PostgreSQL Superuser Credentials Exposed via compose.yaml</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150649</link>
+<guid isPermaLink="false">CVE-2026-150649</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify every tenant's agents, messages and secrets, and run OS commands via COPY FROM PROGRAM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-84983 — Hestia Control Panel: SQL Injection in Database Password</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84983</link>
+<guid isPermaLink="false">CVE-2026-84983</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Hestia Control Panel is a lightweight and powerful control panel for the modern web. Prior to 1.9.7, HestiaCP embeds an authenticated user's database password directly in single-quoted MySQL and PostgreSQL management statements in func/db.sh without escaping it for the target SQL dialect. A user who can invoke v-add-database or v-change-database-password, or use the database host password change operation, can terminate the password literal and inject additional statements that execute with the database administrator credentials, enabling cross-tenant database access or modification. This issue is fixed in version 1.9.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-136493 — PostgreSQL Anonymizer: a table owner can inject SQL into the masking queries through a TABLESAMPLE rule</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136493</link>
+<guid isPermaLink="false">CVE-2026-136493</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer contains a vulnerability that allows a user who owns a table, or a database, to inject arbitrary SQL into the masking queries and have it run with the privileges of the role that applies the masking rules. A table owner can declare a sampling rule with a security label such as `TABLESAMPLE BERNOULLI(10)`. The validation of this label only checks that it parses as a single statement; it does not enforce the `anon.restrict_to_trusted_schemas` protection and does not constrain the structure of the clause. An owner can therefore embed a function owned by the user inside the sampling arguments or the REPEATABLE clause, or extend the clause with a WHERE condition or a UNION that selects from an unrelated relation. The clause is inserted as-is into the masking queries, so the injected code runs when a privileged user applies static masking or when a masked role queries the table with transparent dynamic masking. This lets the owner execute a chosen function, or read the data that the masking role can read, as a confused deputy. The impact is limited to the privileges of the role that applies the masking rules, which cannot be a superuser while `anon.nosuperuser` is enabled (the default). The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-136492 — PostgreSQL Anonymizer: CREATE TABLE AS and SELECT INTO bypass dynamic masking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136492</link>
+<guid isPermaLink="false">CVE-2026-136492</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer contains a vulnerability that allows a masked role to read the authentic data when transparent dynamic masking is enabled. The query inside a CREATE TABLE AS, SELECT INTO or CREATE MATERIALIZED VIEW statement is not rewritten by the masking engine, so the new table contains the original values instead of the masked ones. This problem can be exploited by any masked user with the TEMPORARY privilege, which is granted to PUBLIC by default. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-136494 — PostgreSQL Anonymizer: any role can execute code as the superuser through the polymorphic pseudonymization functions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136494</link>
+<guid isPermaLink="false">CVE-2026-136494</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension. The eight anon.pseudo_*() pseudonymization functions are declared SECURITY DEFINER, are executable by PUBLIC, and accept a polymorphic seed argument of type ANYELEMENT. Inside the superuser security context, that seed is cast to text. A non-superuser can define a composite type and a cast to text backed by its own function in the temporary schema, then pass a value of that type to one of these functions, so that the attacker's cast function runs as the superuser. This bypasses the anon.nosuperuser and anon.restrict_to_trusted_schemas protections, which are only enforced in the masking engine. Exploitation requires that the fake-data tables have been loaded with anon.init(), the standard installation step for the pseudonymization functions. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-136496 — PostgreSQL Anonymizer: catalog masking rules only cover the default policy, leaking statistics and the salt under other policies</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136496</link>
+<guid isPermaLink="false">CVE-2026-136496</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer contains a vulnerability that exposes the statistics of masked columns and the secret salt to masked roles that use a non-default masking policy. The rules that mask the system catalogs are declared only for the default anon policy. When a deployment configures an additional masking policy through the anon.masking_policies setting and masks a role under it, that role is not covered by the catalog rules. It can read the raw statistics of the masked columns in pg_stats and pg_stats_ext, and the secret anon.salt in pg_db_role_setting, both of which are hidden from a role masked under the default policy. This re-exposes, for every non-default policy, the two information leaks that were fixed in PostgreSQL Anonymizer 3.3.0. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-136498 — PostgreSQL Anonymizer: privilege escalation to superuser via a pg_temp type shadowing an unqualified cast in SECURITY DEFINER functions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136498</link>
+<guid isPermaLink="false">CVE-2026-136498</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid(). Although these functions set an empty search_path, PostgreSQL still resolves types and relations in the session temporary schema (pg_temp) before anything else. Any user able to connect and create objects in pg_temp (granted to PUBLIC by default via the TEMPORARY privilege) can create a domain named pg_temp.bytea or pg_temp.text whose CHECK constraint runs arbitrary code; when the definer function evaluates the unqualified cast, that code runs with the privileges of the extension owner, allowing escalation to superuser. The issue is fixed in PostgreSQL Anonymizer 3.4.0 and later versions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136495 — PostgreSQL Anonymizer: masked roles can reach RESTRICTED functions through operators, CREATE TABLE AS and column defaults</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136495</link>
+<guid isPermaLink="false">CVE-2026-136495</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer contains a vulnerability that allows masked roles to run RESTRICTED functions, such as anon.hash(), which they are not supposed to call. With transparent dynamic masking enabled, the check that forbids a masked role from calling a RESTRICTED function only inspects ordinary function calls in the top-level query. A masked role can bypass it by calling the function through a user-defined operator, inside a CREATE TABLE AS statement, or through a column default evaluated by a DDL statement. A masked role can then collect pairs of seed and hash values to brute-force the secret salt offline, or hash candidate values to recover the original data of masked columns. This extends a similar issue, fixed in 3.2.3, where the same check could be bypassed through a sub-select. The problem is resolved in PostgreSQL Anonymizer 3.4.0 and later versions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-145791 — pgAdmin 4: A plain-format restore can run shell commands with an older psql</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145791</link>
+<guid isPermaLink="false">CVE-2026-145791</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;In server mode, pgAdmin restores a plain-format backup file by running psql on it. Since pgAdmin 4 version 9.11 it starts psql with the \restrict command, so that the file cannot use psql's meta-commands to run shell commands. psql releases before PostgreSQL 14.24, 15.19, 16.15, 17.11 and 18.6, and every PostgreSQL 13 release including the last one, 13.23, still expand backquotes in the argument of the \unrestrict command (PostgreSQL CVE-2026-18408). A crafted line in the file therefore ran a shell command before psql rejected the key. Development and pre-release builds of psql 19 are also affected.
+
+A user who may restore to a server in server mode could use this to run commands as the operating system account that runs pgAdmin. Which pgAdmin installations are affected depends on the psql binary that is used, not only on the pgAdmin version. The container images of the affected pgAdmin versions include PostgreSQL 13 client utilities, which will never be fixed, so a restore to a PostgreSQL 13 server used them. Installations that use a package of psql from a fixed release are not affected. Desktop mode is not affected, because the user runs their own file with their own account.
+
+The fix checks the version of psql before a plain-format restore in server mode and refuses to restore with one that lacks the fix, naming the versions to configure. A psql that reports no minor version, such as a development or release-candidate build, is refused. The PostgreSQL 13 utilities are removed from the container image, and PostgreSQL 13 servers use the default utilities of the newest version.
+
+The lower bound is the release in which pgAdmin began to rely on the \restrict command, determined by reading the source of each release, not by running it. Earlier versions used a different check for meta-commands, which this issue does not reach.
+
+This issue affects pgAdmin 4: from 9.11 before 9.20, when restoring with a psql release listed above.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-149457 — NocoDB 2026.06.1 before 2026.08.1 SSRF via Database Integration Host IPv6 Transition Addresses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149457</link>
+<guid isPermaLink="false">CVE-2026-149457</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, Microsoft SQL Server&lt;/p&gt;&lt;p&gt;NocoDB from 2026.06.1 before 2026.08.1 contains a server-side request forgery vulnerability that allows authenticated users to reach internal targets by supplying database integration hosts in NAT64, 6to4, or Teredo form. Attackers with integration configuration permission can bypass the externalDbSsrf.ts host guard in PostgreSQL, MySQL, and SQL Server integrations to connect to loopback services, internal databases, and cloud metadata endpoints.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-19496 — SQL injection via sort_by value and raw query-param keys in list filtering</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19496</link>
+<guid isPermaLink="false">CVE-2026-19496</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;A flaw was found in sources-api-go. An authenticated remote user can exploit a SQL injection vulnerability by injecting arbitrary SQL expressions through query parameter filtering. This can lead to unauthorized information disclosure of internal database fields, arbitrary PostgreSQL function execution, and denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-149020 — Positioned writes and catalog results go to another user's objects</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149020</link>
+<guid isPermaLink="false">CVE-2026-149020</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;For updatable cursors and the catalog functions, the driver reads table and schema names out of SQL text and builds its own queries from them. In several cases it reads a name differently from the server, or lets the search path choose what its query calls. Another database user can then receive the application's positioned writes, make the driver report their objects as the application's, or run their own code with the application's privileges.
+
+Positioned writes go to another user's table. In these cases SQLSetPos and SQLBulkOperations update, delete or insert rows in a table other than the one the cursor reads, and a trigger on that table runs with the application's privileges. Another user needs to be able to create a table of the right name in a schema on the search path. This happens when the FROM clause starts with a schema-qualified or quoted function call, a case that the fix for CVE-2026-136501 did not cover; when the table name is written as a Unicode identifier, U&amp;amp;"..."; when the statement contains a dollar-quoted constant, in which case text that an end user supplies inside a quoted value can choose the table; and when a partition or inheritance child of the cursor's table is renamed or dropped while the cursor is open.
+
+Positioned writes go to the wrong column. With an empty string constant '' or an array constructor in the select list, SQLSetPos writes a value into a neighbouring column. With Parse=1, the columns are also described in the wrong order, and a buffer bound with SQL_C_DEFAULT can overflow.
+
+Catalog queries run another user's code. The queries that the catalog functions send resolve some operators and functions through the search path. A role that can create objects in a schema on the application's search path can make its own code run with the application's privileges when the application calls a catalog function such as SQLColumns or SQLStatistics. When the application connects as a superuser, that role gets superuser rights. This is a case that the fix for CVE-2026-136506 did not cover.
+
+Catalog functions report another user's objects. When a catalog function finds no rows, the driver searches again with the names in lower case or in schema public. A user who can create a table there can make SQLPrimaryKeys, SQLColumns and other functions report their table for an existing table that has no key or no rows. SQLForeignKeys cut a long schema name with non-ASCII characters to 64 bytes, so it could answer for another user's schema of the shortened name. After SET ROLE or SET search_path, SQLPrimaryKeys, SQLStatistics and SQLForeignKeys kept using the schema that was current before the change.
+
+An application that writes through the reported table, or trusts its key, can then modify the other user's table.
+
+This is fixed in psqlODBC 18.00.0009.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-149019 — Regressions in the fixes released in 18.00.0007 and 18.00.0008</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149019</link>
+<guid isPermaLink="false">CVE-2026-149019</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Two releases of psqlODBC introduced or made reachable again five defects while fixing earlier ones. 18.00.0007 introduced the first two, and 18.00.0008 the other three.
+
+SQL injection with the BIG5 client encoding (18.00.0007 and 18.00.0008). With client encoding BIG5 and a database encoded in EUC_TW or MULE_INTERNAL, anyone who controls one bound string parameter, or one name passed to a catalog function such as SQLTables, can run SQL with the privileges of the application's database role. This affects statements whose parameters the driver writes into the SQL text itself: static and keyset cursors by default, and forward-only cursors with UseServerSidePrepare=0 or UseDeclareFetch=1. UTF8 databases are not affected. The fix for CVE-2026-136500 in 18.00.0007 introduced it.
+
+Out-of-bounds write after a failed backward scroll (18.00.0007 and 18.00.0008). With UseDeclareFetch=1, when the server answers a backward scroll with an unexpected row count, a later SQLBulkOperations or SQLSetPos with SQL_ADD writes past the end of a driver buffer. A hostile server, or the owner of a view the application reads, can cause it. The application can crash. The fix for CVE-2026-136514 in 18.00.0007 introduced it.
+
+Unterminated connection string from SQLDriverConnect (18.00.0008). When the completed connection string does not fit the application's output buffer, SQLDriverConnect can return it without a terminating NUL. On unixODBC, a Unicode application that uses the ANSI driver then gets bytes written past its buffer and can crash. Other applications read past the buffer. A user who can choose the length of their own password can cause it. The defect is older; 18.00.0008 made it reachable again.
+
+SQL injection when batched INSERTs are folded (18.00.0008). When an application executes an INSERT with a parameter array, 18.00.0008 folds the rows into one multi-row INSERT. For some statements that contain an ODBC {fn ...} escape, whoever supplies the value of one row can run SQL with the privileges of the application's database role.
+
+MSDTC commit hangs (18.00.0008, Windows only). When a connection enlisted in an MSDTC transaction loses its session and the application then disconnects it, the commit of the distributed transaction never returns. The other participants stay prepared and keep their locks until an administrator resolves the transaction. A dropped network connection, a server restart or pg_terminate_backend() is enough to cause it.
+
+This is fixed in psqlODBC 18.00.0009.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-149018 — SQL injection through values the driver puts into SQL text</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149018</link>
+<guid isPermaLink="false">CVE-2026-149018</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;In several places the driver writes values from the application or its users into SQL text or a connection string wrongly. Whoever supplies such a value can run SQL with the privileges of the application's database role, or change how the driver connects.
+
+Connection string injection with Big5 locales (systems other than Windows). In the zh_TW and zh_HK locales, whose names do not name their encoding, whoever supplies a braced value in a connection string, such as a password, can add connection keywords. Those can send the login to another server or run SQL through ConnSettings. The fix for CVE-2026-136507 missed this case.
+
+Connection keywords dropped after a NUL byte. When an application passes a NUL byte through inside a braced connection-string value, the driver drops every keyword after it, such as UID, Servername or SSLmode, without an error. An end user who supplies only the password can make the connection use a fallback account or connect without TLS. The fix for CVE-2026-136507 missed this case.
+
+SQL injection after a change of client encoding. The driver escapes values by the client encoding the session had at connect time. After the application changes it, with SET client_encoding, RESET ALL or DISCARD ALL, on a server with standard_conforming_strings off, a bound value or a catalog function argument can run SQL. This affects sessions that change between GBK, BIG5, UHC or GB18030 and UTF8.
+
+SQL injection with the SHIFT_JIS_2004 client encoding. With client encoding SHIFT_JIS_2004 and a UTF8 database, the server converts one character of SHIFT_JIS_2004 into an ASCII backslash, which the driver did not escape. On a server with standard_conforming_strings off and backslash_quote on, a bound value or a catalog function argument that holds this character can run SQL. With the default backslash_quote, the server refuses such a value or stores different text.
+
+SQL injection in escape string constants. In an application that writes E'...' string constants with backslash escapes into its SQL text, user text inside such a constant can be rewritten by the driver and run as SQL. The fix for CVE-2026-136502 missed this case.
+
+SQL injection through {fn convert()}. When a bound parameter is the first argument of an ODBC {fn convert(?, type)} escape, an end user who supplies only the bound value can run SQL. This affects statements whose parameters the driver writes into the SQL text: parameter arrays, UseDeclareFetch=1 or UseServerSidePrepare=0.
+
+SQL injection through SELECT @@IDENTITY. After an INSERT whose table name is written in some qualified forms, SELECT @@IDENTITY can pick up the column default of another table of the same name. Another role that can create a table on the search path can then make its own function run as the application's role. The fix for CVE-2026-136501 missed this case. Through the driver's cache of table information, SELECT @@IDENTITY can also run the column default of a table another user dropped, after the application creates one of the same name.
+
+SQL injection through a discarded output parameter. When the driver writes parameter values into a procedure call itself and leaves out an output parameter, a -- comment that ends in a comma on the line before it lets the next bound value run as SQL. The driver does this with UseServerSidePrepare=0, or with a parameter array on a forward-only, read-only statement.
+
+Long function names in {fn ...} escapes. The driver cut a function name in an ODBC {fn ...} escape to 64 bytes. Another database user who can create functions in that schema can plant a function under the shortened name, and it runs with the application's privileges.
+
+Long refcursor names. With FetchRefcursors=1 and UseDeclareFetch=1, a refcursor name of about 4 KB or more that a function returns changes the next query on the same statement handle, so a string parameter of that query can run as SQL.
+
+This is fixed in psqlODBC 18.00.0009.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-145349 — pldebugger missing authorization on debug-session attach allows SQL execution as another role</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145349</link>
+<guid isPermaLink="false">CVE-2026-145349</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;pldebugger before 1.11 is affected by a missing authorization vulnerability (CWE-862) in the path a debugger client uses to attach to a debug session. When the plugin_debugger library is loaded and a user is debugging a PL/pgSQL or SPL function, pldbg_attach_to_port() lets any database role attach to that session without checking which role it belongs to, and pldbg_deposit_value() then evaluates caller-supplied SQL expressions in the debugged backend. Because the pldbg_* functions are executable by PUBLIC by default, any authenticated role can take over another role's debug session and run SQL with that role's privileges, including superuser privileges when a superuser is debugging. Exploitation requires plugin_debugger in shared_preload_libraries, the pldbgapi extension installed, and a debug session in progress that the attacker attaches to before the legitimate debugger client. pldebugger is shipped as a server extension for EDB Postgres Advanced Server, EDB Postgres Extended Server and PostgreSQL. The issue is fixed in pldebugger 1.11, which rejects the attach unless the caller is the debugged role or a superuser, and adds pldbgapi extension version 1.2, which revokes EXECUTE on the pldbg_* functions from PUBLIC.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-146691 — eosphoros-ai DB-GPT RDBMS PostgreSQL Connector conn_postgresql.py table_simple_info information disclosure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146691</link>
+<guid isPermaLink="false">CVE-2026-146691</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.3. This affects the function table_simple_info of the file packages/dbgpt-ext/src/dbgpt_ext/datasource/rdbms/conn_postgresql.py of the component RDBMS PostgreSQL Connector. Performing a manipulation results in information disclosure. The attack may be initiated remotely. The exploit has been made public and could be used. The pull request to fix this issue awaits acceptance.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-146752 — Sleede Fab-manager 5.5.0 before 6.6.0 SQL Injection via Product Sort Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146752</link>
+<guid isPermaLink="false">CVE-2026-146752</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Sleede Fab-manager 5.5.0 before 6.6.0 contains an sql injection vulnerability that allows unauthenticated attackers to inject ORDER BY expressions via the sort parameter of GET /api/products. Attackers can perform boolean-based blind injection using CASE divide-by-zero expressions to read the PostgreSQL database, including bcrypt password hashes and Stripe and PayZen secrets.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-144683 — plv8 through 3.2.5 Denial of Service via GetJsonbValue Stack Allocation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144683</link>
+<guid isPermaLink="false">CVE-2026-144683</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;plv8 through 3.2.5 contains an unbounded stack allocation vulnerability in GetJsonbValue that allows low-privileged database roles to crash backends by passing large jsonb strings. Attackers can call any plv8 function with a jsonb string of tens of megabytes to overflow the stack and repeatedly restart the entire PostgreSQL cluster.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-144602 — pgRouting through 4.0.3 Denial of Service via pgr_turnRestrictedPath NULL Restriction Path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144602</link>
+<guid isPermaLink="false">CVE-2026-144602</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;pgRouting through 4.0.3 contains a NULL pointer dereference vulnerability in pgr_turnRestrictedPath that allows database users to crash the PostgreSQL backend by supplying restriction rows with NULL or empty path arrays. Attackers can influence the restrictions query so the Rule constructor calls back() and pop_back() on an empty vector, triggering a segmentation fault that terminates all sessions and forces crash recovery.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-142643 — Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142643</link>
+<guid isPermaLink="false">CVE-2026-142643</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, MariaDB&lt;/p&gt;&lt;p&gt;Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, The exists and unique validation rules passed integer and boolean values from the request unchanged to the database query. On MySQL and MariaDB, comparing a string column with an integer casts the column to a number. As a result, JSON input such as 0, false or [0] could satisfy a rule like required|exists:invites,code on a non-numeric string column without a valid value. An unauthenticated attacker who can submit JSON could bypass "must reference an existing record" checks. PostgreSQL and SQLite are not affected. Form-encoded input is always a string and is not affected. This issue is fixed in versions 13.43.0 and 12.73.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-142650 — Laravel: SQL Injection in Laravel PostgreSQL Query Grammar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142650</link>
+<guid isPermaLink="false">CVE-2026-142650</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Laravel is a web application framework. Prior to 13.24.0 and 12.67.0, Laravel's PostgreSQL Query Grammar does not escape embedded single quotes in JSON path attributes when compiling non-raw Query Builder APIs. A user-influenced JSON path / identifier segment can break out of the single-quoted SQL string literal context used by PostgreSQL JSON operators. This can lead to SQL structure injection and WHERE-condition manipulation when an application passes user-influenced JSON path input into affected Query Builder APIs. This issue is fixed in versions 13.24.0 and 12.67.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-142190 — Knex through 3.3.0 SQL Injection via unescaped enu() schema builder values</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142190</link>
+<guid isPermaLink="false">CVE-2026-142190</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Knex through 3.3.0 contains an sql injection vulnerability that allows attackers to inject SQL into DDL statements by supplying enum values containing single quotes to the enu() column method. Attackers can terminate the literal to neutralize SQLite CHECK constraints or execute stacked statements like DROP TABLE on PostgreSQL with the database connection's privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-140990 — In Eclipse BaSyx Go Components versions up to and including 1.1.5, ABAC-enabled deployments evaluate casts and comparisons of stored values in access rule fo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140990</link>
+<guid isPermaLink="false">CVE-2026-140990</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;In Eclipse BaSyx Go Components versions up to and including 1.1.5, ABAC-enabled deployments evaluate casts and comparisons of stored values in access rule formulas with PostgreSQL semantics instead of the XPath semantics that the AAS Query Language requires. Boolean casts accept spellings such as `yes`, `t` or `on`, strings are ordered by the database collation instead of by code point, and hex values are compared as text. In versions 1.1.0 to 1.1.5, number casts also accept `NaN`, `inf` and hexadecimal input, and a stored `NaN` satisfies every `$gt` and `$ge` comparison.
+
+
+
+If stored values come from a source that the rule author does not control, an authenticated caller can therefore read or modify resources whose values the access rules are meant to exclude, for example by storing `NaN` in a value that a rule compares with `$gt`.
+
+
+
+The issue is fixed in Eclipse BaSyx Go Components v1.1.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-140991 — Failed casts under $not grant access in ABAC formulas in Eclipse BaSyx Go Components</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140991</link>
+<guid isPermaLink="false">CVE-2026-140991</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;In Eclipse BaSyx Go Components versions 1.0.12 to 1.1.5, ABAC-enabled deployments treat a comparison on a related table, such as Submodel Elements, as false when a cast of the stored value fails or when a `$regex` pattern taken from a stored value or claim is rejected by PostgreSQL. Under `$not`, such a comparison makes the rule allow the resource, although the AAS Query Language requires a failed cast to exclude the candidate. `$hexCast` of a field also compares the stored text without normalizing it, so `16#0a` does not equal `16#0A`.
+
+
+
+A rule such as "every Submodel except those whose `Code` is `16#0A`" therefore allows Submodels whose `Code` is stored as `16#0a`, and a rule that excludes a numeric value allows Submodels whose value cannot be cast to a number. An authenticated caller can therefore read, and where the rule grants it modify, resources that the access rules are meant to deny.
+
+
+
+The issue is fixed in Eclipse BaSyx Go Components v1.1.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-142224 — DBHub 1.1.0 before 1.6.1 Validation Bypass via explain_sql ANALYSE Keyword</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142224</link>
+<guid isPermaLink="false">CVE-2026-142224</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;DBHub 1.1.0 before 1.6.1 contains a validation bypass in the explain_sql tool that allows MCP clients to execute statements instead of only planning them. Attackers can submit ANALYSE SELECT or (ANALYSE) SELECT input to run arbitrary read-only queries and functions like pg_sleep against PostgreSQL sources.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-76091 — go-base: Race condition allows reuse of passwordless login tokens</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76091</link>
+<guid isPermaLink="false">CVE-2026-76091</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;go-base is a Go RESTful API Boilerplate template with JWT Authentication, backed by PostgreSQL. Prior to version 2026-07-09, the passwordless login flow allows a single login token to be redeemed more than once when concurrent requests submit the same token at nearly the same time. A magic-link login token is expected to be single-use. However, the application checks the token and deletes it in separate lock operations. This creates a race condition where multiple requests can validate the same token before it is removed. As a result, one magic-link login token can create multiple valid authenticated sessions. This issue has been patched in version 2026-07-09.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-139820 — Relative path traversal in AWS postgresql-logfdw</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139820</link>
+<guid isPermaLink="false">CVE-2026-139820</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Relative path traversal in the foreign table file name validation in the AWS postgresql-logfdw (log_fdw) extension before version 1.5 allows an authenticated non-superuser user who has been granted log_fdw privileges to read files outside the configured log directory via a crafted foreign table file name. The user can only read files that the database server process has permission to read.
+
+
+
+To remediate this issue, users should upgrade to version 1.5 or later and recreate or alter any foreign table whose file name is not a plain file name in the log directory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-107690 — SQL Injection via Sort Parameter in Cloud Native Coverity (CNC)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107690</link>
+<guid isPermaLink="false">CVE-2026-107690</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in Black Duck Cloud Native Coverity (CNC) allows an authenticated user to read arbitrary data from the application database via the user and group listing sort parameter (the SOAP sortField element on the configuration web service, and the REST sortColumn parameter on /api/v2/users and /api/v2/groups), which is evaluated as a JPQL expression.
+
+
+
+CNC uses a managed PostgreSQL database in which the application role is not a superuser and cannot access the host filesystem, so the impact is limited to disclosure of database contents (including credential hashes); remote code execution is not reachable.
+
+
+
+The read capability is complete (any database content is reachable), but data is returned through a rate-limited, chunked error-oracle (an integer-cast error that reflects roughly one value per request), so bulk extraction is slow and generates a high volume of database errors that make it readily detectable; targeted reads of a specific value are inexpensive.
+
+
+
+In the default configuration the affected operations require an administrative role (Manage users and groups); enabling the legacy SOAP web services (the unsupported.ws.oldversions.enable setting) exposes the same injection to any authenticated user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-107691 — SQL Injection via Sort Parameter in Coverity Connect</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107691</link>
+<guid isPermaLink="false">CVE-2026-107691</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in Black Duck Coverity Connect allows an authenticated user to execute arbitrary SQL, and on a default installation to achieve remote code execution, via the user and group listing sort parameter (the SOAP sortField element on the configuration web service, and the REST sortColumn parameter on /api/v2/users and /api/v2/groups), which is evaluated as a JPQL expression.
+
+
+
+On a default installation the embedded PostgreSQL database role is a superuser, so the injection can read and write files on the host and run code as the service account.
+
+
+
+In the default configuration the affected operations require an administrative role (Manage users and groups); enabling the legacy SOAP web services (the unsupported.ws.oldversions.enable setting) exposes the same injection to any authenticated user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2026-138405 — Debug log records the database password under several spellings of the keyword, and the length of masked passwords</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138405</link>
+<guid isPermaLink="false">CVE-2026-138405</guid>
+<pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Before psqlODBC writes a connection string to its debug log, it masks the password. It masked only a keyword written exactly as PWD or Password. A password given under " PWD", "PWD ", "Passwd" or "sslpassword" went into the log unmasked. The log line for each keyword also showed the value of any keyword the driver does not recognise, so a password under a misspelled keyword was logged as well.
+
+A masked secret was replaced one character at a time, so the log showed the length of the password, and of each secret in pqopt.
+
+CVE-2026-136504 covers two other ways the password reached the log: the setup dialog's Test button and the Unicode connect functions logged the connection string before it was masked. That is fixed in 18.00.0007. The faults described here are in the masking itself, and they remain in 18.00.0007.
+
+The debug log is off by default, and only an administrator turns it on with the Debug setting. Only someone who later reads the log sees the password, which in practice means a log attached to a bug report or sent to support.
+
+Versions up to and including psqlODBC 18.00.0007 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-138404 — Another local user can read the driver's log files or make it write into the victim's own files (incomplete fix for CVE-2026-120066)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138404</link>
+<guid isPermaLink="false">CVE-2026-138404</guid>
+<pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;With Debug or CommLog on, psqlODBC writes its log files to a shared directory under predictable names. By default that is /tmp on Unix-like systems and C:\ on Windows, and each file name holds the process ID. The logs hold SQL text, data and connection details.
+
+On Unix-like systems, the fix for CVE-2026-120066 in 18.00.0006 made the driver refuse a symbolic link at the log path. It used an existing file only if it was a regular file owned by the user running the application. It did not check whether the file had other hard links. So another local user could create a hard link at the log path to a file the victim owns. The link passed every check, and the driver appended its log to the victim's file. A FIFO at the log path is a second case, which CVE-2026-120066 did not cover: opening it blocked the application until another process read from it.
+
+On Windows, the fix for CVE-2026-120066 did not apply, and the driver opened the log file without any of these checks. A log file created in C:\ by a service or an elevated process got that directory's permissions, which let other local users read it. In a log directory created under C:\ with default permissions, they could also modify it. A file that another user had already created at the log path was used as it was. The MSDTC log in C:\ or C:\pgdtclog was opened the same way.
+
+Debug and CommLog are off by default, and only an administrator turns them on.
+
+Versions up to and including psqlODBC 18.00.0007 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-138406 — Another local user's pgenlist.dll runs in the application</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138406</link>
+<guid isPermaLink="false">CVE-2026-138406</guid>
+<pubDate>Sun, 29 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC uses pgenlist.dll, which is installed with the driver, for MSDTC enlistment. It loads the DLL the first time an application enlists. On builds made with Visual C++ 14 or later, it loaded the DLL by name, not by its path. Windows then searched the application's directory, the current directory and the directories on PATH, and none of them is where the driver installs pgenlist.dll.
+
+So another local user who could write to one of those directories could put their own pgenlist.dll there. The next time the application enlisted in MSDTC, that DLL's code ran in the application, under the application's account. On a server, that account can have more privileges than the attacker's own.
+
+An application that never sets SQL_ATTR_ENLIST_IN_DTC does not load pgenlist.dll and is unaffected. Only the Windows builds of the driver use pgenlist.dll.
+
+Versions up to and including psqlODBC 18.00.0007 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-138032 — WhoDB 0.88.0 before 0.132.0 MCP Read-Only Bypass via Server-Side File Writes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138032</link>
+<guid isPermaLink="false">CVE-2026-138032</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;WhoDB from 0.88.0 before 0.132.0 contains an access control bypass in the MCP whodb_query tool, letting callers run file-writing statements without approval because the sqlguard keyword classifier omits INTO, OUTFILE and DUMPFILE. MCP clients or prompt-injected models can execute PostgreSQL lo_export or MySQL SELECT INTO OUTFILE to create files on the database host and create tables, bypassing confirmation and read-only modes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-137547 — Coder from 2.39.0 before 2.39.1 Database Password Exposure via API Errors</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137547</link>
+<guid isPermaLink="false">CVE-2026-137547</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Coder before 2.29.27, 2.30.0 before 2.34.19, 2.35.0 before 2.37.11, 2.38.0 before 2.38.7, and 2.39.0 before 2.39.1 returns database connection errors containing a temporary AWS IAM database password in API key middleware responses. During database connection failures, unauthenticated attackers can send a well-formed but invalid API key to obtain the password and access the PostgreSQL database for 15 minutes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-136507 — Connection string injection in SQLDriverConnect and the MSDTC XA open string</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136507</link>
+<guid isPermaLink="false">CVE-2026-136507</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC parsed and built connection strings in ways that let a value end early:
+
+- In a braced value, such as PWD={…}, a trailing byte 0x7d of a GBK, Big5 or SJIS character was taken for the closing brace.
+- A braced value that ended right after an escaped }} was not reported as unterminated, and its contents were parsed as further keywords.
+- SQLConnectW(), SQLDriverConnectW() and SQLBrowseConnectW() cut a connection string whose UTF-8 form is longer than 32767 bytes, which changes how the rest of it is parsed.
+- On Windows with MSDTC, the password and user name were put into the XA open string without escaping, and the XA library copied each item of that string into a 64-byte stack buffer.
+- Percent-encoding a long password wrote one byte past a 4096-byte stack buffer.
+
+An end user who supplies a password, or another value the application puts into the connection string, can set other connection keywords, for example to connect the application to a server of their choosing. The MSDTC case can also overflow a stack buffer in the process that loads the XA library.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-136510 — Statement after an abandoned parameter array sends the abandoned batch's rows instead of its own</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136510</link>
+<guid isPermaLink="false">CVE-2026-136510</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;A parameter-array execution that fails part-way leaves the rows it has already
+queued on the statement handle, and the next execution on that handle sends
+them. After a data-at-execution batch is abandoned, by SQLCancel or a
+rejected SQLPutData, the next SQLExecDirect sends the failed batch's rows
+and returns SQL_SUCCESS without sending its own statement.
+
+So an application that logs the failure on the same handle has its log entry
+turned into a silent no-op, while rows it was told had failed are stored. An
+end user who controls one value in an application's array insert can arrange
+both halves of that.
+
+A second route needs no data-at-execution parameter: when building a later row
+fails in parameter conversion, the queued rows go to the server ahead of the
+next parameter array on the handle, inside whatever transaction and session
+settings are current by then. One variant also writes past the end of a shorter
+SQL_ATTR_PARAM_STATUS_PTR array supplied by the next statement.
+
+The statements that run are the application's own, correctly quoted; no SQL
+text comes from outside.
+
+Versions from psqlODBC 12.02.0000, which introduced batched parameter-array
+execution, up to and including 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-136499 — Driver sends application memory to the server or returns it to the caller</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136499</link>
+<guid isPermaLink="false">CVE-2026-136499</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC read memory it had not written, or memory past the end of an application buffer, and sent it to the server or returned it to the application:
+
+- Text bound as SQL_C_CHAR to a large-object parameter was read past the end of the application's buffer, and the extra bytes were stored in the large object.
+- After a fetch truncated a long bytea or large-object value, positioned updates and inserts read past the bound buffer and wrote that memory into the row.
+- Hex text with a NUL byte, bound to a binary parameter with an explicit length, sent uninitialised heap memory as the parameter value.
+- With RowVersioning=1, SQLColumns() on a table that does not exist returned uninitialised stack memory as the schema and table names.
+- With UseDeclareFetch=1, bookmarks of updatable block cursors contained uninitialised heap memory, and a malformed ctid from the server sent stale heap bytes in positioned updates and deletes.
+- With UseServerSidePrepare=0, calling SQLNumResultCols(), SQLDescribeCol() or SQLColAttribute() on a prepared statement before SQLExecute() read the application's bound parameter buffers and sent their current contents to the server as literals, although ODBC lets the application fill those buffers after the describe.
+- The driver named the prepared statements, savepoints, cursors and keyset plans it creates on the server after the heap addresses of its own objects, so the server, or anyone reading an unencrypted connection, learned exact heap addresses inside the client.
+
+Depending on the case, an end user who supplies a parameter value, a database user who stores a long value in a row, or a hostile server can obtain memory of the application process, which may hold data of other users or credentials.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-136502 — SQL injection and redirected writes because the driver reads SQL text differently from the server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136502</link>
+<guid isPermaLink="false">CVE-2026-136502</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC scans statement text itself to substitute parameters, translate ODBC escapes, join batched statements and rewrite queries for updatable cursors. Where it read the text differently from the server, text the driver took for data ran as SQL, or a positioned write went to another table:
+
+- An escape string constant written e'…' in lower case was not recognised as one, and '…' after a keyword ending in E, as in LIKE'…', was taken for one.
+- A } inside a quoted literal ended an ODBC {d …}, {t …}, {ts …} or {escape …} sequence.
+- Dollar-quote tags containing _ were not recognised, and an identifier starting with _ followed by $, such as _$$, was taken for the start of a dollar quote, so a parameter marker inside a literal was substituted.
+- A trailing -- comment in one statement of a batched parameter array swallowed the next statement.
+- Comments, literals longer than 255 bytes and escape strings were misread when the driver located the FROM and WHERE clauses of a query for an updatable cursor, and the text copied into the cursor's own queries could include SQL from inside a literal.
+- A table name containing $ was cut at the $, and a quoted table name starting with , or ; ended the table list, so positioned updates, inserts and deletes went to another table.
+- An integer parameter with an embedded NUL byte cut the query short.
+- /*/ was taken for a comment that opens and closes, while the server reads it as one that only opens.
+- ConnSettings was split at every semicolon, including one inside a quoted literal, so an application that puts an end user's value into a SET command there ran the rest of the value as SQL at connect time.
+
+An end user who controls text the application puts into a statement, or a parameter value, can run SQL with the rights of the application's database role. A database user who can create a table with a crafted name can redirect another user's positioned writes to a table of their choosing.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-136511 — An SSLmode value written with capitals or braces connects without TLS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136511</link>
+<guid isPermaLink="false">CVE-2026-136511</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC mapped an SSLmode value in a connection string that it did not recognise, such as SSLmode=Require, SSLmode=Verify-Full, SSLmode={require} or SSLmode={verify-full}, to disable. SQLDriverConnect() then returned SQL_SUCCESS with no diagnostic, and the connection was not encrypted.
+
+An attacker on the network path of such a connection can read and change its traffic.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2026-136504 — Debug log records the database password in clear text</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136504</link>
+<guid isPermaLink="false">CVE-2026-136504</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;With the driver's debug log (MyLog) turned on, two paths write the database
+password to the log in clear text, both beside a line where the driver's own
+redaction masks it as PWD=xxxxx:
+
+- Pressing "Test" in the Windows data source setup dialog (psqlsetup.dll)
+  logs the whole connection string, which carries PWD= percent-encoded,
+  which is reversible, and any password= or sslpassword= inside pqopt.
+- The Unicode connect functions SQLDriverConnectW, SQLConnectW and
+  SQLBrowseConnectW log their arguments as they convert them between UTF-16
+  and UTF-8, before the masking happens. The ANSI entry points are unaffected.
+
+Turning the log on takes an administrator, and MyLog is off by default. The
+exposure is the person who later reads the log, which in practice means a log
+attached to a bug report or handed to support. Making that safe is the purpose
+of the driver's redaction, and these two sites bypassed it.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.6] CVE-2026-136513 — Another local user can redirect log files (incomplete fix for CVE-2026-120066)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136513</link>
+<guid isPermaLink="false">CVE-2026-136513</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;When Debug or CommLog is enabled and the log directory cannot be used, psqlODBC falls back to a directory under the user's home directory. It wrote that path with an unexpanded ~, which is resolved relative to the process's current directory. Another local user who controls a directory on that path can make the driver create the victim's mylog_*.log and psqlodbc_*.log files in any directory the victim can write to, or leave the victim's process blocked in open().
+
+This completes the fix for CVE-2026-120066 in 18.00.0006.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-136501 — Positioned writes go to another user's table through name and case matching</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136501</link>
+<guid isPermaLink="false">CVE-2026-136501</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;To build positioned updates and to describe columns, psqlODBC matches the names in a statement against the catalog. Where it matched differently from the server, it used another table or column:
+
+- Table and schema names were compared case-insensitively in its column-information cache, so users could be taken for another user's "Users", and the driver then evaluated that table's column default to answer @@IDENTITY.
+- In FROM ONLY t, ONLY was taken for the table name.
+- Column names were compared case-insensitively, so with Parse=1 the type of another column could decide the size of the application's buffer, which a fetch then overflowed.
+- In a database whose encoding is single-byte, such as LATIN1 or SQL_ASCII, the server folds the accented letters of an unquoted name by its own locale, while the driver folded only A-Z, so ÉTAT could be taken for another user's "État" instead of état.
+- On systems other than Windows, in a Turkish or Azeri locale, an unquoted I was not folded to i, and keywords and ODBC function names did not match.
+- Without a schema name, SQLSpecialColumns() could report the key columns of another user's same-named temporary table, and SQLPrimaryKeys() could take another user's index named &amp;lt;table&amp;gt;_pkey for the primary key of a table without one.
+- After search_path changed other than through a plain SET statement, positioned writes went to the same-named table in the previously current schema.
+- SQLBulkOperations() trusted the ctid stored inside a variable-length bookmark handed back by the application, and ignored the WHERE clause that restricted the cursor, so a forged bookmark read, updated or deleted any row of the cursor's table.
+
+A database user who can create a table in a schema on another user's search_path can redirect that user's positioned updates, inserts and deletes to a table of their choosing, where they run with the victim's rights, or run an expression of their choosing under the victim's role.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-136514 — Another database user can crash applications by changing a table they own</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136514</link>
+<guid isPermaLink="false">CVE-2026-136514</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC assumed that a table it reads keeps the definition it had when the statement was described or parsed. A database user who owns a table or view another user's application reads can crash that application, with an honest server and default options, in these cases:
+
+- Columns dropped or added in another session while the application updates rows through an updatable cursor, or describes the columns with Parse=1.
+- A view whose ctid is NULL, read through an updatable cursor, which writes past the row cache, and a view with a volatile filter scrolled backward with UseDeclareFetch=1.
+- Rows added through an updatable cursor to a table with child tables or partitions.
+- A column whose type is named lo, written with data-at-execution parameters.
+- A DROP TABLE or ALTER TABLE on the connection while another statement still uses the table's column information.
+- NULL key columns in rows the driver re-reads for an updatable cursor.
+- A function called with more output parameters than its result has columns.
+- SQLTables() and SQLTablesW() dereferenced NULL when called with empty strings for the catalog, schema and table names together with a NULL TableType, which kills the process that loaded the driver and every session it serves.
+
+The demonstrated results are crashes; one case writes past a heap buffer, but code execution has not been demonstrated.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136512 — Buffer overflows when a converted value does not fit the application's buffer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136512</link>
+<guid isPermaLink="false">CVE-2026-136512</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;With SQL_C_DEFAULT, the C type of a bound column or parameter follows its SQL type. An application sizes its buffer from the type it was told when it described the statement. When the column had another type at fetch time, because the server reported another type, the table was altered, or an output parameter's result column had another type, psqlODBC wrote the larger type into the smaller buffer: 12 bytes past a 4-byte buffer for a uuid, and more in multi-row fetches, where the driver also steps through the array by the larger size.
+
+Other conversions wrote past the application's buffer as well:
+
+- With Int8As set to a smaller type, an int8 column fetched as SQL_C_DEFAULT was still written as 8 bytes.
+- An int2vector column fetched as SQL_C_DEFAULT returned unterminated binary data instead of text.
+- An output parameter that the application discards by binding a NULL buffer overflowed a stack buffer in the driver.
+- SQLGetData() with BufferLength 0 on a column the driver reads as a large object wrote a NUL byte past the buffer.
+- Adding a row with SQLBulkOperations(SQL_ADD) on a static updatable cursor before the first fetch, then changing that row, rolling back and fetching it, made the keyset index arithmetic free a pointer that was never allocated and corrupt the heap.
+
+This can be triggered by a hostile or compromised server, or anyone on the network path of a connection that does not use sslmode=verify-full (the default is disable), and by the owner of a table the application reads.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136515 — Memory corruption and crashes when the driver rewrites statements for cursors and escapes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136515</link>
+<guid isPermaLink="false">CVE-2026-136515</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC rewrites statement text for keyset-driven cursors and ODBC escapes using positions it found in the text. These positions could lie outside the text or describe another statement:
+
+- After SQLExecDirect() failed on a statement handle, the FROM and WHERE positions of the failed statement were applied to the next, shorter statement on that handle.
+- The parser could record a FROM position with no text after it, and the rewrite then copied a negative length.
+- An {fn …} escape whose arguments contain FOR UPDATE, ; or INTO … FROM made the driver remove a cursor prefix from the wrong buffer.
+- {fn CONVERT(?, …)} with an output parameter produced a negative argument length.
+- An unclosed {fn …} escape made the driver read past the statement, and a few thousand nested ones exhausted the stack.
+- Translating @@identity in long statement text read an uninitialised pointer, and {? = call …} with nothing bound for the return value dereferenced NULL.
+
+Whoever supplies the text of a statement that an application opens on a keyset-driven or dynamic cursor with a concurrency other than read-only, or calls with an output parameter, can corrupt the application's heap and end it. That includes the users of query tools, report builders and other applications that run SQL their users type. Code execution has not been demonstrated.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136509 — Driver does not check that server replies match the queries it sent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136509</link>
+<guid isPermaLink="false">CVE-2026-136509</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC did not check that a server reply matches the query it sent: that a FETCH returns no more rows than it asked for, that each row has the described number of columns, that one query produces one result, and that a COPY, a transaction or the connection ends where the protocol says. By sending replies that do not match, a hostile or compromised server, or anyone on the network path of a connection that does not use sslmode=verify-full (the default is disable) can corrupt memory in the application:
+
+- A FETCH reply with more rows than requested overflows the row cache.
+- Extra results in reply to a FETCH, or to the queries of a keyset-driven cursor, are freed while still in use.
+- A key query of a keyset-driven cursor answered with extra columns, or a re-read row with fewer columns, overflows the row cache.
+- Replies without columns or rows, or with NULL values, to the driver's internal queries at connect time and in catalog functions are dereferenced.
+- A malformed relacl value in SQLTablePrivileges() makes the driver write past a buffer.
+- On Windows with MSDTC, a long transaction name returned by the server overflows a buffer during recovery.
+- Values in replies to the driver's internal queries are used without checking their range: an empty column name, a parameter count, a large-object size, a function's or trigger's argument count, and a result of exactly 32767 columns. They are dereferenced, read past, returned to the application or sent back to the server as stack memory, or make the driver loop forever.
+- A reply that ends a COPY, the connection or the transaction at an unexpected point leaves freed results, keysets or table information in use: a CopyOutResponse followed by a lost connection, a ROLLBACK command tag under UseDeclareFetch=1, or a lost connection while a cursor with positioned updates is closed. Eight extra bytes in a reply also make the driver wait forever for a COPY to end.
+- On Windows, a start-up reply without client_encoding crashes the driver, and with MSDTC a failed connection makes the XA library use a connection it has already freed.
+- An error message ending in the first byte of a multibyte character leaves the SQLSTATE returned by SQLGetDiagRecW() unterminated.
+- When a string value did not fit the application's buffer, eight Unicode entry points filled the buffer and wrote no null terminator, so a caller that reads to the terminator, as ODBC allows, read past the end of its own buffer.
+
+This continues the fixes for CVE-2026-120058 and CVE-2026-120060, which covered other replies. The demonstrated results are crashes and heap corruption; code execution has not been demonstrated.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136506 — SQL injection through names the driver puts into its own queries</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136506</link>
+<guid isPermaLink="false">CVE-2026-136506</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC builds queries of its own from names, and put these names into them without escaping or qualification:
+
+- the database name in SQLForeignKeys();
+- the current schema name in catalog functions;
+- the table name in the currtid2() call that re-reads rows of updatable cursors;
+- column names in the inserts and updates of SQLSetPos() and SQLBulkOperations();
+- cursor names set with SQLSetCursorName() or returned as refcursors (FetchRefcursors=1);
+- parameter names (SQL_DESC_NAME) in procedure calls;
+- the = operator in an OID comparison in SQLColumns(), which the server resolves through search_path.
+
+The column names of the fourth item are a variant of CVE-2026-120065 (GHSA-9cg8-r57h-h6jj). The fix for that advisory, in 18.00.0006, doubles " in the stored row-identifier name, which the keyset queries and the WHERE clause of the positioned statements use. The column names that SQLSetPos() and SQLBulkOperations() put into the SET list of their UPDATE and into the column list of their SQL_ADD INSERT come from the catalog and were not covered by it, so a driver patched to 18.00.0006 is still affected by this one.
+
+A database user who can create a database, schema, table, column or operator with a crafted name, or an end user who supplies a cursor or parameter name to the application, can run SQL with the rights of the application's database role.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-136508 — MSDTC connections drop the connection's TLS and channel binding settings</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136508</link>
+<guid isPermaLink="false">CVE-2026-136508</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;On Windows, when a connection takes part in a distributed transaction, psqlODBC and its XA library open further connections of their own to finish the transaction. These connections did not keep the security settings of the application's connection:
+
+- When the XA library's first connection attempt failed, it tried again with sslmode=allow, even for a data source configured with sslmode=verify-full or verify-ca.
+- The connections the driver opens itself ignored every libpq option given through pqopt, such as channel_binding=require, and the open string it registers with MSDTC carried no pqopt, so the XA library's connections dropped those options too.
+
+An attacker on the network path between the MSDTC host and the PostgreSQL server, without a certificate or credentials, can make those connections go to a server of their choosing without TLS, read and change what they send, and decide the outcome MSDTC records for the transaction.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136505 — Unchecked sizes and counters overflow driver buffers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136505</link>
+<guid isPermaLink="false">CVE-2026-136505</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;psqlODBC uses sizes and counts without checking their range, or keeps them in types too small for them:
+
+- A row array size of 0, set with SQLSetStmtAttr() or on the ARD, makes SQLSetPos() with SQL_REFRESH write past the bound arrays.
+- SQL_DESC_COUNT above 32767 on an APD or IPD writes before the start of a heap buffer.
+- A numeric parameter with a negative scale overflows a stack buffer.
+- SQLGetData() of a text value of 2 GiB or more into a wide-character buffer computes a wrapped size and overflows the heap.
+- The 16-bit reference count and size of the statement parser's column-information cache wrap, which frees a cache entry still in use or overflows the cache, and a statement with more than 32768 columns overflows the parser's field array.
+- An updatable cursor that records more than 65535 changes in one transaction wraps the 16-bit capacity of its rollback log, which overflows it and frees it twice.
+- A statement with 32769 or more parameter markers overflows a 16-bit parameter count.
+- A wide-character string of more than 2 GiB wraps the size of its UTF-8 conversion, which is then written below the start of a heap buffer.
+- SQLGetDiagField() and SQLGetDiagFieldW() always stored the five-character SQLSTATE plus its terminator and checked BufferLength only afterwards, overrunning a buffer shorter than six bytes.
+- The ANSI SQLSetDescField(SQL_DESC_NAME) on an IPD ignored BufferLength and copied the name with strdup(), reading a name passed as pointer plus length past its end.
+- SQLFetchScroll(SQL_FETCH_BOOKMARK) did not check the bookmark it was given, so whoever chooses the bookmark value read out of bounds and crashed the process.
+- Four places in the parameter conversion read one byte past the end of a bound character parameter, and one of them rewrote it.
+- Binding a date, time or timestamp C value to an SQL_INTEGER or SQL_SMALLINT parameter dereferenced NULL instead of returning the conversion error.
+
+Depending on the case, the values come from the application, from the data or statement text an end user supplies, or from a database user who controls the size of a table or value. The demonstrated results are crashes and heap corruption; code execution has not been demonstrated.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-136503 — Use after free, double free and out-of-bounds writes in result and transaction clean-up</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136503</link>
+<guid isPermaLink="false">CVE-2026-136503</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, Microsoft SQL Server&lt;/p&gt;&lt;p&gt;psqlODBC frees memory that is still in use, frees it twice, or writes outside an application buffer in these cases:
+
+- The clean-up the driver runs at commit and rollback sends queries of its own, and the reply to one of them can start the clean-up again while it is running. The nested run frees the rollback log, or the list of cursors and prepared statements to close, and the outer run uses and frees it again.
+- The callback through which libpq delivers notices could run that clean-up, and close the connection, while libpq was still using the connection.
+- Freeing a statement whose result holds several cursors (FetchRefcursors=1, or UseDeclareFetch=1) used the freed first result while the later cursors were closed.
+- With UseDeclareFetch=1, after a rollback closed an updatable cursor, rows added or deleted through it were counted but not stored, so freeing the statement freed uninitialised pointers, and adding a row wrote past the keyset.
+- After a multi-row fetch failed on a row other than the first of its rowset, SQLGetData() wrote at an offset past the buffer the application passed.
+- SQLProcedureColumns() freed the result of its catalog query twice when the query failed.
+- In a process named sqlservr (SQL Server linked servers), a server version below 8.4 made the statement parser free a buffer twice.
+- A failed SQLPutData in the middle of a SQLSetPos() or SQLBulkOperations() data-at-execution sequence left the whole operation pending, with the internal statement still allocated and autocommit silently off, so later statements were rolled back at disconnect. The next positioned update ran the stale callback against a statement that was never executed and dereferenced NULL.
+
+Most of these can be triggered by a hostile or compromised server, or anyone on the network path of a connection that does not use sslmode=verify-full (the default is disable). A database user who can make a statement fail, or who controls the contents of a row the application reads, can trigger the UseDeclareFetch=1 and SQLGetData() cases against an honest server. The demonstrated results are crashes and heap corruption; code execution has not been demonstrated.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-136500 — SQL injection with BIG5 aliases and the JOHAB, EUC_TW, EUC_CN and EUC_KR client encodings</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136500</link>
+<guid isPermaLink="false">CVE-2026-136500</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;To escape a bound parameter, or a name passed to a catalog function, psqlODBC has to know where each multibyte character of the client encoding ends. It treated a client encoding named by an alias the server accepts, such as WIN950, Windows950 or big-5 for BIG5, as single-byte, and it accepted too narrow a range of lead bytes for JOHAB, EUC_TW, EUC_CN and EUC_KR. A quote byte that the server reads as part of such a character was then not doubled, or a quote the server reads on its own was taken for part of a character, and the literal ended early.
+
+An end user who controls one bound character parameter, or a name the application passes to a catalog function such as SQLTables(), can run SQL with the rights of the application's database role. This requires a connection that is not in UTF-8: the ANSI driver, or the ANSI entry points, with one of these client encodings. For bound parameters the driver must also be substituting parameters itself, as it does with UseServerSidePrepare=0 or a cursor type other than forward-only.
+
+Versions up to and including psqlODBC 18.00.0006 are affected.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,865 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Debian 11 (bullseye)</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/debian-11.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Debian 11 (bullseye)</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[EXPLOITÉE · CVSS 5.3] CVE-2023-45648 — Apache Tomcat Improper Input Validation Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-45648</link>
+<guid isPermaLink="false">CVE-2023-45648</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Apache Tomcat&lt;/p&gt;&lt;p&gt;Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially 
+crafted, invalid trailer header could cause Tomcat to treat a single 
+request as multiple requests leading to the possibility of request 
+smuggling when behind a reverse proxy.
+
+Older, EOL versions may also be affected.
+
+
+Users are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 10.0] CVE-2025-46337 — Injection SQL dans ADOdb lors de l'utilisation de PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-46337</link>
+<guid isPermaLink="false">CVE-2025-46337</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;ADOdb est une bibliothèque de classes de base de données PHP. Un mauvais échappement d'un paramètre de requête peut permettre à un attaquant d'exécuter des instructions SQL arbitraires lorsque le code utilisant ADOdb se connecte à une base de données PostgreSQL et appelle pg_insert_id() avec des données fournies par l'utilisateur. Cette vulnérabilité fait l'objet d'une exploitation active.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau ADOdb vers la version 5.22.9 ou appliquer le correctif disponible (commit 11107d6d6e5160b62e05dff8a3a2678cf0e3a426).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2025-37949 — xenbus: Use kref to track req lifetime</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-37949</link>
+<guid isPermaLink="false">CVE-2025-37949</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+xenbus: Use kref to track req lifetime
+
+Marek reported seeing a NULL pointer fault in the xenbus_thread
+callstack:
+BUG: kernel NULL pointer dereference, address: 0000000000000000
+RIP: e030:__wake_up_common+0x4c/0x180
+Call Trace:
+ &amp;lt;TASK&amp;gt;
+ __wake_up_common_lock+0x82/0xd0
+ process_msg+0x18e/0x2f0
+ xenbus_thread+0x165/0x1c0
+
+process_msg+0x18e is req-&amp;gt;cb(req).  req-&amp;gt;cb is set to xs_wake_up(), a
+thin wrapper around wake_up(), or xenbus_dev_queue_reply().  It seems
+like it was xs_wake_up() in this case.
+
+It seems like req may have woken up the xs_wait_for_reply(), which
+kfree()ed the req.  When xenbus_thread resumes, it faults on the zero-ed
+data.
+
+Linux Device Drivers 2nd edition states:
+"Normally, a wake_up call can cause an immediate reschedule to happen,
+meaning that other processes might run before wake_up returns."
+... which would match the behaviour observed.
+
+Change to keeping two krefs on each request.  One for the caller, and
+one for xenbus_thread.  Each will kref_put() when finished, and the last
+will free it.
+
+This use of kref matches the description in
+Documentation/core-api/kref.rst&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 10.0] CVE-2021-44228 — Apache Log4j2 Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-44228</link>
+<guid isPermaLink="false">CVE-2021-44228</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Apache Log4j&lt;/p&gt;&lt;p&gt;Apache Log4j2 2.0-beta9 through 2.15.0 (excluding security releases 2.12.2, 2.12.3, and 2.3.1) JNDI features used in configuration, log messages, and parameters do not protect against attacker controlled LDAP and other JNDI related endpoints. An attacker who can control log messages or log message parameters can execute arbitrary code loaded from LDAP servers when message lookup substitution is enabled. From log4j 2.15.0, this behavior has been disabled by default. From version 2.16.0 (along with 2.12.2, 2.12.3, and 2.3.1), this functionality has been completely removed. Note that this vulnerability is specific to log4j-core and does not affect log4net, log4cxx, or other Apache Logging Services projects.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2024-41311 — In Libheif 1.17.6, insufficient checks in ImageOverlay::parse() decoding a heif file containing an overlay image with forged offsets can lead to an out-of-bo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-41311</link>
+<guid isPermaLink="false">CVE-2024-41311</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;In Libheif 1.17.6, insufficient checks in ImageOverlay::parse() decoding a heif file containing an overlay image with forged offsets can lead to an out-of-bounds read and write.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2024-10978 — PostgreSQL SET ROLE, SET SESSION AUTHORIZATION reset to wrong user ID</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-10978</link>
+<guid isPermaLink="false">CVE-2024-10978</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), PostgreSQL&lt;/p&gt;&lt;p&gt;Incorrect privilege assignment in PostgreSQL allows a less-privileged application user to view or change different rows from those intended.  An attack requires the application to use SET ROLE, SET SESSION AUTHORIZATION, or an equivalent feature.  The problem arises when an application query uses parameters from the attacker or conveys query results to the attacker.  If that query reacts to current_setting('role') or the current user ID, it may modify or return data as though the session had not used SET ROLE or SET SESSION AUTHORIZATION.  The attacker does not control which incorrect user ID applies.  Query text from less-privileged sources is not a concern here, because SET ROLE and SET SESSION AUTHORIZATION are not sandboxes for unvetted queries.  Versions before PostgreSQL 17.1, 16.5, 15.9, 14.14, 13.17, and 12.21 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2024-40635 — containerd has an integer overflow in User ID handling</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-40635</link>
+<guid isPermaLink="false">CVE-2024-40635</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;containerd is an open-source container runtime. A bug was found in containerd prior to versions 1.6.38, 1.7.27, and 2.0.4 where containers launched with a User set as a `UID:GID` larger than the maximum 32-bit signed integer can cause an overflow condition where the container ultimately runs as root (UID 0). This could cause unexpected behavior for environments that require containers to run as a non-root user. This bug has been fixed in containerd 1.6.38, 1.7.27, and 2.04. As a workaround, ensure that only trusted images are used and that only trusted users have permissions to import images.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2021-28714 — Guest can force Linux netback driver to hog large amounts of kernel memory T[his CNA information record relates to multiple CVEs; the text explains which asp…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-28714</link>
+<guid isPermaLink="false">CVE-2021-28714</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;Guest can force Linux netback driver to hog large amounts of kernel memory T[his CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to which CVE.] Incoming data packets for a guest in the Linux kernel's netback driver are buffered until the guest is ready to process them. There are some measures taken for avoiding to pile up too much data, but those can be bypassed by the guest: There is a timeout how long the client side of an interface can stop consuming new packets before it is assumed to have stalled, but this timeout is rather long (60 seconds by default). Using a UDP connection on a fast interface can easily accumulate gigabytes of data in that time. (CVE-2021-28715) The timeout could even never trigger if the guest manages to have only one free slot in its RX queue ring page and the next package would require more than one free slot, which may be the case when using GSO, XDP, or software hashing. (CVE-2021-28714)&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-2520 — A flaw was found in libtiff 4.4.0rc1.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-2520</link>
+<guid isPermaLink="false">CVE-2022-2520</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;A flaw was found in libtiff 4.4.0rc1. There is a sysmalloc assertion fail in rotateImage() at tiffcrop.c:8621 that can cause program crash when reading a crafted input.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-2519 — There is a double free or corruption in rotateImage() at tiffcrop.c:8839 found in libtiff 4.4.0rc1</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-2519</link>
+<guid isPermaLink="false">CVE-2022-2519</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;There is a double free or corruption in rotateImage() at tiffcrop.c:8839 found in libtiff 4.4.0rc1&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2022-24407 — In Cyrus SASL 2.1.17 through 2.1.27 before 2.1.28, plugins/sql.c does not escape the password for a SQL INSERT or UPDATE statement.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-24407</link>
+<guid isPermaLink="false">CVE-2022-24407</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;In Cyrus SASL 2.1.17 through 2.1.27 before 2.1.28, plugins/sql.c does not escape the password for a SQL INSERT or UPDATE statement.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-27776 — A insufficiently protected credentials vulnerability in fixed in curl 7.83.0 might leak authentication or cookie header data on HTTP redirects to the same ho…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-27776</link>
+<guid isPermaLink="false">CVE-2022-27776</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;A insufficiently protected credentials vulnerability in fixed in curl 7.83.0 might leak authentication or cookie header data on HTTP redirects to the same host but another port number.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2022-27774 — An insufficiently protected credentials vulnerability exists in curl 4.9 to and include curl 7.82.0 are affected that could allow an attacker to extract cred…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-27774</link>
+<guid isPermaLink="false">CVE-2022-27774</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;An insufficiently protected credentials vulnerability exists in curl 4.9 to and include curl 7.82.0 are affected that could allow an attacker to extract credentials when follows HTTP(S) redirects is used with authentication could leak credentials to other services that exist on different protocols or port numbers.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-3599 — LibTIFF 4.4.0 has an out-of-bounds read in writeSingleSection in tools/tiffcrop.c:7345, allowing attackers to cause a denial-of-service via a crafted tiff file.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-3599</link>
+<guid isPermaLink="false">CVE-2022-3599</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;LibTIFF 4.4.0 has an out-of-bounds read in writeSingleSection in tools/tiffcrop.c:7345, allowing attackers to cause a denial-of-service via a crafted tiff file. For users that compile libtiff from sources, the fix is available with commit e8131125.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2022-0529 — A flaw was found in Unzip.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-0529</link>
+<guid isPermaLink="false">CVE-2022-0529</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in Unzip. The vulnerability occurs during the conversion of a wide string to a local string that leads to a heap of out-of-bound write. This flaw allows an attacker to input a specially crafted zip file, leading to a crash or code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-2056 — Divide By Zero error in tiffcrop in libtiff 4.4.0 allows attackers to cause a denial-of-service via a crafted tiff file.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-2056</link>
+<guid isPermaLink="false">CVE-2022-2056</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;Divide By Zero error in tiffcrop in libtiff 4.4.0 allows attackers to cause a denial-of-service via a crafted tiff file. For users that compile libtiff from sources, the fix is available with commit f3a5e010.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-34903 — GnuPG through 2.3.6, in unusual situations where an attacker possesses any secret-key information from a victim's keyring and other constraints (e.g., use of…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-34903</link>
+<guid isPermaLink="false">CVE-2022-34903</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;GnuPG through 2.3.6, in unusual situations where an attacker possesses any secret-key information from a victim's keyring and other constraints (e.g., use of GPGME) are met, allows signature forgery via injection into the status line.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2022-2953 — LibTIFF 4.4.0 has an out-of-bounds read in extractImageSection in tools/tiffcrop.c:6905, allowing attackers to cause a denial-of-service via a crafted tiff f…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-2953</link>
+<guid isPermaLink="false">CVE-2022-2953</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;LibTIFF 4.4.0 has an out-of-bounds read in extractImageSection in tools/tiffcrop.c:6905, allowing attackers to cause a denial-of-service via a crafted tiff file. For users that compile libtiff from sources, the fix is available with commit 48d6ece8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2022-37454 — The Keccak XKCP SHA-3 reference implementation before fdc6fef has an integer overflow and resultant buffer overflow that allows attackers to execute arbitrar…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-37454</link>
+<guid isPermaLink="false">CVE-2022-37454</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), PHP, Python&lt;/p&gt;&lt;p&gt;The Keccak XKCP SHA-3 reference implementation before fdc6fef has an integer overflow and resultant buffer overflow that allows attackers to execute arbitrary code or eliminate expected cryptographic properties. This occurs in the sponge function interface.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2022-3570 — Multiple heap buffer overflows in tiffcrop.c utility in libtiff library Version 4.4.0 allows attacker to trigger unsafe or out of bounds memory access via cr…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-3570</link>
+<guid isPermaLink="false">CVE-2022-3570</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;Multiple heap buffer overflows in tiffcrop.c utility in libtiff library Version 4.4.0 allows attacker to trigger unsafe or out of bounds memory access via crafted TIFF image file which could result into application crash, potential information disclosure or any other context-dependent impact&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2022-48554 — File before 5.43 has an stack-based buffer over-read in file_copystr in funcs.c.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-48554</link>
+<guid isPermaLink="false">CVE-2022-48554</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;File before 5.43 has an stack-based buffer over-read in file_copystr in funcs.c. NOTE: "File" is the name of an Open Source project.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-2058 — Divide By Zero error in tiffcrop in libtiff 4.4.0 allows attackers to cause a denial-of-service via a crafted tiff file.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-2058</link>
+<guid isPermaLink="false">CVE-2022-2058</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;Divide By Zero error in tiffcrop in libtiff 4.4.0 allows attackers to cause a denial-of-service via a crafted tiff file. For users that compile libtiff from sources, the fix is available with commit f3a5e010.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2022-32205 — A malicious server can serve excessive amounts of `Set-Cookie:` headers in a HTTP response to curl and curl &lt; 7.84.0 stores all of them.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-32205</link>
+<guid isPermaLink="false">CVE-2022-32205</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), macOS&lt;/p&gt;&lt;p&gt;A malicious server can serve excessive amounts of `Set-Cookie:` headers in a HTTP response to curl and curl &amp;lt; 7.84.0 stores all of them. A sufficiently large amount of (big) cookies make subsequent HTTP requests to this, or other servers to which the cookies match, create requests that become larger than the threshold that curl uses internally to avoid sending crazy large requests (1048576 bytes) and instead returns an error.This denial state might remain for as long as the same cookies are kept, match and haven't expired. Due to cookie matching rules, a server on `foo.example.com` can set cookies that also would match for `bar.example.com`, making it it possible for a "sister server" to effectively cause a denial of service for a sibling site on the same second level domain using this method.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-3597 — LibTIFF 4.4.0 has an out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c:346 when called from extractImageSection, tools/tiffcrop.c:6826, allowing attac…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-3597</link>
+<guid isPermaLink="false">CVE-2022-3597</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;LibTIFF 4.4.0 has an out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c:346 when called from extractImageSection, tools/tiffcrop.c:6826, allowing attackers to cause a denial-of-service via a crafted tiff file. For users that compile libtiff from sources, the fix is available with commit 236b7191.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2022-0530 — A flaw was found in Unzip.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-0530</link>
+<guid isPermaLink="false">CVE-2022-0530</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Red Hat Enterprise Linux, macOS&lt;/p&gt;&lt;p&gt;A flaw was found in Unzip. The vulnerability occurs during the conversion of a wide string to a local string that leads to a heap of out-of-bound write. This flaw allows an attacker to input a specially crafted zip file, leading to a crash or code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2022-48281 — processCropSelections in tools/tiffcrop.c in LibTIFF through 4.5.0 has a heap-based buffer overflow (e.g., "WRITE of size 307203") via a crafted TIFF image.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-48281</link>
+<guid isPermaLink="false">CVE-2022-48281</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;processCropSelections in tools/tiffcrop.c in LibTIFF through 4.5.0 has a heap-based buffer overflow (e.g., "WRITE of size 307203") via a crafted TIFF image.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-3627 — LibTIFF 4.4.0 has an out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c:346 when called from extractImageSection, tools/tiffcrop.c:6860, allowing attac…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-3627</link>
+<guid isPermaLink="false">CVE-2022-3627</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;LibTIFF 4.4.0 has an out-of-bounds write in _TIFFmemcpy in libtiff/tif_unix.c:346 when called from extractImageSection, tools/tiffcrop.c:6860, allowing attackers to cause a denial-of-service via a crafted tiff file. For users that compile libtiff from sources, the fix is available with commit 236b7191.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-32206 — curl &lt; 7.84.0 supports "chained" HTTP compression algorithms, meaning that a serverresponse can be compressed multiple times and potentially with different a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-32206</link>
+<guid isPermaLink="false">CVE-2022-32206</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;curl &amp;lt; 7.84.0 supports "chained" HTTP compression algorithms, meaning that a serverresponse can be compressed multiple times and potentially with different algorithms. The number of acceptable "links" in this "decompression chain" was unbounded, allowing a malicious server to insert a virtually unlimited number of compression steps.The use of such a decompression chain could result in a "malloc bomb", makingcurl end up spending enormous amounts of allocated heap memory, or trying toand returning out of memory errors.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-29824 — In libxml2 before 2.9.14, several buffer handling functions in buf.c (xmlBuf*) and tree.c (xmlBuffer*) don't check for integer overflows.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-29824</link>
+<guid isPermaLink="false">CVE-2022-29824</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;In libxml2 before 2.9.14, several buffer handling functions in buf.c (xmlBuf*) and tree.c (xmlBuffer*) don't check for integer overflows. This can result in out-of-bounds memory writes. Exploitation requires a victim to open a crafted, multi-gigabyte XML file. Other software using libxml2's buffer functions, for example libxslt through 1.1.35, is affected as well.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-2057 — Divide By Zero error in tiffcrop in libtiff 4.4.0 allows attackers to cause a denial-of-service via a crafted tiff file.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-2057</link>
+<guid isPermaLink="false">CVE-2022-2057</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;Divide By Zero error in tiffcrop in libtiff 4.4.0 allows attackers to cause a denial-of-service via a crafted tiff file. For users that compile libtiff from sources, the fix is available with commit f3a5e010.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2022-32208 — When curl &lt; 7.84.0 does FTP transfers secured by krb5, it handles message verification failures wrongly.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-32208</link>
+<guid isPermaLink="false">CVE-2022-32208</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), macOS&lt;/p&gt;&lt;p&gt;When curl &amp;lt; 7.84.0 does FTP transfers secured by krb5, it handles message verification failures wrongly. This flaw makes it possible for a Man-In-The-Middle attack to go unnoticed and even allows it to inject data to the client.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2022-2521 — It was found in libtiff 4.4.0rc1 that there is an invalid pointer free operation in TIFFClose() at tif_close.c:131 called by tiffcrop.c:2522 that can cause a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-2521</link>
+<guid isPermaLink="false">CVE-2022-2521</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;It was found in libtiff 4.4.0rc1 that there is an invalid pointer free operation in TIFFClose() at tif_close.c:131 called by tiffcrop.c:2522 that can cause a program crash and denial of service while processing crafted input.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2024-8096 — OCSP stapling bypass with GnuTLS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-8096</link>
+<guid isPermaLink="false">CVE-2024-8096</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;When curl is told to use the Certificate Status Request TLS extension, often referred to as OCSP stapling, to verify that the server certificate is valid, it might fail to detect some OCSP problems and instead wrongly consider the response as fine.  If the returned status reports another error than 'revoked' (like for example 'unauthorized') it is not treated as a bad certficate.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2024-5535 — SSL_select_next_proto buffer overread</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-5535</link>
+<guid isPermaLink="false">CVE-2024-5535</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), OpenSSL&lt;/p&gt;&lt;p&gt;Issue summary: Calling the OpenSSL API function SSL_select_next_proto with an
+empty supported client protocols buffer may cause a crash or memory contents to
+be sent to the peer.
+
+Impact summary: A buffer overread can have a range of potential consequences
+such as unexpected application beahviour or a crash. In particular this issue
+could result in up to 255 bytes of arbitrary private data from memory being sent
+to the peer leading to a loss of confidentiality. However, only applications
+that directly call the SSL_select_next_proto function with a 0 length list of
+supported client protocols are affected by this issue. This would normally never
+be a valid scenario and is typically not under attacker control but may occur by
+accident in the case of a configuration or programming error in the calling
+application.
+
+The OpenSSL API function SSL_select_next_proto is typically used by TLS
+applications that support ALPN (Application Layer Protocol Negotiation) or NPN
+(Next Protocol Negotiation). NPN is older, was never standardised and
+is deprecated in favour of ALPN. We believe that ALPN is significantly more
+widely deployed than NPN. The SSL_select_next_proto function accepts a list of
+protocols from the server and a list of protocols from the client and returns
+the first protocol that appears in the server list that also appears in the
+client list. In the case of no overlap between the two lists it returns the
+first item in the client list. In either case it will signal whether an overlap
+between the two lists was found. In the case where SSL_select_next_proto is
+called with a zero length client list it fails to notice this condition and
+returns the memory immediately following the client list pointer (and reports
+that there was no overlap in the lists).
+
+This function is typically called from a server side application callback for
+ALPN or a client side application callback for NPN. In the case of ALPN the list
+of protocols supplied by the client is guaranteed by libssl to never be zero in
+length. The list of server protocols comes from the application and should never
+normally be expected to be of zero length. In this case if the
+SSL_select_next_proto function has been called as expected (with the list
+supplied by the client passed in the client/client_len parameters), then the
+application will not be vulnerable to this issue. If the application has
+accidentally been configured with a zero length server list, and has
+accidentally passed that zero length server list in the client/client_len
+parameters, and has additionally failed to correctly handle a "no overlap"
+response (which would normally result in a handshake failure in ALPN) then it
+will be vulnerable to this problem.
+
+In the case of NPN, the protocol permits the client to opportunistically select
+a protocol when there is no overlap. OpenSSL returns the first client protocol
+in the no overlap case in support of this. The list of client protocols comes
+from the application and should never normally be expected to be of zero length.
+However if the SSL_select_next_proto function is accidentally called with a
+client_len of 0 then an invalid memory pointer will be returned instead. If the
+application uses this output as the opportunistic protocol then the loss of
+confidentiality will occur.
+
+This issue has been assessed as Low severity because applications are most
+likely to be vulnerable if they are using NPN instead of ALPN - but NPN is not
+widely used. It also requires an application configuration or programming error.
+Finally, this issue would not typically be under attacker control making active
+exploitation unlikely.
+
+The FIPS modules in 3.3, 3.2, 3.1 and 3.0 are not affected by this issue.
+
+Due to the low severity of this issue we are not issuing new releases of
+OpenSSL at this time. The fix will be included in the next releases when they
+become available.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2024-2511 — Unbounded memory growth with session handling in TLSv1.3</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-2511</link>
+<guid isPermaLink="false">CVE-2024-2511</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), OpenSSL&lt;/p&gt;&lt;p&gt;Issue summary: Some non-default TLS server configurations can cause unbounded
+memory growth when processing TLSv1.3 sessions
+
+Impact summary: An attacker may exploit certain server configurations to trigger
+unbounded memory growth that would lead to a Denial of Service
+
+This problem can occur in TLSv1.3 if the non-default SSL_OP_NO_TICKET option is
+being used (but not if early_data support is also configured and the default
+anti-replay protection is in use). In this case, under certain conditions, the
+session cache can get into an incorrect state and it will fail to flush properly
+as it fills. The session cache will continue to grow in an unbounded manner. A
+malicious client could deliberately create the scenario for this failure to
+force a Denial of Service. It may also happen by accident in normal operation.
+
+This issue only affects TLS servers supporting TLSv1.3. It does not affect TLS
+clients.
+
+The FIPS modules in 3.2, 3.1 and 3.0 are not affected by this issue. OpenSSL
+1.0.2 is also not affected by this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2024-50602 — An issue was discovered in libexpat before 2.6.4.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-50602</link>
+<guid isPermaLink="false">CVE-2024-50602</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;An issue was discovered in libexpat before 2.6.4. There is a crash within the XML_ResumeParser function because XML_StopParser can stop/suspend an unstarted parser.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2024-37891 — Proxy-Authorization request header isn't stripped during cross-origin redirects in urllib3</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-37891</link>
+<guid isPermaLink="false">CVE-2024-37891</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt; urllib3 is a user-friendly HTTP client library for Python. When using urllib3's proxy support with `ProxyManager`, the `Proxy-Authorization` header is only sent to the configured proxy, as expected. However, when sending HTTP requests *without* using urllib3's proxy support, it's possible to accidentally configure the `Proxy-Authorization` header even though it won't have any effect as the request is not using a forwarding proxy or a tunneling proxy. In those cases, urllib3 doesn't treat the `Proxy-Authorization` HTTP header as one carrying authentication material and thus doesn't strip the header on cross-origin redirects. Because this is a highly unlikely scenario, we believe the severity of this vulnerability is low for almost all users. Out of an abundance of caution urllib3 will automatically strip the `Proxy-Authorization` header during cross-origin redirects to avoid the small chance that users are doing this on accident. Users should use urllib3's proxy support or disable automatic redirects to achieve safe processing of the `Proxy-Authorization` header, but we still decided to strip the header by default in order to further protect users who aren't using the correct approach. We believe the number of usages affected by this advisory is low. It requires all of the following to be true to be exploited: 1. Setting the `Proxy-Authorization` header without using urllib3's built-in proxy support. 2. Not disabling HTTP redirects. 3. Either not using an HTTPS origin server or for the proxy or target origin to redirect to a malicious origin. Users are advised to update to either version 1.26.19 or version 2.2.2. Users unable to upgrade may use the `Proxy-Authorization` header with urllib3's `ProxyManager`, disable HTTP redirects using `redirects=False` when sending requests, or not user the `Proxy-Authorization` header as mitigations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2024-37371 — In MIT Kerberos 5 (aka krb5) before 1.21.3, an attacker can cause invalid memory reads during GSS message token handling by sending message tokens with inval…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-37371</link>
+<guid isPermaLink="false">CVE-2024-37371</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm)&lt;/p&gt;&lt;p&gt;In MIT Kerberos 5 (aka krb5) before 1.21.3, an attacker can cause invalid memory reads during GSS message token handling by sending message tokens with invalid length fields.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2024-28182 — Reading unbounded number of HTTP/2 CONTINUATION frames to cause excessive CPU usage</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-28182</link>
+<guid isPermaLink="false">CVE-2024-28182</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;nghttp2 is an implementation of the Hypertext Transfer Protocol version 2 in C. The nghttp2 library prior to version 1.61.0 keeps reading the unbounded number of HTTP/2 CONTINUATION frames even after a stream is reset to keep HPACK context in sync.  This causes excessive CPU usage to decode HPACK stream. nghttp2 v1.61.0 mitigates this vulnerability by limiting the number of CONTINUATION frames it accepts per stream. There is no workaround for this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2024-13176 — Timing side-channel in ECDSA signature computation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-13176</link>
+<guid isPermaLink="false">CVE-2024-13176</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), OpenSSL&lt;/p&gt;&lt;p&gt;Issue summary: A timing side-channel which could potentially allow recovering
+the private key exists in the ECDSA signature computation.
+
+Impact summary: A timing side-channel in ECDSA signature computations
+could allow recovering the private key by an attacker. However, measuring
+the timing would require either local access to the signing application or
+a very fast network connection with low latency.
+
+There is a timing signal of around 300 nanoseconds when the top word of
+the inverted ECDSA nonce value is zero. This can happen with significant
+probability only for some of the supported elliptic curves. In particular
+the NIST P-521 curve is affected. To be able to measure this leak, the attacker
+process must either be located in the same physical computer or must
+have a very fast network connection with low latency. For that reason
+the severity of this vulnerability is Low.
+
+The FIPS modules in 3.4, 3.3, 3.2, 3.1 and 3.0 are affected by this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2021-4214 — A heap overflow flaw was found in libpngs' pngimage.c program.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-4214</link>
+<guid isPermaLink="false">CVE-2021-4214</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;A heap overflow flaw was found in libpngs' pngimage.c program. This flaw allows an attacker with local network access to pass a specially crafted PNG file to the pngimage utility, causing an application to crash, leading to a denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2021-22947 — When curl &gt;= 7.20.0 and &lt;= 7.78.0 connects to an IMAP or POP3 server to retrieve data using STARTTLS to upgrade to TLS security, the server can respond and s…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-22947</link>
+<guid isPermaLink="false">CVE-2021-22947</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), macOS, MySQL&lt;/p&gt;&lt;p&gt;When curl &amp;gt;= 7.20.0 and &amp;lt;= 7.78.0 connects to an IMAP or POP3 server to retrieve data using STARTTLS to upgrade to TLS security, the server can respond and send back multiple responses at once that curl caches. curl would then upgrade to TLS but not flush the in-queue of cached responses but instead continue using and trustingthe responses it got *before* the TLS handshake as if they were authenticated.Using this flaw, it allows a Man-In-The-Middle attacker to first inject the fake responses, then pass-through the TLS traffic from the legitimate server and trick curl into sending data back to the user thinking the attacker's injected data comes from the TLS-protected server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2021-22924 — libcurl keeps previously used connections in a connection pool for subsequenttransfers to reuse, if one of them matches the setup.Due to errors in the logic,…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-22924</link>
+<guid isPermaLink="false">CVE-2021-22924</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), MySQL&lt;/p&gt;&lt;p&gt;libcurl keeps previously used connections in a connection pool for subsequenttransfers to reuse, if one of them matches the setup.Due to errors in the logic, the config matching function did not take 'issuercert' into account and it compared the involved paths *case insensitively*,which could lead to libcurl reusing wrong connections.File paths are, or can be, case sensitive on many systems but not all, and caneven vary depending on used file systems.The comparison also didn't include the 'issuer cert' which a transfer can setto qualify how to verify the server certificate.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2021-4189 — A flaw was found in Python, specifically in the FTP (File Transfer Protocol) client library in PASV (passive) mode.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-4189</link>
+<guid isPermaLink="false">CVE-2021-4189</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Red Hat Enterprise Linux, Python&lt;/p&gt;&lt;p&gt;A flaw was found in Python, specifically in the FTP (File Transfer Protocol) client library in PASV (passive) mode. The issue is how the FTP client trusts the host from the PASV response by default. This flaw allows an attacker to set up a malicious FTP server that can trick FTP clients into connecting back to a given IP address and port. This vulnerability could lead to FTP client scanning ports, which otherwise would not have been possible.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.3] CVE-2022-24448 — An issue was discovered in fs/nfs/dir.c in the Linux kernel before 5.16.5.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-24448</link>
+<guid isPermaLink="false">CVE-2022-24448</guid>
+<pubDate>Fri, 16 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;An issue was discovered in fs/nfs/dir.c in the Linux kernel before 5.16.5. If an application sets the O_DIRECTORY flag, and tries to open a regular file, nfs_atomic_open() performs a regular lookup. If a regular file is found, ENOTDIR should occur, but the server instead returns uninitialized data in the file descriptor.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2024-52533 — gio/gsocks4aproxy.c in GNOME GLib before 2.82.1 has an off-by-one error and resultant buffer overflow because SOCKS4_CONN_MSG_LEN is not sufficient for a tra…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-52533</link>
+<guid isPermaLink="false">CVE-2024-52533</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye)&lt;/p&gt;&lt;p&gt;gio/gsocks4aproxy.c in GNOME GLib before 2.82.1 has an off-by-one error and resultant buffer overflow because SOCKS4_CONN_MSG_LEN is not sufficient for a trailing '\0' character.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2025-39682 — Linux Kernel Improper Check for Unusual or Exceptional Conditions Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-39682</link>
+<guid isPermaLink="false">CVE-2025-39682</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tls: fix handling of zero-length records on the rx_list
+
+Each recvmsg() call must process either
+ - only contiguous DATA records (any number of them)
+ - one non-DATA record
+
+If the next record has different type than what has already been
+processed we break out of the main processing loop. If the record
+has already been decrypted (which may be the case for TLS 1.3 where
+we don't know type until decryption) we queue the pending record
+to the rx_list. Next recvmsg() will pick it up from there.
+
+Queuing the skb to rx_list after zero-copy decrypt is not possible,
+since in that case we decrypted directly to the user space buffer,
+and we don't have an skb to queue (darg.skb points to the ciphertext
+skb for access to metadata like length).
+
+Only data records are allowed zero-copy, and we break the processing
+loop after each non-data record. So we should never zero-copy and
+then find out that the record type has changed. The corner case
+we missed is when the initial record comes from rx_list, and it's
+zero length.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2024-46981 — Redis' Lua library commands may lead to remote code execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-46981</link>
+<guid isPermaLink="false">CVE-2024-46981</guid>
+<pubDate>Mon, 07 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Redis&lt;/p&gt;&lt;p&gt;Redis is an open source, in-memory database that persists on disk. An authenticated user may use a specially crafted Lua script to manipulate the garbage collector and potentially lead to remote code execution. The problem is fixed in 7.4.2, 7.2.7, and 6.2.17. An additional workaround to mitigate the problem without patching the redis-server executable is to prevent users from executing Lua scripts. This can be done using ACL to restrict EVAL and EVALSHA commands.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2022-50114 — net: 9p: fix refcount leak in p9_read_work() error handling</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-50114</link>
+<guid isPermaLink="false">CVE-2022-50114</guid>
+<pubDate>Fri, 07 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: 9p: fix refcount leak in p9_read_work() error handling
+
+p9_req_put need to be called when m-&amp;gt;rreq-&amp;gt;rc.sdata is NULL to avoid
+temporary refcount leak.
+
+[Dominique: commit wording adjustments, p9_req_put argument fixes for rebase]&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2024-36013 — Bluetooth: L2CAP: Fix slab-use-after-free in l2cap_connect()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-36013</link>
+<guid isPermaLink="false">CVE-2024-36013</guid>
+<pubDate>Fri, 07 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: L2CAP: Fix slab-use-after-free in l2cap_connect()
+
+Extend a critical section to prevent chan from early freeing.
+Also make the l2cap_connect() return type void. Nothing is using the
+returned value but it is ugly to return a potentially freed pointer.
+Making it void will help with backports because earlier kernels did use
+the return value. Now the compile will break for kernels where this
+patch is not a complete fix.
+
+Call stack summary:
+
+[use]
+l2cap_bredr_sig_cmd
+  l2cap_connect
+  ┌ mutex_lock(&amp;amp;conn-&amp;gt;chan_lock);
+  │ chan = pchan-&amp;gt;ops-&amp;gt;new_connection(pchan); &amp;lt;- alloc chan
+  │ __l2cap_chan_add(conn, chan);
+  │   l2cap_chan_hold(chan);
+  │   list_add(&amp;amp;chan-&amp;gt;list, &amp;amp;conn-&amp;gt;chan_l);   ... (1)
+  └ mutex_unlock(&amp;amp;conn-&amp;gt;chan_lock);
+    chan-&amp;gt;conf_state              ... (4) &amp;lt;- use after free
+
+[free]
+l2cap_conn_del
+┌ mutex_lock(&amp;amp;conn-&amp;gt;chan_lock);
+│ foreach chan in conn-&amp;gt;chan_l:            ... (2)
+│   l2cap_chan_put(chan);
+│     l2cap_chan_destroy
+│       kfree(chan)               ... (3) &amp;lt;- chan freed
+└ mutex_unlock(&amp;amp;conn-&amp;gt;chan_lock);
+
+==================================================================
+BUG: KASAN: slab-use-after-free in instrument_atomic_read
+include/linux/instrumented.h:68 [inline]
+BUG: KASAN: slab-use-after-free in _test_bit
+include/asm-generic/bitops/instrumented-non-atomic.h:141 [inline]
+BUG: KASAN: slab-use-after-free in l2cap_connect+0xa67/0x11a0
+net/bluetooth/l2cap_core.c:4260
+Read of size 8 at addr ffff88810bf040a0 by task kworker/u3:1/311&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2023-52494 — bus: mhi: host: Add alignment check for event ring read pointer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-52494</link>
+<guid isPermaLink="false">CVE-2023-52494</guid>
+<pubDate>Fri, 07 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm)&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-39931 — crypto: af_alg - Set merge to zero early in af_alg_sendmsg</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-39931</link>
+<guid isPermaLink="false">CVE-2025-39931</guid>
+<pubDate>Fri, 07 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Ubuntu LTS, Kubernetes&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-40196 — fs: quota: create dedicated workqueue for quota_release_work</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40196</link>
+<guid isPermaLink="false">CVE-2025-40196</guid>
+<pubDate>Fri, 07 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm)&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-12996 — A use-after-free in OpenVPN 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote authenticated peers to potentially cause a denial of service or l…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12996</link>
+<guid isPermaLink="false">CVE-2026-12996</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), OpenVPN&lt;/p&gt;&lt;p&gt;A use-after-free in OpenVPN 2.6.0 through 2.6.20 and 2.7_alpha1 through 2.7.4 allows remote authenticated peers to potentially cause a denial of service or leak memory via crafted packets during TLS session promotion or expiry&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-64557 — Bluetooth: L2CAP: Fix use-after-free in l2cap_sock_new_connection_cb()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-64557</link>
+<guid isPermaLink="false">CVE-2026-64557</guid>
+<pubDate>Wed, 29 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: L2CAP: Fix use-after-free in l2cap_sock_new_connection_cb()
+
+l2cap_sock_new_connection_cb() returned l2cap_pi(sk)-&amp;gt;chan after
+release_sock(parent). Once the parent lock is dropped the newly
+enqueued child socket sk is reachable via the accept queue, so another
+task can accept and free it before the callback dereferences sk,
+resulting in a use-after-free.
+
+Rework the -&amp;gt;new_connection() op so the core, rather than the callback,
+owns the child channel's lifetime. The op now receives a pre-allocated
+new_chan and returns an errno instead of allocating and returning a
+channel. l2cap_new_connection() allocates the child channel and links
+it into the conn list via __l2cap_chan_add() before invoking the
+callback, so the conn-list reference keeps the channel alive once
+release_sock(parent) exposes the socket to other tasks.
+
+Channel configuration that was duplicated in l2cap_sock_init() and the
+various new_connection callbacks is consolidated into
+l2cap_chan_set_defaults(), which now inherits from the parent channel
+when one is supplied.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-64560 — posix-cpu-timers: Prevent UAF caused by non-leader exec() race</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-64560</link>
+<guid isPermaLink="false">CVE-2026-64560</guid>
+<pubDate>Wed, 29 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Red Hat Enterprise Linux, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+posix-cpu-timers: Prevent UAF caused by non-leader exec() race
+
+Wongi and Jungwoo decoded and reported a non-leader exec() related race
+which can result in an UAF:
+
+ sys_timer_delete()			exec()
+   posix_cpu_timer_del()
+   // Observes old leader
+   p = pid_task(pid, pid_type);		de_thread()
+   					  switch_leader();
+					  release_task(old_leader)
+					    __exit_signal(old_leader)
+					      sighand = lock(old_leader, sighand);
+					      posix_cpu_timers*_exit();
+   sighand = lock_task_sighand(p)	      unhash_task(old_leader);
+     sh = lock(p, sighand)	    	      old_leader-&amp;gt;sighand = NULL;
+					      unlock(sighand);
+     (p-&amp;gt;sighand == NULL)
+	unlock(sh)
+	return NULL;
+
+   // Returns without action
+   if(!sighand)
+      return 0;
+   free_posix_timer();
+
+This is "harmless" unless the deleted timer was armed and enqueued in
+p-&amp;gt;signal because on exec() a TGID targeted timer is inherited.
+
+As sys_timer_delete() freed the underlying posix timer object
+run_posix_cpu_timers() or any timerqueue related add/delete operations on
+other timers will access the freed object's timerqueue node, which results
+in an UAF.
+
+There is a similar problem vs. posix_cpu_timer_set(). For regular posix
+timers it just transiently returns -ESRCH to user space, but for the use
+case in do_cpu_nanosleep() it's the same UAF just that the k_itimer is
+allocated on the stack.
+
+Also posix_cpu_timer_rearm() fails to rearm the timer, which means it stops
+to expire.
+
+While debating solutions Frederic pointed out another problem:
+
+   posix_cpu_timer_del(tmr)
+					__exit_signal(p)
+					  posix_cpu_timers*_exit(p);
+					  unhash_task(p);
+					  p-&amp;gt;sighand = NULL;
+     sh = lock_task_sighand(p)
+        sighand = p-&amp;gt;sighand;
+	if (!sighand)
+	    return NULL;
+	lock(sighand);
+
+     if (!sh)
+	WARN_ON_ONCE(timer_queued(tmr));
+
+On weakly ordered architectures it is not guaranteed that
+posix_cpu_timer_del() will observe the stores in posix_cpu_timers*_exit()
+when p-&amp;gt;sighand is observed as NULL, which means the WARN() can be a false
+positive.
+
+Solve these issues by:
+
+  1) Changing the store in __exit_signal() to smp_store_release().
+
+  2) Adding a smp_acquire__after_ctrl_dep() into the !sighand path
+     of lock_task_sighand().
+
+  3) Creating a helper function for looking up the task and locking sighand
+     which does not return when sighand == NULL. Instead it retries the
+     task lookup and only if that fails it gives up.
+
+  4) Using that helper in the three affected functions.
+
+#1/#2 ensures that the reader side which observes sighand == NULL also
+observes all preceeding stores, i.e. the stores in posix_cpu_timers*_exit()
+and the ones in unhash_task().
+
+#3 ensures that the above described non-leader exec() situation is handled
+gracefully. When the task lookup returns the old leader, but sighand ==
+NULL then it retries. In the non-leader exec() case the subsequent task
+lookup will observe the new leader due to #1/#2. In normal exit() scenarios
+the subsequent lookup fails.
+
+When the task lookup fails, the function also checks whether the timer is
+still enqueued and issues a warning if that's the case. Unfortunately there
+is nothing which can be done about it, but as the task is already not
+longer visible the timer should not be accessed anymore. This check also
+requires memory ordering, which is not provided when the first lookup
+fails. To achieve that the check is preceeded by a smp_rmb() which pairs
+with the smp_wmb() in write_seqlock() in __exit_signal(). That ensures that
+the stores in posix_cpu_timers*_exit() are visible.
+
+The history of the non-leader exec() issue goes back to the early days of
+posix CPU timers, which stored a pointer to the group leader task in the
+timer. That obviously fails when a non-leader exec() switches the leader.
+commit e0a70217107e ("posix-cpu-timers: workaround to suppress the problems
+with mt exec") added a temporary workaround for that in 2010 which surv
+---truncated---&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-64536 — staging: rtl8723bs: fix OOB reads in is_ap_in_tkip() IE loop</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-64536</link>
+<guid isPermaLink="false">CVE-2026-64536</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+staging: rtl8723bs: fix OOB reads in is_ap_in_tkip() IE loop
+
+The loop in is_ap_in_tkip() iterates over IEs without verifying that
+enough bytes remain before dereferencing the IE header or its payload:
+
+- pIE-&amp;gt;element_id and pIE-&amp;gt;length are read without checking that
+  i + sizeof(*pIE) &amp;lt;= ie_length, so a truncated IE at the end of the
+  buffer causes an OOB read.
+
+- For WLAN_EID_VENDOR_SPECIFIC the code compares pIE-&amp;gt;data + 12,
+  which requires pIE-&amp;gt;length &amp;gt;= 16.  For WLAN_EID_RSN it compares
+  pIE-&amp;gt;data + 8, requiring pIE-&amp;gt;length &amp;gt;= 12.  Neither requirement
+  is checked.
+
+Add the missing IE header and payload bounds checks and guard each
+data access with an explicit pIE-&amp;gt;length minimum, matching the
+pattern established in update_beacon_info().&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-64540 — usbnet: gl620a: fix out-of-bounds read in genelink_rx_fixup()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-64540</link>
+<guid isPermaLink="false">CVE-2026-64540</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+usbnet: gl620a: fix out-of-bounds read in genelink_rx_fixup()
+
+genelink_rx_fixup() splits an aggregated RX frame into its individual
+packets, using a per-packet length taken from device-supplied data. That
+length is only bounded by GL_MAX_PACKET_LEN (1514); it is never compared
+against how many bytes were actually received.
+
+A malicious GeneLink (GL620A) device can therefore send a short URB whose
+header claims packet_count &amp;gt; 1 and a first packet of up to 1514 bytes.
+
+	skb_put_data(gl_skb, packet-&amp;gt;packet_data, size);
+
+then copies past the end of the receive buffer and hands the adjacent slab
+contents up the network stack, an out-of-bounds read that leaks kernel heap.
+No privilege is required: the path runs in the usbnet RX softirq as soon as
+the interface is up.
+
+  BUG: KASAN: slab-out-of-bounds in genelink_rx_fixup (drivers/net/usb/gl620a.c:112)
+  Read of size 1514 at addr ffff888011309708 by task ksoftirqd/0/14
+  Call Trace:
+    ...
+    __asan_memcpy (mm/kasan/shadow.c:105)
+    genelink_rx_fixup (include/linux/skbuff.h:2814 drivers/net/usb/gl620a.c:112)
+    usbnet_bh (drivers/net/usb/usbnet.c:572 drivers/net/usb/usbnet.c:1589)
+    process_one_work (kernel/workqueue.c:3322)
+    bh_worker (kernel/workqueue.c:3405)
+    tasklet_action (kernel/softirq.c:965)
+    handle_softirqs (kernel/softirq.c:622)
+    run_ksoftirqd (kernel/softirq.c:1076)
+    ...
+
+skb_pull() already verifies that the requested length fits the buffer and
+returns NULL otherwise. Move it ahead of the copy and check its result, so
+a packet that overruns the received data is rejected before it is read.
+Well-formed frames, whose packets are fully present, are unaffected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-64550 — net: qualcomm: rmnet: validate MAP frame length before ingress parsing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-64550</link>
+<guid isPermaLink="false">CVE-2026-64550</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: qualcomm: rmnet: validate MAP frame length before ingress parsing
+
+When ingress deaggregation is disabled, rmnet_map_ingress_handler() passes
+the skb straight to __rmnet_map_ingress_handler(), skipping the length
+validation that rmnet_map_deaggregate() performs on the aggregated path.
+The parser then dereferences the MAP header and csum header/trailer based on
+the on-wire pkt_len without checking skb-&amp;gt;len, so a short frame is read out
+of bounds:
+
+  BUG: KASAN: slab-out-of-bounds in rmnet_map_checksum_downlink_packet
+  Read of size 1 at addr ffff88801118ed00 by task exploit/147
+  Call Trace:
+   ...
+   rmnet_map_checksum_downlink_packet (drivers/net/ethernet/qualcomm/rmnet/rmnet_map_data.c:413)
+   __rmnet_map_ingress_handler (drivers/net/ethernet/qualcomm/rmnet/rmnet_handlers.c:96)
+   rmnet_rx_handler (drivers/net/ethernet/qualcomm/rmnet/rmnet_handlers.c:129)
+   __netif_receive_skb_core.constprop.0 (net/core/dev.c:6089)
+   netif_receive_skb (net/core/dev.c:6460)
+   tun_get_user (drivers/net/tun.c:1955)
+   tun_chr_write_iter (drivers/net/tun.c:2001)
+   vfs_write (fs/read_write.c:688)
+   ksys_write (fs/read_write.c:740)
+   do_syscall_64 (arch/x86/entry/syscall_64.c:94)
+   ...
+
+Factor that validation out of rmnet_map_deaggregate() into
+rmnet_map_validate_packet_len() and run it on the no-aggregation path too.
+The MAP header is bounds-checked first, since this path can receive a frame
+shorter than the header.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-64547 — net: usb: net1080: validate packet_len before pad-byte access in rx_fixup</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-64547</link>
+<guid isPermaLink="false">CVE-2026-64547</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: usb: net1080: validate packet_len before pad-byte access in rx_fixup
+
+For an even packet_len, net1080_rx_fixup() reads the pad byte at
+skb-&amp;gt;data[packet_len] before the skb-&amp;gt;len != packet_len check further
+down, and packet_len is only bounded against NC_MAX_PACKET. A malicious
+NetChip 1080 device can send a short frame advertising a large even
+packet_len (e.g. 0x4000), so the pad-byte read lands past the end of the
+skb:
+
+  BUG: KASAN: slab-out-of-bounds in net1080_rx_fixup
+  Read of size 1 at addr ffff8880106c83c6 by task ksoftirqd/0/14
+   ...
+   net1080_rx_fixup (drivers/net/usb/net1080.c:384)
+   usbnet_bh (drivers/net/usb/usbnet.c:1589)
+   process_one_work (kernel/workqueue.c:3322)
+   bh_worker (kernel/workqueue.c:3708)
+   tasklet_action (kernel/softirq.c:965)
+   handle_softirqs (kernel/softirq.c:622)
+   ...
+
+Reject the frame when packet_len &amp;gt;= skb-&amp;gt;len before reading.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

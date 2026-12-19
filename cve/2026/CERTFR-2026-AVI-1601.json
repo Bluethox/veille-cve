@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1601","vu_le":"2026-12-18T23:05:34Z","certfr":["CERTFR-2026-AVI-1601"],"produits_certfr":[],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer un déni de service à distance.","publie":"2026-11-23","produits":[],"date":"2026-11-23"}

@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Python</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/python.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Python</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.5] CVE-2026-155725 — Déni de service par blocage CPU dans Starlette MultiPartParser</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155725</link>
+<guid isPermaLink="false">CVE-2026-155725</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;Le composant MultiPartParser de Starlette lit le paramètre charset de l'en-tête Content-Type d'une requête multipart/form-data et le transmet au registre de codecs de Python pour décoder les champs et noms de fichiers de manière synchrone. L'utilisation d'un codec comme punycode entraîne un décodage à complexité quadratique qui bloque la boucle d'événements ASGI. De plus, la recherche répétée de charsets inconnus provoque une croissance non bornée du cache encodings._cache de CPython.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque Starlette vers la version 1.11.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-154331 — Conflit d'interprétation dans l'analyse des en-têtes multipart de Python</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154331</link>
+<guid isPermaLink="false">CVE-2026-154331</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;La fonction parse_options_header (et _parseparam) compte mal les guillemets lors de la division des paramètres d'en-tête sur le point-virgule. Cela entraîne un conflit d'interprétation (CWE-436) entre le composant d'inspection et l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-147483 — http.client accepts responses with conflicting Content-Lengths, enabling response splitting</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147483</link>
+<guid isPermaLink="false">CVE-2026-147483</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;When http.client parsed a server response with multiple Content-Length headers, it arbitrarily chose one to accept. This could enable response splitting attacks if the client is behind a proxy or similarly deployed.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-107784 — tarfile extraction filters accept drive-relative paths on Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107784</link>
+<guid isPermaLink="false">CVE-2026-107784</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;On Windows, the tarfile "tar" and "data" extraction filters did not reject member names or link targets that have a drive but no root, such as "C:foo". When extracting to a relative destination, such a member was written to the current working directory of that drive instead of the destination, and a symbolic link with such a target pointed outside the destination. The filters now refuse these member names and link targets with AbsolutePathError and AbsoluteLinkError.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1606 — De multiples vulnérabilités ont été découvertes dans MongoDB.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1606</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1606</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, PHP, Node.js, Python&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-133426 — Unbounded exponent in Fraction validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133426</link>
+<guid isPermaLink="false">CVE-2026-133426</guid>
+<pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;Validating an untrusted string in exponent notation into a Fraction field computes the full power of ten without any bound: an input of a few bytes takes seconds to validate.
+
+String inputs are passed to the Fraction constructor. For strings in exponent notation (e.g. '1e8000000'), CPython computes the corresponding power of ten as an integer (in Lib/fractions.py).
+
+The issue was fixed in commit 69ed168e9ad465eef4c8d81efb152a93b604daf5. For strings in exponent notation, the exponent is now parsed before calling the Fraction constructor, and exponents larger than 4300 (in absolute value) are rejected.
+
+Impact: denial of service through validation of untrusted input. Affected are applications validating untrusted strings into Fraction fields (in both JSON and Python mode, including in strict mode), using Pydantic from 2.10.0 up to (but excluding) 2.14.0.
+
+From 2.14.0, exponents larger than 4300 (in absolute value) are rejected, matching the maximum number of digits accepted for integers.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-16052 — Cookie Attribute Injection via Unescaped Semicolons in http.cookies.Morsel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16052</link>
+<guid isPermaLink="false">CVE-2026-16052</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;The http.cookies.Morsel class allows separator semicolons in attribute
+values
+and includes them verbatim in all output formats. An attacker who can
+control
+these values could use this to relax the cookie's Domain or SameSite
+restrictions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-115559 — imaplib STARTTLS serves plaintext bytes buffered before the handshake as if they came over TLS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115559</link>
+<guid isPermaLink="false">CVE-2026-115559</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;IMAP4.starttls() wraps the socket in TLS but leaves self._readbuf, imaplib's own read-ahead buffer, untouched. Any plaintext bytes that arrived in the same recv() as the tagged OK to STARTTLS are returned by readline() after the handshake, so the client treats them as the first responses on the protected channel. A network attacker who cannot break TLS can append forged lines after the server's OK, let the handshake complete with the real server and a valid certificate, and have the client accept the forged CAPABILITY and the forged tagged completion of the next command. This is the STARTTLS command/response injection class of CVE-2011-0411.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-115791 — Prevent shadowing stdlib in gzip/tarfile/zipfile CLI during extraction</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115791</link>
+<guid isPermaLink="false">CVE-2026-115791</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;When tarfile or zipfile command line interface (CLI) is used to
+
+decompress an archive, a Python script shadowing the stdlib can be
+
+created. Then if an error occurs during decompressing the next file,
+
+the newly created Python script is executed. This is especially true
+
+if the created Python is called traceback.py. The problem is that
+
+Python adds the current directory to sys.path when python -m MODULE is
+
+run, and the archive is also decompressed in the current directory.
+
+
+
+The fix removes sys.path[0] in gzip, tarfile and zipfile command line
+
+interface to prevent shadowing standard library modules from extracted
+
+files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 0.0] CVE-2026-19552 — ssl.get_server_certificate(addr, ca_certs=...) verifies the chain but never the identity</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19552</link>
+<guid isPermaLink="false">CVE-2026-19552</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;When ca_certs parameter was supplied to ssl.get_server_certificate() function, the identity of the certificate is not checked.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-124249 — `http.cookiejar` applies expired `Set-Cookie` to cookie store before policy validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124249</link>
+<guid isPermaLink="false">CVE-2026-124249</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;http.cookiejar.CookieJar deleted a stored cookie when a response carried an
+already expired Set-Cookie header for it, using the Domain and Path
+attributes from the header without consulting the cookie policy. A server
+could therefore delete cookies belonging to other domains from a shared
+cookie jar, such as the one used by urllib's HTTPCookieProcessor. The fix
+consults the cookie policy before an expired cookie may delete an existing
+one, as required by RFC 6265 section 5.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-3446 — Base64 decoding stops at first padded quad by default</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3446</link>
+<guid isPermaLink="false">CVE-2026-3446</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-119170 — Regression in FIPS enforcement of hash algorithms affecting only Python 3.14.10</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119170</link>
+<guid isPermaLink="false">CVE-2026-119170</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL, Python&lt;/p&gt;&lt;p&gt;There was a regression in how FIPS algorithms were enforced for the hashlib module. Only users that are using OpenSSL in FIPS mode are affected. Only Python 3.14.10 is affected, all other Python versions are unaffected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-120202 — Highflame ramparts 0.8.1 through 0.8.10 Skill Bundle Scan Bypass via Nested .pyc</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120202</link>
+<guid isPermaLink="false">CVE-2026-120202</guid>
+<pubDate>Sat, 31 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;Highflame ramparts 0.8.1 through 0.8.10 contains a security scan bypass vulnerability that allows attackers to hide malicious payloads because collect_bundle_siblings and walk_bundle_subdir skip nested directories and .pyc files. Attackers can distribute a skill bundle with an unchecked-hash .pyc under scripts/&amp;lt;subdir&amp;gt;/__pycache__/ that ramparts silently ignores, while CPython executes it when the skill runs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-118938 — Fickling check_safety() bypass: dotted __qualname__ in STACK_GLOBAL resolves a class-method attribute path that evades call analysis</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118938</link>
+<guid isPermaLink="false">CVE-2026-118938</guid>
+<pubDate>Fri, 30 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;In Trail of Bits fickling through 0.1.12, a pickle STACK_GLOBAL operand carrying a dotted __qualname__ (for example "Values.read_file") is resolved by pickle's find_class through _getattribute to an arbitrary attribute path rather than to a module-level function. Fickling records only the leading component of the name in its import tracking and renders the operation as a plain import (for instance, 'python -m fickling' displays it as 'from optparse import Values.read_file'), so the trailing attribute reference is never analyzed as a call. The OvertlyBadEvals analysis pass does not flag it, and check_safety() returns LIKELY_SAFE with zero findings. This allows an attacker to reach a class method that performs code execution: optparse.Values.read_file executes exec(open(filename).read(), vars), achieving arbitrary code execution when the crafted pickle is loaded through fickling.load(), which chains check_safety() into pickle.loads() as an explicit security gate. optparse is present in all current CPython 3.x releases (deprecated as of Python 3.13, not removed). This weakness is in the resolution and analysis of dotted attribute-path names, and is distinct from and independently fixable from the module-origin trust weakness tracked as CVE-2026-16760: resolving or flagging dotted attribute-path imports closes this vector while leaving the module-level trust behavior unchanged. This bypass was verified to remain present on the vendor master branch at commit d011709 as of 2026-10-30, after the vendor's October blocklist additions and a new heuristic that flags private stdlib attributes; because the public class method Values.read_file is neither blocklisted nor flagged as a private attribute, it is not addressed by those remediations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-116566 — socket.getaddrinfo() accepts embedded null bytes in host and port</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116566</link>
+<guid isPermaLink="false">CVE-2026-116566</guid>
+<pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;socket.getaddrinfo() previously accepted null bytes within *host* and *port* parameters which can cause the values to be silently truncated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-103995 — Lenient parsing of integers for response body and chunk framing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-103995</link>
+<guid isPermaLink="false">CVE-2026-103995</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;Response body and chunk parsing would handle non-hex or negative integers incorrectly which could result in misinterpreting HTTP response contents.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2022-48566 — An issue was discovered in compare_digest in Lib/hmac.py in Python through 3.9.1.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-48566</link>
+<guid isPermaLink="false">CVE-2022-48566</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;An issue was discovered in compare_digest in Lib/hmac.py in Python through 3.9.1. Constant-time-defeating optimisations were possible in the accumulator variable in hmac.compare_digest.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2022-37454 — The Keccak XKCP SHA-3 reference implementation before fdc6fef has an integer overflow and resultant buffer overflow that allows attackers to execute arbitrar…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-37454</link>
+<guid isPermaLink="false">CVE-2022-37454</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), PHP, Python&lt;/p&gt;&lt;p&gt;The Keccak XKCP SHA-3 reference implementation before fdc6fef has an integer overflow and resultant buffer overflow that allows attackers to execute arbitrary code or eliminate expected cryptographic properties. This occurs in the sponge function interface.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2022-48560 — A use-after-free exists in Python through 3.9 via heappushpop in heapq.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-48560</link>
+<guid isPermaLink="false">CVE-2022-48560</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;A use-after-free exists in Python through 3.9 via heappushpop in heapq.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2022-48565 — An XML External Entity (XXE) issue was discovered in Python through 3.9.1.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-48565</link>
+<guid isPermaLink="false">CVE-2022-48565</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;An XML External Entity (XXE) issue was discovered in Python through 3.9.1. The plistlib module no longer accepts entity declarations in XML plist files to avoid XML vulnerabilities.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2022-26488 — In Python before 3.10.3 on Windows, local users can gain privileges because the search path is inadequately secured.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-26488</link>
+<guid isPermaLink="false">CVE-2022-26488</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;In Python before 3.10.3 on Windows, local users can gain privileges because the search path is inadequately secured. The installer may allow a local attacker to add user-writable directories to the system search path. To exploit, an administrator must have installed Python for all users and enabled PATH entries. A non-administrative user can trigger a repair that incorrectly adds user-writable paths into PATH, enabling search-path hijacking of other users and system services. This affects Python (CPython) through 3.7.12, 3.8.x through 3.8.12, 3.9.x through 3.9.10, and 3.10.x through 3.10.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2012-1150 — Python before 2.6.8, 2.7.x before 2.7.3, 3.x before 3.1.5, and 3.2.x before 3.2.3 computes hash values without restricting the ability to trigger hash collis…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2012-1150</link>
+<guid isPermaLink="false">CVE-2012-1150</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;Python before 2.6.8, 2.7.x before 2.7.3, 3.x before 3.1.5, and 3.2.x before 3.2.3 computes hash values without restricting the ability to trigger hash collisions predictably, which allows context-dependent attackers to cause a denial of service (CPU consumption) via crafted input to an application that maintains a hash table.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2012-0845 — SimpleXMLRPCServer.py in SimpleXMLRPCServer in Python before 2.6.8, 2.7.x before 2.7.3, 3.x before 3.1.5, and 3.2.x before 3.2.3 allows remote attackers to c…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2012-0845</link>
+<guid isPermaLink="false">CVE-2012-0845</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;SimpleXMLRPCServer.py in SimpleXMLRPCServer in Python before 2.6.8, 2.7.x before 2.7.3, 3.x before 3.1.5, and 3.2.x before 3.2.3 allows remote attackers to cause a denial of service (infinite loop and CPU consumption) via an XML-RPC POST request that contains a smaller amount of data than specified by the Content-Length header.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2020-10735 — A flaw was found in python.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2020-10735</link>
+<guid isPermaLink="false">CVE-2020-10735</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Python&lt;/p&gt;&lt;p&gt;A flaw was found in python. In algorithms with quadratic time complexity using non-binary bases, when using int("text"), a system could take 50ms to parse an int string with 100,000 digits and 5s for 1,000,000 digits (float, decimal, int.from_bytes(), and int() for binary bases 2, 4, 8, 16, and 32 are not affected). The highest threat from this vulnerability is to system availability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.6] CVE-2011-4940 — The list_directory function in Lib/SimpleHTTPServer.py in SimpleHTTPServer in Python before 2.5.6c1, 2.6.x before 2.6.7 rc2, and 2.7.x before 2.7.2 does not…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2011-4940</link>
+<guid isPermaLink="false">CVE-2011-4940</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;The list_directory function in Lib/SimpleHTTPServer.py in SimpleHTTPServer in Python before 2.5.6c1, 2.6.x before 2.6.7 rc2, and 2.7.x before 2.7.2 does not place a charset parameter in the Content-Type HTTP header, which makes it easier for remote attackers to conduct cross-site scripting (XSS) attacks against Internet Explorer 7 via UTF-7 encoding.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2011-1521 — The urllib and urllib2 modules in Python 2.x before 2.7.2 and 3.x before 3.2.1 process Location headers that specify redirection to file: URLs, which makes i…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2011-1521</link>
+<guid isPermaLink="false">CVE-2011-1521</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;The urllib and urllib2 modules in Python 2.x before 2.7.2 and 3.x before 3.2.1 process Location headers that specify redirection to file: URLs, which makes it easier for remote attackers to obtain sensitive information or cause a denial of service (resource consumption) via a crafted URL, as demonstrated by the file:///etc/passwd and file:///dev/zero URLs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2002-1119 — os._execvpe from os.py in Python 2.2.1 and earlier creates temporary files with predictable names, which could allow local users to execute arbitrary code vi…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2002-1119</link>
+<guid isPermaLink="false">CVE-2002-1119</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;os._execvpe from os.py in Python 2.2.1 and earlier creates temporary files with predictable names, which could allow local users to execute arbitrary code via a symlink attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.6] CVE-2018-1000030 — Python 2.7.14 is vulnerable to a Heap-Buffer-Overflow as well as a Heap-Use-After-Free.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2018-1000030</link>
+<guid isPermaLink="false">CVE-2018-1000030</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Python&lt;/p&gt;&lt;p&gt;Python 2.7.14 is vulnerable to a Heap-Buffer-Overflow as well as a Heap-Use-After-Free. Python versions prior to 2.7.14 may also be vulnerable and it appears that Python 2.7.17 and prior may also be vulnerable however this has not been confirmed. The vulnerability lies when multiply threads are handling large amounts of data. In both cases there is essentially a race condition that occurs. For the Heap-Buffer-Overflow, Thread 2 is creating the size for a buffer, but Thread1 is already writing to the buffer without knowing how much to write. So when a large amount of data is being processed, it is very easy to cause memory corruption using a Heap-Buffer-Overflow. As for the Use-After-Free, Thread3-&amp;gt;Malloc-&amp;gt;Thread1-&amp;gt;Free's-&amp;gt;Thread2-Re-uses-Free'd Memory. The PSRT has stated that this is not a security vulnerability due to the fact that the attacker must be able to run code, however in some situations, such as function as a service, this vulnerability can potentially be used by an attacker to violate a trust boundary, as such the DWF feels this issue deserves a CVE.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2018-14647 — Python's elementtree C accelerator failed to initialise Expat's hash salt during initialization.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2018-14647</link>
+<guid isPermaLink="false">CVE-2018-14647</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Red Hat Enterprise Linux, Python&lt;/p&gt;&lt;p&gt;Python's elementtree C accelerator failed to initialise Expat's hash salt during initialization. This could make it easy to conduct denial of service attacks against Expat by constructing an XML document that would cause pathological hash collisions in Expat's internal data structures, consuming large amounts CPU and RAM. The vulnerability exists in Python versions 3.7.0, 3.6.0 through 3.6.6, 3.5.0 through 3.5.6, 3.4.0 through 3.4.9, 2.7.0 through 2.7.15.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2018-1060 — python before versions 2.7.15, 3.4.9, 3.5.6rc1, 3.6.5rc1 and 3.7.0 is vulnerable to catastrophic backtracking in pop3lib's apop() method.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2018-1060</link>
+<guid isPermaLink="false">CVE-2018-1060</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Red Hat Enterprise Linux, Python&lt;/p&gt;&lt;p&gt;python before versions 2.7.15, 3.4.9, 3.5.6rc1, 3.6.5rc1 and 3.7.0 is vulnerable to catastrophic backtracking in pop3lib's apop() method. An attacker could use this flaw to cause denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2018-1061 — python before versions 2.7.15, 3.4.9, 3.5.6rc1, 3.6.5rc1 and 3.7.0 is vulnerable to catastrophic backtracking in the difflib.IS_LINE_JUNK method.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2018-1061</link>
+<guid isPermaLink="false">CVE-2018-1061</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Red Hat Enterprise Linux, Python&lt;/p&gt;&lt;p&gt;python before versions 2.7.15, 3.4.9, 3.5.6rc1, 3.6.5rc1 and 3.7.0 is vulnerable to catastrophic backtracking in the difflib.IS_LINE_JUNK method.  An attacker could use this flaw to cause denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2024-7592 — Quadratic complexity parsing cookies with backslashes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-7592</link>
+<guid isPermaLink="false">CVE-2024-7592</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;There is a LOW severity vulnerability affecting CPython, specifically the
+'http.cookies' standard library module.
+
+
+When parsing cookies that contained backslashes for quoted characters in
+the cookie value, the parser would use an algorithm with quadratic
+complexity, resulting in excess CPU resources being used while parsing the
+value.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2024-8088 — Infinite loop when iterating over zip archive entry names from zipfile.Path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-8088</link>
+<guid isPermaLink="false">CVE-2024-8088</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;There is a HIGH severity vulnerability affecting the CPython "zipfile"
+module affecting "zipfile.Path". Note that the more common API "zipfile.ZipFile" class is unaffected.
+
+
+
+
+
+When iterating over names of entries in a zip archive (for example, methods
+of "zipfile.Path" like "namelist()", "iterdir()", etc)
+the process can be put into an infinite loop with a maliciously crafted
+zip archive. This defect applies when reading only metadata or extracting
+the contents of the zip archive. Programs that are not handling
+user-controlled zip archives are not affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2024-11168 — Improper validation of IPv6 and IPvFuture addresses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-11168</link>
+<guid isPermaLink="false">CVE-2024-11168</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;The urllib.parse.urlsplit() and urlparse() functions improperly validated bracketed hosts (`[]`), allowing hosts that weren't IPv6 or IPvFuture. This behavior was not conformant to RFC 3986 and potentially enabled SSRF if a URL is processed by more than one URL parser.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2024-4032 — Incorrect IPv4 and IPv6 private ranges</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-4032</link>
+<guid isPermaLink="false">CVE-2024-4032</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;The “ipaddress” module contained incorrect information about whether certain IPv4 and IPv6 addresses were designated as “globally reachable” or “private”. This affected the is_private and is_global properties of the ipaddress.IPv4Address, ipaddress.IPv4Network, ipaddress.IPv6Address, and ipaddress.IPv6Network classes, where values wouldn’t be returned in accordance with the latest information from the IANA Special-Purpose Address Registries.
+
+CPython 3.12.4 and 3.13.0a6 contain updated information from these registries and thus have the intended behavior.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2024-4030 — tempfile.mkdtemp() may be readable and writeable by all users on Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-4030</link>
+<guid isPermaLink="false">CVE-2024-4030</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;On Windows a directory returned by tempfile.mkdtemp() would not always have permissions set to restrict reading and writing to the temporary directory by other users, instead usually inheriting the correct permissions from the default location. Alternate configurations or users without a profile directory may not have the intended permissions.
+
+If you’re not using Windows or haven’t changed the temporary directory location then you aren’t affected by this vulnerability. On other platforms the returned directory is consistently readable and writable only by the current user.
+
+This issue was caused by Python not supporting Unix permissions on Windows. The fix adds support for Unix “700” for the mkdir function on Windows which is used by mkdtemp() to ensure the newly created directory has the proper permissions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2024-3220 — Default mimetype known files writeable on Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-3220</link>
+<guid isPermaLink="false">CVE-2024-3220</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Python&lt;/p&gt;&lt;p&gt;There is a defect in the CPython standard library module “mimetypes” where on Windows the default list of known file locations are writable meaning other users can create invalid files to cause MemoryError to be raised on Python runtime startup or have file extensions be interpreted as the incorrect file type.
+
+This defect is caused by the default locations of Linux and macOS platforms (such as “/etc/mime.types”) also being used on Windows, where they are user-writable locations (“C:\etc\mime.types”).
+
+To work-around this issue a user can call mimetypes.init() with an empty list (“[]”) on Windows platforms to avoid using the default list of known file locations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2024-6232 — Regular-expression DoS when parsing TarFile headers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-6232</link>
+<guid isPermaLink="false">CVE-2024-6232</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;There is a MEDIUM severity vulnerability affecting CPython.
+
+
+
+
+
+Regular expressions that allowed excessive backtracking during tarfile.TarFile header parsing are vulnerable to ReDoS via specifically-crafted tar archives.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2024-0397 — Memory race condition in ssl.SSLContext certificate store methods</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-0397</link>
+<guid isPermaLink="false">CVE-2024-0397</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;A defect was discovered in the Python “ssl” module where there is a memory
+race condition with the ssl.SSLContext methods “cert_store_stats()” and
+“get_ca_certs()”. The race condition can be triggered if the methods are
+called at the same time as certificates are loaded into the SSLContext,
+such as during the TLS handshake with a certificate directory configured.
+This issue is fixed in CPython 3.10.14, 3.11.9, 3.12.3, and 3.13.0a5.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2024-5642 — Buffer overread when using an empty list with SSLContext.set_npn_protocols()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-5642</link>
+<guid isPermaLink="false">CVE-2024-5642</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL, Python&lt;/p&gt;&lt;p&gt;CPython 3.9 and earlier doesn't disallow configuring an empty list ("[]") for SSLContext.set_npn_protocols() which is an invalid value for the underlying OpenSSL API. This results in a buffer over-read when NPN is used (see CVE-2024-5535 for OpenSSL). This vulnerability is of low severity due to NPN being not widely used and specifying an empty list likely being uncommon in-practice (typically a protocol name would be configured).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2024-3219 — Pure-Python fallback of socket.socketpair() doesn’t authenticate peer connection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-3219</link>
+<guid isPermaLink="false">CVE-2024-3219</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Python&lt;/p&gt;&lt;p&gt;The
+ “socket” module provides a pure-Python fallback to the 
+socket.socketpair() function for platforms that don’t support AF_UNIX, 
+such as Windows. This pure-Python implementation uses AF_INET or 
+AF_INET6 to create a local connected pair of sockets. The connection 
+between the two sockets was not verified before passing the two sockets 
+back to the user, which leaves the server socket vulnerable to a 
+connection race from a malicious local peer.
+
+Platforms that support AF_UNIX such as Linux and macOS are not affected by this vulnerability. Versions prior to CPython 3.5 are not affected due to the vulnerable API not being included.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2024-9287 — Virtual environment (venv) activation scripts don't quote paths</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-9287</link>
+<guid isPermaLink="false">CVE-2024-9287</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;A vulnerability has been found in the CPython `venv` module and CLI where path names provided when creating a virtual environment were not quoted properly, allowing the creator to inject commands into virtual environment "activation" scripts (ie "source venv/bin/activate"). This means that attacker-controlled virtual environments are able to run commands when the virtual environment is activated. Virtual environments which are not created by an attacker or which aren't activated before being used (ie "./venv/bin/python") are not affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-4519 — webbrowser.open() allows leading dashes in URLs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-4519</link>
+<guid isPermaLink="false">CVE-2026-4519</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;The webbrowser.open() API would accept leading dashes in the URL which 
+could be handled as command line options for certain web browsers. New 
+behavior rejects leading dashes. Users are recommended to sanitize URLs 
+prior to passing to webbrowser.open().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-7774 — tarfile.data_filter path traversal bypass allows writing outside the extraction directory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-7774</link>
+<guid isPermaLink="false">CVE-2026-7774</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-7210 — The expat and elementtree parsers use insufficient entropy for XML hash-flooding protection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-7210</link>
+<guid isPermaLink="false">CVE-2026-7210</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-9669 — bz2.BZ2Decompressor reuse after error can cause a stack buffer overflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-9669</link>
+<guid isPermaLink="false">CVE-2026-9669</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-4224 — Stack overflow parsing XML with deeply nested DTD content models</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-4224</link>
+<guid isPermaLink="false">CVE-2026-4224</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-0672 — Header injection in http.cookies.Morsel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0672</link>
+<guid isPermaLink="false">CVE-2026-0672</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-1502 — HTTP client proxy tunnel headers not validated for CR/LF</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1502</link>
+<guid isPermaLink="false">CVE-2026-1502</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-3644 — Incomplete control character validation in http.cookies</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3644</link>
+<guid isPermaLink="false">CVE-2026-3644</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-4786 — Incomplete mitigation of CVE-2026-4519, %action expansion for command injection to webbrowser.open()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-4786</link>
+<guid isPermaLink="false">CVE-2026-4786</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-6019 — BaseCookie.js_output() does not neutralize embedded characters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6019</link>
+<guid isPermaLink="false">CVE-2026-6019</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-6100 — Use-after-free in lzma.LZMADecompressor, bz2.BZ2Decompressor, and gzip.GzipFile after re-use under memory pressure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6100</link>
+<guid isPermaLink="false">CVE-2026-6100</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-8328 — FTP PASV SSRF, ftpcp() does not use actual peer address, trusts server-supplied PASV host address</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-8328</link>
+<guid isPermaLink="false">CVE-2026-8328</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-3276 — Potential DoS via quadratic complexity in unicodedata.normalize()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3276</link>
+<guid isPermaLink="false">CVE-2026-3276</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-3298 — Out-of-bounds write in Windows asyncio.ProacterEventLoop.sock_recvfrom_into() when using nbytes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3298</link>
+<guid isPermaLink="false">CVE-2026-3298</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-1299 — email BytesGenerator header injection due to unquoted newlines</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1299</link>
+<guid isPermaLink="false">CVE-2026-1299</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-0865 — wsgiref.headers.Headers allows header newline injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0865</link>
+<guid isPermaLink="false">CVE-2026-0865</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-3479 — pkgutil.get_data() does not enforce documented restrictions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3479</link>
+<guid isPermaLink="false">CVE-2026-3479</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Nginx</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/nginx.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Nginx</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 6.3] CVE-2026-149622 — Trusted Forwarded Headers Sent on Several Lines Let Clients Choose Their IP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149622</link>
+<guid isPermaLink="false">CVE-2026-149622</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When X-Forwarded-For or Forwarded is a trusted header, Symfony reads the client IP from the chain of addresses that the proxies append to it. A proxy can append its value as a new line of the header, instead of adding it to the existing line. HAProxy does so with its usual option forwardfor. PHP-FPM joins these lines into one value, but servers that build the request from PSR-7, like RoadRunner, pass them to Symfony as separate lines.
+
+Request::getTrustedValues() only read the first line, which is the line sent by the client. Request::getClientIp() then returned an address chosen by the client. This bypasses the ips option of access_control rules and anything else that trusts the client IP, like rate limiters.
+
+Applications that don't trust these headers aren't affected. Neither are those behind a proxy that merges or replaces the header, like nginx, Caddy, Traefik or Envoy.
+
+Request now reads all the lines of a trusted header as a single comma-separated list, as RFC 9110 defines them.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-149648 — PSR-7 Bridge Lets Clients Spoof Headers of Trusted Proxies With Underscores in Header Names</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149648</link>
+<guid isPermaLink="false">CVE-2026-149648</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;PSR-7 keeps X_Forwarded_For and X-Forwarded-For apart, but HeaderBag reads _ as -. So HttpFoundationFactory::createRequest() let a header sent by the client replace a header set by the trusted proxy, or take its place. RoadRunner also copies every header to the HTTP_* server parameters.
+
+HAProxy and Envoy forward header names that contain underscores by default. Behind them, a client can send X_Forwarded_Host and choose the host of each request, even when the proxy removes the X-Forwarded-* headers. With X_Forwarded_For, the client chooses its IP on part of the requests, since RoadRunner orders headers at random. When X-Forwarded-Host is trusted and trusted_hosts isn't set, the client also chooses the host of absolute URLs, like the links of password reset emails. nginx, Traefik and Caddy drop such header names, so applications behind them aren't affected.
+
+Versions 1.x and 2.x of the standalone symfony/psr-http-message-bridge package have the same code. They aren't maintained anymore.
+
+Like web servers do, the bridge now ignores header names that contain an underscore, and the HTTP_* server parameters they map to. Applications that received such headers through the bridge, like X_Api_Key, no longer see them, as behind nginx or Apache.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-149628 — Parameter Names That PHP Reads Differently Let Clients Change URIs Signed by UriSigner</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149628</link>
+<guid isPermaLink="false">CVE-2026-149628</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;UriSigner checks the hash of a URI against its query string, as parse_url() and parse_str() read it. These functions rewrite control characters to _, and parse_str() also turns ., spaces and [ in parameter names into _. PHP doesn't always do the same when it fills the query parameters of the request. For example, it keeps a control character in a parameter name. A client could then add a parameter whose name differs from a signed one only by such a byte, like \x01path next to _path. UriSigner checked the signed value, while the application read the value chosen by the client.
+
+FragmentListener uses UriSigner to check the URIs of fragments, like the ones that render_hinclude() writes in pages. With framework.fragments enabled, an anonymous client needed a single signed fragment URI to run a controller of their choice. The access_control rules of the route of that controller didn't apply. On 5.4 and 6.4, that includes any PHP callable, like system(). On 7.4 and later, the client can only run the controllers of the application. #[IsSignatureValid] is affected too: the holder of a signed URI could change its signed parameters.
+
+This needs a front server that forwards raw control characters in the query string. Current versions of nginx (1.21.1 and later), Apache httpd, Caddy and FrankenPHP reject them. nginx 1.18 and 1.20, the versions of Ubuntu 22.04 and RHEL 9, forward them, and so does php-cgi without a front server. Under a single-byte locale, like fr_FR.ISO-8859-1, parse_url() also rewrites the bytes 0x80 to 0x9F. Apache httpd and FrankenPHP forward these bytes. The locale is single-byte when the application calls setlocale() with such a locale. On PHP 7, the LC_ALL, LC_CTYPE or LANG environment variables can also set such a locale.
+
+PHP also ignores some pairs of a query string, lets a later pair replace an earlier one, and stops reading after max_input_vars pairs. UriSigner didn't hash these pairs, while other readers of the query string could use them, like Request::create() for ESI and SSI includes.
+
+UriSigner now rejects a URI that contains a byte that parse_url() rewrites, whatever the locale of the process. It also rejects a URI whose parameter names differ from their raw spelling. A URI whose query string has more pairs than values to hash is rejected too. This covers a pair that PHP ignores, the same pair twice, and the pairs after max_input_vars. sign() never creates such URIs, so genuine signed URIs keep working.
+
+On a PSR-7 runtime, like RoadRunner, the fix of symfony/psr-http-message-bridge for GHSA-2gcx-4v3c-p5jr is needed too.
+
+On 6.4 and later, UriSigner is in symfony/http-foundation. The patched versions of symfony/http-kernel require the patched symfony/http-foundation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-149647 — Contournement de signature d'URL et exécution de code via pont PSR-7</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149647</link>
+<guid isPermaLink="false">CVE-2026-149647</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;La méthode `HttpFoundationFactory::createRequest()` du pont PSR-7 ne maintient pas la synchronisation entre les paramètres de requête et l'URI lorsqu'un caractère `#` est présent. Les serveurs HTTP tels que Nginx, Caddy et Traefik transmettent ce caractère par défaut. Un client peut ainsi ajouter des paramètres après un `#` dans une URL signée sans invalider sa signature, permettant selon les versions l'exécution de n'importe quelle fonction PHP comme `system()`.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant affecté afin d'intégrer la reconstruction de QUERY_STRING et l'encodage du caractère `#`. Non précisé dans les sources : consulter l'avis de l'éditeur pour connaître la version exacte à installer.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-149616 — Requests Larger Than post_max_size Skip the CSRF Check of Forms Submitted With Form::submit()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149616</link>
+<guid isPermaLink="false">CVE-2026-149616</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;CsrfValidationListener didn't check the CSRF token of a POST form when the request exceeded post_max_size. It relied on the request handler to make the form invalid in that case. But only handleRequest() goes through a request handler. A form submitted with Form::submit() was accepted without a token.
+
+PHP leaves $_POST empty when a request exceeds post_max_size, but the whole body is still available from php://input. For example, Request::getPayload() decodes this body as JSON whatever its content type. An attacker can then pad a text/plain JSON body past post_max_size and choose the submitted values. This allows cross-site request forgery on forms submitted with $form-&amp;gt;submit($request-&amp;gt;getPayload()-&amp;gt;all()), as the documentation shows since Symfony 6.4.
+
+The front server must accept bodies larger than post_max_size. Apache does by default, nginx doesn't. With the default SameSite=Lax session cookie, the attacker also needs a page on the same site.
+
+CsrfValidationListener now always checks the token. On an oversized submission, handleRequest() still reports only the "too large" error.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-149630 — "{exception}" in Exception Messages Makes ErrorListener and ErrorHandler Log the Whole Exception Once per Occurrence</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149630</link>
+<guid isPermaLink="false">CVE-2026-149630</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;ErrorListener of HttpKernel and ErrorHandler log exceptions with a message that quotes the message of the exception. They pass the exception itself as the exception entry of the context. PSR-3 loggers replace placeholders like {exception} in the logged message with the entries of the context. Each {exception} in the message of the exception was then replaced with the whole exception, trace included.
+
+Many exception messages quote client input. On Symfony 5.4 to 8.1, a GET request to an unknown URL is enough. The 404 error quotes the path and the Referer header, and ErrorListener logs this error at the error level. With the default logger of FrameworkBundle, 15 KB of path and Referer log 38 MB, and 22 KB exhaust a memory limit of 128 MB. Monolog does the same when a handler uses PsrLogMessageProcessor. MonologBundle adds this processor by default to the handlers that don't wrap another handler, like stream handlers. The production config of the MonologBundle recipe doesn't log 404 errors, but it logs other errors, like 5xx ones. At the default header limits of nginx and Apache, one request still logs about 2400 times its size, which can fill a disk.
+
+Symfony 8.2 logs 4xx errors at the warning level, which the default logger doesn't record. With the default logger, the attack then needs an uncaught exception whose message quotes client input. Loggers that record warnings still log the 404 error.
+
+ConsoleFormatter of the Monolog bridge formats the logs that console commands print. Since Symfony 5.4.54, 6.4.45, 7.4.18 and 8.1.6, it removed control characters from a message before it replaced placeholders. {exception\x01} then became {exception} after the message was logged, whatever the code that logged it did.
+
+Since version 3.2, the symfony/debug package has the same code in its ErrorHandler. This package isn't maintained anymore.
+
+ErrorListener and ErrorHandler now write {exception} as { exception } in the message they log, so that loggers don't replace it. The exception itself is unchanged. On 8.2, InlineFragmentRenderer does the same when it logs the failure of a fragment that has an alt URI. ConsoleFormatter now looks for placeholders in the message as it was logged, before it removes control characters.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-153070 — Authentication bypass on the Sidekiq Web UI dashboard in Cyberwatch Vulnerability Manager and Compliance Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153070</link>
+<guid isPermaLink="false">CVE-2026-153070</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx, Redis&lt;/p&gt;&lt;p&gt;Authentication bypass using an alternate path in the bundled nginx configuration of Cyberwatch Vulnerability Manager and Compliance Manager 12.4.0 before 15.7.0 allows an unauthenticated remote attacker to view the dashboard of the embedded Sidekiq Web UI, including job counters, the processing history and Redis server statistics, by requesting /admin/sidekiq without a trailing slash, a path that the authentication rule protecting the interface did not cover.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-140305 — CISA Malcolm Incorrect Permission Assignment for Critical Resource</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140305</link>
+<guid isPermaLink="false">CVE-2026-140305</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;A local unprivileged user on an affected host reads the htpasswd file directly (cat /home/&amp;lt;user&amp;gt;/Malcolm/nginx/htpasswd), extracts the bcrypt hashes, and runs them through an offline password-cracking tool. No interaction with the Malcolm web service is needed, so this generates no login alerts or audit trail on the application side.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-140288 — CISA Malcolm Improper Certificate Validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140288</link>
+<guid isPermaLink="false">CVE-2026-140288</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;An attacker positioned to intercept or redirect traffic between Malcolm's Nginx and a remote Keycloak server (man-in-the-middle, DNS redirection, a rogue proxy, or a compromised network segment) can present a self-signed or otherwise untrusted certificate. Because verification is disabled by default in keycloak_remote mode, Nginx's Lua client accepts the connection and continues processing token introspection or refresh responses from the attacker-controlled endpoint rather than rejecting it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-151423 — Wiredoor before 1.8.3 Nginx Configuration Injection via skipAuthRoutes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151423</link>
+<guid isPermaLink="false">CVE-2026-151423</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Wiredoor before 1.8.3 contains an nginx configuration injection vulnerability that allows non-admin node token holders to inject location directives via the skipAuthRoutes field. Attackers can send crafted lines with curly braces to POST /api/cli/expose/http, adding an unauthenticated regex catch-all location that bypasses requireAuth and hijacks other nodes' traffic.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-150513 — Luzifer nginx-sso before 0.27.8 Incorrect Authorization via ACL Group Deny Ordering</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150513</link>
+<guid isPermaLink="false">CVE-2026-150513</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Luzifer nginx-sso before 0.27.8 contains an incorrect authorization vulnerability that allows authenticated users to bypass ACL group deny rules depending on group ordering. Because checkAccess in acl.go returns on the first matching group, users in both allowed and denied groups can access backends meant to be protected from them.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-150654 — WWBN AVideo through 29.14.0 Missing Authorization in NGINX /live HLS Origin</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150654</link>
+<guid isPermaLink="false">CVE-2026-150654</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;WWBN AVideo through 29.14.0 contains a missing authorization vulnerability in its shipped NGINX configuration that allows unauthenticated attackers to access password-protected live streams by requesting /live HLS resources directly. Attackers who know a stream path can download the .m3u8 playlist, AES-128 key files, and segments, bypassing Live password protection and HLS encryption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-149986 — Mailu before 2024.06.74 DKIM Private Key Disclosure via Unanchored API Location</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149986</link>
+<guid isPermaLink="false">CVE-2026-149986</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauthenticated attackers to bypass the /internal route restriction via the unanchored ~ /api regex location. Attackers can request /internal/rspamd/vault/v1/dkim/ paths for domains beginning with api to retrieve private DKIM keys and sign mail as that domain.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-129519 — CISA Malcolm Unintended Proxy or Intermediary</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129519</link>
+<guid isPermaLink="false">CVE-2026-129519</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;An authenticated attacker with access to the /extracted-files endpoint and the required role can exploit an improper NGINX regex match to redirect proxied requests to an attacker-controlled host and port. The vulnerable location configuration incorrectly treats dotted suffixes appended to /extracted-files as part of the proxied upstream hostname, enabling server-side request forgery (SSRF). Because authentication headers, cookies, and user identity headers are forwarded without being stripped, the attacker can cause sensitive credentials and user context information to be transmitted to the attacker-controlled destination. The issue stems from improper regex anchoring in the NGINX configuration and could allow credential exposure and unauthorized access to downstream services. Fixed in Malcolm v26.11.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-133567 — CISA Malcolm Missing Authentication for Critical Function</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133567</link>
+<guid isPermaLink="false">CVE-2026-133567</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Malcolm contains an authentication bypass vulnerability affecting multiple NGINX redirect locations. Authentication checks were added to the affected locations, but due to NGINX request-processing order, redirect directives execute before the authentication mechanisms are evaluated. As a result, requests are redirected regardless of whether valid credentials are supplied, allowing unauthenticated users to access functionality intended to be protected by authentication controls. The issue affects multiple dashboard and pivot-link locations and was addressed in Malcolm v26.11.0 by moving redirect handling to a post-authentication processing phase.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-140180 — CISA Malcolm Incorrect Authorization</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140180</link>
+<guid isPermaLink="false">CVE-2026-140180</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;An authorization bypass vulnerability exists in Malcolm's nginx gateway due to inconsistent URI normalization between the Lua-based role-based access control (RBAC) logic and nginx request processing. The RBAC component improperly processes URI fragments (#) during path normalization, allowing an authenticated user to craft a request that is interpreted differently by authorization checks than by nginx. As a result, an authenticated user with a valid Keycloak account may bypass role restrictions and access functionality intended for privileged roles.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-130636 — Infocob CRM Forms &lt;= 2.7.0 - Unauthenticated Arbitrary File Upload via Missing File Type Validation in persistFiles</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130636</link>
+<guid isPermaLink="false">CVE-2026-130636</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;The Infocob CRM Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.7.0 via the persistOneFile function. This is due to missing file-type validation in the persistOneFile function, which copies every raw $_FILES entry without any field-name whitelist, extension check, or MIME-type validation, preserving the attacker-controlled file extension verbatim in the stored filename. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible. The plugin writes an Apache-specific .htaccess file blocking direct access to the upload directory, but this mitigation is ineffective on nginx, IIS, or Apache configured with AllowOverride None, leaving uploaded PHP files directly executable on those server configurations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-135497 — Xiaomi Mi Router 3/3C/Pro/HD Path Traversal via api-third-party/download/extdisks</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135497</link>
+<guid isPermaLink="false">CVE-2026-135497</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Xiaomi Mi Router 3 (R3), Mi Router Pro (R3P), Mi Router HD (R3D), and Mi Router 3C (R3L) contain a path traversal vulnerability in the sysapihttpd nginx configuration that allows unauthenticated attackers to read arbitrary files as root by exploiting a mismatched alias mapping at the /api-third-party/download/extdisks endpoint. Attackers can craft a request such as /api-third-party/download/extdisks../etc/config/account to disclose the stored administrator password hash, then use the hash directly with the client-supplied nonce authentication scheme to log in as administrator without cracking the password. These products are end-of-life and no longer supported by the vendor.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-141132 — NGINX ngx_http_core_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141132</link>
+<guid isPermaLink="false">CVE-2026-141132</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;This issue affects NGINX Plus or NGINX Open Source configurations that use the underscores_in_headers directive with proxying to FastCGI, uWsgi, or SCGI backends. With this configuration, a specially crafted request can result in memory buffer overflow. This vulnerability may allow a remote, unauthenticated attacker to cause the NGINX worker process to restart.
+
+Impact:
+This vulnerability may allow a remote, unauthenticated attacker to cause the NGINX worker process to restart. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-137447 — NGINX Gateway Fabric Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137447</link>
+<guid isPermaLink="false">CVE-2026-137447</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Nginx&lt;/p&gt;&lt;p&gt;Description
+A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create AuthenticationFilter resources and Kubernetes Secrets in a namespace to cause credentials from those Secrets to be copied into every Gateway’s data-plane pod in the cluster, including Gateways that do not use the filter. This can occur even if the filter is invalid or no route references it.
+
+Impact
+An attacker who can execute code in an affected Gateway’s data-plane pod and read the credential files may obtain other tenants’ authentication credentials, including credentials from Kubernetes Secrets the attacker cannot read through the Kubernetes API. Depending on the credential, this may allow unauthorized access or token forgery. On NGINX Plus, plaintext OIDC client secrets may also appear in configuration dumps. Updating an affected Secret can trigger reloads across all managed Gateways. This is a control plane issue.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-141138 — NGINX ngx_http_mp4_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141138</link>
+<guid isPermaLink="false">CVE-2026-141138</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to serve files with the ngx_http_mp4_module module using the mp4 directive, a specially crafted MP4 file requested with a start or end argument can cause a worker process to write up to 8 bytes past the end of a heap-allocated buffer. The crafted file makes NGINX reload the buffer while it is still in use, after which a length field is misread, and an 8-byte value is written where only 4 bytes fit. Four of the overflowing bytes are always zero, and the remaining bytes are partially controlled by the request.
+
+Impact:
+Traffic is disrupted while the NGINX worker process restarts. This vulnerability allows a local, authenticated attacker to cause a denial-of-service (DoS) or perform up to a 4-byte limited memory overwrite on the NGINX system. There is no control plane exposure; this is a data plane issue only.
+
+Note: The ngx_http_mp4_module module is not included by default and must be explicitly enabled for NGINX Open Source edition. The ngx_http_mp4_module module is included in NGINX Plus.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-141133 — NGINX ngx_http_core_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141133</link>
+<guid isPermaLink="false">CVE-2026-141133</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source has the root or alias directives built from a variable that contains a null character, NGINX copies the resulting path with a routine that stops at the null while preserving the original length, leaving the remainder of the path buffer uninitialized but counted as part of the path. If $document_root is then exposed to the client, uninitialized worker process memory is disclosed.
+
+Impact:
+A remote unauthenticated attacker could leverage this vulnerability to disclose uninitialized worker process memory. There is no control plane exposure; this is a data plane issue only.
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-133570 — NGINX Gateway Fabric Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133570</link>
+<guid isPermaLink="false">CVE-2026-133570</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Nginx&lt;/p&gt;&lt;p&gt;Description
+A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to inject arbitrary NGINX directives into that Gateway's data-plane configuration. NGINX Gateway Fabric does not apply path validation to an internal route name derived from the request-mirror backend reference. NGINX Gateway Fabric may generate the injected configuration even if the HTTPRoute is rejected or the mirror backend cannot be resolved.
+
+Impact
+An authenticated attacker may execute code with the privileges of the NGINX proxy process on the shared Gateway's data plane. This may allow the attacker to modify the proxy's configuration and read other tenants' TLS private keys available to the proxy, including keys from Kubernetes Secrets the attacker cannot read through the Kubernetes API. The attacker may also be able to disrupt traffic.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-136269 — NGINX Gateway Fabric Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136269</link>
+<guid isPermaLink="false">CVE-2026-136269</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Description
+
+A vulnerability in NGINX Gateway Fabric (NGF) may allow an authenticated attacker with permission to create HTTPRoute resources in a namespace from which a shared Gateway accepts routes to disrupt the Gateway’s data-plane configuration and interfere with other tenants’ traffic. NGF validates the syntax of regular-expression paths (RegularExpression) but does not prevent a route from defining NGINX variables that are shared across routes on the same Gateway.
+
+Impact
+
+An authenticated attacker may prevent NGF from applying configuration updates to the NGINX instances serving the shared Gateway. If those instances restart, the affected Gateway may stop serving traffic. The attacker may also cause requests on other tenants’ routes to use incorrect Host headers, cause WebSocket upgrades to fail, or disable JWT authorization on affected NGINX Plus routes (in NGF 2.7.0 and later). The outage affects the managed NGINX data plane, not the NGF controller itself. No data disclosure was demonstrated. This is a control plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-144316 — NGINX Gateway Fabric Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144316</link>
+<guid isPermaLink="false">CVE-2026-144316</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Description
+NGINX Gateway Fabric applies tenant-supplied deployment patches using the control plane's permissions without enforcing the Gateway namespace boundary. This vulnerability allows an authenticated attacker with permission to create Gateway and NginxProxy resources in their own namespace to create or modify workloads in arbitrary namespaces.
+
+Impact:
+An authenticated attacker may run a workload under the control plane’s ServiceAccount. On a default installation, this may allow the attacker to read Secrets across the cluster and modify workloads, potentially disrupting services. The deployment workload created by the attacker may remain after the Gateway and NginxProxy configuration are deleted. This is a control plane issue.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-141128 — NGINX ngx_http_core_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141128</link>
+<guid isPermaLink="false">CVE-2026-141128</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Description
+
+
+NGINX Plus and NGINX Open Source have a vulnerability when configured with Transport Layer Security (TLS). During a TLS session, SSL_read() may need to write data, notably when processing TLS 1.3 post-handshake messages such as a client-initiated KeyUpdate that requires a server response. If the socket send buffer is full, SSL_read() returns SSL_ERROR_WANT_WRITE. NGINX then saves and substitutes the connection write handler. If the deferred write remains pending while the request finishes and the connection transitions to HTTP keepalive, NGINX may replace the handler and repurpose the connection data pointer for keepalive processing. When NGINX later restores and invokes the previously saved stale write handler, it may be called with a connection data pointer of an unexpected type. This vulnerability may allow a remote unauthenticated attacker to cause the NGINX worker process to restart.
+
+
+
+Impact
+
+
+This vulnerability may allow an 
+
+unauthenticated attacker to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-137663 — NGINX ngx_http_core_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137663</link>
+<guid isPermaLink="false">CVE-2026-137663</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Description
+
+NGINX Plus or NGINX Open Source has a vulnerability when it is configured with a feature that issues subrequests (such as SSI, mirror, auth_request, or addition). A subrequest created while the request body is being discarded inherits the body-discard state. When that subrequest is finalized, it discards the body a second time and decrements the request reference count twice freeing the request while it is still in use. This vulnerability may allow a remote, unauthenticated attacker to cause a use-after-free condition and restart the NGINX worker process.
+
+Impact
+This vulnerability may allow an unauthenticated attacker to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-129557 — NGINX Gateway Fabric Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129557</link>
+<guid isPermaLink="false">CVE-2026-129557</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Description
+A vulnerability in NGINX Gateway Fabric may allow an authenticated attacker with administrative permissions in their own namespace and permission to create a Gateway there to impersonate the NGINX Agent for a Gateway in another namespace. The attacker may retrieve the affected Gateway’s complete generated NGINX configuration, including listener TLS private keys, from the control plane’s gRPC API. The attacker may also modify or clear the affected Gateway’s NGINX configuration and disrupt traffic through that Gateway.
+
+
+
+
+
+Impact:
+An authenticated attacker may retrieve another Gateway’s NGINX configuration, including its listener TLS private keys, and modify or clear its active configuration, disrupting traffic through that Gateway. 
+
+The outage affects the managed NGINX data plane, not the NGF controller itself. 
+
+This is a control plane issue.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-141135 — NGINX ngx_http_core_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141135</link>
+<guid isPermaLink="false">CVE-2026-141135</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;This issue affects NGINX Plus and NGINX Open Source configurations that serve HTTP/3 over QUIC and enable Online Certificate Status Protocol (OCSP) stapling (ssl_stapling) or client-certificate OCSP validation (ssl_ocsp). When the Transport Layer Security (TLS) handshake requires an OCSP lookup, NGINX allocates an additional connection to contact the OCSP responder. However, the main QUIC connection is marked as eligible for reclamation immediately after it is created. If the worker is running low on available connection slots, allocating the OCSP connection may cause the ngx_drain_connections() function to free the main QUIC connection while the handshake is still in progress. The handshake code then accesses the freed connection, resulting in a use-after-free condition in the worker process.
+
+Impact:
+A remote, unauthenticated attacker could leverage this vulnerability to restart the NGINX worker process. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-147579 — AIO Sandbox through 1.11.0 Authentication Bypass via nginx API-Key Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147579</link>
+<guid isPermaLink="false">CVE-2026-147579</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to skip API-key checks because the nginx static-file exemption regex matches $request_uri including the query string. Attackers can append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws to read arbitrary files and obtain a gem user shell with passwordless sudo to root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-144962 — Nginx UI 2.4.1 before 2.9.2 Config Directive Denylist Bypass via Mid-Token '#'</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144962</link>
+<guid isPermaLink="false">CVE-2026-144962</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Nginx UI from 2.4.1 before 2.9.2 contains a directive denylist bypass in internal/config/validation.go that allows authenticated users with configuration write access to smuggle blocked directives by placing them after a token containing '#;'. Attackers can submit crafted content through the config API, site and stream saves, or MCP tools to load njs or perl modules and gain code execution in the nginx worker.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-144468 — NGINX Unit 1.29.0 through 1.35.0 and FreeUnit before 1.37.2 Local Privilege Escalation via setup-unit Spoofed unitd Process Title</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144468</link>
+<guid isPermaLink="false">CVE-2026-144468</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;NGINX Unit 1.29.0 through 1.35.0 and the FreeUnit fork before 1.37.2 contain an OS command injection vulnerability in the tools/setup-unit helper, where unit_cmd() takes the unitd command line from the bracketed text in the title of any process whose ps output contains 'unit: main', without checking who owns that process. unit_sock_find() and unit_ctl_welcome() run that text as a command, and from 1.31.0 unit_restart() passes it to eval. Local unprivileged users can start a process titled like the unitd main process, so that an administrator who runs setup-unit as root, for example 'setup-unit ctl' without -s, 'sock find' or 'restart', executes a program or shell commands chosen by the attacker as root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-142294 — Nginx Proxy Manager before 2.17.0 Token Revocation Bypass via GET /api/tokens</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142294</link>
+<guid isPermaLink="false">CVE-2026-142294</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Nginx Proxy Manager before 2.17.0 contains an authentication bypass vulnerability that allows attackers with stolen tokens to evade password-change revocation through the token refresh endpoint. Attackers can call GET /api/tokens, which skips the Access.init() revocation check, to mint long-lived tokens and retain full account or administrator access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-142270 — APITable through 1.14.0-beta Authentication Bypass via userId Spoofing on Internal Node APIs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142270</link>
+<guid isPermaLink="false">CVE-2026-142270</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;APITable through 1.14.0-beta contains an authentication bypass vulnerability that allows unauthenticated attackers to impersonate users by supplying the userId query parameter on /internal/node endpoints. Attackers knowing a user id and node id can call internal permission endpoints through the nginx gateway to read the user's uuid, role, field permissions and allowed operations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-137182 — Tinyauth: Nginx authentication bypass via spoofed X-Original-URL header</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137182</link>
+<guid isPermaLink="false">CVE-2026-137182</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Tinyauth is an authentication and authorization server. From 5.0.5 until 5.2.0, the /api/auth/nginx endpoint trusts a client-supplied X-Original-URL header when selecting application access controls in Nginx or Nginx Proxy Manager configurations that do not overwrite or remove that header. An unauthenticated attacker can reference another application's public path to bypass authentication, and a restricted authenticated user can reference an authorized application to bypass application-specific restrictions. This issue is fixed in version 5.2.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-115867 — Database for Contact Form 7, WPforms, Elementor forms &lt;= 1.5.5 - Unauthenticated Arbitrary File Upload via Ninja Forms Submission</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115867</link>
+<guid isPermaLink="false">CVE-2026-115867</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.5.5 via the copy_files function. This is due to missing file extension validation in the copy_files function, which accepts attacker-controlled stream wrapper URIs as the file source and derives the destination filename without restricting executable extensions. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code execution possible. The plugin places an .htaccess file in its uploads directory to block PHP execution, but this mitigation is ineffective on Nginx, LiteSpeed in certain configurations, and Apache servers with AllowOverride None, and the file is not restored if deleted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-133940 — JTL-Shop: Database and file backups in export/backup can be downloaded without authentication</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133940</link>
+<guid isPermaLink="false">CVE-2026-133940</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;The access rules of JTL-Shop (export/.htaccess and export/backup/.htaccess) release files with the extensions gz and zip for the export directory without withdrawing this release in the subdirectory export/backup, in which the shop stores database dumps and file backups. As a result, backup files in this directory can be downloaded without authentication by anyone who knows or guesses the file name. Up to version 5.5.5 the names of database backups consist only of a timestamp; from version 5.6.0 they contain a random component, which does not replace access control. The backups contain the complete shop database (customer data, orders, password hashes) and, for file backups, files of the shop. The access rules are only evaluated by Apache. On installations where another web server, for example nginx, delivers static files such as gz and zip directly (including nginx in front of Apache), the files remain accessible even with the corrected rules, unless the directory is blocked at server level.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-137480 — Traefik 3.7.15 before 3.7.18 Client Certificate Verification Bypass via Ssl-Client Headers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137480</link>
+<guid isPermaLink="false">CVE-2026-137480</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Nginx&lt;/p&gt;&lt;p&gt;Traefik 3.7.15 before 3.7.18 and 3.8.0-rc.1 before 3.8.0-rc.2 contains a client certificate authentication bypass in the Kubernetes Ingress NGINX provider because, on hosts shared by multiple Ingresses using auth-tls-secret, Ssl-Client-* headers are built per Ingress while the TLS handshake uses the first Ingress's settings. Unauthenticated remote attackers can obtain Ssl-Client-Verify: SUCCESS with a client-chosen subject and issuer for an unverified certificate, or inject Ssl-Client-* headers directly, presenting forged identities to backends that trust the proxy.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-135150 — In Eclipse Ditto versions 1.1.0 to 3.9.9, the nginx reverse proxy configurations shipped with Ditto (Helm chart, Docker Compose, Kubernetes and OpenShift dep…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135150</link>
+<guid isPermaLink="false">CVE-2026-135150</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Nginx&lt;/p&gt;&lt;p&gt;In Eclipse Ditto versions 1.1.0 to 3.9.9, the nginx reverse proxy configurations shipped with Ditto (Helm chart, Docker Compose, Kubernetes and OpenShift deployment files) forward a client-supplied
+
+  `x-ditto-pre-authenticated` header to the Ditto gateway on locations that do not apply nginx authentication, such as `/api/2/connections`. nginx selects the location based on the normalized request URI
+  but forwards the raw URI, while the gateway does not treat an encoded slash (`%2f`) as a path separator. A crafted request path is therefore routed by nginx through such an unauthenticated location and
+  by the gateway to the regular Things and Policies HTTP API, including routes that send live messages to devices. When pre-authentication is enabled (the default of the Helm chart and the Docker Compose
+  setup), an unauthenticated remote attacker can impersonate arbitrary policy subjects and read, modify and delete Things, read Policies, send messages to devices and create entities. Additionally, the
+  optional Ingress of the Helm chart (Ditto 3.9.0 to 3.9.9) routes requests directly to the gateway without setting or removing that header, and the WebSocket Ingress of the Helm chart of Ditto 3.3.0 to
+  3.8.15 does not set it, allowing the same impersonation without path manipulation when pre-authentication is enabled. This bypasses the fix for CVE-2026-120753.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-82490 — openIMIS &lt; 2026-10 Missing Authorization Check via OpenSearch Reporting Proxy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82490</link>
+<guid isPermaLink="false">CVE-2026-82490</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;openIMIS before 2026-10 contains a missing authorization vulnerability in the OpenSearch reporting dashboard proxy, where the nginx auth_request only verifies login status without checking the declared right before attaching a hardcoded administrative credential to the proxied request, and the backend OpenSearch cluster has its security plugin disabled via a hardcoded compose setting. Any authenticated account, including self-registered or zero-rights users, can exploit this flaw to gain read, write, and delete access to the OpenSearch cluster.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-135801 — Path Rules Enforced in Front of PHP Can Be Bypassed by Appending the Path to the Script Name</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135801</link>
+<guid isPermaLink="false">CVE-2026-135801</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Since the fix for CVE-2025-64500, Request::getPathInfo() strips the script name from the start of the URL. It does so even when the script name is only the start of a longer path segment. With SCRIPT_NAME set to /index.php, a request to /index.phpadmin gets the path info /admin and is routed like /admin. Encoded spellings such as /index%2Ephpadmin or /%69ndex.phpadmin work too. Before that fix, the path info was admin, which no route matched.
+
+Rules enforced by Symfony are not affected: access_control and firewalls read the same path info as the router. Rules enforced in front of PHP are. The nginx configuration of the Symfony documentation and the .htaccess file of symfony/apache-pack make /index.php/admin unreachable, but they pass /index.phpadmin to the front controller. So a location /admin block in nginx, a &amp;lt;Location /admin&amp;gt; section in Apache, or a CDN or WAF rule on /admin can be bypassed.
+
+The script name is now stripped only when it is followed by /, ? or the end of the URL. A request to /index.phpadmin gets the path info /index.phpadmin.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-135802 — Generated URLs Can Point to a Host Chosen by the Client</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135802</link>
+<guid isPermaLink="false">CVE-2026-135802</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When Request::getBaseUrl() does not find the script name at the start of the request URI, it looks for it further into the path. This supports web servers that rewrite every URL to a front controller in a subdirectory. The base URL then kept everything before the script name, and the client chooses that part. A request URI starting with // or /\ made the base URL start with a host.
+
+With SCRIPT_NAME=/public/index.php, a request for //evil.example/public/index.php/login is routed to /login, with the base URL //evil.example/public/index.php and the base path //evil.example/public. The URLs generated for that page then point to evil.example:
+- links built with path() and the actions of forms, so a login form sends the credentials of the user to evil.example;
+- redirects to generated URLs, such as the ones of redirectToRoute();
+- assets referenced with a relative path through asset(), so the page can load scripts from evil.example.
+
+The attacker has to make a user follow a crafted link, such as https://app.example//evil.example/public/index.php/login. framework.trusted_hosts does not help, since the host of the request is the real one.
+
+Applications are affected when their front controller is in a subdirectory and the web server sends it URIs that do not start with that directory. A .htaccess file at the root of the project that rewrites every URL to public/ does that, for instance.
+
+Applications are also affected when the web server sets SCRIPT_NAME to the path of the request. Some nginx configurations do that when they send every request to the front controller without fastcgi_split_path_info. php -S does it too, with a router script outside the document root. A request for /\evil.example/index.php then gets the base URL /\evil.example/index.php, which browsers read as a link to evil.example.
+
+The configurations recommended in the Symfony documentation are not affected.
+
+Request::getBaseUrl() now returns an empty base URL when the request URI starts with // or /\.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-136412 — OpenResty stream-lua-nginx-module before 0.0.20rc4 Use-After-Free via cosocket receiveuntil()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136412</link>
+<guid isPermaLink="false">CVE-2026-136412</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;OpenResty stream-lua-nginx-module before 0.0.20rc4 contains a use-after-free vulnerability that allows remote peers to trigger access to freed memory when a receiveuntil() pattern iterator is garbage-collected while still referenced by the socket. Attackers can interrupt or close the cosocket connection so later reads or socket closure use the stale pattern pointer, crashing or corrupting the nginx worker.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-132779 — NGINX ngx_http_write_filter_module module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132779</link>
+<guid isPermaLink="false">CVE-2026-132779</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to use TLS 1.3 early data using the ssl_early_data on directive, an attacker can use a specially crafted TLS 1.3 connection to drive an NGINX worker into a tight loop in which it repeatedly retries the same send without ever making progress. The worker continues accepting new connections and handling existing ones, but one CPU core is pinned at 100%.
+
+Impact:
+System performance can degrade until the NGINX worker process is either forced to restart or is manually restarted. This vulnerability may allow an unauthenticated attacker to cause a degradation of service that can lead to a denial-of-service (DoS) on the NGINX system. There is no control plane exposure; this is a data plane issue only.
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-94597 — NukeViet CMS: Remote Code Execution via image-upload bypass chain (PHP short-tag detection bypass + double-extension filename)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-94597</link>
+<guid isPermaLink="false">CVE-2026-94597</guid>
+<pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;NukeViet CMS is a multi Content Management System. Prior to 4.5.12 and 4.6.02, an attacker who can reach an image-upload flow can upload a valid image with appended PHP short-tag code and a double-extension filename. NukeViet\Files\Upload::save_file() relied on verify_image(), which missed the &amp;lt;? short-open tag, while filename handling preserved embedded dots, validation inspected only the final extension, and an .htaccess rule blocked PHP extensions only at the end of the URI. On Apache mod_php systems configured with short_open_tag and a PHP extension handler, the stored polyglot can execute as PHP and run operating-system commands as the web-server user; PHP-FPM, nginx, and end-anchored handler configurations are not exposed to the execution step. This issue is fixed in versions 4.5.12 and 4.6.02.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-127064 — @fastify/reply-from vulnerable to path traversal via semicolon path-parameter dot-segments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127064</link>
+<guid isPermaLink="false">CVE-2026-127064</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx, Apache Tomcat, Node.js&lt;/p&gt;&lt;p&gt;@fastify/reply-from is a Fastify plugin that forwards requests to an upstream HTTP server. In versions before 12.8.4, its buildURL function rejects parent-directory path segments by an exact string match, so a segment that carries a semicolon path parameter, such as a dot-dot segment followed by a semicolon and an optional parameter, is not equal to the plain dot-dot form and passes the traversal check, and the WHATWG URL parser keeps it as an ordinary segment so the base-prefix containment check also passes. Backends that strip semicolon path parameters before resolving dot-segments, such as Apache Tomcat, Jetty, WildFly, and Spring Boot, turn the segment back into a parent-directory reference and resolve it, so an unauthenticated client can escape the intended upstream prefix and reach internal paths such as admin or internal API endpoints, including with state-changing methods. Deployments that proxy to Node.js, nginx, or Express upstreams are not affected. The issue is fixed in @fastify/reply-from 12.8.4, and users should upgrade to 12.8.4 or later.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-120753 — Eclipse Ditto gateway accepts `x-ditto-pre-authenticated` from a URL query parameter, allowing unauthenticated subject impersonation (default Helm chart)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120753</link>
+<guid isPermaLink="false">CVE-2026-120753</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;In Eclipse Ditto versions 1.1.0 to 3.9.8, when pre-authentication is enabled, the gateway service accepts the pre-authenticated subject not only from the `x-ditto-pre-authenticated` HTTP header set by a trusted reverse proxy, but also from an undocumented `x-ditto-pre-authenticated` URL query parameter that a client can set. A reverse proxy that only overwrites the header therefore does not stop clients from supplying their own subject. With the default configuration of the Ditto Helm chart (`global.jwtOnly: false`, which implicitly enables pre-authentication), the bundled nginx skips HTTP Basic authentication for any request with an `Authorization: Bearer` header and forwards it without the pre-authentication header. An unauthenticated remote attacker can send an invalid Bearer token together with the query parameter to authenticate as any chosen policy subject. Pre-authentication succeeds before the JWT is validated, so the attacker can read and modify Things and Policies with that subject's permissions. As a mitigation, disable pre-authentication in the gateway (`ENABLE_PRE_AUTHENTICATION=false`) or, when using the Helm chart, configure `global.jwtOnly: true`.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-129289 — PHP-FPM request smuggling through an unread HTTP request body</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129289</link>
+<guid isPermaLink="false">CVE-2026-129289</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx, PHP&lt;/p&gt;&lt;p&gt;PHP-FPM request smuggling through an unread HTTP request body.
+
+PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen parameters such as SCRIPT_FILENAME, REMOTE_ADDR and PHP_ADMIN_VALUE, which can lead to execution of attacker-controlled PHP code. With LSAPI, subsequent requests on the connection can be disrupted.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-120993 — NGINX ngx_stream_ssl_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120993</link>
+<guid isPermaLink="false">CVE-2026-120993</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to use the ngx_stream_ssl_module module with dynamic certificate loading and the ngx_stream_proxy_module module with the proxy_protocol v2 directive, an abbreviated SSL handshake can cause a worker process to terminate.
+
+Impact:
+This vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system. This is a data plane vulnerability only; there is no control plane exposure.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-123634 — NGINX resolver vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123634</link>
+<guid isPermaLink="false">CVE-2026-123634</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;This issue occurs when NGINX Plus or NGINX Open Source is configured as a proxy, the proxied server name includes variables, and a Server Side Includes (SSI) or mirror directive sends a subrequest to a location that resolves the same server name. Under these conditions, a specially crafted HTTP request may cause a use-after-free condition in a worker process. An attacker may also be able to execute code if Address Space Layout Randomization (ASLR) is disabled or the attacker can bypass ASLR.
+
+Impact: 
+An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or perform remote code execution (RCE)
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-125283 — NGINX try_files vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125283</link>
+<guid isPermaLink="false">CVE-2026-125283</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to use the try_files and alias directives with a map variable, certain combinations of regular expression captures in map and try_files can cause a segmentation fault in an NGINX worker process.
+
+Impact:
+An attacker could leverage this vulnerability to cause an NGINX worker process to terminate unexpectedly. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-113425 — NGINX ngx_mail_proxy_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113425</link>
+<guid isPermaLink="false">CVE-2026-113425</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source is configured as a mail proxy, undisclosed traffic can cause a use-after-free in an nginx worker process. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+
+Impact:
+A remote unauthenticated attacker may crash an nginx worker process or corrupt its memory, disrupting service. Remote code execution is a potential impact. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-121810 — NGINX ngx_http_v3_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121810</link>
+<guid isPermaLink="false">CVE-2026-121810</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Description:
+This issue affects NGINX Plus and NGINX Open Source configurations that use HTTP/3. A remote, unauthenticated attacker can cause a use-after-free condition in the NGINX worker process, leading to a restart. Exploitation also depends on conditions beyond the attacker’s control. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+
+Impact:
+This vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or to possibly trigger a code execution. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-123640 — NGINX ngx_stream_ssl_preread_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123640</link>
+<guid isPermaLink="false">CVE-2026-123640</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Description
+When NGINX Plus or NGINX Open Source is configured with the ngx_stream_ssl_preread_module module, a specially crafted ClientHello message from an unauthenticated attacker causes forged values of the ngx_stream_ssl_preread_module variables, affecting virtual server selection. In addition, it may also cause a disagreement with a proxied server terminating the SSL/TLS connection without Transport Layer Security (TLS) 1.3 support.
+
+Impact
+This vulnerability may allow an attacker to forge values of the ngx_stream_ssl_preread_module variables and bypass the NGINX systems stream routing segmentation. As a result, the attacker may be able to route the connection to a privileged or internal backend that should be unreachable and gain access to sensitive information. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-120967 — NGINX ngx_stream_ssl_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120967</link>
+<guid isPermaLink="false">CVE-2026-120967</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to require client certificates ("ssl_verify_client on") in a non-default stream virtual server, a remote attacker could bypass verification of client certificates.
+
+Impact:
+An attacker could leverage this vulnerability to bypass verification of client certificates. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-118899 — NGINX TLSv1.3 vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118899</link>
+<guid isPermaLink="false">CVE-2026-118899</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;When using the listen directive with the ssl parameter in the http block with TLSv1.3 enabled, an attacker can use a specially crafted TLS connection to cause an infinite loop in the NGINX worker process while reading the HTTP request body. As a result, the worker process stops accepting new connections and processing existing connections. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.
+
+Impact: This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) of NGINX. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-123007 — NGINX ngx_http_v2_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123007</link>
+<guid isPermaLink="false">CVE-2026-123007</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Nginx&lt;/p&gt;&lt;p&gt;This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+
+Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-123633 — NGINX ngx_http_v2_module vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123633</link>
+<guid isPermaLink="false">CVE-2026-123633</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Nginx&lt;/p&gt;&lt;p&gt;When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.
+
+
+
+
+Impact:
+
+
+
+This vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or may allow a code execution. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-68905 — Hugo Blog: Unauthenticated AI Proxy Allows Abuse of Server-Side API Key</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-68905</link>
+<guid isPermaLink="false">CVE-2026-68905</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Hugo Blog is a tech blog site. In commit 744ca15 and prior, the AI assistant proxy exposes three HTTP endpoints (POST /api/blog-assistant, POST /api/blog-search-embedding, POST /api/blog-search-rerank) without any authentication check. When deployed following the documented Nginx reverse-proxy setup, any unauthenticated remote attacker can send arbitrary requests that the proxy forwards to the upstream LLM/embedding/rerank API using the operator's server-side API key (OPENAI_API_KEY / AI_SEARCH_API_KEY). This enables unlimited quota consumption, cost exhaustion, and potential service unavailability for the operator. At time of publication, there are no publicly available patches.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-126378 — Vvveb through 1.0.8.6 Webshell Upload via Theme Installer validFile() Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126378</link>
+<guid isPermaLink="false">CVE-2026-126378</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Vvveb through 1.0.8.6 contains a file upload vulnerability in the theme installer validFile() function that uses strpos() instead of strict path matching. Attackers with admin credentials can upload a ZIP containing a PHP file whose path includes /theme.php to achieve remote code execution on nginx deployments.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,2213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/linux-kernel.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Noyau Linux</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>CVE-2026-146155 — ntfs: validate and reserve bad clusters at mount</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146155</link>
+<guid isPermaLink="false">CVE-2026-146155</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ntfs: validate and reserve bad clusters at mount
+
+The cluster allocator only consults $Bitmap and never loads
+$BadClus:$Bad. A free bitmap bit for a known bad cluster can therefore
+place that cluster in the free-space cache and make it available for
+new file allocations.
+
+Load the named nonresident $Bad stream and map every attribute extent
+before validating full-volume coverage and identity mappings for bad
+runs. Reserve only free bits in $Bitmap on writable mounts and flush
+the corrections before the initial free-space scan. Keep bad-cluster
+counts diagnostic so reservations are accounted for exactly once.
+
+Force read-only mounts with repair advice when $Bad cannot be loaded
+or validated, and prevent read-write remounts after such errors. Leave
+the bitmap unchanged on read-only mounts and fail mounts on memory
+allocation failure. Suppress errors=panic while loading $BadClus so
+damaged metadata can fall back to read-only.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145935 — USB: cdc-acm: fix NULL-deref on hangup</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145935</link>
+<guid isPermaLink="false">CVE-2026-145935</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+USB: cdc-acm: fix NULL-deref on hangup
+
+Make sure to take a reference to the port tty when processing carrier
+detect changes to avoid dereferencing a NULL pointer when the port is
+being hung up.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145982 — bpf: Add the symbol of a prog before its id</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145982</link>
+<guid isPermaLink="false">CVE-2026-145982</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Add the symbol of a prog before its id
+
+A prog can be taken by its id and run before bpf_prog_kallsyms_add().
+bpf_throw() does not find the main prog and oopses:
+
+  KASAN: null-ptr-deref in range [0x0000000000000568-0x000000000000056f]
+  RIP: 0010:bpf_throw+0x129/0x220
+
+The exception table is found by the same symbol.
+
+Add the symbol first. bpf_prog_free() removes it when there is no id.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146127 — btrfs: zoned: don't treat a negative zone reservation as free zones</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146127</link>
+<guid isPermaLink="false">CVE-2026-146127</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+btrfs: zoned: don't treat a negative zone reservation as free zones
+
+reserved_active_zones goes negative when more metadata and system block
+groups are active than were reserved. btrfs_can_activate_zone() then
+reports a free active zone for data even when none is left, so the
+allocator neither finishes a zone nor waits for one. find_free_extent()
+fails with -ENOSPC on a device with plenty of space and cow_file_range()
+drops the dirty range; only the next fsync() or syncfs() reports it.
+
+A negative reservation holds nothing back. Treat it as zero for data
+block groups.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146154 — xfrm: keep the mode module pinned until destroy_state returns</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146154</link>
+<guid isPermaLink="false">CVE-2026-146154</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+xfrm: keep the mode module pinned until destroy_state returns
+
+An IPTFS state keeps its mode module referenced while mode_data exists.
+However, iptfs_destroy_state() drops that reference before returning to
+xfrm_state_gc_destroy(), which has no reference covering the callback's
+return path.
+
+With CONFIG_XFRM_IPTFS=m and module unloading enabled, deleting the last
+IPTFS SA can overlap with ordinary module removal in this order:
+
+  XFRM GC worker                      rmmod xfrm_iptfs
+  iptfs_destroy_state()
+    free mode_data
+    module_put(owner)
+    &amp;lt;preempted&amp;gt;
+                                      delete_module()
+                                        xfrm_iptfs_fini()
+                                          unregister mode callbacks
+                                        free_module()
+    resume in freed module text
+
+An unload started after the put can finish before the callback resumes.
+GC invokes the callback outside an RCU read-side critical section, after
+its grace period. The RCU waits in mode unregistration and module
+freeing therefore do not protect the callback. The GC mutex only
+serializes GC with device state flushes. Resuming the callback can cause
+an instruction-fetch fault in the freed module text.
+
+The Oops below was observed on an earlier kernel with scheduling probes
+holding the worker in module_put() after the decrement until ordinary
+rmmod completed. The fixture created and deleted the SA over
+NETLINK_XFRM.
+
+Take an additional reference to the already pinned owner before calling
+destroy_state(), and release it in XFRM core after the callback returns.
+Cache the owner before the call so releasing the extra reference does
+not need to access the callback table after the callback has finished.
+
+Oops report as below:
+    BUG: unable to handle page fault for address: ffffffffc0407455
+    #PF: supervisor instruction fetch in kernel mode
+    #PF: error_code(0x0010) - not-present page
+    PGD 80a9067 P4D 80a9067 PUD 80ab067 PMD 0
+    Oops: Oops: 0010 [#1] SMP KASAN NOPTI
+    CPU: 3 UID: 0 PID: 53 Comm: kworker/3:1 Not tainted 7.2.0-rc5-pmb-xfrm-functional-v1+ #11 PREEMPT(lazy)
+    Hardware name: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+    Workqueue: events xfrm_state_gc_task
+    RIP: 0010:0xffffffffc0407455
+    Code: Unable to access opcode bytes at 0xffffffffc040742b.
+    RSP: 0018:ffff8881013e7aa0 EFLAGS: 00010282
+    RAX: 0000000000000000 RBX: ffffffffc02199c0 RCX: ffffffff816fc84e
+    RDX: ffff8881013c0000 RSI: 0000000000000000 RDI: ffffffff86338344
+    RBP: ffff8881013e7ba8 R08: 0000000000000001 R09: 0000000000000001
+    R10: ffffffff893e0257 R11: ffff8881013c0000 R12: ffff888107e9ec00
+    R13: ffff888102b07980 R14: ffff888107412ec0 R15: ffff8881013e7ae0
+    FS:  0000000000000000(0000) GS:ffff8881fd929000(0000) knlGS:0000000000000000
+    CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+    CR2: ffffffffc040742b CR3: 00000000080a6006 CR4: 0000000000770ef0
+    PKRU: 55555554
+    Call Trace:
+     &amp;lt;TASK&amp;gt;
+     ? pmbd_gate_maybe+0x47/0x60
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? lock_is_held_type+0x8f/0x100
+     xfrm_state_gc_task+0x17e/0x790
+     ? lock_acquire+0x17b/0x2f0
+     ? __pfx_xfrm_state_gc_task+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? lock_release+0xc8/0x280
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     process_one_work+0x908/0x19c0
+     ? __pfx_process_one_work+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? lock_is_held_type+0x8f/0x100
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     worker_thread+0x65c/0xe40
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __kthread_parkme+0x175/0x220
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __pfx_worker_thread+0x10/0x10
+     kthread+0x34f/0x460
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __pfx_kthread+0x10/0x10
+     ret_f
+---truncated---&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145941 — sched/core: Do not touch SMT siblings that have not joined the core yet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145941</link>
+<guid isPermaLink="false">CVE-2026-145941</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+sched/core: Do not touch SMT siblings that have not joined the core yet
+
+When a CPU comes online, it is added to cpu_smt_mask() of its siblings
+before sched_core_cpu_starting() sets its rq-&amp;gt;core to the core leader.
+For example, on x86, ap_starting() calls set_cpu_sibling_map() first,
+and calls notify_cpu_starting() after that. This order is intended.
+
+Before sched_core_cpu_starting() runs, rq-&amp;gt;core of the new CPU still
+points to its own rq. But rq-&amp;gt;core_enabled of the new CPU is already
+set. __sched_core_flip() sets it for all possible CPUs, also for
+offline CPUs, and CPU offline does not clear it. So __rq_lockp() of the
+new CPU returns its own rq-&amp;gt;__lock. It does not return the core wide
+lock.
+
+If a sibling CPU runs pick_next_task() for SCHED_CORE at this time, it
+checks all CPUs in cpu_smt_mask(). It calls update_rq_clock() and
+pick_task() for the rq of the new CPU. But it holds only its own core
+lock, not the lock of the new CPU. Then lockdep shows this warning in
+update_rq_clock().
+
+  debug_locks &amp;amp;&amp;amp; !(lock_is_held(&amp;amp;(__rq_lockp(rq))-&amp;gt;dep_map) != 0)
+  WARNING: kernel/sched/sched.h:1666 at update_rq_clock+0x40a/0xd20 kernel/sched/core.c:875, CPU#0: syz-executor251/5712
+  Call Trace:
+   &amp;lt;TASK&amp;gt;
+   pick_next_task kernel/sched/core.c:6375 [inline]
+   __schedule+0x1c69/0x6920 kernel/sched/core.c:7199
+   preempt_schedule_irq+0x4e/0x90 kernel/sched/core.c:7606
+
+The next loops in pick_next_task() also change rq_i-&amp;gt;core_pick of this
+rq, and can call resched_curr() for it, without its lock.
+resched_curr() has the same lockdep_assert_rq_held() check.
+__sched_core_account_forceidle() also checks all CPUs in the same mask.
+
+CPU offline does not have this problem. remove_siblinginfo() and
+sched_core_cpu_dying() both run in take_cpu_down() under stop_machine.
+So no sibling CPU can be in pick_next_task() at that time.
+
+Fix this. In these loops, skip a sibling CPU if its rq-&amp;gt;core is
+different from our rq-&amp;gt;core. At run time, rq-&amp;gt;core of a CPU is changed
+by sched_core_cpu_starting(), sched_core_cpu_deactivate() and
+sched_core_cpu_dying(). The first two hold sched_core_lock(), and
+sched_core_lock() takes the rq locks of all CPUs in the SMT mask. The
+last one runs under stop_machine, as written above. So while we hold
+our core lock, the result of this check does not change. A CPU that is
+not in the core yet will pick its own tasks. The comment in the
+reschedule loop of pick_next_task() already expects this case.
+
+I tested this with the syzbot C reproducer in QEMU. The two vCPUs were
+SMT siblings (-smp 2,sockets=1,cores=1,threads=2). Without this patch,
+the warning came after about 100 seconds. Just before the warning, a
+debug print showed that the loop on CPU 0 saw CPU 1 with rq-&amp;gt;core
+pointing to CPU 1 itself, and cpu_online() was false for CPU 1. With
+this patch, the same state still happened, but there was no warning
+in more than 2 hours.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146238 — KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146238</link>
+<guid isPermaLink="false">CVE-2026-146238</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE
+
+Queue a TLB flush when eagerly splitting a huge SPTE and adding a child
+SPTE to the rmap fails due to hitting the recycle threshold.  If adding to
+the rmap fails, __rmap_add() zaps the entire list of rmaps, including the
+recently-added child SPTE.  Eliding the flush in that case is unsafe as the
+huge SPTE is still PRESENT, after the TLB flush  performed by __rmap_add(),
+i.e. can be (re)cached by running vCPUs.
+
+Push the TLB flush out from __rmap_add() to its two callers by returning a
+bool to indicate that a TLB flush is needed.  Return "TLB flush needed"
+instead of success/failuire so that a feature cleanup can simply return the
+result of kvm_zap_all_rmap_sptes() (which *should* always be true; if there
+isn't at least one rmap entry, then things have really gone sideways).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146112 — gpio: loongson: Fix potential use-after-free on unbind</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146112</link>
+<guid isPermaLink="false">CVE-2026-146112</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+gpio: loongson: Fix potential use-after-free on unbind
+
+The GPIO chip is allocated with devres but its registration is not
+managed. Unbinding the platform driver frees a chip still registered
+with the GPIO core.
+
+Use managed registration to remove the chip before freeing it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146111 — gpio: sifive: Unregister the GPIO chip on unbind</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146111</link>
+<guid isPermaLink="false">CVE-2026-146111</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+gpio: sifive: Unregister the GPIO chip on unbind
+
+The SiFive driver registers a GPIO chip embedded in managed storage.
+The chip remains registered when the driver unbinds and that storage
+is released.
+
+Use devm_gpiochip_add_data() to unregister the chip on unbind.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-146079 — drm/xe/guc: Reject a duplicate deregister-done G2H</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146079</link>
+<guid isPermaLink="false">CVE-2026-146079</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/xe/guc: Reject a duplicate deregister-done G2H
+
+The registered bit is cleared by the first deregister-done, but the
+guc_id is only freed once the deferred destroy work has run, so there is
+a small window of time where a duplicate deregister can go through
+before the guc id is freed. Add an additional check to block a duplicate
+deregister.
+
+Discovered using AI-assisted static analysis confirmed by Intel Product
+Security.
+
+(cherry picked from commit aa3a67aa98495200ef8ad5e765907954c7673f77)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145978 — fgraph: Do not mark index 0 in every shadow stack frame</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145978</link>
+<guid isPermaLink="false">CVE-2026-145978</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+fgraph: Do not mark index 0 in every shadow stack frame
+
+We are seeing this warning on an arm64 host:
+
+  WARNING: kernel/trace/fprobe.c:676 at fprobe_return+0x260/0x2c8, CPU#16: FuncSched/3281330
+  Call trace:
+   fprobe_return+0x260/0x2c8 (P)
+   ftrace_return_to_handler+0x2bc/0x5a8
+   return_to_handler+0x20/0x48
+   futex_wait+0xa4/0x218
+   do_futex+0xb4/0x1d0
+   __arm64_sys_futex+0x15c/0x278
+
+The theory is that function_graph_enter_regs() sets BIT(0) in the bitmap
+of every frame, a leftover of an old tail-call check, while the return
+path calls the retfunc of every set bit.
+
+A reproducer on linux-next supports the theory. On a fresh boot, with no
+other fgraph user yet:
+
+  cd /sys/kernel/tracing
+  echo 'f:fpexit vfs_read%return' &amp;gt;&amp;gt; dynamic_events
+  echo 1 &amp;gt; events/fprobes/fpexit/enable	# fprobe_graph_ops: index 0
+  echo vfs_write &amp;gt; set_ftrace_filter
+  echo function_graph &amp;gt; current_tracer	# function_graph: index 1
+  echo x &amp;gt; /dev/null			# WARN on vfs_write return
+
+Removing the bit was agreed in the review of the series that added it
+[0], but the line stayed. Drop it now.
+
+[0] https://lore.kernel.org/all/20240527093436.7060d358a64cc2ea3213b07b@kernel.org/&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146005 — watchdog: core: Don't report time left for a stopped watchdog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146005</link>
+<guid isPermaLink="false">CVE-2026-146005</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+watchdog: core: Don't report time left for a stopped watchdog
+
+watchdog_get_timeleft() calls the driver's -&amp;gt;get_timeleft() regardless
+of whether the watchdog is running. It is reachable through the sysfs
+timeleft attribute, which is world readable with CONFIG_WATCHDOG_SYSFS=y,
+and through WDIOC_GETTIMELEFT, also after the watchdog was stopped with
+WDIOS_DISABLECARD while the device is still open.
+
+Drivers may not be able to access the hardware while the watchdog is
+stopped. omap_wdt only holds a runtime PM reference while the watchdog
+is running, so on a BeagleBone Black (AM335x) reading the counter of a
+stopped watchdog triggers an external abort. Any unprivileged user can
+hit it through sysfs:
+
+  $ cat /sys/class/watchdog/watchdog0/timeleft
+  Unhandled fault: external abort on non-linefetch (0x1028) at 0xf9e35028
+  Internal error: : 1028 [#1] SMP ARM
+  PC is at omap_wdt_get_timeleft+0x4/0x14
+  LR is at watchdog_get_timeleft+0x24/0x130
+  Call trace:
+   omap_wdt_get_timeleft from watchdog_get_timeleft+0x24/0x130
+   watchdog_get_timeleft from timeleft_show+0x3c/0x80
+   timeleft_show from dev_attr_show+0x18/0x4c
+   dev_attr_show from sysfs_kf_seq_show+0xa0/0x138
+   ...
+
+and the same happens with WDIOS_DISABLECARD followed by
+WDIOC_GETTIMELEFT on the open device, once the module has idled:
+
+  Call trace:
+   omap_wdt_get_timeleft from watchdog_get_timeleft+0x24/0x130
+   watchdog_get_timeleft from watchdog_ioctl+0x494/0x668
+   watchdog_ioctl from sys_ioctl+0x128/0xbcc
+   sys_ioctl from ret_fast_syscall+0x0/0x54
+
+If the ioctl comes before the module has idled, the read succeeds but
+reports 59 seconds left for a watchdog that is stopped.
+
+A stopped watchdog will not reboot the system, so report 0 time left
+when neither WDOG_ACTIVE nor WDOG_HW_RUNNING is set, without calling
+into the driver. This matches the software fallback for drivers without
+-&amp;gt;get_timeleft(), which already decays to 0 once the watchdog is no
+longer pinged.
+
+Tested on a BeagleBone Black: with the watchdog stopped, both the sysfs
+attribute and WDIOC_GETTIMELEFT after WDIOS_DISABLECARD return 0; with
+the watchdog started through /dev/watchdog0, timeleft counts down as
+before (59, then 56 three seconds later).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146109 — net/mlx5e: fix NULL pointer dereference in arfs_create_groups()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146109</link>
+<guid isPermaLink="false">CVE-2026-146109</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net/mlx5e: fix NULL pointer dereference in arfs_create_groups()
+
+arfs_create_groups() creates up to two flow groups in ft-&amp;gt;g[], and
+increments ft-&amp;gt;num_groups for each group that was created successfully.
+If creating the second group fails, the error path frees ft-&amp;gt;g and sets
+it to NULL, but leaves ft-&amp;gt;num_groups at 1.
+
+The only caller, arfs_create_table(), calls mlx5e_destroy_flow_table() on
+the error path, which calls mlx5e_destroy_groups(). The latter walks
+ft-&amp;gt;g[] from ft-&amp;gt;num_groups - 1 down to 0 and dereferences ft-&amp;gt;g[0].
+Since ft-&amp;gt;g was freed and set to NULL, this is a NULL pointer
+dereference, and the kernel oopses.
+
+The same error path also leaks the flow group that was created
+successfully before the failure, since ft-&amp;gt;g is freed without the group
+being destroyed.
+
+Freeing ft-&amp;gt;g here was added by commit 3c6d5189246f ("net/mlx5e: fix a
+double-free in arfs_create_groups"). Before that commit, the group
+failure path did not touch ft-&amp;gt;g at all, so the caller destroyed the
+flow groups that had been created and then freed the array. That
+commit fixed a double free in the allocation failure path by freeing
+ft-&amp;gt;g here as well, and in doing so changed the group failure path
+too.
+
+Rather than also resetting ft-&amp;gt;num_groups, leave the free of ft-&amp;gt;g to
+the caller: mlx5e_destroy_flow_table() frees ft-&amp;gt;g exactly once, and
+also destroys the flow groups that were created. This fixes the NULL
+pointer dereference and the leak, while keeping the double free fixed.
+
+The bug was hit on a virtual mlx5 device whose firmware answers host
+mailbox commands. The device took longer than the firmware's own
+timeout to answer one CREATE_FLOW_GROUP command, so the firmware
+reported the command as failed even though the device had completed it.
+The host then took the error path and oopsed:
+
+  Oops [#1]
+  epc : mlx5e_destroy_groups+0x38/0x6c
+   ra : mlx5e_destroy_flow_table+0x10/0x30
+  status: 0000000200000120 badaddr: 0000000000000000 cause: 000000000000000d
+
+Note that the host oopses on any error returned by CREATE_FLOW_GROUP,
+no matter where the error comes from, so the trigger is not specific to
+that firmware.
+
+The fix has not been tested: the patched kernel was not booted, only the
+original crash was reproduced.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146039 — mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146039</link>
+<guid isPermaLink="false">CVE-2026-146039</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mm/swapfile: drop a large unmapped swap-in folio in unuse_pte()
+
+Since commit f1879e8a0c60 ("mm, swap: never bypass the swap cache even for
+SWP_SYNCHRONOUS_IO"), a fault can read a swapped-out mTHP range into one
+large folio in the swap cache.  The folio only becomes anon once
+do_swap_page() maps all of it, so if the faulting PTE changes in the
+meantime the folio stays in the swap cache while not being mapped or anon:
+
+  Task A (fault)                       Task B
+  do_swap_page()
+    /* swaps in large folio F */
+                                       madvise(MADV_DONTNEED)
+                                         /* zaps the faulting PTE */
+    /* PTE changed (F not mapped) */
+
+swapoff then maps it, which marks all of its pages as mapped and
+exclusive, and the next fault on one of the other PTEs crashes in
+do_swap_page():
+
+  [    6.424485] kernel BUG at mm/memory.c:5195!
+  [    6.424503] Oops: invalid opcode: 0000 [#1] SMP KASAN NOPTI
+  [    6.427654] CPU: 0 UID: 0 PID: 67 Comm: swapmthp Tainted: G        W            7.3.0-17087-gd865f2677c44 #1 PREEMPT
+  [    6.432665] RIP: 0010:do_swap_page+0x24eb/0x2fa0
+  [    6.451035] Call Trace:
+  [    6.451567]  &amp;lt;TASK&amp;gt;
+  [    6.453841]  __handle_mm_fault+0x13b5/0x3b40
+  [    6.458525]  handle_mm_fault+0x16f/0x480
+  [    6.461143]  do_user_addr_fault+0x312/0xa30
+  [    6.462044]  exc_page_fault+0x66/0xc0
+  [    6.462846]  asm_exc_page_fault+0x26/0x30
+  [    6.476708]  &amp;lt;/TASK&amp;gt;
+
+do_swap_page() already drops such a folio from the swap cache when it
+can't map all of it.  We move that check into a helper and use it in
+unuse_pte() too, so swapoff drops the folio and swaps the entries in again
+as small folios.  With the fix, the next fault doesn't crash anymore.
+
+This bug was identified and confirmed with the help of a deterministic
+hypervisor currently under development.  The C reproducer below however
+hits it within about 1s.
+
+
+ mm/memory.c   |   13 ++++---------
+ mm/swap.h     |   10 ++++++++++
+ mm/swapfile.c |    9 +++++++++
+ 3 files changed, 23 insertions(+), 9 deletions(-)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145987 — reset: scmi: Set the device for the reset controller</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145987</link>
+<guid isPermaLink="false">CVE-2026-145987</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+reset: scmi: Set the device for the reset controller
+
+SCMI reset driver does not set rcdev.dev when registering its reset
+controller.
+
+If rcdev.of_node is not available, the reset core tries to obtain
+the firmware node from rcdev.dev. However, rcdev.dev is also NULL,
+causing a NULL pointer dereference.
+
+Set rcdev.dev to the SCMI device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146144 — drm/mediatek: Validate gamma_lut size</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146144</link>
+<guid isPermaLink="false">CVE-2026-146144</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/mediatek: Validate gamma_lut size
+
+The DRM core checks that a gamma_lut blob is aligned to
+sizeof(struct drm_color_lut) and at most GAMMA_LUT_SIZE entries, so
+shorter blobs still reach the driver. mtk_aal_gamma_set() and
+mtk_gamma_set() read up to the fixed hardware LUT size, which is an OOB
+read when the blob is shorter.
+
+Add mtk_crtc_atomic_check() and reject gamma_lut if its entry count does
+not match crtc-&amp;gt;gamma_size.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-146168 — fs: reintroduce SB_I_MULTIROOT</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146168</link>
+<guid isPermaLink="false">CVE-2026-146168</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+fs: reintroduce SB_I_MULTIROOT
+
+On NFSv2 and NFSv3 ".." can walk out of a mount and out of a chroot as
+well (again).
+
+path_connected() makes ".." fail with ENOENT when the parent isn't
+reachable from the root of the mount anymore. It was added in
+commit 397d425dc26d ("vfs: Test for and handle paths that are
+unreachable from their mnt_root") for directories that get renamed out
+from under a bind mount. To avoid calling is_subdir() for every ".." it
+takes a shortcut. If the root of the mount is the root of the superblock
+every dentry is assumed to be reachable and the check is skipped.
+
+That doesn't hold for nfs. By default the client shares a single
+superblock between mounts of the same server filesystem, i.e. mounts
+that report the same filesystem identifier and use the same mount
+options. Those mounts can be of disjoint subtrees, e.g. two
+subdirectories of one export. NFSv2 and NFSv3 provide no way to find
+the common root of these trees so s_root is simply the root of whatever
+subtree got mounted first. For that mount mnt_root == s_root and
+path_connected() never calls is_subdir().
+
+This was fixed in commit 95dd77580ccd ("fs: Teach path_connected to
+handle nfs filesystems with multiple roots."). That added SB_I_MULTIROOT
+which nfs raised on every superblock it might share, and
+path_connected() stopped taking the shortcut for such superblocks.
+
+When nfs was converted to the new mount api in commit f2aedb713c28
+("NFS: Add fs_context support.") nfs_fs_mount_common() was rewritten
+into nfs_get_tree_common() and the two lines raising SB_I_MULTIROOT got
+lost on the way. The changelog doesn't mention it. Nothing else raised
+the flag so from v5.6 onwards path_connected() took the shortcut for nfs
+again.
+
+Then commit 402dd2cf46b1 ("fs: remove the unused SB_I_MULTIROOT flag")
+noticed that the flag was dead, named the fs_context conversion as the
+commit that removed its last user, and removed the flag together with
+the check in path_connected().
+
+But the flag was only unused because the conversion had dropped it by
+accident. Et voila, we're back in 2018. Mount two disjoint
+subdirectories of the same export with vers=3 and without nosharecache:
+
+    mount -t nfs -o vers=3 srv:/export/a /mnt/a
+    mount -t nfs -o vers=3 srv:/export/b/sub /mnt/b
+
+Both mounts share a superblock and s_root is the root of /mnt/a. A
+process sits in /mnt/a/D1/D. Someone with write access to both trees
+renames D into b/sub, either on the server, through another client or
+through a mount of a common parent on the same client. For a rename on
+the server it's enough that anyone looks up /mnt/b/D afterwards.
+nfs_lookup() finds the cached directory inode and d_splice_alias()
+moves the existing dentry under the root of /mnt/b.
+
+Now ".." from the old working directory lands in /mnt/b which isn't
+reachable from /mnt/a at all. That works from inside a chroot to /mnt/a
+as well. And if the root of the export is mounted too and someone walks
+down to b/sub through it then the root of /mnt/b gets spliced in below
+it and ".." climbs all the way up to the root of the exported
+filesystem.
+
+This reproduces on v7.4-rc3 with a single ext4 filesystem exported by
+knfsd and both subdirectories mounted over loopback. With this patch
+applied ".." fails with ENOENT instead.
+
+Only mounts whose root is s_root are affected, i.e. the subtree that got
+mounted first and bind mounts of its root. Mounts with nosharecache get
+their own superblock.
+
+Reintroduce SB_I_MULTIROOT and raise it again in nfs_get_tree_common()
+where nfs_fs_mount_common() used to raise it. Like before nfs raises it
+on every superblock it may share, independent of the protocol version.
+That means ".." on such superblocks always goes through is_subdir()
+again.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-146221 — tcp: do not pass a BPF reqsk to an MPTCP listener</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146221</link>
+<guid isPermaLink="false">CVE-2026-146221</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: do not pass a BPF reqsk to an MPTCP listener
+
+A slab-out-of-bounds write and a panic can occur if a tc BPF program
+that validates SYN cookies assigns an ACK to a TCP listener, and the ACK
+then goes to an MPTCP listener of the same SO_REUSEPORT group.
+
+bpf_sk_assign_tcp_reqsk() attaches a plain TCP request sock to the skb,
+and returns -EINVAL if the program passes in an MPTCP listener. But
+inet_steal_sock() and inet6_steal_sock() select a listener again from
+the SO_REUSEPORT group of the listener that was passed in, and the
+result can be an MPTCP listener. cookie_bpf_check() then passes the
+request sock to mptcp_subflow_init_cookie_req(), which writes to members
+of the larger struct mptcp_subflow_request_sock, so the writes can land
+in the next object of the slab.
+
+The fix used here is to drop the segment in cookie_bpf_check() if the
+listener is an MPTCP listener. The connection then fails, instead of
+corrupting the memory.
+
+This issue has been found with the help of an LLM, and reproduced in a
+VM, with the reproducer shared with the original version of this patch:
+a tc BPF program validating SYN cookies -- the one from the BPF
+selftests -- and an SO_REUSEPORT group with a TCP listener and an MPTCP
+one, the latter being selected. With KASAN, the original version of this
+patch reported:
+
+  BUG: KASAN: slab-out-of-bounds in mptcp_subflow_init_cookie_req
+  Write of size 1 at addr ... by task python3
+   mptcp_subflow_init_cookie_req
+   cookie_bpf_check
+   cookie_v4_check
+   tcp_v4_do_rcv
+   tcp_v4_rcv
+
+Without debug options, and with request sockets of half-open connections
+next to the corrupted one, the kernel panicked a second later, when the
+timer of a request socket fired:
+
+  BUG: kernel NULL pointer dereference, address: 000000000000058f
+  #PF: supervisor read access in kernel mode
+  #PF: error_code(0x0000) - not-present page
+  Oops: Oops: 0000 [#1] SMP NOPTI
+  CPU: 3 UID: 0 PID: 0 Comm: swapper/3 Not tainted 7.4.0-rc1+ #1 PREEMPT(lazy)
+  RIP: 0010:tcp_syn_ack_timeout+0xd/0x30
+  Call Trace:
+   &amp;lt;IRQ&amp;gt;
+   reqsk_timer_handler+0x22e/0x500
+   call_timer_fn+0x2a/0x140
+   __run_timers+0x1f7/0x280
+   run_timer_softirq+0x49/0xf0
+   handle_softirqs+0xfa/0x300
+   __irq_exit_rcu+0xb5/0xf0
+   sysvec_apic_timer_interrupt+0x73/0x80
+   &amp;lt;/IRQ&amp;gt;
+  Kernel panic - not syncing: Fatal exception in interrupt
+
+[ Shorter comment. Commit message: how the issue was found, its
+  symptoms, and that the connection then fails. ]&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-145952 — Use-after-free dans le composant NFSv4 flexfiles du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145952</link>
+<guid isPermaLink="false">CVE-2026-145952</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation après libération (use-after-free) a été corrigée dans le composant NFSv4/flexfiles du noyau Linux. Lors de l'encodage XDR des statistiques de layout ou de layoutreturn, le noyau déréférençait le nœud de périphérique sans détenir de référence propre. Une notification de changement pouvait ainsi entraîner une lecture de mémoire libérée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le patch intégrant la prise de référence du nœud de périphérique au moment de la préparation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146040 — mm/swap: publish cluster tables after reacquiring allocator locks</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146040</link>
+<guid isPermaLink="false">CVE-2026-146040</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mm/swap: publish cluster tables after reacquiring allocator locks
+
+Under memory pressure, swap_cluster_populate() can publish a table
+while its locks are dropped for a sleeping allocation. A cached
+allocator can consume and free that table before the populating
+allocator resumes, leaving the resumed scan with a NULL table.
+
+    CPU0                           CPU1
+    alloc_swap_scan_list()
+      isolate_lock_cluster()
+        swap_cluster_populate()
+          drop local/global/ci locks
+          swap_cluster_alloc_table()
+            rcu_assign_pointer(ci-&amp;gt;table, table)
+                                   folio_alloc_swap()
+                                     swap_alloc_fast()
+                                       alloc_swap_scan_cluster()
+                                         __swap_cluster_alloc_entries()
+                                     mem_cgroup_try_charge_swap()
+                                       return -ENOMEM
+                                     swap_cache_del_folio()
+                                       __swap_cache_del_folio()
+                                         __swap_cache_do_del_folio()
+                                           __swap_cluster_free_entries()
+                                             free_cluster()
+                                               __free_cluster()
+                                                 swap_cluster_free_table()
+          reacquire local/global/ci locks
+          return ci
+      alloc_swap_scan_cluster()
+        cluster_scan_range()
+          __swap_table_get()  /* NULL table */
+
+Keep the count table, cgroup table and zero bitmap private until
+swap_cluster_alloc_table() restores all allocator locks. Install them
+under the cluster lock and retain it through the scan. Initial bad-slot
+setup takes only the cluster lock because the device is unpublished.
+
+The allocator releases its locks before the sleeping allocation. A
+reclaimer that dropped ci-&amp;gt;lock earlier can then resume and put the
+cluster back on the free list. Abandon installation if the list state
+changes or a table appears, freeing only private allocations. Restore
+locks on allocation failure too, so the caller can return a still-isolated
+cluster to its free list.
+
+
+ mm/swapfile.c |  106 +++++++++++++++++++++++++++++++++---------------
+ 1 file changed, 74 insertions(+), 32 deletions(-)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146002 — usb: gadget: pch_udc: don't call pch_udc_remove() from the probe error path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146002</link>
+<guid isPermaLink="false">CVE-2026-146002</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+usb: gadget: pch_udc: don't call pch_udc_remove() from the probe error path
+
+Probe error paths go to finished label which calls phc_udc_remove. It in
+turn starts with an unconditional usb_del_gadget_udc(). If probe fails
+before the gadget is added then we put a non-initialized kobject
+(gadget.dev) and a WARN is triggered in kobject_put().
+
+  WARNING: lib/kobject.c:734 at kobject_put+0x252/0x640 lib/kobject.c:734
+  Call Trace:
+   put_device+0x1f/0x30 drivers/base/core.c:3880
+   pch_udc_remove+0x47/0x510 drivers/usb/gadget/udc/pch_udc.c:2986
+   pch_udc_probe+0xcc6/0x1130 drivers/usb/gadget/udc/pch_udc.c:3109
+
+If usb_add_gadget_udc() in turn fails, it has already dropped the gadget
+reference, so the extra usb_del_gadget_udc() is a double put.
+
+Split the hardware/DMA teardown out into pch_udc_cleanup() and call
+only that from the probe error path.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146235 — RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146235</link>
+<guid isPermaLink="false">CVE-2026-146235</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+RISC-V: KVM: Flush TLBs *before* dropping mmu_lock, e.g. when yielding
+
+When unmapping a GPA range, flush TLBs for the processed GPA range *before*
+dropping mmu_lock.  The ENTIRE point of holding mmu_lock is to ensure other
+MMU operations will either see the present stage-2 PTEs, or can rely on any
+references to the old PTEs being fully zapped.
+
+E.g. if a MMU notifier invalidation event runs while the zapping task has
+dropped mmu_lock and yielded, then the MMU notifier task observe the
+missing PTE and return without issuing its own TLB flush, resulting in a
+use-after-free (if the to-be-invalidated page was freed or moved).
+
+[sean: rewrite changelog and drop the comment]&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146230 — x86/fpu: Clear XSTATE_BV[i] in guest XSAVE state if guest FPU isn't in-use</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146230</link>
+<guid isPermaLink="false">CVE-2026-146230</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+x86/fpu: Clear XSTATE_BV[i] in guest XSAVE state if guest FPU isn't in-use
+
+When updating a guest FPU's XFD, manually clear affected XSTATE_BV[i] state
+if the FPU isn't in-use, otherwise a subsequent load of the guest's FPU
+may trigger an #NM due to XSTATE_BV[i] being stale with respect to the XFD
+value loaded in hardware.
+
+  Oops: unexpected #NM exception: 0000 [#1] SMP
+  CPU: 63 UID: 1000 PID: 1139 Comm: guest_xfd_nm Tainted: G        W
+  Tainted: [W]=WARN
+  Hardware name: QEMU Standard PC (Q35 + ICH9, 2009), BIOS 0.0.0 02/06/2015
+  RIP: 0010:restore_fpregs_from_fpstate+0x36/0xa0
+  Call Trace:
+   &amp;lt;TASK&amp;gt;
+   fpu_swap_kvm_fpstate+0x64/0x130
+   kvm_arch_vcpu_ioctl_run+0x334/0x21e0 [kvm]
+   kvm_vcpu_ioctl+0x2c7/0x960 [kvm]
+   __x64_sys_ioctl+0x90/0xd0
+   do_syscall_64+0x9c/0x4d0
+   entry_SYSCALL_64_after_hwframe+0x4b/0x53
+   &amp;lt;/TASK&amp;gt;
+
+Arguably, failure to ensure the FPU is loaded is a KVM bug, but addressing
+that issue is non-trivial due to quirks in KVM's uABI.  KVM saves/restores
+INIT and SIPI events via MP_STATE (where valid states are RUNNING, HALTED,
+SHUTDOWN, WFS, etc.) instead of saving/restoring the raw INIT/SIPI events.
+To avoid losing pending INIT/SIPI events, KVM processes pending INIT/SIPIs
+when userspace is getting MP_STATE, i.e. outside of the KVM_RUN flow and
+thus outside of kvm_arch_vcpu_ioctl_run()'s kvm_{load,put}_guest_fpu() pair.
+
+Combined with KVM's emulation of VMX's VM-Exit MSR load/store lists (when
+the vCPU is running nested), KVM will inadvertently trigger an emulated XFD
+write when emulating an INIT VM-Exit outside of KVM_RUN:
+
+  kvm_arch_vcpu_ioctl_get_mpstate()
+    -&amp;gt; kvm_apic_accept_events()
+      -&amp;gt; vmx_check_nested_events()
+        -&amp;gt; nested_vmx_vmexit(vcpu, EXIT_REASON_INIT_SIGNAL, 0, 0)
+          -&amp;gt; load_vmcs12_host_state()
+            -&amp;gt; nested_vmx_load_msr(vcpu, vmcs12-&amp;gt;vm_exit_msr_load_addr, vmcs12-&amp;gt;vm_exit_msr_load_count)
+              -&amp;gt; kvm_set_msr(vcpu, MSR_IA32_XFD, 0x40000)
+                -&amp;gt; kvm_set_msr_common()
+                  -&amp;gt; fpu_update_guest_xfd(&amp;amp;vcpu-&amp;gt;arch.guest_fpu, 0x40000)
+
+Unconditionally doing kvm_{load,put}_guest_fpu() around INIT emulation when
+handling KVM_GET_MP_STATE would fix this specific variant, but the nVMX MSR
+load/store lists are problematic in general and can be reached by even more
+subtle methods outside of KVM_RUN.  E.g. if userspace disables VMX entirely
+by stuffing MSR_IA32_FEAT_CTL via KVM_SET_MSRS or KVM_SET_ONE_REG while L2
+is active, then KVM will force the vCPU out of L2 via a (non-architectural)
+nested VM-Exit.  For now, fix the immediate, urgent issue, and temporarily
+defer a more complete fix for the KVM mess.
+
+Deliberately handle the !in_use case separately in anticipation of fixing
+another, similar bug for the in_use=true case.  If the guest FPU isn't in
+use, i.e. isn't associated with the current task (or *any* task), then
+locking the FPU regs and checking TIF_NEED_FPU_LOAD is meaningless and
+unnecessary, and trying to juggle TIF_NEED_FPU_LOAD vs. in_use in the same
+flow makes the entire mess inscrutable.
+
+Similarly, duplicate the fpstate-&amp;gt;xfd update as well (although this one is
+unfortunately more likely to be permanent).  If the FPU is in-use, then XFD
+needs to be updated *after* locking the FPU, otherwise trying to load FPU
+state saved with the old XFD using new XFD will #NM if the old state
+contains valid data for any newly-disabled features.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146089 — genetlink: Reject joining multicast groups no family owns</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146089</link>
+<guid isPermaLink="false">CVE-2026-146089</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+genetlink: Reject joining multicast groups no family owns
+
+genl_bind() checks the GENL_MCAST_CAP_* flags of a group only when a
+family owns it. For a group ID that no family owns, it returns 0, so any
+user can join it.
+
+A family registered later can get that ID, and the socket stays a member:
+nothing checks it again. An unprivileged user can join the free IDs, load
+a family module with CTRL_CMD_GETFAMILY, which calls request_module(),
+and then receive the notifications of a group with
+GENL_MCAST_CAP_NET_ADMIN or GENL_MCAST_CAP_SYS_ADMIN. For example the
+drop_monitor "events" group always gets ID 1, and is free until the
+drop_monitor module is loaded.
+
+Fix by returning -ENOENT from genl_bind() when no family owns the group.
+There are no group flags to check before the family registers, so this
+applies to privileged callers too: a program that joins a fixed ID such
+as NET_DM_GRP_ALERT before the family is loaded no longer gets its
+messages. I don't know of a program that does this. One that resolves
+the family first still joins. Say so in the comments on the static
+IDs.
+
+bind() takes a mask of groups, and most IDs in it can have no owner. Such
+a mask used to work, so keep it working: netlink_bind() skips an ID when
+the bind callback returns -ENOENT, and joins the others. Only genl_bind()
+returns -ENOENT. A skipped ID is not joined, so it is no longer in the
+groups that getsockname() and NETLINK_LIST_MEMBERSHIPS report.
+setsockopt() returns the error, as it asks for one group.
+
+This does not cover a family that is unregistered between the check and
+the point where the membership bit is set. Hitting it needs a
+privileged module unload at the same time, and the capability check
+already has the same window.
+
+Found by the Sashiko review of the gtp multicast group fix. Tested as an
+unprivileged user who joins all free IDs, then loads gtp and
+drop_monitor:
+
+Before:
+  joins: ok=62 EPERM=2
+  gtp/gtp (ID 15): member
+  NET_DM/events (ID 1): member
+
+After:
+  joins: ok=19 ENOENT=43 EPERM=2
+  gtp/gtp (ID 15): not member
+  NET_DM/events (ID 1): not member
+  bind(), an owned group and free IDs: ok, member of the owned group only
+
+genl_bind() was added, with its first capability check, in the commit
+in the Fixes tag.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146162 — mptcp: pm: don't let listeners pin their netns</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146162</link>
+<guid isPermaLink="false">CVE-2026-146162</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mptcp: pm: don't let listeners pin their netns
+
+For a "signal" endpoint with a port, the in-kernel path manager creates a
+listening MPTCP socket with sock_create_kern(). This socket is released
+when the endpoint is deleted or, failing that, by pm_nl_exit_net() when the
+network namespace is dismantled.
+
+The MPTCP socket itself holds no reference on the namespace. But its first
+subflow is created by mptcp_subflow_create_socket(), which always calls
+sk_net_refcnt_upgrade(). So the namespace cannot be dismantled before
+the listener is released, and the listener is not released before the
+namespace is dismantled: unless somebody deletes the endpoint, both stay
+around for ever once the last process of the namespace is gone.
+
+  unshare -Urn sh -c 'ip link set lo up;
+                      ip mptcp endpoint add 127.0.0.1 port 4321 signal'
+
+leaks a namespace, with everything it contains, each time it is run. It
+remains charged to the user's max_net_namespaces limit.
+
+Only take the reference if the MPTCP socket has one. A listening TCP
+socket has no timer of its own, and request sockets of a dead namespace are
+taken care of by inet_twsk_purge().
+
+The sockets cloned from that listener for incoming MP_JOIN requests do
+need the reference, for their timers, but inherit sk_net_refcnt == 0. Take
+it when they are created, with __sk_net_refcnt_upgrade(), from the
+previous commit, as this is done in atomic context, and drop the
+connection request if the namespace is already going away.
+
+The TCP listener of such an endpoint is now a plain kernel socket, like
+the MPTCP socket it belongs to: it is not counted in "sockets: used" in
+/proc/net/sockstat any more, and its destruction is not broadcast to the
+listeners of the SKNLGRP_INET*_TCP_DESTROY sock_diag groups.
+
+This issue has been found with the help of an LLM, and reproduced in a
+VM, with the reproducer shared with the original version of this patch:
+the command above, run 1000 times by an unprivileged user. Without this
+patch, all the network namespaces were leaked:
+
+  result: 1000 network namespaces made, 0 taken down, 1000 are left
+
+[ Use __sk_net_refcnt_upgrade(), from the previous commit, instead of an
+  open-coded copy of sk_net_refcnt_upgrade(), with maybe_get_net() like
+  rds_tcp_tune(). Shorter comments, and describe the condition: any
+  kernel msk. Commit message: how the issue was found, and its
+  symptoms. ]&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145994 — usb: host: oxu210hp-hcd: fix oxu_qh_alloc() deadlock</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145994</link>
+<guid isPermaLink="false">CVE-2026-145994</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+usb: host: oxu210hp-hcd: fix oxu_qh_alloc() deadlock
+
+oxu_qh_alloc() calls ehci_qtd_alloc() with mem_lock held, and that
+function takes the same spinlock.
+
+Allocate the dummy qtd before taking the lock, and give it back, without
+the lock, if there is no free queue head.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146101 — netfilter: conntrack: limit master chain depth</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146101</link>
+<guid isPermaLink="false">CVE-2026-146101</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+netfilter: conntrack: limit master chain depth
+
+A conntrack can point to a master conntrack, which itself may point to
+another master, and so on.  There is currently no bound on how deep this
+chain can grow.
+
+Force a max depth in nf_ct_expect_alloc(): walk the master chain and
+reject expectation allocation if it would exceed 8 levels of nesting.
+
+For too long chains, ctnetlink returns -ENOMEM when creating long master
+chains through expectations, this is misleading but adding ERR_PTR()
+would make this fix larger at this stage, this can be revisited later on
+if there is a use-case, but such scenario is unlikely in production.
+
+Add ctnetlink_find_get_master which validates the new maximum levels of
+nesting as well, ctnetlink create now returns -EMLINK in this case.
+
+This prevents unbounded ct-&amp;gt;master-&amp;gt;master-&amp;gt;... chains.
+
+This also restricts the number of call forward/redirects that h323 and sip
+helpers will follow.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146085 — mm/hugetlb: charge the copy made at fork to the parent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146085</link>
+<guid isPermaLink="false">CVE-2026-146085</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mm/hugetlb: charge the copy made at fork to the parent
+
+When copying page tables during fork(), the child is not yet assigned to
+the right memcg.  When copying possibly pinned anon hugetlb folios, we
+must charge them to the parent's memcg, otherwise we can end up allocating
+more hugetlb folios than allowed.
+
+Let's fix it by charging the copy to the parent's mm, like we do when
+copying small folios in copy_present_page(), introducing a new helper
+function alloc_hugetlb_folio_for_fork().
+
+
+ mm/hugetlb.c |   26 ++++++++++++++++++++++----
+ 1 file changed, 22 insertions(+), 4 deletions(-)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145979 — EDAC/i5000: Fix slot number passed to determine_mtr()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145979</link>
+<guid isPermaLink="false">CVE-2026-145979</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+EDAC/i5000: Fix slot number passed to determine_mtr()
+
+When the logic mapping branch/slot/channel was reworked back in
+
+  64e1fdaf55d6 ("i5000_edac: Fix the logic that retrieves memory information")
+
+i5000_init_csrows() was not updated and kept passing twice the number
+of slots to determine_mtr(), which leads to accessing past the end of
+i5000_pvt.b1_mtr[]. This was found by KASAN.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145939 — dm: Reject table setup after queue or disk teardown</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145939</link>
+<guid isPermaLink="false">CVE-2026-145939</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+dm: Reject table setup after queue or disk teardown
+
+A failed table load can leave a mapped device in a state where its
+queue has already been initialized or its disk has been removed, while
+md-&amp;gt;type is still DM_TYPE_NONE. A later table load then calls
+blk_mq_init_allocated_queue() on the same queue. If del_gendisk() exited
+the old hardware contexts, blk_mq_exit_hctx() dereferences their cleared
+flush queue pointer.
+
+Reject setup attempts after queue initialization or disk removal. A
+failed request queue initialization still leaves md-&amp;gt;tag_set NULL and
+can be retried. Set the request-based disk operations only after that
+initialization succeeds, so an unsuccessful attempt cannot leave a
+bio-based retry with request-based operations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146173 — fhandle: only warn about disconnected directories</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146173</link>
+<guid isPermaLink="false">CVE-2026-146173</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+fhandle: only warn about disconnected directories
+
+When I relaxed the permission checks for open_by_handle_at() in
+commit 620c266f3949 ("fhandle: relax open_by_handle_at() permission
+checks") I added a warning for when walking up from a decoded directory
+ends neither at the root of the mount fd nor at the root of the
+superblock. But a superblock can have more than one root. nfs shares a
+superblock between mounts of disjoint subtrees of the same server
+filesystem and each of them has its own root dentry. If the decoded
+directory lives below one of the other roots the walk ends there and we
+warn.
+
+Mount two subdirectories of the same export with vers=3, encode a
+directory below the second mount with name_to_handle_at() and decode it
+from a new user and mount namespace with open_by_handle_at() and the
+first mount as the mount fd:
+
+  WARNING: fs/fhandle.c:260 at vfs_dentry_acceptable+0x2e3/0x4b0
+  Call Trace:
+   &amp;lt;TASK&amp;gt;
+   exportfs_decode_fh_raw+0x1de/0x840
+   do_handle_open+0x46e/0xb20
+   do_syscall_64+0x110/0x600
+   entry_SYSCALL_64_after_hwframe+0x77/0x7f
+   &amp;lt;/TASK&amp;gt;
+
+The handle is still refused because the directory isn't reachable from
+the mount fd. But an unprivileged user can trigger the warning if the
+directories involved belong to them, e.g. if their home directory is
+one of the mounts.
+
+nfs isn't the only filesystem with more than one root per superblock.
+Every root that d_obtain_root() creates is IS_ROOT() without
+DCACHE_DISCONNECTED. reconnect_path() stops there and so does our walk.
+nilfs2 shares one superblock between the current tree and all read-only
+snapshot mounts and the root of each snapshot comes from
+d_obtain_root(). So decoding a directory handle from a snapshot with the
+main mount as the mount fd warns the same way. ceph gives the snapdir of
+a snapshotted directory whose head directory was unlinked a root from
+d_obtain_root() too.
+
+What the warning is supposed to catch is a walk that ends at a
+disconnected dentry, i.e., exportfs_decode_fh_raw() handing us a
+directory that reconnect_path() didn't connect. The root of the
+superblock and every root from d_obtain_root() are fine. So only warn if
+the walk ends at a dentry with DCACHE_DISCONNECTED.
+
+Not warning for superblocks with SB_I_MULTIROOT would work for nfs but
+nilfs2 and ceph would have to raise it as well and then path_connected()
+would call is_subdir() for every ".." on them.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146073 — drm/panthor: Fix iova_mapped_as_huge_page() for imported BOs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146073</link>
+<guid isPermaLink="false">CVE-2026-146073</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/panthor: Fix iova_mapped_as_huge_page() for imported BOs
+
+Imported BOs have no backing.pages array allocated, leading to a NULL
+deref when iova_mapped_as_huge_page() gets called on them.
+
+Implement this check through and sgt walk to reach the position of the
+sgt targeted by a VA, and check that the DMA address is properly aligned
+and the size remaining in the SG entry is bigger than a huge page.
+This is basically matching the logic in vm_map_pages(), with get_pgsize()
+being replaced by a simpler test, because we don't care about the pgcount
+info.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146240 — drm/amdgpu: clear the entire mapping when partially unmapping</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146240</link>
+<guid isPermaLink="false">CVE-2026-146240</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/amdgpu: clear the entire mapping when partially unmapping
+
+When we partially clear a BO mapping, we only add the partially unmapped
+region to the freed list. That will update the page table to clear that
+mapping and leave the other endpoints mapped.
+
+However, we move the endpoints to the invalids list. When later closing
+that BO, it will simply free the mapping and not clear the GPU page
+tables.
+
+Drop the optimization and clear the entire mapping from the page tables.
+As the endpoints are already in the invalids list, when that BO mapping
+needs to be accessed, the page tables will be updated.
+
+Though that may clear, then write page table entries and even lead to
+new page table allocations in certain situations, those would already
+happen in the clear path.
+
+When measuring a given workload, it was noticed an extra allocation in
+less than 10% of the cases, but no noticeable extra latency. In any
+case, correctness is more important and this fixes the scenario
+described.
+
+(cherry picked from commit 3940c19c6371c54a2a503431a4ad736c75cc56ac)&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146180 — mm/migrate_device: fix use-after-free of the anon rmap</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146180</link>
+<guid isPermaLink="false">CVE-2026-146180</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mm/migrate_device: fix use-after-free of the anon rmap
+
+A munmap() of anonymous memory can result in a use-after-free of the
+anonymous rmap if a concurrent device memory migration occurs and the
+migration runs without the mmap_lock held.
+
+This can occur for a long-term pin of device-coherent memory, or a driver
+evicting its device memory by PFN.
+
+Consider:
+
+    eviction                        munmap()
+    ========                        ========
+    migrate_device_range()
+      migrate_device_unmap()
+        try_to_migrate()
+                                    zap the migration entry
+                                    unlink_anon_vmas()
+                                      last VMA: free the anon_vma
+    migrate_device_finalize()
+      remove_migration_ptes()
+        /* locks and walks the freed anon_vma */
+
+If munmap() runs before try_to_migrate() instead, the folio is no longer
+mapped and gets no migration entry. The walk still runs, and follows the
+stale folio-&amp;gt;mapping to the freed anon_vma.
+
+Resolve this by pinning the anon rmap of each folio which possesses one in
+migrate_device_range(), migrate_device_pfns() and
+migrate_device_coherent_folio() before its PTEs are replaced, and
+unpinning it once the walk is done.
+
+A folio which is no longer mapped cannot be pinned and has no migration
+entries to remove, so skip it rather than migrating it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146116 — xfrm: Serialize device state teardown</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146116</link>
+<guid isPermaLink="false">CVE-2026-146116</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+xfrm: Serialize device state teardown
+
+Commit 89fefad9f971 ("xfrm: serialize state GC with device state
+flush") stopped the state GC and xfrm_dev_state_flush() from freeing
+the same device state at once, but a third caller is not covered.
+
+xfrm_state_find() frees a packet offload acquire state when km_query()
+fails. It runs under RCU and can't take the mutex.
+xfrm_dev_state_delete() first puts the state on xfrm_state_dev_gc_list
+with xso-&amp;gt;dev still set, so a device flush can find it there and call
+xfrm_dev_state_free() too. Both callers see xso-&amp;gt;dev set and both
+unlink the state, so the second hlist_del() hits a poisoned node.
+
+Claim the device in xfrm_dev_state_free() by clearing xso-&amp;gt;dev under
+x-&amp;gt;lock and xfrm_state_dev_gc_lock, so only one caller unlinks the
+state, invokes xdo_dev_state_free() and drops the netdevice reference.
+x-&amp;gt;lock also keeps xso-&amp;gt;dev stable for the stats updates that hold it.
+
+In the flush, take a state reference before removing a state from the
+device GC list, so it stays alive while the flush owns it. Skip a
+state with no reference left, the state GC frees it.
+
+Keep xso-&amp;gt;type unchanged after detaching the device, so lockless
+readers of xso-&amp;gt;type do not see a packet offload state as a software
+state. Reject offloaded states with no device in
+xfrm_dev_offload_ok(): a packet offload state would otherwise pass
+the !dev check there, and xfrm_output() would send the packet with no
+ESP or use the NULL device in xfrm_dev_direct_output().
+
+Found by the AI review of the commit above (see Link) and reproduced
+on ConnectX-7 with a packet offload policy that has no SA, an acquire
+listener that never reads, UDP senders hitting the policy and the
+device taken down in a loop:
+
+[  167.689163] Oops: general protection fault, probably for non-canonical address 0xdead000000000122: 0000 [#1] SMP
+[  167.690938] CPU: 11 UID: 0 PID: 2093 Comm: python3 Not tainted 7.4.0-rc1+ #10 PREEMPTLAZY
+[  167.694337] RIP: 0010:xfrm_dev_state_free+0x41/0xe0
+[  167.699068] RAX: dead000000000122 RBX: ff1100014f543800 RCX: ff11000103bbf800
+[  167.700247] RDX: dead000000000100 RSI: 0000000000000001 RDI: ffffffff82da8c68
+[  167.716897] Call Trace:
+[  167.717405]  &amp;lt;TASK&amp;gt;
+[  167.717863]  xfrm_state_find+0x19b0/0x1ab0
+[  167.718629]  xfrm_resolve_and_create_bundle+0x17d/0x11e0
+[  167.722070]  xfrm_lookup_with_ifid+0x1e7/0xb50
+[  167.722872]  xfrm_lookup_route+0x1d/0xa0
+[  167.723593]  udp_sendmsg+0x8da/0xc90
+[  167.724273]  __sock_sendmsg+0x38/0x70
+[  167.724988]  __sys_sendto+0x119/0x180
+[  167.727954]  __x64_sys_sendto+0x20/0x30
+[  167.728666]  do_syscall_64+0x72/0x3b0
+[  167.729357]  entry_SYSCALL_64_after_hwframe+0x4b/0x53
+[  167.741064]  &amp;lt;/TASK&amp;gt;
+[  167.752388] Kernel panic - not syncing: Fatal exception in interrupt
+
+With this series the same test ran 400 cycles with no crash, and 150
+cycles on a kernel with KASAN and lockdep.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146053 — tracing/histograms: Reject non-string fields for synthetic string fields</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146053</link>
+<guid isPermaLink="false">CVE-2026-146053</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tracing/histograms: Reject non-string fields for synthetic string fields
+
+In check_synth_field(), when a synthetic event field is a string
+(field-&amp;gt;is_string) and the histogram field does not match the "char["
+dynamic string shortcut, validation falls through to the generic size
+comparison (which also skips signedness checks for string fields).
+
+Because a dynamic string synthetic field ("__data_loc char[]") has a
+size of sizeof(u64), any 8-byte scalar histogram field, constant, or
+pointer field (including FILTER_PTR_STRING fields that
+create_hist_field() intentionally excludes from HIST_FIELD_FL_STRING)
+passes the fallback check.  Its scalar value is then dereferenced as a
+string pointer in get_field_size() and trace_string().  Likewise, an
+8-byte scalar can match a char[8] static string synthetic field, or a
+char[8] static string field can match an 8-byte scalar synthetic field
+and leak a kernel pointer address.
+
+Propagate HIST_FIELD_FL_STRING to variable references and field
+variables (matching HIST_FIELD_FL_STACKTRACE, with variable aliases
+already excluded from per-element string capture), and reject any
+mismatch between HIST_FIELD_FL_STRING and field-&amp;gt;is_string in
+check_synth_field().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146210 — net/x25: inherit the listening socket's security label on accept</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146210</link>
+<guid isPermaLink="false">CVE-2026-146210</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net/x25: inherit the listening socket's security label on accept
+
+x25_make_new() creates the socket that accept() returns by copying
+fields from the listening socket, but it never clones the listening
+socket's LSM security state -- there is no security_sk_clone(osk, sk).
+The accepted socket therefore keeps the security state that was newly
+allocated for it in x25_alloc_socket(), instead of inheriting the
+listening socket's security state.
+
+Other accept paths (bluetooth, tipc, vsock, iucv) call
+security_sk_clone() for this. Do the same for X.25.
+
+Found with a static analysis tool and checked by hand.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146081 — drm/xe/survivability: Fix infinite loop in aux info traversal</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146081</link>
+<guid isPermaLink="false">CVE-2026-146081</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/xe/survivability: Fix infinite loop in aux info traversal
+
+AUX info register traversal can loop indefinitely when a register
+points back to itself. Avoid revisiting registers by reading each
+register once and collecting the entries that contain data.
+
+(cherry picked from commit 0ef08c0750b3a2c67848c2af1b837b7ba9f449d0)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145999 — usb-storage: onetouch: Fix potential use-after-free on input failure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145999</link>
+<guid isPermaLink="false">CVE-2026-145999</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+usb-storage: onetouch: Fix potential use-after-free on input failure
+
+If input_register_device() fails, onetouch_connect_input() frees the
+onetouch state but leaves it installed in ss-&amp;gt;extra. USB-storage cleanup
+then calls onetouch_release_input() on the freed state.
+
+Install the extra state and callbacks only after input registration
+succeeds.
+
+This issue was found by our static analysis tool under development.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146232 — KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146232</link>
+<guid isPermaLink="false">CVE-2026-146232</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KVM: x86/mmu: Flush TLBs in kvm_unmap_gfn_range() if the unmap may block/yield
+
+Immediately flush TLBs if a flush is pending after unmapping a GFN range,
+*before* returning to the caller, if the overall unmap operation may block,
+i.e. if a *future* call to kvm_unmap_gfn_range() may yield and drop
+mmu_lock.  Because kvm_unmap_gfn_range() starts with "flush = false", KVM
+incorrectly loses track of the pending flush if an overall unmap operation
+straddles multiple memslots.  KVM will still service the TLB flush before
+the *caller* completes, but KVM relies on its mappings being completely
+unreachable prior to dropping mmu_lock.
+
+E.g. if a MMU notifier invalidation event runs after mmu_lock is dropped,
+but before TLBs are flushed, then the MMU notifier task can observe the
+missing PTE and return without issuing its own TLB flush, resulting in a
+use-after-free (if the to-be-invalidated page was freed or moved).
+
+Hack a fix into x86, but leave a TODO behind to undo the hack, or at least
+make it less awful.  By dumb luck, x86 is the only arch that conditionally
+yields *and* utilizes the common TLB flushing mechanism.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145996 — usb: gadget: bdc: the resume callback is optional</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145996</link>
+<guid isPermaLink="false">CVE-2026-145996</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+usb: gadget: bdc: the resume callback is optional
+
+handle_link_state_change() tests gadget_driver-&amp;gt;suspend before it calls
+it and sets DEVICE_SUSPENDED, but calls gadget_driver-&amp;gt;resume untested
+when the link comes back. gadgetfs has a suspend callback and no resume
+callback: with it the first bus resume ends in a call of NULL.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146193 — mm/madvise: fix MADV_FREE handling for PMD-mapped THPs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146193</link>
+<guid isPermaLink="false">CVE-2026-146193</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mm/madvise: fix MADV_FREE handling for PMD-mapped THPs
+
+After MADV_FREE cleared the dirty flag of an anonymous folio, reclaim will
+later free the folio without writing it back if no mappings are dirty.
+
+If our folio is still in the swap cache, the swap entries then point at
+swap slots that were never written, exposing stale content of the swap
+device. Bad.
+
+madvise_free_pte_range() therefore frees the swap slots first, and skips
+the folio if that is impossible. madvise_free_huge_pmd() does not, and a
+PMD-mapped THP can be in the swap cache if try_to_unmap() failed during
+reclaim, for example due to a racing mlock().
+
+Further, madvise_free_huge_pmd() checks whether the THP is mapped by
+other processes before taking the folio lock. Another process that still
+has swap entries for the THP can concurrently map it from the swap cache,
+and we might end up clearing the dirty flag of a shared folio.
+
+Fix it by factoring out the folio handling of madvise_free_pte_range()
+into madvise_free_try_prepare_folio(), and using it for PMD-mapped THPs
+as well. Hopefully this prevents further bugs.
+
+For PMD-mapped THPs, this change implies:
+
+1. We free the swap slots of a THP in the swap cache, and skip the THP if
+   that is impossible.
+2. We check the mapcount under the folio lock.
+3. We no longer lock and check THPs that are neither dirty nor in the
+   swap cache, just like for PTE-mapped folios.
+
+For PTE-mapped folios, this means:
+
+4. We check the mapcount once before taking the folio lock, to not lock
+   folios that are mapped by other processes.
+
+Only compile madvise_free_huge_pmd() with CONFIG_ADVISE_SYSCALLS to keep
+!CONFIG_ADVISE_SYSCALLS builds working.
+
+Chris and Sashiko reported the missing swap cache handling for PMD-mapped
+THPs, the other issue was found by code inspection.
+
+This has medium urgency.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146228 — KVM: VMX: Ensure pCPU is valid before sending IPI to deliver posted IRQ</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146228</link>
+<guid isPermaLink="false">CVE-2026-146228</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KVM: VMX: Ensure pCPU is valid before sending IPI to deliver posted IRQ
+
+Verify the target pCPU is valid before sending an IPI to trigger CPU=&amp;gt;CPU
+posted IRQ processing, as TDX invalidates vcpu-&amp;gt;cpu when disassociating a
+pCPU from a vCPU.  Ensure the relevant reads and writes are performed once,
+to prevent vcpu-&amp;gt;cpu from being re-read after it's been validated.
+
+If a TDX vCPU's task is migrated immediately after a VM-Exit, and the CPU
+sending the IPI is sufficiently delayed, KVM will attempt to send an IPI to
+pCPU '-1', generate an out-of-bounds read, and ultimately crash.
+
+  BUG: unable to handle page fault for address: ffffffff88021be8
+  #PF: supervisor read access in kernel mode
+  #PF: error_code(0x0000) - not-present page
+  PGD 10a0815067 P4D 10a0815067 PUD 0
+  Oops: 0000 [#1] SMP NOPTI
+  CPU: 0 PID: 173535 Comm: repro Tainted: G           O       6.6.103-smp-1301.106.448.13 #1
+  Hardware name: Google Izumi/Izumi, BIOS 0.20260728.0-16 07/28/2026
+  RIP: 0010:memcpy+0xc/0x20
+  Call Trace:
+   &amp;lt;TASK&amp;gt;
+   ? __x2apic_send_IPI_mask+0x71/0x160
+   tdx_deliver_interrupt+0x75/0xe0 [kvm_intel]
+   __apic_accept_irq+0xdf/0x240 [kvm]
+   kvm_irq_delivery_to_apic+0x1df/0x2e0 [kvm]
+   kvm_apic_send_ipi+0xa3/0x100 [kvm]
+   kvm_x2apic_icr_write+0x47/0xc0 [kvm]
+   __kvm_set_msr+0xa0/0x1c0 [kvm]
+   kvm_set_msr_ignored_check+0x18/0xf0 [kvm]
+   kvm_emulate_wrmsr+0x74/0x180 [kvm]
+   tdx_handle_exit+0x238/0x13a0 [kvm_intel]
+
+Note, using the "mask" variant to send the IPI is stupid and inefficient,
+and actively contributed to making the bug worse.  Because TDX requires
+x2APIC, if KVM had used the more obvious send_IPI(), then attempting to
+send an IPI to '-1' would have morphed into a broadcast the IRQ to all CPUs
+instead of an out-of-bounds read.  That wart will be fixed shortly.
+
+Note #2, the flaw has existed since commit 705699a13994 ("KVM: nVMX: Enable
+nested posted interrupt processing"), but was unreachable until TDX came
+along and invalidated the CPU of a live vCPU.
+
+Note #3, __kvm_vcpu_kick() and kvm_make_vcpu_request() already guard
+against an invalid pCPU.
+
+Note #4, tdx_vcpu_free() checks vcpu-&amp;gt;cpu without using READ_ONCE(), but
+that's a-ok since the vCPU is unreachable, i.e. vcpu-&amp;gt;cpu can't change.
+
+Note #5, invalidating vcpu-&amp;gt;cpu probably means TDX is triggering a VM-wide
+blast of IPIs to do KVM_REQ_GLOBAL_CLOCK_UPDATE =&amp;gt; KVM_REQ_CLOCK_UPDATE,
+because kvm_arch_vcpu_load() thinks the vCPU has never been loaded on any
+CPU.  That too will be fixed in the near future.
+
+Note #6, related to note #5, invoking kvm_x86_call(vcpu_load)(vcpu, cpu) in
+the middle of kvm_arch_vcpu_load() changes vcpu-&amp;gt;cpu to -1 for TDX vCPUs,
+i.e. fixing that would fix #5 as well (although it's simpler to just make
+the request during vCPU creation).
+
+Note #7, the only reason reading vcpu-&amp;gt;cpu multiple times when loading a
+vCPU isn't completely broken is because loading a vCPU is mutually
+exclusive with disassociating a vCPU from a pCPU, outside of the
+aforementioned self-induced pain with .vcpu_load(), thanks to commit
+15945e9ec195 ("KVM: TDX: Guard VM state transitions with "all" the locks").&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146217 — rxrpc: Fix kvec overflow when padding a path-MTU probe ACK</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146217</link>
+<guid isPermaLink="false">CVE-2026-146217</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+rxrpc: Fix kvec overflow when padding a path-MTU probe ACK
+
+rxrpc_send_ACK() pads a PMTUD PING ACK out to call-&amp;gt;peer-&amp;gt;pmtud_trial +
+sizeof(struct rxrpc_wire_header) by appending one PAGE_SIZE zeropage kvec
+per page.  The table it fills is call-&amp;gt;local-&amp;gt;kvec[], sized
+1 + RXRPC_MAX_NR_JUMBO == 47 entries so that it can also hold a
+maximum-size jumbo DATA packet.  rxrpc_alloc_ack() has already used three
+entries, so only 44 zeropage entries fit, and the loop has no upper
+bound: a probe larger than 44 * PAGE_SIZE writes past the end of the
+rxrpc_local allocation.
+
+pmtud_trial can be driven that large because rxrpc_assess_MTU_size()
+takes the peer MTU straight from dst_mtu().  An IPv4 output XFRM policy
+with an unresolvable ESP template makes xfrm_lookup_route() return a
+blackhole dst; ipv4_blackhole_route() points it at the loopback device
+and dst_blackhole_mtu() returns dst_dev(dst)-&amp;gt;mtu without the
+IP_MAX_MTU clamp that ip_dst_mtu_maybe_forward() applies to ordinary
+IPv4 dsts.  With loopback's MTU raised inside a netns,
+peer-&amp;gt;pmtud_bad = if_mtu - hdrsize + 1 becomes huge and the probe search
+in rxrpc_input_probe_for_pmtud() moves pmtud_trial far beyond 64K.
+
+The XFRM policy only has to match the sport 7001 / dport 7000 that
+rxrpc_assess_MTU_size() hardcodes, so it blackholes the route assessment
+without affecting the call's own packets.  CAP_NET_ADMIN in a new netns
+is enough, which an unprivileged user obtains with
+unshare(CLONE_NEWUSER|CLONE_NEWNET).
+
+Clamp the route MTU to the maximum size of an IP datagram in
+rxrpc_assess_MTU_size(), which keeps pmtud_bad bounded, and skip the
+probe altogether in rxrpc_send_ACK() if its padding would not fit the
+kvec table.
+
+BUG: KASAN: slab-out-of-bounds in rxrpc_send_ACK (net/rxrpc/output.c:333)
+Write of size 8 at addr ffff8880312f3630 by task krxrpcio/0/10441
+
+Call Trace:
+ rxrpc_send_ACK (net/rxrpc/output.c:333)
+ rxrpc_input_call_event (net/rxrpc/call_event.c:484)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146090 — tipc: free the tunnel packets when failover tunnelling stops early</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146090</link>
+<guid isPermaLink="false">CVE-2026-146090</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tipc: free the tunnel packets when failover tunnelling stops early
+
+tipc_link_tnl_prepare() returns from the middle of its tunnelling loop
+when a packet does not fit the tunnel link MTU and the peer lacks
+TIPC_TUNNEL_ENHANCED, when fragmenting such a packet fails, and when a
+tunnel packet cannot be allocated. The tunnel packets already built on
+the local tnlq are leaked, and for FAILOVER_MSG the receive side
+hand-over at the end of the function (drop_point, failover_reasm_skb,
+deferdq) is skipped.
+
+Purge tnlq on these paths and go on with the hand-over. The earlier
+return taken when the dummy tunnel packet can't be allocated leaks
+nothing but skips the same hand-over, so take the same exit there.
+
+Reproduced on net (af6737b90668) under QEMU with kmemleak, with two
+guests joined by two TIPC eth links: MTU 9000 (active) and MTU 1500
+(standby). The receiving guest runs the same kernel with
+TIPC_TUNNEL_ENHANCED removed from TIPC_NODE_CAPABILITIES, to stand in
+for a peer whose kernel predates that capability; the sending guest's
+kernel is unmodified. The sender blocks the MTU 9000 link in both
+directions with tc, sends three 100 byte messages and one 4000 byte
+message, and waits for the link to fail. Without this patch that logs
+
+  tipc: Link tunneling error, too large msg &amp;lt;0, 2&amp;gt;: 4040!
+
+In four runs without this patch, kmemleak reported three skbs (six
+objects) allocated by tipc_link_tnl_prepare() in two, five leaks whose
+details were not captured in one, and nothing in one. From one of the
+two, run on a rebuild of the same commit with debug info enabled,
+decoded and trimmed:
+
+  unreferenced object 0xff11000005117b80 (size 472):
+    backtrace (crc 539599dc):
+      __alloc_skb (net/core/skbuff.c:705 (discriminator 2))
+      tipc_buf_acquire (include/linux/skbuff.h:1441 net/tipc/msg.c:72)
+      tipc_link_tnl_prepare (net/tipc/link.c:2055)
+      __tipc_node_link_down (net/tipc/node.c:1053)
+      tipc_rcv (net/tipc/node.c:2008 net/tipc/node.c:2186)
+      tipc_l2_rcv_msg (net/tipc/bearer.c:721 (discriminator 1))
+
+In one run with this patch the same test logs the warning and kmemleak
+reports nothing. With a 1000 byte message instead of the 4000 byte one,
+all four messages reach the receiver over the tunnel with and without
+this patch. The allocation failure paths and the skipped hand-over were
+found by reading the code and were not exercised. Apart from the
+receiver's capability change, no kernel changes, fault injection, debug
+code or delays were used. There are no TIPC selftests to run.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145955 — ASoC: amd: ps: guard adata-&gt;sdw dereferences with NULL check in IRQ handler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145955</link>
+<guid isPermaLink="false">CVE-2026-145955</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ASoC: amd: ps: guard adata-&amp;gt;sdw dereferences with NULL check in IRQ handler
+
+The ACP external IRQ handler is registered before sdw_amd_probe() assigns
+adata-&amp;gt;sdw, so a stray interrupt in the probe window could reach the
+adata-&amp;gt;sdw-&amp;gt;pdev[i] dereference with adata-&amp;gt;sdw still NULL.
+
+The same window exists on the teardown side: after sdw_amd_exit() frees
+the context but before adata-&amp;gt;sdw is cleared by the caller.
+
+Add NULL checks for adata-&amp;gt;sdw in acp63_irq_handler() before dereferencing
+-&amp;gt;pdev[0] and -&amp;gt;pdev[1], and in handle_acp70_sdw_wake_event() for the same
+reason.  The interrupt-status register write that acknowledges the IRQ is
+kept outside the guard so the hardware bit is always cleared regardless of
+whether the SoundWire context is live.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146147 — xfrm: iptfs: force a dst reference before queueing an skb</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146147</link>
+<guid isPermaLink="false">CVE-2026-146147</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+xfrm: iptfs: force a dst reference before queueing an skb
+
+iptfs_output_collect() is the dst-&amp;gt;output hook and runs under the
+caller's RCU read lock. It queues the skb and sends it later from the
+iptfs hrtimer. The skb may still carry a noref dst, e.g. one set by
+__ip_queue_xmit() via skb_dst_set_noref(). Once the RCU section ends,
+nothing keeps that dst alive.
+
+When the timer fires, xfrm_output_one() calls skb_dst_force() outside
+any RCU section:
+
+  WARNING: include/net/dst.h:326 at xfrm_output_resume+0x41d9/0x64e0
+  Call Trace:
+   xfrm_output_one net/xfrm/xfrm_output.c:549 [inline]
+   xfrm_output_resume+0x41d9/0x64e0 net/xfrm/xfrm_output.c:597
+   iptfs_output_queued net/xfrm/xfrm_iptfs.c:2325 [inline]
+   iptfs_delay_timer+0x3803/0x4310 net/xfrm/xfrm_iptfs.c:2362
+   __run_hrtimer kernel/time/hrtimer.c [inline]
+   __hrtimer_run_queues+0x3bc/0xa10 kernel/time/hrtimer.c
+   hrtimer_run_softirq+0x1e3/0x2e0 kernel/time/hrtimer.c:2153
+   handle_softirqs+0x265/0x8d0 kernel/softirq.c:669
+
+The warning also means the queued skb may point to a dst that has
+already been freed.
+
+Take a reference with skb_dst_force() while still under RCU, as other
+deferred xmit paths do, and drop the skb if its dst is already gone.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146030 — xfrm: ipcomp: account full fragment pages in truesize</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146030</link>
+<guid isPermaLink="false">CVE-2026-146030</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+xfrm: ipcomp: account full fragment pages in truesize
+
+ipcomp_post_acomp() allocates order-0 pages for decompressed skb
+fragments, but on input charges truesize by the decompressed byte count.
+When the output ends partway through a page, the unused tail of its final
+page is not accounted to the receiving socket. Repeated IPComp packets
+can therefore retain more memory than the socket receive-memory limits
+charge.
+
+Round the decompressed length up to page size when charging input skb
+truesize, matching the pages attached to the skb. Leave output accounting
+unchanged.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146108 — net/ncsi: bound channel walks by a valid Channel Count</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146108</link>
+<guid isPermaLink="false">CVE-2026-146108</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net/ncsi: bound channel walks by a valid Channel Count
+
+ncsi_probe_channel() and ncsi_suspend_channel() (state
+ncsi_dev_state_suspend_gls) walk the channels of a package by
+incrementing ndp-&amp;gt;channel_probe_id until it equals ndp-&amp;gt;channel_count.
+channel_count is a single device-wide value, copied unchecked from the
+Channel Count field of the most recent Get Capabilities response in
+ncsi_rsp_handler_gc(). A controller reporting a value outside the valid
+range breaks these walks:
+
+- Channel Count 0: in the suspend_gls state channel_probe_id is already
+  1 when it is first compared, so the walk never ends. The driver keeps
+  sending Get Link Status to channel IDs 0, 1, 2, ..., a single
+  link-down AEN never completes the reconfiguration, and NC-SI does not
+  recover when the link returns. A down/up/down flap in that window also
+  logs "Wrong NCSI state 0x100 in workqueue" and stops channel
+  monitoring. Because the value is not reset between packages, the next
+  package's probe also stops after Clear Initial State on channel 0,
+  so its version, capabilities and link state are never read.
+
+- Channel Count above NCSI_RESERVED_CHANNEL: the walks send commands to
+  channel IDs past the 5-bit channel field. NCSI_TO_CHANNEL() does not
+  mask the channel, so channel 31 becomes the reserved channel and
+  channel 32 on package 0 goes out as package 1, channel 0. If a second
+  package answers that Clear Initial State before it has been added by
+  the Select Package response, ncsi_rsp_handler_cis() calls
+  ncsi_add_channel() with a NULL package and the kernel oopses.
+
+DSP0222 defines Channel Count as the number of channels the controller
+supports, so a conforming controller reports a value from 1 to 31; these
+are robustness fixes for non-conforming controllers, firmware bugs and
+emulators (libslirp's NC-SI responder, used by QEMU user networking on
+the Aspeed machines, reports 0).
+
+Clamp the stored value to [1, NCSI_RESERVED_CHANNEL] and warn when the
+controller reports something else: a controller that answered on a
+channel has at least one, and channel IDs stop at 0x1e. Also terminate
+both walks with "&amp;gt;=" instead of "==", so that a later Get Capabilities
+response that lowers channel_count in the middle of a walk cannot make
+it run past the new bound.
+
+Tested on QEMU 11.1.3 romulus-bmc (aspeed_g5_defconfig; unpatched: net
+tree at e203d8a4751d, patched: af6737b90668, no net/ncsi changes in
+between) with a minimal initramfs and a loopback NC-SI controller
+emulator with one or two packages of one channel each (pN = Channel
+Count reported by package N):
+
+  kernel     count       event   result
+  unpatched  p0=33, p1=1  boot    oops: ncsi_add_channel(NULL package)
+  patched    p0=33, p1=1  boot    warning; p0 and p1 probed normally
+  unpatched  p0=0,  p1=1  boot    p1 channel 0 gets CIS only
+  patched    p0=0,  p1=1  boot    warning; p1 gets CIS, GVI, GC, GLS
+  unpatched  p0=0         A, B    no recovery (GLS to ch 0,1,2,...)
+  patched    p0=0         A, B    recovers; same commands as count 1
+  patched    p0=1         A, B    unchanged; ch0 GLS 58 per 60 s
+
+(A) link-down AEN, link-up 15 s later; (B) down, up, down 0.5 s apart,
+link-up 15 s later; measured 180 s after the final link-up.
+
+(CIS: Clear Initial State, GVI: Get Version ID, GC: Get Capabilities,
+GLS: Get Link Status)
+
+An AI coding assistant (Claude Code) was used to analyze the problem,
+reproduce it in QEMU and draft this patch; I reviewed the change and
+the test results.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146192 — mm/memory: mark unshare copies dirty to fix MADV_FREE data loss</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146192</link>
+<guid isPermaLink="false">CVE-2026-146192</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mm/memory: mark unshare copies dirty to fix MADV_FREE data loss
+
+wp_page_copy() only calls pte_mkdirty() for write faults, so the copy it
+makes for FAULT_FLAG_UNSHARE comes out clean. Nothing marks the folio
+dirty either and there is no swap entry.
+
+Unshare faults come from R/O GUP pins, like process_vm_readv() on a page
+shared with a child. If the process forks after the pin is gone,
+MADV_FREE in one of them marks the folio lazyfree and reclaim frees it.
+The other process then reads zeroes.
+
+Mark the copy's PTE dirty. pte_mkdirty() also sets soft-dirty on x86, so
+take soft-dirty from the old PTE in both directions.
+
+Side effect: smaps and numa_maps count an unshare copy as Private_Dirty
+or Shared_Dirty rather than _Clean.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146083 — net: don't leave napi-&gt;timer queued when deleting a napi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146083</link>
+<guid isPermaLink="false">CVE-2026-146083</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: don't leave napi-&amp;gt;timer queued when deleting a napi
+
+A napi can be freed with its timer still queued.  napi_disable()
+cancels napi-&amp;gt;timer, but napi_complete_done(), busy_poll_stop() and
+napi_suspend_irqs() start it without owning the napi and can do so
+right after the cancel.  netif_napi_del() only waits for that start to
+finish:
+
+  Task A (epoll_wait)                  Task B (queue reset)
+  napi_suspend_irqs()
+    rcu_read_lock()
+    napi = napi_by_id(id)
+                                       napi_disable_locked(napi)
+                                         hrtimer_cancel(&amp;amp;napi-&amp;gt;timer)
+                                         napi_hash_del(napi)
+                                       netif_napi_del_locked(napi)
+                                         synchronize_net()
+                                         /* waits for Task A */
+    hrtimer_start(&amp;amp;napi-&amp;gt;timer)
+    rcu_read_unlock()
+                                       kfree(rq)
+                                         /* timer still queued */
+
+With netdevsim and debug objects:
+
+  [    3.073483] ODEBUG: free active (active state 0) object: 000000001504358f object type: hrtimer hint: napi_watchdog+0x0/0xa0
+  [    3.073515] WARNING: lib/debugobjects.c:629 at debug_print_object+0x1a4/0x3b0, CPU#0: napitimer/66
+  [    3.079603] CPU: 0 UID: 0 PID: 66 Comm: napitimer Tainted: G        W            7.3.0-17087-gd865f2677c44 #1 PREEMPT
+  [    3.084822] RIP: 0010:debug_print_object+0x1ae/0x3b0
+  ...
+  [    3.103822] Call Trace:
+  [    3.104408]  &amp;lt;TASK&amp;gt;
+  [    3.105933]  debug_check_no_obj_freed+0x496/0x5f0
+  [    3.109988]  kfree+0x33a/0x510
+  [    3.110715]  netdev_rx_queue_reconfig+0x357/0x580
+  [    3.111780]  netdev_rx_queue_restart+0x8f/0xc0
+  [    3.113924]  nsim_qreset_write+0x24d/0x350
+  [    3.117832]  full_proxy_write+0x109/0x1d0
+  [    3.118741]  vfs_write+0x1e3/0x1250
+  [    3.124758]  __x64_sys_pwrite64+0x18c/0x250
+  [    3.129645]  do_syscall_64+0xfb/0x590
+  [    3.131385]  entry_SYSCALL_64_after_hwframe+0x77/0x7f
+
+Without debug objects, napi_watchdog() later runs on freed memory.
+
+Cancel the timer in __netif_napi_del_locked() right after clearing
+NAPI_STATE_LISTED, and start it in the three callers through a helper
+that cancels it again if LISTED is already clear.  Either the delete
+sees the queued timer or the start sees LISTED cleared.  The helper
+uses hrtimer_cancel() since hrtimer_try_to_cancel() doesn't dequeue a
+timer that is queued again while napi_watchdog() runs.  This also covers
+__netif_napi_del() callers that run their own grace period, and
+free_netdev().  With the fix, debug objects don't report a freed active
+timer anymore.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146110 — gpio: xlp: Unregister the GPIO chip on unbind</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146110</link>
+<guid isPermaLink="false">CVE-2026-146110</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+gpio: xlp: Unregister the GPIO chip on unbind
+
+The XLP driver registers its GPIO chip without removing it on unbind.
+The GPIO chip and its IRQ parent array are both managed allocations.
+
+Use managed GPIO registration so the chip is removed before its
+backing storage is freed.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-146150 — xfrm: replay: Fix late packet handling with ESN crypto offload</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146150</link>
+<guid isPermaLink="false">CVE-2026-146150</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+xfrm: replay: Fix late packet handling with ESN crypto offload
+
+xfrm_replay_seqhi() guesses seq_hi for a given ingress seq per RFC 4303
+section A2.2. Packets with seq &amp;lt; bottom are interpreted as being ahead
+and the function returns the next seq_hi. xfrm_replay_check_esn() redoes
+the same computation and defers to the ICV check.
+
+On SW crypto, such packets then fail the ICV check and are dropped,
+unless they're actual packets ~2^32 in the future (very unlikely).
+
+But on crypto offload, the ICV check already happened in HW and isn't
+repeated. xfrm_replay_advance_esn() then increments replay_esn-&amp;gt;seq_hi.
+
+The problem becomes visible when the HW state is renewed (e.g. bond
+failover or mlx5 mid-sequence ESN state update). The newly offloaded SA
+carries the wrong seq_hi and completely breaks ingress since all future
+packets fail ICV.
+
+This was verified on b2b ConnectX NICs, with an 'iperf3 -P 2' test over
+a pair of SAs over a bond device in active-backup mode.
+After ~10s of traffic at ~10 Gbps, replay_esn-&amp;gt;seq_hi was ~2.5M due to
+the two streams sharing the ESN state.
+Forcing a bond failover on both sides breaks traffic permanently.
+
+Fix this by dropping packets up to 2^31 before the replay window for
+crypto offload, since the SW seq_hi guess cannot be validated. Packets
+up to 2^31 ahead are accepted as new, same as old code. A burst loss of
+more than 2^31 packets now stalls the SA (previously up to 2^32-wsize).
+
+SW crypto is unaffected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146143 — Bluetooth: hci_event: Terminate PA sync transferred while not pending</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146143</link>
+<guid isPermaLink="false">CVE-2026-146143</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: hci_event: Terminate PA sync transferred while not pending
+
+hci_le_past_params_sync() sets the PAST parameters of the ACL connection
+so the controller synchronizes to the PA train transferred by the peer,
+but nothing resets them once the PA sync has completed, so a later
+transfer from the same peer is synchronized to as well.
+
+HCI_LE_Periodic_Advertising_Sync_Transfer_Received is then received
+with no connection having HCI_CONN_CREATE_PA_SYNC set and is only
+logged, leaving the sync established in the controller, using its
+resources, without the host knowing about it. Terminate it instead.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146095 — iomap: disable I/O polling when direct I/O must wait</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146095</link>
+<guid isPermaLink="false">CVE-2026-146095</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+iomap: disable I/O polling when direct I/O must wait
+
+With IOMAP_DIO_FORCE_WAIT, __iomap_dio_rw() waits for the bios of an
+asynchronous kiocb in the submission path. That wait does not poll, and
+the caller, such as io_uring, cannot poll before __iomap_dio_rw()
+returns.
+
+Such writes usually do not poll, because a mapping that needs
+completion work clears IOCB_HIPRI. But IOCB_HIPRI is only cleared once
+that mapping is reached, and a bio for an earlier mapping may already
+have been submitted as polled.
+
+For example, an ext4 unaligned write that covers a written block
+followed by an unwritten block needs sub-block zeroing, so ext4 passes
+IOMAP_DIO_FORCE_WAIT. The bio for the written block is submitted as
+polled, and the task then waits for it without polling. On a poll
+queue the write stalls until the request times out; NVMe then reaps
+the completion from its timeout handler, after 30 seconds by default.
+
+Like synchronous kiocbs, do not poll the bios if the caller will wait
+for them: clear IOCB_HIPRI before submitting any bio.
+
+Reproduced with an io_uring IOPOLL write of 4 KiB at offset 2 KiB to
+such an ext4 file on a null_blk device with poll queues: the write
+failed with -ETIMEDOUT after the request timeout. With this change it
+completes and reads back correctly.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145991 — usb: typec: mux: tusb1046: fix oops on accessory modes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145991</link>
+<guid isPermaLink="false">CVE-2026-145991</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+usb: typec: mux: tusb1046: fix oops on accessory modes
+
+typec_set_mode() passes a state without an alternate mode, and the USB
+and accessory modes (TYPEC_MODE_USB2 ... TYPEC_MODE_DEBUG) start at
+TYPEC_STATE_MODAL like the states of the alternate modes. TCPM and UCSI
+set TYPEC_MODE_AUDIO or TYPEC_MODE_DEBUG when such an accessory is
+attached. tusb1046_mux_set() then reads state-&amp;gt;alt-&amp;gt;svid: plugging in an
+analog audio adapter is a NULL pointer dereference.
+
+The numbers must not reach the switch either: TYPEC_MODE_AUDIO has the
+value of TYPEC_DP_STATE_D. Without an alternate mode connect the
+SuperSpeed lanes for TYPEC_MODE_USB3 and disconnect them for the rest.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145974 — net: e1000: fix warning in iounmap on probe failure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145974</link>
+<guid isPermaLink="false">CVE-2026-145974</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: e1000: fix warning in iounmap on probe failure
+
+In e1000_probe(), the error unwinding path at err_sw_init unconditionally
+calls iounmap(hw-&amp;gt;ce4100_gbe_mdio_base_virt). On non-CE4100 hardware,
+hw-&amp;gt;ce4100_gbe_mdio_base_virt remains NULL.
+Passing NULL to iounmap() triggers a WARN_ON_ONCE on x86 architectures.
+Furthermore, on CE4100 hardware, if probe fails before or during
+MDIO mapping, ce4100_gbe_mdio_base_virt is also NULL.
+
+Fix this by adding a NULL pointer check before calling iounmap() on
+hw-&amp;gt;ce4100_gbe_mdio_base_virt. iounmap(hw-&amp;gt;hw_addr) remains unconditional
+because every code path reaching err_sw_init occurs after hw-&amp;gt;hw_addr has
+been successfully mapped.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-146107 — nvmet-fc: put queue ref after FCP IOD cleanup</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146107</link>
+<guid isPermaLink="false">CVE-2026-146107</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+nvmet-fc: put queue ref after FCP IOD cleanup
+
+In nvmet_fc_free_fcp_iod(), the completing IO's queue lookup reference
+is dropped before locking queue-&amp;gt;qlock, checking queue-&amp;gt;pending_cmd_list,
+returning or reusing the embedded fod, and queuing defer_work on
+queue-&amp;gt;work_q.
+
+Because nvmet_req_complete() releases the nvme_sq percpu reference as
+soon as queue_response() submits the asynchronous LLDD fcp_op() for
+READDATA or RSP, association teardown in nvmet_fc_delete_target_queue()
+can drop the queue owner reference before the LLDD completion reaches
+nvmet_fc_free_fcp_iod(). In that case, dropping the completing IO's
+reference early frees the queue (and its embedded fod array) before the
+subsequent queue-&amp;gt;qlock and list accesses, causing a use-after-free.
+
+Move nvmet_fc_tgt_q_put(queue) to the end of nvmet_fc_free_fcp_iod() so
+both the fod-return and deferred-IO reuse paths finish all queue and fod
+accesses before dropping the completing IO's queue reference. On the
+deferred-IO reuse path, the deferred request's own lookup reference
+taken in nvmet_fc_rcv_fcp_req() remains with the recycled fod.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-146140 — Bluetooth: RFCOMM: Hold the listener across child unlink</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146140</link>
+<guid isPermaLink="false">CVE-2026-146140</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: RFCOMM: Hold the listener across child unlink
+
+rfcomm_sk_state_change() saves the listener pointer, unlinks a closed
+unaccepted child, and then notifies the listener. Once the child is no
+longer on the accept queue, listener release can finish without waiting
+for that callback:
+
+  RFCOMM callback                   Listener release
+  lock child socket
+  save parent
+  bt_accept_unlink(child)
+                                    drain the empty accept queue
+                                    drop the last listener reference
+  parent-&amp;gt;sk_data_ready(parent)
+
+Take a listener reference before unlinking and release it after the
+notification. Track that reference separately from SOCK_ZAPPED so a
+different state does not release a reference it never acquired. Drop
+the DLC lock before either socket can be destroyed.
+
+The excerpt below retains the headline and stack traces.
+
+Keep the socket reference across accept-queue unlink, as commit
+4bd0b274054f ("Bluetooth: fix UAF in bt_accept_dequeue()") does for
+the dequeued socket.
+
+KASAN report as below:
+
+    BUG: KASAN: slab-use-after-free in rfcomm_sk_state_change+0x3a4/0x3f0
+    Read of size 8 at addr ffff88810bc8b188 by task krfcommd/75
+
+    Call Trace:
+     &amp;lt;TASK&amp;gt;
+     dump_stack_lvl+0x93/0xd0
+     print_report+0xce/0x630
+     ? rfcomm_sk_state_change+0x3a4/0x3f0
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __virt_addr_valid+0x20d/0x410
+     ? rfcomm_sk_state_change+0x3a4/0x3f0
+     kasan_report+0xe0/0x110
+     ? rfcomm_sk_state_change+0x3a4/0x3f0
+     rfcomm_sk_state_change+0x3a4/0x3f0
+     __rfcomm_dlc_close+0x1a6/0x6d0
+     rfcomm_run+0x1b7c/0x5390
+     ? __pfx_rfcomm_run+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __pfx_woken_wake_function+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? lock_release+0xc8/0x280
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? trace_hardirqs_on+0x18/0x160
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __kthread_parkme+0x175/0x220
+     ? __pfx_rfcomm_run+0x10/0x10
+     kthread+0x34f/0x460
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __pfx_kthread+0x10/0x10
+     ret_from_fork+0x659/0x940
+     ? __pfx_ret_from_fork+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __switch_to+0x74f/0xf80
+     ? __pfx_kthread+0x10/0x10
+     ret_from_fork_asm+0x1a/0x30
+     &amp;lt;/TASK&amp;gt;
+
+    Allocated by task 513:
+     kasan_save_stack+0x33/0x60
+     kasan_save_track+0x14/0x30
+     __kasan_kmalloc+0xaa/0xb0
+     __kmalloc_noprof+0x2d7/0x770
+     sk_prot_alloc+0x13e/0x260
+     sk_alloc+0x37/0xb40
+     bt_sock_alloc+0x40/0x3b0
+     rfcomm_sock_alloc.constprop.0+0x56/0x290
+     rfcomm_sock_create+0xe6/0x170
+     bt_sock_create+0x171/0x330
+     __sock_create+0x2c4/0x730
+     __sys_socket+0x141/0x210
+     __x64_sys_socket+0x77/0xc0
+     do_syscall_64+0x115/0x6a0
+     entry_SYSCALL_64_after_hwframe+0x77/0x7f
+
+    Freed by task 515:
+     kasan_save_stack+0x33/0x60
+     kasan_save_track+0x14/0x30
+     kasan_save_free_info+0x3b/0x60
+     __kasan_slab_free+0x5f/0x80
+     kfree+0x307/0x580
+     __sk_destruct+0x64f/0x790
+     sk_destruct+0xb3/0xd0
+     __sk_free+0xdd/0x370
+     sk_free+0x51/0x80
+     rfcomm_sock_kill+0x108/0x310
+     rfcomm_sock_release+0x122/0x1a0
+     __sock_release+0xb8/0x270
+     sock_close+0x21/0x30
+     __fput+0x39f/0xa60
+     fput_close_sync+0xff/0x200
+     __x64_sys_close+0x8c/0xf0
+     do_syscall_64+0x115/0x6a0
+     entry_SYSCALL_64_after_hwframe+0x77/0x7f&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146167 — inet: reject unhashed sockets during timewait purge</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146167</link>
+<guid isPermaLink="false">CVE-2026-146167</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+inet: reject unhashed sockets during timewait purge
+
+A shared ehash can retain a stale pointer that is recycled as an
+unhashed SYN-cookie request from another dead namespace. The namespace
+recheck alone accepts that request, and
+inet_csk_reqsk_queue_drop_and_put() can then operate on an uninitialized
+timer.
+
+This is the inet_twsk_purge() counterpart of the validation added for
+established lookups. Recheck the nulls node after taking the reference.
+If it is unhashed, drop the reference and restart the purge instead of
+operating on the recycled request.
+
+This was found by review
+commit 4e2b3ef19e0e ("inet: reject unhashed sockets during established lookups")&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

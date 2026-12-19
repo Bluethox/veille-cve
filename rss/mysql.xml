@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — MySQL</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/mysql.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant MySQL</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.2] CVE-2026-150089 — Lecture arbitraire de fichiers via vertx-mysql-client dans Eclipse Vert.x</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150089</link>
+<guid isPermaLink="false">CVE-2026-150089</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Le composant vertx-mysql-client d'Eclipse Vert.x annonce systématiquement le support de CLIENT_LOCAL_FILES et interprète toute réponse 0xFB (requête LOCAL INFILE) à une commande COM_QUERY comme une demande légitime. Le client renvoie alors le contenu intégral du fichier désigné par le serveur, sans possibilité de désactivation ni restriction de répertoire. Une simple requête SELECT permet de déclencher ce mécanisme.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-149239 — Transmission de mot de passe en clair dans vertx-mysql-client d'Eclipse Vert.x</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149239</link>
+<guid isPermaLink="false">CVE-2026-149239</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été identifiée dans la fonction SqlConnection.changeUser du client vertx-mysql-client pour Eclipse Vert.x. Lors de l'émission d'un paquet COM_CHANGE_USER, le mot de passe du nouvel utilisateur est transmis en texte clair au lieu d'être brouillé selon les attentes du serveur. La connexion initiale n'est pas touchée par ce comportement.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151083 — Lecture hors-limites dans le pilote natif MySQL de PHP (mysqlnd)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151083</link>
+<guid isPermaLink="false">CVE-2026-151083</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL, PHP&lt;/p&gt;&lt;p&gt;Le pilote natif MySQL de PHP (mysqlnd), utilisé par mysqli et PDO_MySQL, lit au-delà de la fin d'une trame de salutation du serveur ou d'une trame de définition de colonne. Un serveur MySQL malveillant ou compromis peut récupérer jusqu'à 11 octets de mémoire de pile ou de tas par connexion si le mot de passe ou son hachage est connu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure) fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-151070 — Contournement d'échappement de chaîne MySQL avec le charset gb18030 dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151070</link>
+<guid isPermaLink="false">CVE-2026-151070</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL, PHP&lt;/p&gt;&lt;p&gt;Un contournement de l'échappement de chaînes de caractères MySQL utilisant le jeu de caractères gb18030 peut conduire à une injection SQL dans PHP. Le pilote natif MySQL (mysqlnd) n'échappe pas correctement un octet de tête gb18030 lorsqu'il n'est pas suivi d'un caractère de continuation valide, permettant à un attaquant de terminer prématurément un littéral de chaîne et d'injecter des commandes SQL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-96632 — AdminNeo: XSS via Rogue MySQL Server Version String (CSP Nonce Bypass)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-96632</link>
+<guid isPermaLink="false">CVE-2026-96632</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;AdminNeo is a full-featured database management tool written in PHP. Prior to 5.5.1, admin/core/Admin.php places the value returned by Connection::get()-&amp;gt;getVersion() into a nonce-bearing script element passed through script() and used by initSyntaxHighlighting() without JavaScript escaping. A reachable rogue MySQL server can return a crafted version string that exits the string context and executes script in the AdminNeo origin, and login CSRF can force a victim browser to establish the connection without prior AdminNeo authentication. The valid CSP nonce on the generated script means the Content Security Policy does not block the injected code. This issue is fixed in version 5.5.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-142651 — WhoDB: Unauthenticated host file read through forged profile trust</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142651</link>
+<guid isPermaLink="false">CVE-2026-142651</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials decode attacker-controlled data into Credentials.IsProfile, allowing an unauthenticated requester to forge profile trust and pass allowAllFiles through the shared GORM connection parser to the MySQL driver. An attacker operating a MySQL server reachable from the WhoDB host can use LOAD DATA LOCAL INFILE handling to receive a chosen file readable by the WhoDB process without an account, session, CSRF token, or user interaction. Exposed files may contain configuration, database credentials, API keys, or other host secrets. This issue is fixed in version 0.134.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-62151 — mysql_fdw SQL injection through a multi-byte character set escaping bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62151</link>
+<guid isPermaLink="false">CVE-2026-62151</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;mysql_fdw builds string literals for queries sent to the remote MySQL server with an escaping routine that is not character-set aware. When the connection uses a multi-byte character set such as GBK, SJIS or Big5 and MySQL's default backslash escaping is in effect, a crafted value whose trailing byte is 0x5C absorbs the escaping backslash and leaves the following quote unescaped. The routine handles every pushed-down string constant, including ordinary WHERE-clause literals, so an authenticated user with only SELECT on a foreign table can break out of the literal and run arbitrary SQL on the remote MySQL server with the credentials of the user mapping. The issue is fixed in mysql_fdw 2.10.0. From mysql_fdw 2.10.0, mysql_fdw forces NO_BACKSLASH_ESCAPES into the session sql_mode and escapes string literals by doubling single quotes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-62152 — mysql_fdw allows non-superusers to set connection options that run SQL and read server files</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62152</link>
+<guid isPermaLink="false">CVE-2026-62152</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, MySQL&lt;/p&gt;&lt;p&gt;mysql_fdw accepts several security-sensitive connection options from roles that are not superusers. A role with USAGE on the mysql_fdw foreign data wrapper can set init_command, which runs arbitrary SQL on the remote MySQL server at every connection, including connections made with other users' mappings on a shared foreign server. The same role can set mysql_default_file, ssl_key, ssl_cert, ssl_ca and ssl_capath, which name files read from the PostgreSQL server host, allowing server-side file reads and connection redirection. The issue is fixed in mysql_fdw 2.10.0. From mysql_fdw 2.10.0, only superusers can set init_command, mysql_default_file, ssl_key, ssl_cert, ssl_ca and ssl_capath.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-62153 — mysql_fdw SQL injection through ANALYZE, IMPORT FOREIGN SCHEMA and the sql_mode option</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62153</link>
+<guid isPermaLink="false">CVE-2026-62153</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;mysql_fdw inserts several values into statements sent to the remote MySQL server without escaping them: the dbname and table_name options in ANALYZE, the remote schema name and the LIMIT TO and EXCEPT table names in IMPORT FOREIGN SCHEMA, and the sql_mode option in the SET sql_mode command. A user who can create or alter foreign tables or foreign servers, or run IMPORT FOREIGN SCHEMA, can break out of the string literal and run arbitrary SQL on the remote MySQL server with the credentials of the user mapping. The issue is fixed in mysql_fdw 2.10.0. From mysql_fdw 2.10.0, mysql_fdw escapes these names and accepts only letters, digits, underscores and commas in sql_mode.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-62154 — mysql_fdw runs SQL supplied by a malicious MySQL server during IMPORT FOREIGN SCHEMA</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62154</link>
+<guid isPermaLink="false">CVE-2026-62154</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, MySQL&lt;/p&gt;&lt;p&gt;During IMPORT FOREIGN SCHEMA, mysql_fdw copies column metadata returned by the remote MySQL server into the CREATE FOREIGN TABLE statements it runs locally without quoting it. The COLUMN_DEFAULT value is placed directly in the DEFAULT clause, and the name of the generated ENUM type is inserted unquoted. A malicious or compromised MySQL server, or an attacker who can tamper with the connection, can return crafted information_schema metadata and run arbitrary SQL in the local PostgreSQL session of the user who runs IMPORT FOREIGN SCHEMA. The issue is fixed in mysql_fdw 2.10.0. From mysql_fdw 2.10.0, mysql_fdw quotes these values before building the statements.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-134629 — Webmin through 2.670 XSS via MySQL Module mysql/index.cgi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134629</link>
+<guid isPermaLink="false">CVE-2026-134629</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Webmin through 2.670 contains a cross-site scripting vulnerability in mysql/index.cgi that renders MySQL connection error text and server version strings without escaping. Malicious MySQL server operators or on-path attackers on plaintext connections can return markup in error packets or version strings to execute JavaScript in Webmin user sessions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-131854 — Ettercap before 0.8.5.2 Heap Out-of-Bounds Read via MySQL Dissector</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131854</link>
+<guid isPermaLink="false">CVE-2026-131854</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Ettercap before 0.8.5.2 contains a heap out-of-bounds read vulnerability in dissector_mysql() in src/dissectors/ec_mysql.c that copies seed and password bytes without bounds checks. A malicious MySQL server or client can send truncated greeting or login packets to leak adjacent heap memory through hex-encoded output in the interface and log.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-114949 — Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Replication).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114949</link>
+<guid isPermaLink="false">CVE-2026-114949</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Replication).  Supported versions that are affected are MySQL Server: 8.4.0-8.4.13, 9.7.0-9.7.4, 26.10; MySQL Cluster: 8.0.0-8.0.50, 8.4.0-8.4.13, 9.7.0-9.7.4 and  26.10. Easily exploitable vulnerability allows high privileged attacker with network access via multiple protocols to compromise MySQL Server, MySQL Cluster.  Successful attacks of this vulnerability can result in takeover of MySQL Server, MySQL Cluster. CVSS 3.1 Base Score 7.2 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-114953 — Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Replication).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114953</link>
+<guid isPermaLink="false">CVE-2026-114953</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Replication).  Supported versions that are affected are MySQL Server: 8.4.0-8.4.13, 9.7.0-9.7.4, 26.10; MySQL Cluster: 8.0.0-8.0.50, 8.4.0-8.4.13, 9.7.0-9.7.4 and  26.10. Easily exploitable vulnerability allows low privileged attacker with network access via multiple protocols to compromise MySQL Server, MySQL Cluster.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of MySQL Server, MySQL Cluster. CVSS 3.1 Base Score 6.5 (Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-127428 — Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: GIS).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127428</link>
+<guid isPermaLink="false">CVE-2026-127428</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: GIS).  Supported versions that are affected are MySQL Server: 8.4.0-8.4.13, 9.7.0-9.7.4, 26.10; MySQL Cluster: 8.0.0-8.0.50, 8.4.0-8.4.13, 9.7.0-9.7.4 and  26.10. Easily exploitable vulnerability allows low privileged attacker with network access via multiple protocols to compromise MySQL Server, MySQL Cluster.  Successful attacks of this vulnerability can result in unauthorized ability to cause a hang or frequently repeatable crash (complete DOS) of MySQL Server, MySQL Cluster and  unauthorized read access to a subset of MySQL Server, MySQL Cluster accessible data. CVSS 3.1 Base Score 7.1 (Confidentiality and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-114950 — Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Optimizer).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114950</link>
+<guid isPermaLink="false">CVE-2026-114950</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Optimizer).  Supported versions that are affected are MySQL Server: 8.4.0-8.4.13, 9.7.0-9.7.4, 26.10; MySQL Cluster: 8.0.0-8.0.50, 8.4.0-8.4.13, 9.7.0-9.7.4 and  26.10. Easily exploitable vulnerability allows high privileged attacker with network access via multiple protocols to compromise MySQL Server, MySQL Cluster.  Successful attacks of this vulnerability can result in takeover of MySQL Server, MySQL Cluster. CVSS 3.1 Base Score 7.2 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.5] CVE-2026-114948 — Vulnerability in the MySQL Cluster product of Oracle MySQL (component: Cluster: JS module).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114948</link>
+<guid isPermaLink="false">CVE-2026-114948</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Vulnerability in the MySQL Cluster product of Oracle MySQL (component: Cluster: JS module).  Supported versions that are affected are 8.0.0-8.0.50, 8.4.0-8.4.13, 9.7.0-9.7.4 and  26.10. Difficult to exploit vulnerability allows low privileged attacker with logon to the infrastructure where MySQL Cluster executes to compromise MySQL Cluster.  Successful attacks of this vulnerability can result in  unauthorized read access to a subset of MySQL Cluster accessible data. CVSS 3.1 Base Score 2.5 (Confidentiality impacts).  CVSS Vector: (CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-114951 — Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Logging).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114951</link>
+<guid isPermaLink="false">CVE-2026-114951</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Server: Logging).  Supported versions that are affected are MySQL Server: 8.4.0-8.4.13, 9.7.0-9.7.4, 26.10; MySQL Cluster: 8.0.0-8.0.50, 8.4.0-8.4.13, 9.7.0-9.7.4 and  26.10. Easily exploitable vulnerability allows high privileged attacker with network access via multiple protocols to compromise MySQL Server, MySQL Cluster.  Successful attacks of this vulnerability can result in takeover of MySQL Server, MySQL Cluster. CVSS 3.1 Base Score 7.2 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-114952 — Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Client programs).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114952</link>
+<guid isPermaLink="false">CVE-2026-114952</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Vulnerability in the MySQL Server, MySQL Cluster product of Oracle MySQL (component: Client programs).  Supported versions that are affected are MySQL Server: 8.4.0-8.4.13, 9.7.0-9.7.4, 26.10; MySQL Cluster: 8.0.0-8.0.50, 8.4.0-8.4.13, 9.7.0-9.7.4 and  26.10. Easily exploitable vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise MySQL Server, MySQL Cluster.  Successful attacks of this vulnerability can result in  unauthorized creation, deletion or modification access to critical data or all MySQL Server, MySQL Cluster accessible data as well as  unauthorized access to critical data or complete access to all MySQL Server, MySQL Cluster accessible data. CVSS 3.1 Base Score 9.1 (Confidentiality and Integrity impacts).  CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-12075 — Multiples vulnérabilités dans les produits VMware</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12075</link>
+<guid isPermaLink="false">CVE-2026-12075</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-11816 — Path Traversal in keras-team/keras</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-11816</link>
+<guid isPermaLink="false">CVE-2026-11816</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-6846 — Binutils: binutils: arbitrary code execution via malformed xcoff object file processing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6846</link>
+<guid isPermaLink="false">CVE-2026-6846</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-4372 — Arbitrary Remote Code Execution via `_attn_implementation_internal` Config Injection in huggingface/transformers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-4372</link>
+<guid isPermaLink="false">CVE-2026-4372</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-3731 — libssh SFTP Extension Name sftp.c sftp_extensions_get_data out-of-bounds</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3731</link>
+<guid isPermaLink="false">CVE-2026-3731</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41007 — Spring HATEOAS heap exhaustion through unbounded internal caching</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41007</link>
+<guid isPermaLink="false">CVE-2026-41007</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-3442 — Binutils: gnu binutils: information disclosure or denial of service via out-of-bounds read in bfd linker</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3442</link>
+<guid isPermaLink="false">CVE-2026-3442</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33748 — BuildKit Git URL subdir component can cause access to restricted files</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33748</link>
+<guid isPermaLink="false">CVE-2026-33748</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44740 — go-billy: Lack of depth and cycle detection in symlink resolution may lead to infinite loops and resource exhaustion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44740</link>
+<guid isPermaLink="false">CVE-2026-44740</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-4660 — Go-getter may allow to arbitrary filesystem reads through git operations</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-4660</link>
+<guid isPermaLink="false">CVE-2026-4660</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-46385 — iskorotkov/avro: CPU Exhaustion in Avro Decoder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-46385</link>
+<guid isPermaLink="false">CVE-2026-46385</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-5241 — Policy Bypass in LightGlue Nested Config Resolution in huggingface/transformers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-5241</link>
+<guid isPermaLink="false">CVE-2026-5241</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-25542 — Tekton Pipelines: VerificationPolicy regex pattern bypass via substring matching</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-25542</link>
+<guid isPermaLink="false">CVE-2026-25542</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-22772 — Fulcio vulnerable to Server-Side Request Forgery (SSRF) via MetaIssuer Regex Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-22772</link>
+<guid isPermaLink="false">CVE-2026-22772</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-48587 — Potential exposure of private data via whitespace padding in Vary header</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48587</link>
+<guid isPermaLink="false">CVE-2026-48587</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-26309 — Envoy has an off-by-one write in JsonEscaper::escapeString()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-26309</link>
+<guid isPermaLink="false">CVE-2026-26309</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-1839 — Arbitrary Code Execution via Unsafe torch.load() in Trainer Checkpoint Loading in huggingface/transformers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1839</link>
+<guid isPermaLink="false">CVE-2026-1839</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44660 — UltraJSON: Memory Leak in ujson.dump() on Write Failure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44660</link>
+<guid isPermaLink="false">CVE-2026-44660</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44405 — Multiples vulnérabilités dans les produits VMware</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44405</link>
+<guid isPermaLink="false">CVE-2026-44405</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-26308 — Envoy has an RBAC Header Validation Bypass via Multi-Value Header Concatenation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-26308</link>
+<guid isPermaLink="false">CVE-2026-26308</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-5160 — Multiples vulnérabilités dans les produits VMware</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-5160</link>
+<guid isPermaLink="false">CVE-2026-5160</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42308 — Pillow: Integer overflow when processing fonts</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42308</link>
+<guid isPermaLink="false">CVE-2026-42308</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-35206 — Helm Chart extraction output directory collapse via `Chart.yaml` name dot-segment</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-35206</link>
+<guid isPermaLink="false">CVE-2026-35206</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33230 — nltk Vulnerable to Cross-site Scripting</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33230</link>
+<guid isPermaLink="false">CVE-2026-33230</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-6873 — Signed cookie salt namespace collision in django.http.HttpRequest.get_signed_cookie</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6873</link>
+<guid isPermaLink="false">CVE-2026-6873</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42311 — Pillow: OOB Write with Invalid PSD Tile Extents (Integer Overflow)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42311</link>
+<guid isPermaLink="false">CVE-2026-42311</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-10879 — DBI versions before 1.648 for Perl have a heap overflow when preparsing SQL statements with more than 9 binders</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-10879</link>
+<guid isPermaLink="false">CVE-2026-10879</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-40192 — Pillow is vulnerable to a FITS GZIP decompression bomb</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40192</link>
+<guid isPermaLink="false">CVE-2026-40192</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-2003 — PostgreSQL oidvector discloses a few bytes of memory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-2003</link>
+<guid isPermaLink="false">CVE-2026-2003</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, PostgreSQL, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-39395 — Cosign's verify-blob-attestation reports false positive when payload parsing fails</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-39395</link>
+<guid isPermaLink="false">CVE-2026-39395</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-12876 — Multiples vulnérabilités dans les produits VMware</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12876</link>
+<guid isPermaLink="false">CVE-2026-12876</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34040 — Moby: AuthZ plugin bypass with oversized request body</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34040</link>
+<guid isPermaLink="false">CVE-2026-34040</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-32284 — Denial of service in github.com/shamaton/msgpack</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-32284</link>
+<guid isPermaLink="false">CVE-2026-32284</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42310 — Pillow: PDF Parsing Trailer Infinite Loop (DoS)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42310</link>
+<guid isPermaLink="false">CVE-2026-42310</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-22703 — Cosign verification accepts any valid Rekor entry under certain conditions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-22703</link>
+<guid isPermaLink="false">CVE-2026-22703</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-47774 — Envoy vulnerable to HTTP/2 memory exhaustion via cookie header size bypass and HPACK amplification</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47774</link>
+<guid isPermaLink="false">CVE-2026-47774</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44825 — Apache Solr: Enabling BasicAuth using bin/solr CLI configures additional insecure users</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44825</link>
+<guid isPermaLink="false">CVE-2026-44825</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-32286 — Denial of service in github.com/jackc/pgproto3/v2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-32286</link>
+<guid isPermaLink="false">CVE-2026-32286</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-0897 — Denial of Service in Keras via Excessive Memory Allocation in HDF5 Metadata</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0897</link>
+<guid isPermaLink="false">CVE-2026-0897</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-3446 — Base64 decoding stops at first padded quad by default</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3446</link>
+<guid isPermaLink="false">CVE-2026-3446</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, .NET Framework / .NET, MySQL, Python&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33747 — BuildKit vulnerable to malicious frontend causing file escape outside of storage root</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33747</link>
+<guid isPermaLink="false">CVE-2026-33747</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

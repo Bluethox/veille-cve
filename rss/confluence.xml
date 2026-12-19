@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Atlassian Confluence</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/confluence.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Atlassian Confluence</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.1] CVE-2026-21610 — This High severity BASM (Broken Authentication &amp; Session Management) vulnerability was introduced in versions 9.2.0 and 10.2.0 of Confluence Data Center.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21610</link>
+<guid isPermaLink="false">CVE-2026-21610</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence&lt;/p&gt;&lt;p&gt;This High severity BASM (Broken Authentication &amp;amp; Session Management) vulnerability was introduced in versions 9.2.0 and 10.2.0 of Confluence Data Center. 
+	
+	This BASM (Broken Authentication &amp;amp; Session Management) vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to perform actions as another user. 
+	
+	Atlassian recommends that Confluence Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+		
+		Confluence Data Center 9.2: Upgrade to a release greater than or equal to 9.2.27
+		
+		Confluence Data Center 10.2: Upgrade to a release greater than or equal to 10.2.20
+
+		Confluence Data Center 11.1: Upgrade to a release greater than or equal to 11.1.0
+		
+		
+	
+	See the release notes (https://confluence.atlassian.com/doc/confluence-release-notes-327.html). You can download the latest version of Confluence Data Center from the download center (https://www.atlassian.com/software/confluence/download-archives). 
+	
+	This vulnerability was reported via our Bug Bounty program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-21605 — This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21605 was introduced in versions 2.0.0, 3.0.0, 4.0.0, 5.0.0, 6.0.1,…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21605</link>
+<guid isPermaLink="false">CVE-2026-21605</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence&lt;/p&gt;&lt;p&gt;This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21605 was introduced in versions 2.0.0, 3.0.0, 4.0.0, 5.0.0, 6.0.1, 6.1.0, 6.2.0, 6.3.1, 6.4.0, 6.5.0, 6.6.0 ,6.7.0, 6.8.0, 6.9.0, 6.10.0, 6.11.0, 6.12.0, 6.13.0, 6.14.0, 6.15.1, 7.0.1, 7.1.0, 7.2.0, 7.3.1, 7.4.0, 7.5.0, 7.6.0, 7.7.2, 7.8.0, 7.9.0, 7.11.0, 7.12.0, 7.13.0, 7.14.0, 7.15.0, 7.16.0, 7.17.0, 7.18.0, 7.19.0, 7.20.0, 8.0.0, 8.1.0, 8.2.0, 8.3.0, 8.4.0, 8.5.0, 8.6.0, 8.7.1, 8.8.0, 8.9.0, 9.0.1, 9.1.0, 9.2.0, 9.3.1, 9.4.0, 9.5.1, 10.0.2, 10.1.0, 10.2.0, and 11.0.0 of Confluence Data Center.
+
+This Path Traversal (Arbitrary Read/Write) vulnerability, with a CVSS Score of 8.7 and a CVSS Vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N allows an unauthenticated attacker to expose assets in your environment susceptible to exploitation, which has high impact to confidentiality, no impact to integrity, no impact to availability, and requires no user interaction.
+
+Atlassian recommends that Confluence Data Center and Server customers upgrade to the latest version. If you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+ Confluence Data Center 11.0: Upgrade to a release greater than or equal to 11.0.1
+ Confluence Data Center 10.2: Upgrade to a release greater than or equal to 10.2.20
+ Confluence Data Center 9.2: Upgrade to a release greater than or equal to 9.2.27
+
+See the release notes ([https://confluence.atlassian.com/doc/confluence-release-notes-327.html]). You can download the
+latest version of Confluence Data Center and Server from the download center
+([https://www.atlassian.com/software/confluence/download-archives]).
+
+The following description summarizes the vulnerability reported internally:
+
+Confluence CssServlet forwards a request-controlled path to ServletRequest.getRequestDispatcher. The dispatcher URL-decodes and normalizes the path, allowing an unauthenticated attacker to use an encoded traversal sequence to access protected web application resources such as /WEB-INF/web.xml. The demonstrated impact is disclosure of protected files that may contain configuration or secrets; no integrity or availability impact was demonstrated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.3] CVE-2026-21589 — Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21589</link>
+<guid isPermaLink="false">CVE-2026-21589</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;This is a vulnerability in Bitbucket Data Center, Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center. Crowd Data Center, Crucible and Fisheye. This Arbitrary File Access vulnerability allows an unauthenticated attacker to access specific files within the web application root directory in affected versions. Exploitation requires prior knowledge of the target file's exact name and path; this vulnerability does not allow attackers to enumerate or list directory contents. In some configurations, there may be some sensitive files that make this highly severe. This vulnerability allows an unauthenticated remote attacker to access specific files within the web application root directory in affected versions. The vulnerability must be addressed for affected versions of: -- Bitbucket Data Center, introduced in version &amp;gt;= 4.6.0, fix versions: 9.4.26, 10.2.8, 10.5.1 -- Confluence Data Center, introduced in version &amp;gt;= 5.10.0, fix versions 9.2.26, 10.2.19 -- Crowd Data Center, introduced in version &amp;gt;= 2.11.0, fix versions 6.3.7, 7.0.3, 7.1.7, 7.2.4 -- Jira Software Data Center, introduced in version &amp;gt;= 7.1.0, fix versions 9.12.40, 10.3.26, 11.3.12 -- Jira Service Management Data Center, introduced in version &amp;gt;= 3.1.0, fix versions 5.12.40, 10.3.26, 11.3.12 -- Bamboo Data Center &amp;gt;= 7.0.1, fix versions 10.2.24, 12.1.12 -- Crucible, fix versions 4.9.15 -- Fisheye, fix version 4.9.15 -- Exploitation requires prior knowledge of the target file's exact name and path. The vulnerability does not include the capability to enumerate or list directory contents.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-21586 — This High severity Improper Authorization vulnerability was introduced in versions 7.4.0, 7.13.0, 8.5.0, 8.9.0, 9.0.1, 9.1.0, 9.2.0, 9.3.1, 9.4.0, 9.5.1, 10.…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21586</link>
+<guid isPermaLink="false">CVE-2026-21586</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence&lt;/p&gt;&lt;p&gt;This High severity Improper Authorization vulnerability was introduced in versions 7.4.0, 7.13.0, 8.5.0, 8.9.0, 9.0.1, 9.1.0, 9.2.0, 9.3.1, 9.4.0, 9.5.1, 10.0.2, 10.1.0, and 10.2.0 of Confluence Data Center.
+
+This Improper Authorization vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to gain unintended access and can lead to the exposure of resources or functionality, possibly providing attackers with sensitive information or even execute arbitrary code.
+
+Atlassian recommends that Confluence Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+ Confluence Data Center 9.2: Upgrade to a release greater than or equal to 9.2.24
+
+ Confluence Data Center 10.2: Upgrade to a release greater than or equal to 10.2.17
+
+See the release notes ([https://confluence.atlassian.com/doc/confluence-release-notes-327.html]). You can download the latest version of Confluence Data Center from the download center ([https://www.atlassian.com/software/confluence/download-archives]).
+
+This vulnerability was reported via our Penetration Testing program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-21588 — This High severity DoS (Denial of Service) vulnerability was introduced in versions 8.9.0, 9.0.1, 9.1.0, 9.2.0, 9.3.1, 9.4.0, 9.5.1, 10.0.2, 10.1.0, and 10.2…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21588</link>
+<guid isPermaLink="false">CVE-2026-21588</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence&lt;/p&gt;&lt;p&gt;This High severity DoS (Denial of Service) vulnerability was introduced in versions 8.9.0, 9.0.1, 9.1.0, 9.2.0, 9.3.1, 9.4.0, 9.5.1, 10.0.2, 10.1.0, and 10.2.0 of Confluence Data Center.
+
+This DoS (Denial of Service) vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to cause a resource to be unavailable for its intended users by temporarily or indefinitely disrupting services of a host connected to a network.
+
+Atlassian recommends that Confluence Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+ Confluence Data Center 9.2: Upgrade to a release greater than or equal to 9.2.24
+
+ Confluence Data Center 10.2: Upgrade to a release greater than or equal to 10.2.17
+
+See the release notes ([https://confluence.atlassian.com/doc/confluence-release-notes-327.html]). You can download the latest version of Confluence Data Center from the download center ([https://www.atlassian.com/software/confluence/download-archives]).
+
+This vulnerability was reported via our Penetration Testing program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-21580 — This Critical severity Stored XSS, PrivEsc (Privilege Escalation), and Security Misconfiguration vulnerability was introduced in versions 7.1.1, 7.4.0, 7.13.…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21580</link>
+<guid isPermaLink="false">CVE-2026-21580</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence&lt;/p&gt;&lt;p&gt;This Critical severity Stored XSS, PrivEsc (Privilege Escalation), and Security Misconfiguration vulnerability was introduced in versions 7.1.1, 7.4.0, 7.13.0, 7.17.0, 7.19.0, 8.0.0, 8.5.0, 8.9.0, 9.0.1, 9.1.0, 9.2.0, 9.3.1, 9.4.0, 9.5.1, 10.0.2, 10.1.0 and 10.2.0 of Confluence Data Center and Server.
+
+This Stored XSS, PrivEsc (Privilege Escalation), and Security Misconfiguration vulnerability, with a CVSS Score of 8.6, allows an unauthenticated attacker to execute arbitrary HTML or JavaScript code on a victims browser, perform actions as a higher-privileged user, and to get into the system utilizing loopholes exposed from security best-practices being overlooked.
+
+Atlassian recommends that Confluence Data Center and Server customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+ Confluence Data Center and Server 9.2: Upgrade to a release greater than or equal to 9.2.21
+
+ Confluence Data Center and Server 10.2: Upgrade to a release greater than or equal to 10.2.13
+
+See the release notes ([https://confluence.atlassian.com/doc/confluence-release-notes-327.html]). You can download the latest version of Confluence Data Center and Server from the download center ([https://www.atlassian.com/software/confluence/download-archives]).
+
+This vulnerability was reported via our Bug Bounty program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42264 — Axios: Prototype pollution read-side gadgets in HTTP adapter allow credential injection and request hijacking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42264</link>
+<guid isPermaLink="false">CVE-2026-42264</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-4800 — lodash vulnerable to Code Injection via `_.template` imports key names</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-4800</link>
+<guid isPermaLink="false">CVE-2026-4800</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Atlassian Confluence, Atlassian Jira, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44705 — tmp: Path Traversal via unsanitized prefix/postfix enables directory escape</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44705</link>
+<guid isPermaLink="false">CVE-2026-44705</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44487 — Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44487</link>
+<guid isPermaLink="false">CVE-2026-44487</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-6322 — fast-uri vulnerable to host confusion via percent-encoded authority delimiters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6322</link>
+<guid isPermaLink="false">CVE-2026-6322</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44488 — Axios: Allocation of Resources Without Limits or Throttling in axios</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44488</link>
+<guid isPermaLink="false">CVE-2026-44488</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33671 — Picomatch has a ReDoS vulnerability via extglob quantifiers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33671</link>
+<guid isPermaLink="false">CVE-2026-33671</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44486 — Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44486</link>
+<guid isPermaLink="false">CVE-2026-44486</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-2332 — HTTP Request Smuggling via Chunked Extension Quoted-String Parsing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-2332</link>
+<guid isPermaLink="false">CVE-2026-2332</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44496 — Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44496</link>
+<guid isPermaLink="false">CVE-2026-44496</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-12143 — form-data does not escape CR/LF/quote in multipart field names and filenames (CRLF injection)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12143</link>
+<guid isPermaLink="false">CVE-2026-12143</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-6321 — fast-uri vulnerable to path traversal via percent-encoded dot segments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6321</link>
+<guid isPermaLink="false">CVE-2026-6321</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-48779 — ws: Memory exhaustion DoS from tiny fragments and data chunks</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48779</link>
+<guid isPermaLink="false">CVE-2026-48779</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42583 — Netty: Lz4FrameDecoder resource exhaustion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42583</link>
+<guid isPermaLink="false">CVE-2026-42583</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42581 — Netty: HTTP/1.0 TE+CL Coexistence Bypasses Smuggling Sanitization</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42581</link>
+<guid isPermaLink="false">CVE-2026-42581</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-46625 — JavaScript Cookie: Per-instance prototype hijack in assign() enables cookie-attribute injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-46625</link>
+<guid isPermaLink="false">CVE-2026-46625</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42198 — pgjdbc: Unbounded PBKDF2 iterations in SCRAM authentication allows CPU exhaustion DoS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42198</link>
+<guid isPermaLink="false">CVE-2026-42198</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34043 — Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34043</link>
+<guid isPermaLink="false">CVE-2026-34043</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44495 — Axios: Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44495</link>
+<guid isPermaLink="false">CVE-2026-44495</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44492 — Axios: shouldBypassProxy does not recognize IPv4-mapped IPv6 addresses, allowing NO_PROXY bypass (incomplete fix for CVE-2025-62718)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44492</link>
+<guid isPermaLink="false">CVE-2026-44492</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-47838 — Unauthorized User Impersonation when Using X.509 Client Certificates</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47838</link>
+<guid isPermaLink="false">CVE-2026-47838</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-29145 — Apache Tomcat, Apache Tomcat Native: OCSP checks sometimes soft-fail even when soft-fail is disabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-29145</link>
+<guid isPermaLink="false">CVE-2026-29145</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira, Apache Tomcat&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-29146 — Apache Tomcat: EncryptInterceptor vulnerable to padding oracle attack by default</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-29146</link>
+<guid isPermaLink="false">CVE-2026-29146</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira, Apache Tomcat&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42044 — Axios: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver`</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42044</link>
+<guid isPermaLink="false">CVE-2026-42044</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42043 — Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY  Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8)  in Axios 1.15.0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42043</link>
+<guid isPermaLink="false">CVE-2026-42043</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44494 — Axios: Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy`</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44494</link>
+<guid isPermaLink="false">CVE-2026-44494</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-29063 — Immutable.js: Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution') in immutable</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-29063</link>
+<guid isPermaLink="false">CVE-2026-29063</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42035 — Axios: Header Injection via Prototype Pollution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42035</link>
+<guid isPermaLink="false">CVE-2026-42035</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42033 — Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42033</link>
+<guid isPermaLink="false">CVE-2026-42033</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42041 — Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42041</link>
+<guid isPermaLink="false">CVE-2026-42041</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-44490 — Axios: DoS &amp; Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44490</link>
+<guid isPermaLink="false">CVE-2026-44490</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-11226 — Conditional processing of logback.xml configuration file, in conjuction with Spring Framework and Janino</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-11226</link>
+<guid isPermaLink="false">CVE-2025-11226</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-62718 — Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-62718</link>
+<guid isPermaLink="false">CVE-2025-62718</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-69873 — Multiples vulnérabilités dans les produits Atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-69873</link>
+<guid isPermaLink="false">CVE-2025-69873</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira, Zoom&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-14813 — GOSTCTR implementation unable to process more than 255 blocks correctly</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-14813</link>
+<guid isPermaLink="false">CVE-2025-14813</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-21579 — This High severity Information Disclosure vulnerability was introduced in versions 7.17.0, 7.19.0, 8.5.0, 8.9.0, 9.0.1, 9.1.0, 9.2.0, 10.0.2, 10.1.0, and 10.…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21579</link>
+<guid isPermaLink="false">CVE-2026-21579</guid>
+<pubDate>Tue, 21 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence&lt;/p&gt;&lt;p&gt;This High severity Information Disclosure vulnerability was introduced in versions 7.17.0, 7.19.0, 8.5.0, 8.9.0, 9.0.1, 9.1.0, 9.2.0, 10.0.2, 10.1.0, and 10.2.0 of Confluence Data Center.
+
+This Information Disclosure vulnerability, with a CVSS Score of 8.2, allows an unauthenticated attacker to view sensitive information via an Information Disclosure vulnerability.
+
+Atlassian recommends that Confluence Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+ Confluence Data Center 9.2: Upgrade to a release greater than or equal to 9.2.22
+
+ Confluence Data Center 10.2: Upgrade to a release greater than or equal to 10.2.14
+
+See the release notes ([https://confluence.atlassian.com/doc/confluence-release-notes-327.html]). You can download the latest version of Confluence Data Center from the download center ([https://www.atlassian.com/software/confluence/download-archives]).
+
+This vulnerability was reported via our Atlassian (Internal) program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-21577 — This High severity DoS (Denial of Service) vulnerability was introduced in versions 9.0.1, 9.1.0, 9.2.0, 9.3.1, 9.4.0, 9.5.1, 10.0.2, 10.1.0 and 10.2.0 of Co…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21577</link>
+<guid isPermaLink="false">CVE-2026-21577</guid>
+<pubDate>Tue, 21 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence&lt;/p&gt;&lt;p&gt;This High severity DoS (Denial of Service) vulnerability was introduced in versions 9.0.1, 9.1.0, 9.2.0, 9.3.1, 9.4.0, 9.5.1, 10.0.2, 10.1.0 and 10.2.0 of Confluence Data Center.
+
+This DoS (Denial of Service) vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to cause a resource to be unavailable for its intended users by temporarily or indefinitely disrupting services of a host connected to a network.
+
+Atlassian recommends that Confluence Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+ Confluence Data Center 9.2: Upgrade to a release greater than or equal to 9.2.17
+
+ Confluence Data Center 10.2: Upgrade to a release greater than or equal to 10.2.7
+
+See the release notes ([https://confluence.atlassian.com/doc/confluence-release-notes-327.html]). You can download the latest version of Confluence Data Center from the download center ([https://www.atlassian.com/software/confluence/download-archives]).
+
+This vulnerability was reported via our Penetration Testing program.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

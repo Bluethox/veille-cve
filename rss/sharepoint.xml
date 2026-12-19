@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Microsoft SharePoint</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/sharepoint.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Microsoft SharePoint</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 6.7] CVE-2026-149520 — Cleartext storage of credentials in memory in ShareGate Migrate</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149520</link>
+<guid isPermaLink="false">CVE-2026-149520</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…), Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Cleartext storage of sensitive information in memory in the credential handling component of Sharegate Migrate 26.7.1 allows a local attacker with same-user privileges to extract SharePoint and Microsoft 365 credentials, OAuth2 access tokens, and refresh tokens from process memory, without them ever being scrubbed from memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-147840 — StarCitizenWiki EmbedVideo 3.2.8 before 4.3.0 Permissive Regex in SharePoint Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147840</link>
+<guid isPermaLink="false">CVE-2026-147840</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;StarCitizenWiki EmbedVideo 3.2.8 before 4.3.0 contains a permissive regular expression in SharePoint::getUrlRegex() that allows non-SharePoint hosts to pass validation due to unescaped dots. Users able to edit wiki pages can embed iframes from attacker-controlled origins that are presented to visitors as legitimate SharePoint embeds.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-136561 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136561</link>
+<guid isPermaLink="false">CVE-2026-136561</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-130199 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130199</link>
+<guid isPermaLink="false">CVE-2026-130199</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper access control in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-130221 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130221</link>
+<guid isPermaLink="false">CVE-2026-130221</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Exposure of sensitive information through metadata in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141571 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141571</link>
+<guid isPermaLink="false">CVE-2026-141571</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-130132 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130132</link>
+<guid isPermaLink="false">CVE-2026-130132</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-130180 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130180</link>
+<guid isPermaLink="false">CVE-2026-130180</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in a command ('command injection') in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-126528 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126528</link>
+<guid isPermaLink="false">CVE-2026-126528</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper control of generation of code ('code injection') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-130192 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130192</link>
+<guid isPermaLink="false">CVE-2026-130192</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper access control in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-124096 — Microsoft Windows Search Component Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124096</link>
+<guid isPermaLink="false">CVE-2026-124096</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Windows Search Component allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-135333 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135333</link>
+<guid isPermaLink="false">CVE-2026-135333</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130197 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130197</link>
+<guid isPermaLink="false">CVE-2026-130197</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Missing authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-130294 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130294</link>
+<guid isPermaLink="false">CVE-2026-130294</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Missing authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-84002 — Microsoft Project Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84002</link>
+<guid isPermaLink="false">CVE-2026-84002</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Office Project allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-130196 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130196</link>
+<guid isPermaLink="false">CVE-2026-130196</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141572 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141572</link>
+<guid isPermaLink="false">CVE-2026-141572</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Authentication bypass using an alternate path or channel in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-124232 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124232</link>
+<guid isPermaLink="false">CVE-2026-124232</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper control of generation of code ('code injection') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-133372 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133372</link>
+<guid isPermaLink="false">CVE-2026-133372</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-122981 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122981</link>
+<guid isPermaLink="false">CVE-2026-122981</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-129204 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129204</link>
+<guid isPermaLink="false">CVE-2026-129204</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-129203 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129203</link>
+<guid isPermaLink="false">CVE-2026-129203</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-126527 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126527</link>
+<guid isPermaLink="false">CVE-2026-126527</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130195 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130195</link>
+<guid isPermaLink="false">CVE-2026-130195</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-130141 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130141</link>
+<guid isPermaLink="false">CVE-2026-130141</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-130201 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130201</link>
+<guid isPermaLink="false">CVE-2026-130201</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-122905 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122905</link>
+<guid isPermaLink="false">CVE-2026-122905</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Missing authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-130203 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130203</link>
+<guid isPermaLink="false">CVE-2026-130203</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-130147 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130147</link>
+<guid isPermaLink="false">CVE-2026-130147</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-122562 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122562</link>
+<guid isPermaLink="false">CVE-2026-122562</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-130184 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130184</link>
+<guid isPermaLink="false">CVE-2026-130184</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Server-side request forgery (ssrf) in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-122617 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122617</link>
+<guid isPermaLink="false">CVE-2026-122617</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-129201 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129201</link>
+<guid isPermaLink="false">CVE-2026-129201</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-124101 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124101</link>
+<guid isPermaLink="false">CVE-2026-124101</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-136562 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136562</link>
+<guid isPermaLink="false">CVE-2026-136562</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-130139 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130139</link>
+<guid isPermaLink="false">CVE-2026-130139</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Missing authorization in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130200 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130200</link>
+<guid isPermaLink="false">CVE-2026-130200</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Incorrect privilege assignment in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-130295 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130295</link>
+<guid isPermaLink="false">CVE-2026-130295</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-125133 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125133</link>
+<guid isPermaLink="false">CVE-2026-125133</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-141573 — Microsoft Office Project Server Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141573</link>
+<guid isPermaLink="false">CVE-2026-141573</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office Project allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-129202 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129202</link>
+<guid isPermaLink="false">CVE-2026-129202</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-129206 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129206</link>
+<guid isPermaLink="false">CVE-2026-129206</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-135337 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135337</link>
+<guid isPermaLink="false">CVE-2026-135337</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper restriction of xml external entity reference in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-130191 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130191</link>
+<guid isPermaLink="false">CVE-2026-130191</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-126524 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126524</link>
+<guid isPermaLink="false">CVE-2026-126524</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-125158 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125158</link>
+<guid isPermaLink="false">CVE-2026-125158</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Server-side request forgery (ssrf) in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122553 — Microsoft Office Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122553</link>
+<guid isPermaLink="false">CVE-2026-122553</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…), Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Use of uninitialized resource in Microsoft Office allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-125575 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125575</link>
+<guid isPermaLink="false">CVE-2026-125575</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-126523 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126523</link>
+<guid isPermaLink="false">CVE-2026-126523</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-70193 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-70193</link>
+<guid isPermaLink="false">CVE-2026-70193</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper limitation of a pathname to a restricted directory ('path traversal') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-84236 — IBM Guardium Data Protection Deserialization of Untrusted Data</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84236</link>
+<guid isPermaLink="false">CVE-2026-84236</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;IBM Guardium Data Protection 12.2 is vulnerable to insecure deserialization in the SharePoint Tap MulticastTransceiver component. An unauthenticated remote attacker could exploit this vulnerability to execute arbitrary code on the affected system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-82339 — IBM Guardium Data Protection Missing Authentication</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82339</link>
+<guid isPermaLink="false">CVE-2026-82339</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;IBM Guardium Data Protection 12.2 is vulnerable to missing authentication in the SharePoint S-TAP RelayService, allowing an unauthenticated network attacker to inject forged audit events and access the active monitoring policy.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-124222 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124222</link>
+<guid isPermaLink="false">CVE-2026-124222</guid>
+<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…), Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-124223 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124223</link>
+<guid isPermaLink="false">CVE-2026-124223</guid>
+<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-109502 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109502</link>
+<guid isPermaLink="false">CVE-2026-109502</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Server-side request forgery (ssrf) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-110045 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110045</link>
+<guid isPermaLink="false">CVE-2026-110045</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-110044 — Microsoft Office SharePoint Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110044</link>
+<guid isPermaLink="false">CVE-2026-110044</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-109495 — Microsoft Office SharePoint Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109495</link>
+<guid isPermaLink="false">CVE-2026-109495</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Missing authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-110057 — Microsoft Office SharePoint Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110057</link>
+<guid isPermaLink="false">CVE-2026-110057</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Authorization bypass through user-controlled key in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-112736 — Microsoft Office SharePoint Spoofing Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112736</link>
+<guid isPermaLink="false">CVE-2026-112736</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Server-side request forgery (ssrf) in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

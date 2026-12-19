@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — 7-Zip</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/7zip.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant 7-Zip</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.5] CVE-2026-138296 — 7-Zip before 21.02 and p7zip Heap Overflow via SquashFS CHandler::ReadBlock</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138296</link>
+<guid isPermaLink="false">CVE-2026-138296</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip before 21.02, p7zip 16.02, and p7zip-project p7zip through 17.06 contain a heap-based buffer overflow in CHandler::ReadBlock in SquashfsHandler.cpp, caused by an unchecked fragment length from the archive's fragment table. Attackers can craft a SquashFS image where a second file sharing a fragment bypasses the GetPackSize() check, overflowing _cachedBlock to crash or execute code when opened.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-139951 — 7-Zip before 17.00 and p7zip Heap Buffer Over-Read via PE Handler CVersionBlock::Parse</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139951</link>
+<guid isPermaLink="false">CVE-2026-139951</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip before 17.00, p7zip 16.02, and p7zip-project p7zip 17.01 contain a heap buffer over-read in CVersionBlock::Parse in PeHandler.cpp that accepts version resource blocks with TotalLen smaller than the header. Attackers can supply a crafted PE file whose wrapped key-name length causes reads past the .rsrc buffer, disclosing heap memory into version.txt when listed, tested, or extracted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-139949 — 7-Zip before 23.01 and p7zip NULL Pointer Dereference in VHD Handler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139949</link>
+<guid isPermaLink="false">CVE-2026-139949</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip before 23.01, p7zip 16.02, and p7zip-project p7zip through 17.06 contain a NULL pointer dereference vulnerability in VhdHandler.cpp when a differencing disk has a fixed-size parent. Attackers can supply a differencing VHD alongside a fixed-size parent lacking a block allocation table, causing CHandler::Read() to crash the process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-139950 — 7-Zip before 16.03 and p7zip Heap Buffer Over-Read via HFS+ CDatabase::LoadCatalog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139950</link>
+<guid isPermaLink="false">CVE-2026-139950</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip before 16.03, p7zip 16.02 and p7zip-project p7zip 17.01 contain a heap buffer over-read in the HFS+ handler CDatabase::LoadCatalog because it never checks the end offset of catalog leaf records. Attackers can supply a crafted HFS+ image that, when listed, tested or extracted, discloses heap memory through file metadata or crashes the process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-139948 — 7-Zip before 24.05 and p7zip Heap Buffer Under-Read in DMG Handler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139948</link>
+<guid isPermaLink="false">CVE-2026-139948</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip before 24.05, p7zip 16.02, and p7zip-project p7zip through 17.06 contain a heap buffer under-read in DmgHandler.cpp because CFile::Parse() does not require the block table to start at offset 0. Attackers can supply a crafted DMG file that, when listed, causes memcpy to read before a heap buffer, crashing the process or exposing heap memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-139947 — 7-Zip before 21.02 and p7zip Heap Buffer Overflow via Qcow Handler CHandler::Read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139947</link>
+<guid isPermaLink="false">CVE-2026-139947</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip before 21.02, p7zip 16.02, and p7zip-project p7zip through 17.06 contain a heap-based buffer overflow in CHandler::Read of QcowHandler.cpp caused by an integer underflow in compressed cluster caching. Attackers can supply a crafted qcow2 image whose overlapping compressed clusters overflow _cacheCompressed when listed, tested, or extracted, causing crashes and possibly code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-130067 — 7-Zip File Manager before 26.03 File Name Spoofing Warning Bypass via Unicode Spaces</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130067</link>
+<guid isPermaLink="false">CVE-2026-130067</guid>
+<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip File Manager before 26.03 fails to detect archive entry names padded with Unicode space characters, allowing attackers to bypass the deceptive file name warning in CPanel::IsVirus_Message. Attackers can craft archive entries like a PDF name followed by ideographic spaces and .hta to hide the real extension, executing script content via ShellExecuteExW when opened.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-125742 — 7-Zip before 26.06 Heap Out-of-Bounds Write via LZX Decoder in CAB Extraction</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125742</link>
+<guid isPermaLink="false">CVE-2026-125742</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip before 26.06 contains a heap out-of-bounds write vulnerability in the LZX decoder that lets attackers corrupt memory when a continuation CAB volume declares a smaller window. Attackers can entice victims to extract crafted multi-volume CAB archives, where a stale _pos value bypasses bounds checks, enabling arbitrary code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-104025 — Path traversal in PeaZip object preview allows execution of arbitrary programs via a crafted archive entry name</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-104025</link>
+<guid isPermaLink="false">CVE-2026-104025</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;Path Traversal (CWE-22) in the execute_obj function of the archive object viewer (peach.pas) in PeaZip 11.2.0 and earlier on Windows allows an attacker who convinces a victim to preview an entry of a crafted archive via the "Preview with... -&amp;gt; Associated application" action (Shift+Ctrl+O) to execute an arbitrary program already present on the victim's system, with no warning dialog. The function validates only outname (PeaZip's own temporary directory) with checkfiledirname, while the string actually executed is the concatenation outname+tempstring; tempstring is taken verbatim from the archive entry name (StringGridList.Cells[12,...]) and is never validated. checkfiledirname (list_utils.pas) rejects control and reserved characters in the file name but performs no ".." path-containment check, so an entry named ../../../../Windows/System32/calc.exe escapes the extraction directory and is passed to cp_open -&amp;gt; ShellExecuteW; the extracting backend (7-Zip) strips the traversal while the opener does not. In addition, the SECEXTCONST dangerous-extension confirmation prompt is implemented only in the double-click handler (grid_obj_open) and not on this preview route, so an executable inside an archive reaches ShellExecuteW unannounced, and where the prompt does fire it names the entry's display name rather than the resolved path that will run. Arbitrary code execution was demonstrated with a proof of concept against official PeaZip builds, confirmed on two archive formats (.zip and .tar) to show the defect is in PeaZip's own path handling and not in a single format parser.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-104086 — 7-Zip &lt; 26.03 SquashFS Uninitialized Memory Disclosure via UID/GID Table</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-104086</link>
+<guid isPermaLink="false">CVE-2026-104086</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip before 26.03 contains an uninitialized memory disclosure vulnerability in the SquashFS v4 archive handler (SquashfsHandler.cpp) that allows attackers to leak heap memory by crafting a malicious archive where the superblock’s no_ids field is set so that the final metadata block’s expected size is miscomputed and bypasses the size validation check. By listing or extracting the crafted archive, attackers can cause the application to return uninitialized heap memory as the kpidUserId and kpidGroupId properties, exposing potentially sensitive process memory contents to the user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-54616 — NanaZip: Heap out-of-bounds read in NanaZip SquashFS LZ4 decompressor via unchecked negative return value</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-54616</link>
+<guid isPermaLink="false">CVE-2026-54616</guid>
+<pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;NanaZip is the 7-Zip derivative intended for the modern Windows experience. From version 1.0.88.0 until stable version 6.0.1698.0 and preview version 6.5.1742.0, the Lz4Decode function in NanaZip.Core/SevenZip/CPP/7zip/Archive/SquashfsHandler.cpp rejects only a zero return from LZ4_decompress_safe even though malformed input produces a negative error value. The negative int is converted to the unsigned SizeT destLen and then truncated into outBufWasWrittenSize, causing ReadBlock to trust an attacker-inflated _cachedUnpackBlockSize. During fragment extraction, an attacker-controlled inode Offset can make memcpy read beyond the _cachedBlock heap allocation and place adjacent heap contents in the extracted file, or crash the process. This issue is fixed in stable version 6.0.1698.0 and preview version 6.5.1742.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-14266 — 7-Zip XZ Decompression Heap-based Buffer Overflow Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-14266</link>
+<guid isPermaLink="false">CVE-2026-14266</guid>
+<pubDate>Wed, 29 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip XZ Decompression Heap-based Buffer Overflow Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.
+
+The specific flaw exists within the processing of XZ chunked data. Crafted XZ-compressed data can trigger an overflow of a heap-based buffer. An attacker can leverage this vulnerability to execute code in the context of the current process. Was ZDI-CAN-30169.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.4] CVE-2026-55780 — NanaZip: Uncaught exception / unbounded allocation in NanaZip .NET single-file Extract() via unvalidated entry Size</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55780</link>
+<guid isPermaLink="false">CVE-2026-55780</guid>
+<pubDate>Fri, 10 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;NanaZip is the 7-Zip derivative intended for the modern Windows experience. Prior to 6.5.1749.0, NanaZip's .NET single-file bundle handler in NanaZip.Codecs.Archive.DotNetSingleFile.cpp sizes its extraction buffer from the bundle entry Size field, which is only checked for sign and is not validated against the real file size. A crafted bundle can cause an attacker-chosen allocation inside Extract, where std::bad_alloc or std::length_error can escape across the COM STDMETHODCALLTYPE boundary and crash the process. This issue is fixed in version 6.5.1749.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.4] CVE-2026-55781 — NanaZip: Unbounded memory allocation (DoS) in NanaZip UFS parser via unvalidated fs_bsize/fs_fsize superblock fields</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55781</link>
+<guid isPermaLink="false">CVE-2026-55781</guid>
+<pubDate>Fri, 10 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;NanaZip is the 7-Zip derivative intended for the modern Windows experience. Prior to 6.5.1749.0, NanaZip's UFS and FFS image handler in NanaZip.Codecs.Archive.Ufs.cpp validates the superblock block size only against the MINBSIZE lower bound and does not validate the fs_fsize fragment size, allowing attacker-controlled 32-bit fields to flow into indirect-block, directory, and extraction buffer allocations. A tiny crafted UFS image can force multi-gigabyte allocations during open or extraction, causing memory exhaustion or process termination. This issue is fixed in version 6.5.1749.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.4] CVE-2026-55783 — NanaZip: NULL pointer dereference in Extract() of all seven NanaZip custom archive handlers when extracting/testing the whole archive</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55783</link>
+<guid isPermaLink="false">CVE-2026-55783</guid>
+<pubDate>Fri, 10 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;NanaZip is the 7-Zip derivative intended for the modern Windows experience. Prior to 6.5.1749.0, NanaZip's seven in-house IInArchive handlers in NanaZip.Codecs unconditionally dereference the caller-supplied Indices array inside Extract when the archive engine signals extract everything by passing Indices as NULL and NumItems as 0xFFFFFFFF. This causes a NULL pointer dereference in the standard Test archive or Extract all code path for WebAssembly, ElectronAsar, Zealfs, Romfs, Ufs, Littlefs, and DotNetSingleFile archives, resulting in a process crash. This issue is fixed in version 6.5.1749.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.4] CVE-2026-55782 — NanaZip: Unbounded memory allocation (DoS) in NanaZip WebAssembly parser via attacker-controlled section/name length fields</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55782</link>
+<guid isPermaLink="false">CVE-2026-55782</guid>
+<pubDate>Fri, 10 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;NanaZip is the 7-Zip derivative intended for the modern Windows experience. Prior to 6.5.1749.0, NanaZip's WebAssembly archive handler in NanaZip.Codecs.Archive.WebAssembly.cpp allocates buffers from attacker-controlled 32-bit section and custom-name length fields without validating them against the data present in the file. A tiny crafted module can force multi-gigabyte allocations during listing or extraction through NameSize, Information.Size, and std::string or vector allocation paths, causing memory exhaustion or process termination. This issue is fixed in version 6.5.1749.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-58052 — 7-Zip - Mark-of-the-Web Bypass via RAR5 Alternate Data Stream Name Collision</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58052</link>
+<guid isPermaLink="false">CVE-2026-58052</guid>
+<pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;7-Zip for Windows through 26.01 fails to preserve the Mark-of-the-Web when extracting a crafted RAR5 archive, because its guard that suppresses an archive-supplied Zone.Identifier stream matches the exact name 'Zone.Identifier' while a RAR5 STM record named ':Zone.Identifier:$DATA' is not matched and NTFS canonicalizes it to the same stream, overwriting the propagated Internet-zone marker with ZoneId=0. A second STM record named '::$DATA' overwrites the extracted file's default data stream, letting an attacker defeat SmartScreen/MotW warnings and spoof file content.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

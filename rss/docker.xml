@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Docker</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/docker.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Docker</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.3] CVE-2026-152995 — Docker Desktop ECI exposes sensitive VM devices</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152995</link>
+<guid isPermaLink="false">CVE-2026-152995</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Desktop Enhanced Container Isolation (ECI) left sensitive VM device nodes world-readable and writable. An attacker in an ECI container given a VM block device, through privileged mode or an explicit device mapping, could read or modify shared VM storage, exposing other containers' data or corrupting the disk. Docker Desktop 4.38.0 through versions before 4.103.0 are affected on LinuxKit-based backends. WSL2 is unaffected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-147364 — Malformed trace data from a build container can crash buildkitd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147364</link>
+<guid isPermaLink="false">CVE-2026-147364</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;A build step can send malformed OpenTelemetry trace data through the tracing socket mounted in build containers. This can crash buildkitd and interrupt all builds running on the daemon.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-147365 — Ambiguous Git ref names can poison the build cache</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147365</link>
+<guid isPermaLink="false">CVE-2026-147365</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;BuildKit shares a local Git repository across builds of the same remote. When a build used a short ref name, checkout could resolve it to a stale ref left by an earlier build. A malicious repository with conflicting ref names could use this behavior to cache its contents under a commit from another repository. Later builds of that commit on the same BuildKit instance could reuse the wrong contents while provenance still recorded the expected commit.
+
+Exploitation requires an earlier build from the malicious repository on the same BuildKit instance. The malicious repository must contain the target commit, which limits the attack to commits it can read.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.8] CVE-2026-148832 — Signed Git tag verification accepts unsigned text in the tag message</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148832</link>
+<guid isPermaLink="false">CVE-2026-148832</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;When a build requires a Git tag signed by a trusted key, BuildKit could accept a tag object that had extra, unsigned text added after its signature. Git shows that text as part of the tag message, but the signature does not cover it, and git verify-tag rejects the tag.
+
+The checked-out source is not affected. The commit, the file tree and the tag's name, target and tagger are still covered by the signature. Only builds that keep the Git directory (KeepGitDir) and read the tag message with git during the build, for example for release notes or labels, could see the unsigned text.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-147367 — Crafted local source transfer can escape BuildKit state directory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147367</link>
+<guid isPermaLink="false">CVE-2026-147367</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;A malicious BuildKit client or a crafted local build context can cause buildkitd to write to a file outside its state directory on the daemon host. Exploitation requires matching a randomly generated temporary filename and typically takes many attempts. Techniques that improve the chances of guessing the filename can make the attack more likely to succeed.
+
+Client-side directory exports specified with --output are unaffected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-147366 — Malicious Git server can poison the build cache through tag metadata</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147366</link>
+<guid isPermaLink="false">CVE-2026-147366</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;When building a Git tag, BuildKit used the commit reported by the Git server without checking it against the fetched tag. A malicious server could report a different commit, causing BuildKit to cache the tag's actual contents under the wrong commit. Later builds of that commit from any repository could reuse the wrong contents on the same BuildKit instance.
+
+BuildKit could also verify the signature of the reported commit while checking out different contents. A cached result for the reported commit could satisfy a checksum pin on the tag.
+
+Exploitation requires a prior build from a malicious Git server that supplied inconsistent tag metadata to the same BuildKit instance.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-147362 — Malformed source policy from a frontend can crash buildkitd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147362</link>
+<guid isPermaLink="false">CVE-2026-147362</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;A malicious frontend can send an image or source metadata request with a malformed source policy, causing buildkitd to crash and interrupt all builds on that daemon.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-147363 — Malformed frontend request can crash buildkitd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147363</link>
+<guid isPermaLink="false">CVE-2026-147363</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;A malicious frontend can submit an LLB definition or return a build result with malformed protobuf map entries. This can crash buildkitd and interrupt all builds running on the daemon.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-147368 — Crafted local source transfer can escape BuildKit state directory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147368</link>
+<guid isPermaLink="false">CVE-2026-147368</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;A malicious BuildKit client can initiate a crafted local source transfer and cause buildkitd to write files outside its state directory with the daemon's privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-147369 — Malformed LLB mount operation can crash buildkitd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147369</link>
+<guid isPermaLink="false">CVE-2026-147369</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;A malicious frontend can submit an LLB definition that causes buildkitd to panic and terminate, interrupting all builds running on that daemon.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-132634 — Sysbox-fs remount authorization bypasses allow writes to immutable read-only mounts</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132634</link>
+<guid isPermaLink="false">CVE-2026-132634</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Sysbox-fs remount authorization could be bypassed by spoofing the mount(2) filesystem-type argument, incorrectly exempting read-only procfs/sysfs bind submounts based on their real filesystem type, combining MS_REMOUNT with move or propagation flags that sysbox-fs prioritized differently from the kernel, or racing changes to syscall string arguments between validation and kernel use. A process with CAP_SYS_ADMIN inside a Sysbox container could make protected read-only immutable mounts writable and modify or delete host-visible files, subject to filesystem permissions. Targets include kernel-header/module mounts and procfs read-only-paths submounts such as /proc/bus. Docker Desktop was affected when Enhanced Container Isolation (ECI) was enabled. The issues are fixed in Sysbox Community Edition 0.7.2, Sysbox Enterprise Edition 0.7.9 and Docker Desktop 4.101.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-138002 — Sysbox special-volume synchronization path traversal and symlink following</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138002</link>
+<guid isPermaLink="false">CVE-2026-138002</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Sysbox special-volume synchronization did not sufficiently confine image-controlled paths or resolve symlinks within the container's root filesystem. A malicious system-container image or a root process inside a system container could redirect privileged sync-in or sync-out operations to read, overwrite or delete files outside the container. In Docker Desktop with Enhanced Container Isolation, the affected host is the Desktop Linux VM. The issue is fixed in Sysbox Community Edition 0.7.2, Sysbox Enterprise Edition 0.7.10 and Docker Desktop 4.101.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-76092 — MCP Gateway: Unauthenticated access to proxied tools in container mode</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76092</link>
+<guid isPermaLink="false">CVE-2026-76092</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.25.0 to before version 0.43.1, when the gateway runs in container mode, the bearer-token authentication middleware is never installed, so the HTTP MCP endpoints are served with no authentication. This issue has been patched in version 0.43.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-76094 — MCP Gateway: MCP server image signature verification off by default</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76094</link>
+<guid isPermaLink="false">CVE-2026-76094</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.4.1 to before version 0.43.1, MCP server image signature verification is disabled by default, and even when enabled it only applies to images whose reference begins with mcp/ — any other image is pulled and executed unverified. This issue has been patched in version 0.43.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-76097 — MCP Gateway: Tool-name shadowing across aggregated servers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76097</link>
+<guid isPermaLink="false">CVE-2026-76097</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.25.0 to before version 0.43.1, when aggregating multiple backend servers, tool names share a flat namespace with no per-server scoping or collision check, so one server can shadow another's tool name (last-writer-wins. This issue has been patched in version 0.43.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.0] CVE-2026-76099 — MCP Gateway: Unvalidated config-driven bind mount via dynamic tools</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76099</link>
+<guid isPermaLink="false">CVE-2026-76099</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.9.3 to before version 0.43.1, the dynamic management tools mcp-add and mcp-config-set are exposed with no authorization gate, and config supplied to them is validated only against the catalog server's JSON schema — not against the values. At run time the catalog Spec.Volumes templates are expanded with that config and appended as docker -v bind mounts with no host-path allowlist, so an attacker-controlled value can mount a sensitive host path (e.g. the Docker socket) into a spawned container — yielding code execution as root on the host. This issue has been patched in version 0.43.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-76093 — MCP Gateway: SSRF via attacker-controlled remote server URL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76093</link>
+<guid isPermaLink="false">CVE-2026-76093</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.13.0 to before version 0.43.1, a server definition's remote URL is dialed by the gateway with no host/range allowlist, allowing server-side requests to internal addresses. This issue has been patched in version 0.43.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138001 — Docker Sandboxes custom-secret disclosure through reflected request headers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138001</link>
+<guid isPermaLink="false">CVE-2026-138001</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes versions since 0.27.0, before 0.55.0 substituted custom-secret placeholders in arbitrary outbound request headers without restricting the destination header or removing reflected values from responses. Code running inside a sandbox could recover a host-held secret by placing its placeholder in a header that an allowed upstream service echoes. Exploitation requires a configured custom secret and a reachable service that reflects the substituted value. The issue is fixed in Docker Sandboxes 0.55.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-76095 — MCP Gateway: Arbitrary host file read via `file://` server reference</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76095</link>
+<guid isPermaLink="false">CVE-2026-76095</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.35.0 to before version 0.43.1, a server reference beginning with file:// is read from an arbitrary absolute host path with no confinement to a project/working directory. This issue has been patched in version 0.43.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-133304 — Docker Desktop host-address impersonation through overlapping container networks</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133304</link>
+<guid isPermaLink="false">CVE-2026-133304</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Docker&lt;/p&gt;&lt;p&gt;Docker Desktop versions before 4.101.0 insufficiently restricted internal network addresses, allowing a malicious container to impersonate the host endpoint used by host.docker.internal. A user-defined bridge network encompassing the internal IPv4 network could bypass subnet checks, and the internal IPv6 address range was also insufficiently restricted. A victim container on the overlapping network could send host-service traffic to the malicious container, exposing unencrypted requests, potentially including credentials, and receiving attacker-controlled responses. Exploitation requires permission to configure Docker networks and container addresses, or a user running a crafted Compose project or Docker Extension. The issue affects Linux containers on Windows, macOS and Linux and is fixed in Docker Desktop 4.101.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-136998 — Docker Sandboxes credential disclosure through unapproved kit destinations</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136998</link>
+<guid isPermaLink="false">CVE-2026-136998</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes versions since 0.43.0, before 0.55.0 recorded approved credential destinations but did not enforce them during proxy substitution for third-party kits. An attacker-controlled kit could reuse an existing service binding while changing its injection destination, causing the host proxy to disclose a stored provider credential to an attacker-controlled host. Exploitation requires an operator to have previously approved the service and subsequently launch the modified kit. The issue is fixed in Docker Sandboxes 0.55.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-126139 — Docker Sandboxes mount replay follows replaced source ancestors outside the shared directory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126139</link>
+<guid isPermaLink="false">CVE-2026-126139</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes re-resolves saved mount paths when replacing a sandbox container during kit changes or restarting a sandbox. An attacker able to replace a source ancestor in a shared writable workspace with a symlink can redirect another sandbox's mount to a different host directory, exposing its contents and permitting modification through read-write mounts. The destination must remain accessible to the daemon and allowed by policy where enforced. Saved-mount replay during kit replacement was introduced in version 0.35.0; ordinary restart replay was added in version 0.45.0. This saved-mount replay issue is fixed in version 0.54.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-135844 — Incomplete fix for unbounded user and group file reads in moby/sys/user</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135844</link>
+<guid isPermaLink="false">CVE-2026-135844</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;The fix for CVE-2026-61801 added file type and size checks when parsing user and group files in github.com/moby/sys/user, but did not apply them consistently across all parsing and lookup functions. ParsePasswdFile, ParsePasswdFileFilter, GetAdditionalGroupsPath, ParseSubIDFile, ParseSubIDFileFilter, ParseIDMapFile, ParseIDMapFileFilter, LookupUser, LookupUid, LookupGroup and LookupGid could still read large or unbounded files. An attacker who controls the contents of a user or group file processed by an affected application, such as /etc/passwd or /etc/group from a container image, can cause excessive memory or CPU consumption, resulting in a denial of service. Exploitation depends on how the consuming application uses the affected functions. Fixed in v0.5.1 by enforcing the 10 MiB read limit in all affected functions. Docker Engine 29.10.1 includes the fix.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.1] CVE-2026-135124 — Docker Engine race in docker cp lets a container write through read-only bind mounts</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135124</link>
+<guid isPermaLink="false">CVE-2026-135124</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;A race condition during docker cp mount setup in Docker Engine allows a malicious container to leave a read-only bind mount writable while an archive is extracted into the container. When copying files into a container, the daemon bind-mounts the container's volumes into a temporary view and applies the read-only flags afterwards, through a path inside the container's filesystem. A process in the container can change that path in between, so the flags are applied to a different mount and the intended bind mount stays writable for the duration of the copy.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-126329 — Docker Sandboxes privilege escalation through untrusted state directories</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126329</link>
+<guid isPermaLink="false">CVE-2026-126329</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes reuses existing state and configuration directories without verifying their ownership. If sbx or sandboxd is run as root with HOME or, on Linux, XDG_STATE_HOME pointing to an attacker-controlled location, a local unprivileged user can substitute control-plane sockets and configuration trusted by the root process, potentially executing commands as root. Exploitation requires a privileged invocation with an attacker-influenced environment. The issue affects Linux and macOS and is fixed in version 0.53.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.4] CVE-2026-126330 — Docker Sandboxes restores removed automatically assigned port publications</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126330</link>
+<guid isPermaLink="false">CVE-2026-126330</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes can silently republish a sandbox service after an operator removes its automatically assigned host-port mapping. The daemon removes the active binding but retains the original publication request, allowing a later port change or sandbox restart to publish the service again on a new host port. An attacker able to reach the restored endpoint may regain access to the service. Both TCP and UDP mappings are affected. Exposure is limited to the original bind address, which defaults to loopback. The issue is fixed in version 0.53.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2023-28840 — moby/moby's dockerd daemon encrypted overlay network may be unauthenticated</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-28840</link>
+<guid isPermaLink="false">CVE-2023-28840</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-115538 — Docker Engine overlay-network encryption rules are not restored after a firewalld reload</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115538</link>
+<guid isPermaLink="false">CVE-2026-115538</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Moby's overlay network driver does not restore the iptables rules for encrypted overlay networks after firewalld deletes them. Unlike other Docker Engine networking components, the overlay driver does not handle firewalld reload or start signals over D-Bus. The missing rules cause outgoing VXLAN datagrams to bypass IPsec encryption and remove the protection against incoming cleartext VXLAN traffic. The condition is not logged by dockerd and persists until the encrypted network's last local endpoint is removed and another is added, or dockerd is restarted. Each further firewalld event repeats the condition.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-115539 — Cluster-API proxy overwrites forwarded client identity with its own</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115539</link>
+<guid isPermaLink="false">CVE-2026-115539</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;SwarmKit's Cluster-API proxy can overwrite a forwarded client's TLS identity with an intermediary manager's identity. WithMetadataForwardTLSInfo replaces outgoing metadata with a copy of the incoming metadata, discarding the redirect guard's changes when built with grpc-go 1.39 or later. During a short window after a leader change, two proxy hops through managers with inconsistent views of the leader can allow an attacker possessing a valid worker node TLS certificate and private key to obtain a manager node certificate for the attacker's own key, escalating privileges from worker to manager. Applications built with an affected SwarmKit version and grpc-go 1.39 or later are impacted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-123082 — Docker Desktop logs can expose the Docker Hub access token</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123082</link>
+<guid isPermaLink="false">CVE-2026-123082</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Desktop before version 4.94.0 could write the signed-in user's Docker Hub access token (a JWT) in cleartext to application logs and diagnostics bundles. IPC payloads that were bare JSON strings or arrays were not redacted before logging, and a Docker Desktop component logged the token when it requested it from the backend. An attacker with read access to these files could obtain the token and use it to read and modify the user's Docker Hub data as that user while the token remains valid. Docker Desktop 4.94.0 redacts these payloads. The fix does not rewrite logs written by earlier versions, which can still contain tokens after upgrading.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2024-41110 — Moby authz zero length regression</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-41110</link>
+<guid isPermaLink="false">CVE-2024-41110</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Moby is an open-source project created by Docker for software containerization. A security vulnerability has been detected in certain versions of Docker Engine, which could allow an attacker to bypass authorization plugins (AuthZ) under specific circumstances. The base likelihood of this being exploited is low.
+
+Using a specially-crafted API request, an Engine API client could make the daemon forward the request or response to an authorization plugin without the body. In certain circumstances, the authorization plugin may allow a request which it would have otherwise denied if the body had been forwarded to it.
+
+A security issue was discovered In 2018, where an attacker could bypass AuthZ plugins using a specially crafted API request. This could lead to unauthorized actions, including privilege escalation. Although this issue was fixed in Docker Engine v18.09.1 in January 2019, the fix was not carried forward to later major versions, resulting in a regression. Anyone who depends on authorization plugins that introspect the request and/or response body to make access control decisions is potentially impacted.
+
+Docker EE v19.03.x and all versions of Mirantis Container Runtime are not vulnerable.
+
+docker-ce v27.1.1 containes patches to fix the vulnerability. Patches have also been merged into the master, 19.03, 20.0, 23.0, 24.0, 25.0, 26.0, and 26.1 release branches. If one is unable to upgrade immediately, avoid using AuthZ plugins and/or restrict access to the Docker API to trusted parties, following the principle of least privilege.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2024-24557 — Moby classic builder cache poisoning</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-24557</link>
+<guid isPermaLink="false">CVE-2024-24557</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Moby is an open-source project created by Docker to enable software containerization. The classic builder cache system is prone to cache poisoning if the image is built FROM scratch. Also, changes to some instructions (most important being HEALTHCHECK and ONBUILD) would not cause a cache miss. An attacker with the knowledge of the Dockerfile someone is using could poison their cache by making them pull a specially crafted image that would be considered as a valid cache candidate for some build steps. 23.0+ users are only affected if they explicitly opted out of Buildkit (DOCKER_BUILDKIT=0 environment variable) or are using the /build API endpoint. All users on versions older than 23.0 could be impacted. Image build API endpoint (/build) and ImageBuild function from github.com/docker/docker/client is also affected as it the uses classic builder by default. Patches are included in 24.0.9 and 25.0.2 releases.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-41568 — Moby: Race condition in docker cp allows creation of arbitrary empty files on the host via symlink swap</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41568</link>
+<guid isPermaLink="false">CVE-2026-41568</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Moby is an open source container framework. In Docker Engine prior to version 29.5.1, Docker Daemon versions 28.5.2 and prior, and Moby Daemon prior to version 2.0.0-beta.14, a race condition during docker cp mount setup allows a malicious container to create empty files or directories at arbitrary absolute paths on the host filesystem. This issue has been patched in Docker Engine version 29.5.1 and Moby Daemon version 2.0.0-beta.14.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33748 — BuildKit Git URL subdir component can cause access to restricted files</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33748</link>
+<guid isPermaLink="false">CVE-2026-33748</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-34040 — Moby: AuthZ plugin bypass with oversized request body</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34040</link>
+<guid isPermaLink="false">CVE-2026-34040</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33747 — BuildKit vulnerable to malicious frontend causing file escape outside of storage root</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33747</link>
+<guid isPermaLink="false">CVE-2026-33747</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-42306 — Moby: Race condition in docker cp allows bind mount redirection to host path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42306</link>
+<guid isPermaLink="false">CVE-2026-42306</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-41567 — Docker: `PUT /containers/{id}/archive` executes container binary on the host</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41567</link>
+<guid isPermaLink="false">CVE-2026-41567</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-33997 — Moby: Off-by-one error in plugin privilege validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33997</link>
+<guid isPermaLink="false">CVE-2026-33997</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-54388 — Moby's Firewalld reload makes published container ports accessible from remote hosts</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-54388</link>
+<guid isPermaLink="false">CVE-2025-54388</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-54410 — Moby's Firewalld reload removes bridge network isolation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-54410</link>
+<guid isPermaLink="false">CVE-2025-54410</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.5] CVE-2026-121520 — Malicious client could set xattr value outside of BuildKit state directory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121520</link>
+<guid isPermaLink="false">CVE-2026-121520</guid>
+<pubDate>Wed, 04 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;In BuildKit versions prior to v0.34.1, a malicious client with access to the BuildKit control APIs can submit a build request that sets an extended attribute on a file outside the BuildKit state directory. Extended attributes in the trusted. or security. namespaces may also be set, potentially giving a program on the host elevated privileges. This issue affects build services that accept build requests from untrusted users. The issue is fixed in v0.34.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-121522 — Possible panic from Git source resolver</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121522</link>
+<guid isPermaLink="false">CVE-2026-121522</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;In BuildKit versions v0.26.0 through v0.34.1, a specific build definition that resolves metadata for the same Git source reference twice can cause the BuildKit daemon to panic and crash, interrupting builds handled by that daemon. The issue is fixed in v0.34.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-121614 — Docker Sandboxes host Git executes repository-controlled programs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121614</link>
+<guid isPermaLink="false">CVE-2026-121614</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes versions 0.31.0 before 0.50.0 do not neutralize repository-controlled Git configuration when running certain host-side Git commands. An attacker who can modify a host repository's Git configuration, for example through a direct-mode sandbox with the repository mounted read-write, can configure core.fsmonitor or another Git setting that invokes an external program. Git can execute the program during a later clone-mode fetch or, starting in version 0.39.0, an sbx kit push initiated by the user. The program runs on the host with the invoking user's permissions, outside the sandbox's microVM isolation. The read-only host repository mount provided to a clone-mode sandbox does not itself allow that sandbox to modify the host repository's Git configuration. The issue is fixed in version 0.50.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-121541 — Bake filesystem path entitlements approval can be skipped in some multi-target builds</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121541</link>
+<guid isPermaLink="false">CVE-2026-121541</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;In Docker Buildx versions v0.19.0 through v0.38.0, an untrusted Bake definition that builds multiple targets together may expose files accessible to the Buildx client without the expected fs.read approval. Under certain conditions, filesystem paths from some targets are not verified against the approved entitlements. Users who run untrusted Bake definitions may be affected. The issue is fixed in v0.38.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.8] CVE-2026-121542 — Bake filesystem path entitlements approval can be skipped for path using basename prefix</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121542</link>
+<guid isPermaLink="false">CVE-2026-121542</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;In Docker Buildx versions v0.19.0 through v0.38.0, an untrusted Bake definition may expose files accessible to the Buildx client without the expected fs.read approval. Under certain conditions, paths under the same parent directory as the current working directory whose names use the working directory's basename as a prefix can skip the filesystem entitlement check. Exploitation requires specific matching filenames next to the current project directory. Users who run untrusted Bake definitions may be affected. The issue is fixed in v0.38.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-112917 — Docker Desktop WSL2 AF_VSOCK isolation bypass via 32-bit socketcall</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112917</link>
+<guid isPermaLink="false">CVE-2026-112917</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;In Docker Desktop for Windows with the WSL2 backend, an unprivileged Linux container can use 32-bit socketcall to bypass the default seccomp restriction on AF_VSOCK. This can expose host-facing services and Windows files accessible to the logged-in user. The issue affects x86-64 WSL2; LinuxKit-based backends are unaffected. The issue is fully fixed only with Docker Desktop 4.98.0 or later and WSL 3.0.3 or later. Docker Desktop 4.98.0 or later running on an older WSL remains affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-103916 — Docker Sandboxes sbx cp follows workspace symlinks outside the authorized host directory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-103916</link>
+<guid isPermaLink="false">CVE-2026-103916</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes sbx cp does not safely confine host-side paths to a shared workspace. A malicious sandbox can create or replace a workspace symlink so that a later user-initiated copy reads a host file outside the workspace into the sandbox or writes sandbox-controlled data to a host path outside the workspace with the invoking user's permissions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-93325 — Bake filesystem entitlement consent is skipped under --progress=rawjson in Docker Buildx</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93325</link>
+<guid isPermaLink="false">CVE-2026-93325</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Buildx bake requires the user to grant entitlements with --allow or an interactive prompt before a build reaches outside the working directory. Under --progress=rawjson that consent step is skipped.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-114409 — Docker Desktop logs can expose stored third-party credentials</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114409</link>
+<guid isPermaLink="false">CVE-2026-114409</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Desktop before version 4.97.0 could write third-party API keys and OAuth access tokens in cleartext to local application logs and diagnostics bundles due to insufficient IPC payload redaction. An attacker with read access to these files could obtain the credentials. These OAuth tokens are not Docker account tokens. Docker Desktop 4.94.0 and 4.95.0 addressed the known logging paths, but logs containing credentials can remain after upgrading. Docker Desktop 4.97.0 fixes the issue and includes cleanup of existing host logs and crash dumps.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2025-15558 — Docker Desktop Docker Plugins Uncontrolled Search Path Element Local Privilege Escalation Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-15558</link>
+<guid isPermaLink="false">CVE-2025-15558</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker, Kubernetes, .NET Framework / .NET, MySQL&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-105445 — Docker Hub account conversion could reassign an active personal access token to another user</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105445</link>
+<guid isPermaLink="false">CVE-2026-105445</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;An Incorrect Privilege Assignment vulnerability in Docker Hub's account-to-organization conversion feature allowed an authenticated attacker to reassign a personal access token (PAT) they controlled to another Docker Hub user without rotating or revoking the token secret. The unchanged PAT then authenticated to the registry as the recipient and could pull, push, or delete images, within its scopes, in repositories accessible to that user, including organization repositories.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-106581 — Docker Desktop for Windows installer failed to verify external packages</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106581</link>
+<guid isPermaLink="false">CVE-2026-106581</guid>
+<pubDate>Fri, 09 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Before 4.92.0, Docker Desktop for Windows did not verify the signature of a package supplied to Docker Desktop Installer.exe install -package. An attacker able to provide a crafted package and convince a user to approve the Docker-signed UAC prompt could execute attacker-controlled installer actions as LocalSystem.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-105452 — Docker Sandboxes egress proxy could forward unrecognized client credentials to managed hosts</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105452</link>
+<guid isPermaLink="false">CVE-2026-105452</guid>
+<pubDate>Thu, 08 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes could forward a client-supplied credential alongside a credential injected by the host egress proxy. The proxy removed alternate credentials only when their values matched known sentinel values, so untrusted code in an authorized sandbox could supply an unrecognized credential in another supported authentication header. For affected upstream services, this could authenticate the request to an attacker-controlled account and expose data included in the request.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-101998 — Fail-open response masking in Docker Sandboxes can expose proxy-managed credentials</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101998</link>
+<guid isPermaLink="false">CVE-2026-101998</guid>
+<pubDate>Thu, 08 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes could fail open while masking credentials in protected proxy responses. When a response-body read returned data together with an error, affected handlers could forward unmasked bytes. Code inside an authorized sandbox could use this to recover host-managed OAuth access and refresh tokens or a derived Anthropic API key intended to remain outside the sandbox.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-105570 — Docker Sandboxes OAuth response masking could be bypassed with a case-variant token host</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105570</link>
+<guid isPermaLink="false">CVE-2026-105570</guid>
+<pubDate>Thu, 08 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Sandboxes compared OAuth token-endpoint hostnames case-sensitively when deciding whether to mask managed credential responses, while request routing treated DNS hostnames case-insensitively. Untrusted code inside a sandbox could use a case-variant hostname to reach the genuine provider endpoint while bypassing response masking. If a user completed the OAuth flow, the provider's access and refresh tokens could be returned unmasked to the sandbox, exposing host-managed credentials.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-61801 — github.com/moby/sys/user has a possible DoS via unbounded parsing of user and group database files</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61801</link>
+<guid isPermaLink="false">CVE-2026-61801</guid>
+<pubDate>Thu, 08 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;The `github.com/moby/sys/user` package provides Go utilities for parsing and looking up entries in Unix-style user and group database files. Versions before 0.4.1 do not sufficiently limit entries when parsing `/etc/passwd`- or `/etc/group`-style files, allowing an attacker who can supply a specially crafted file to cause excessive memory consumption and potentially terminate the affected process due to an out-of-memory condition. This issue is patched in version 0.4.1. As a workaround, avoid parsing attacker-controlled user or group database files, or validate and limit untrusted input before parsing it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-92542 — Blind VXLAN injection into encrypted overlay networks from cluster peer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92542</link>
+<guid isPermaLink="false">CVE-2026-92542</guid>
+<pubDate>Wed, 07 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;The firewall rules which mark VXLAN datagrams for encryption indiscriminately match both authentic VXLAN datagrams sent from the kernel and forged datagrams sent by user processes. Any packet sent from the host network namespace of a Linux Swarm node is encrypted with the overlay-network IPsec parameters which meets the following criteria:
+
+- UDP datagram
+- Destination port is the Swarm data-path port
+- Datagram starts with a VXLAN header for the VNI of an encrypted overlay network which any running container on the node is connected to&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-92543 — Docker Engine insecure-registry fallback via malicious DNS responses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92543</link>
+<guid isPermaLink="false">CVE-2026-92543</guid>
+<pubDate>Wed, 07 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;Docker Engine classifies a registry hostname as insecure using an any-match DNS check. loadInsecureRegistries() injects 127.0.0.0/8 and ::1/128 as insecure CIDRs by default. isCIDRMatch resolves all of the hostname's addresses and returns true if a single address is in the insecure CIDR list. Because the transport re-dials the hostname rather than the CIDR-matching address, a DNS answer set of one loopback IP plus a non-loopback attacker IP disables certificate verification and enables HTTP fallback for the registry connection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-93315 — BuildKit proxy CA cleanup can be disrupted by build steps</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93315</link>
+<guid isPermaLink="false">CVE-2026-93315</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Docker&lt;/p&gt;&lt;p&gt;When proxy networking with CA injection is enabled, a build can modify its CA bundle before cleanup. This may cause cleanup to block, operate outside the build rootfs, or fail without failing the build.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

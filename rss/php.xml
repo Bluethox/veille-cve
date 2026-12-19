@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — PHP</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/php.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant PHP</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.7] CVE-2024-8928 — Épuisement d'espace disque par des fichiers temporaires dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-8928</link>
+<guid isPermaLink="false">CVE-2024-8928</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Les fichiers temporaires laissés par des requêtes avortées peuvent saturer le disque. Les SAPI CGI, FPM et LiteSpeed omettent l'arrêt de la requête lorsque son initialisation échoue, empêchant la suppression des fichiers temporaires de requêtes et d'en-têtes, ce qui permet à un attaquant non authentifié de saturer l'espace disque ou les inodes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-150387 — Vulnérabilité XSS sur la page d'état de PHP-FPM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150387</link>
+<guid isPermaLink="false">CVE-2026-150387</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;La page d'état d'exemple (status.html) installée avec PHP-FPM insère les valeurs de réponse JSON directement sous forme de HTML. Un attaquant distant non authentifié peut injecter du balisage exécuté en tant que JavaScript dans le navigateur d'un opérateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151083 — Lecture hors-limites dans le pilote natif MySQL de PHP (mysqlnd)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151083</link>
+<guid isPermaLink="false">CVE-2026-151083</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL, PHP&lt;/p&gt;&lt;p&gt;Le pilote natif MySQL de PHP (mysqlnd), utilisé par mysqli et PDO_MySQL, lit au-delà de la fin d'une trame de salutation du serveur ou d'une trame de définition de colonne. Un serveur MySQL malveillant ou compromis peut récupérer jusqu'à 11 octets de mémoire de pile ou de tas par connexion si le mot de passe ou son hachage est connu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure) fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-150185 — Déni de service par état multioctet persistant dans PHP (ZTS)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150185</link>
+<guid isPermaLink="false">CVE-2026-150185</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Un état multioctet persistant dans l'échappement de shell peut bloquer les requêtes sur les constructions thread-safe (ZTS). Sur ces versions, un argument se terminant par un caractère multioctet incomplet, échappé après la sélection d'une locale multioctet, laisse l'état en attente, provoquant le blocage des requêtes suivantes sur le même thread.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions corrigées (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151112 — Divulgation de mémoire non initialisée dans le pilote PDO Firebird de PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151112</link>
+<guid isPermaLink="false">CVE-2026-151112</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Lors de la récupération d'une colonne BLOB, le pilote PDO Firebird alloue une chaîne de la longueur annoncée par le serveur sans la nettoyer. Si la lecture échoue ou si moins d'octets sont reçus, la valeur renvoyée contient de la mémoire de tas non initialisée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151055 — Déni de service par récursion WSDL dans l'extension SOAP de PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151055</link>
+<guid isPermaLink="false">CVE-2026-151055</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;L'extension SOAP accepte une déclaration xsd:attribute de niveau supérieur avec une référence 'ref' pointant sur elle-même dans le schéma d'un document WSDL. La résolution de cette référence provoque une récursion infinie qui épuise la pile native et termine brutalement le processus PHP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151056 — Déni de service par références de groupes WSDL sans limite de profondeur</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151056</link>
+<guid isPermaLink="false">CVE-2026-151056</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;L'extension SOAP suit les références xsd:group et xsd:attributeGroup dans les schémas WSDL sans limite de profondeur. Un groupe circulaire ou une longue chaîne de références croisées épuise la pile native et termine le processus PHP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-150690 — Confusion de type dans le cache partagé OPcache de PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150690</link>
+<guid isPermaLink="false">CVE-2026-150690</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une confusion de type dans le cache partagé OPcache peut provoquer le plantage des processus PHP. Un attaquant distant non authentifié peut augmenter le risque de plantage en envoyant des requêtes concurrentes lors du chargement de scripts non mis en cache.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-150728 — Fuite d'existence de chemin dans le gestionnaire de fichiers de session PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150728</link>
+<guid isPermaLink="false">CVE-2026-150728</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Lorsque session.use_strict_mode est activé, le gestionnaire de fichiers de session vérifie l'existence d'un ID de session avant d'en valider les caractères. Des séquences de traversée de répertoires permettent d'atteindre des chemins situés en dehors de session.save_path et de déterminer l'existence de fichiers ou dossiers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-150739 — Boucle non bornée dans DateTimeZone::getTransitions() de PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150739</link>
+<guid isPermaLink="false">CVE-2026-150739</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une boucle non bornée dans les fonctions DateTimeZone::getTransitions() et timezone_transitions_get() de PHP peut entraîner un déni de service. Cette vulnérabilité se produit lorsque des requêtes contrôlées par l'utilisateur transmettent un horodatage avec des règles d'heure d'été, provoquant une charge CPU élevée ou un épuisement de la mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions corrigées (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-150691 — Corruption de mémoire JIT dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150691</link>
+<guid isPermaLink="false">CVE-2026-150691</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une corruption de mémoire liée au JIT d'OPcache peut survenir si un processus est interrompu pendant la compilation. Les autres processus PHP partageant l'instance OPcache utilisent alors des pointeurs obsolètes, ce qui peut provoquer des plantages ou une corruption de mémoire menant potentiellement à une exécution de code à distance. Cette vulnérabilité nécessite que le JIT soit activé et ne peut pas être déclenchée directement par un attaquant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP vers les versions corrigées (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-150630 — Corruption de mémoire et exécution de code dans le module PHP pour Apache</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150630</link>
+<guid isPermaLink="false">CVE-2026-150630</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une vulnérabilité de corruption de mémoire affecte PHP lorsqu'il fonctionne en tant que module Apache (apache2handler). Lorsqu'un script inclus via virtual() ou SSI est interrompu (erreur fatale, temps d'exécution dépassé ou déconnexion client), le script principal continue son exécution alors que les variables partagées et la pile sont dans un état invalide. PHP-FPM et PHP-CGI ne sont pas affectés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de l'éditeur et appliquer la version de correctif appropriée (8.2.37, 8.3.38, 8.4.29, 8.5.14 ou 8.6.1).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-128988 — Contournement d'échappement de shell avec les jeux de caractères hérités dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128988</link>
+<guid isPermaLink="false">CVE-2026-128988</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Les fonctions escapeshellcmd(), escapeshellarg() ainsi que l'échappement du cinquième argument de mail() copient les octets de caractères multiboctets selon la locale LC_CTYPE sans vérifier les métacaractères de shell, en supposant que le shell utilise le même jeu de caractères. Avec des jeux de caractères dont les octets de fin incluent l'ASCII (tels que GBK, GB18030, Big5 ou Shift_JIS), un attaquant contrôlant des données ainsi échappées peut injecter des métacaractères non échappés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP vers les versions corrigées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-151070 — Contournement d'échappement de chaîne MySQL avec le charset gb18030 dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151070</link>
+<guid isPermaLink="false">CVE-2026-151070</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL, PHP&lt;/p&gt;&lt;p&gt;Un contournement de l'échappement de chaînes de caractères MySQL utilisant le jeu de caractères gb18030 peut conduire à une injection SQL dans PHP. Le pilote natif MySQL (mysqlnd) n'échappe pas correctement un octet de tête gb18030 lorsqu'il n'est pas suivi d'un caractère de continuation valide, permettant à un attaquant de terminer prématurément un littéral de chaîne et d'injecter des commandes SQL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-151113 — Utilisation de mémoire après libération (Use-After-Free) dans le module Apache de PHP lors de redirections internes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151113</link>
+<guid isPermaLink="false">CVE-2026-151113</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Lorsque PHP s'exécute en tant que module Apache (apache2handler), il peut démarrer et arrêter une seconde requête PHP si Apache redirige en interne une requête que PHP est encore en train de traiter. Cet arrêt imbriqué libère de la mémoire et un état de requête que la première requête continue d'utiliser. PHP-FPM et PHP-CGI ne sont pas affectés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP vers les versions corrigées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-151732 — HtmlSanitizer Applies No URL Policy to xlink:href on PHP 8.4 and Higher: Incomplete Fix for CVE-2026-48761</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151732</link>
+<guid isPermaLink="false">CVE-2026-151732</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Since Symfony 7.4, HtmlSanitizer uses the native HTML5 parser of PHP 8.4 and higher. This parser calls the SVG link attribute xlink:href. This name wasn't in the list of URL attributes, so no URL policy applied to it. MastermindsParser, the parser of Symfony 7.4 on lower PHP versions, calls the same attribute href, so the URL policy applies there.
+
+When an application allows the svg element and the xlink:href attribute, &amp;lt;svg&amp;gt;&amp;lt;a xlink:href="javascript:alert(1)"&amp;gt; is kept as is. A click on the link runs the script in the origin of the page. The allowed link schemes and hosts are bypassed too.
+
+xlink:href is now sanitized like href.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-149602 — Malformed or Long Values in a Trusted Forwarded Header Let Clients Choose Their IP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149602</link>
+<guid isPermaLink="false">CVE-2026-149602</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;When the Forwarded header is trusted (Request::HEADER_FORWARDED, or forwarded in framework.trusted_headers), Symfony reads its chain from the right. Each proxy appends what it saw to the value it received. HeaderUtils::split() lets a quoted-string that isn't closed run to the end of the header. A client could end its own value with an unterminated quoted-string, so that the values appended by the next proxies became part of that string:
+
+Forwarded: for=6.6.6.6, for=", for=1.2.3.4
+
+The real client address 1.2.3.4 was then dropped as invalid, and Request::getClientIp() returned 6.6.6.6, an address chosen by the client. This bypasses the ips option of access_control rules and anything else that trusts the client IP, like rate limiters.
+
+A long quoted-string that is closed had the same effect. Past about 8 KB, or 3 KB on PHP 7.2, the regular expression of HeaderUtils::split() failed. The method then returned the values parsed so far, without the ones appended by the next proxies. Some proxies accept headers of that size.
+
+Applications that don't trust the Forwarded header aren't affected, and neither are those behind a proxy that replaces this header.
+
+HeaderUtils::split() now parses long quoted-strings in full, and returns nothing rather than a partial result. A trusted Forwarded header that can't be parsed in full, like one with an unclosed quoted-string, now makes Request::getClientIps() throw a ConflictingHeadersException. Symfony turns this exception into a 400 response, as for conflicting headers. The other methods that read this header, like getHost() or isSecure(), throw too.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-146979 — Deeply Nested HTML Makes HtmlSanitizer Crash the PHP Process</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146979</link>
+<guid isPermaLink="false">CVE-2026-146979</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;HtmlSanitizer parses the HTML into a DOM tree before sanitizing it. PHP frees a tree that isn't attached to a document with a recursive function. This function calls itself once per nesting level. Deeply nested HTML then overflows the C stack, and the PHP process crashes with a segmentation fault. The application can't catch this crash. In a threaded server, the crash also ends the other requests that the process was handling.
+
+Two parsers return such a tree:
+- MastermindsParser returns the fragment parsed by masterminds/html5. It's the default parser on Symfony 6 and 7, except on 7.4 with PHP 8.4 or higher. Every context is affected, body included.
+- NativeParser is the default parser on 7.4 with PHP 8.4 or higher, and on Symfony 8. Since 7.4.20 and 8.1.8, it returns a detached element when sanitizeFor() uses one of these contexts: caption, col, colgroup, image, plaintext, tbody, td, tfoot, th, thead and tr.
+
+The crash happens when the tree is freed, so the allowed elements of the configuration don't matter. The default input limit (maxInputLength) is 20,000 bytes. This allows about 6,600 nested elements, like str_repeat('&amp;lt;b&amp;gt;', 6666). That's enough to crash PHP when it runs on a 1 MiB stack. Apache with mod_php on Windows runs each request on a thread that has such a stack. PHP-FPM, Apache with the prefork MPM, CLI workers, the default images of FrankenPHP, Swoole and IIS with php-cgi don't crash with the default limit. Applications that raise the limit above about 105 KB crash even on an 8 MiB stack.
+
+NativeParser now attaches the element of these contexts to its document. HtmlSanitizer now moves the nodes of the fragment returned by MastermindsParser into an element of the document before sanitizing them. PHP then frees the tree with its document, and the stack doesn't overflow.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-151736 — Unclosed Formatting Elements Make HtmlSanitizer Exhaust the Memory on PHP 8.4 and Higher</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151736</link>
+<guid isPermaLink="false">CVE-2026-151736</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Since Symfony 7.4, HtmlSanitizer uses the native HTML5 parser of PHP 8.4 and higher. As the HTML5 specification says, this parser creates the unclosed formatting elements, like &amp;lt;b&amp;gt;, again in each block that follows them. The specification caps the copies of identical elements at three, but not the copies of elements that have distinct attributes. The default input limit, maxInputLength, then doesn't bound the size of the tree.
+
+8 KB of input, like 400 distinct &amp;lt;b id=N&amp;gt; tags followed by &amp;lt;p&amp;gt; tags, exhaust a memory limit of 128 MB. 20 KB take about 30 seconds and 1.8 GB. This happens with the default configuration, in every context and whatever the allowed elements. MastermindsParser, the parser of Symfony 7.4 on lower PHP versions, isn't affected.
+
+NativeParser now renames the formatting tags before parsing, so that the parser handles them as ordinary elements, and renames them back after. Well-formed documents give the same output. For badly nested formatting tags, the output is now close to the one of MastermindsParser.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-115756 — e107: Password-reset code (and other security tokens) generated with a non-cryptographic PRNG</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115756</link>
+<guid isPermaLink="false">CVE-2026-115756</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;e107 is a content management system (CMS). From 2.0.0 until 2.3.10, e107_handlers/user_handler.php generates security-sensitive values through generateRandomString() and resetPassword() using rand(), an alias of the non-cryptographic mt_rand() generator on PHP 7.1 and later, while other consumers combine weak randomness with clock-derived uniqid() values. The unauthenticated fpw.php password-reset flow uses a 12-letter generateRandomString('############') code as the sole secret, and redeeming the code immediately changes the account password and displays the new password. An attacker who recovers generator state or a seed from observable outputs in a reused PHP worker can predict a reset code and take over an account, including an administrator account. This requires sufficient output observations and worker reuse; no fixed seed is used, and brute force within the short reset window is infeasible. The same weak sources affect temporary reset passwords, session CSRF tokens and CHAP challenges in e107_handlers/session_handler.php, activation keys in e107_handlers/user_model.php, CAPTCHA answers in e107_handlers/secure_img_handler.php, and auto-generated passwords. CAPTCHA font selection is not a security secret. Previously issued reset links and activation keys are not invalidated merely by changing how new values are generated. This issue is fixed in version 2.3.10.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-124801 — Ajax Login Registration &lt; 1.0.5 - Unauthenticated Account Takeover via Empty Password Reset Token</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124801</link>
+<guid isPermaLink="false">CVE-2026-124801</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;The Ajax Login Registration WordPress plugin before 1.0.5 does not properly validate password reset tokens, allowing unauthenticated attackers to reset the password of any user who has never requested a password reset, including administrators, when the site runs on PHP 7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-146604 — CRMEB 4.4.2 through 6.0.0 Unauthenticated SQL Injection via store_list latitude Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146604</link>
+<guid isPermaLink="false">CVE-2026-146604</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;CRMEB 4.4.2 through 6.0.0 contains an unauthenticated sql injection vulnerability in the GET /api/store_list endpoint via the latitude parameter interpolated by SystemStoreDao::distance(). Attackers can bypass the app/Request.php filter, which skips the first positional parameter under PHP 7.x loose comparison, and perform time-based blind injection to read administrator password hashes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1682 — De multiples vulnérabilités ont été découvertes dans MongoDB.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1682</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1682</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, PHP&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-144959 — Masterminds html5-php before 2.12.0 Filter Bypass XSS via Invalid UTF-8 Removal</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144959</link>
+<guid isPermaLink="false">CVE-2026-144959</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Masterminds html5-php before 2.12.0 contains a cross-site scripting vulnerability because UTF8Utils::convertToUTF8 deletes invalid UTF-8 bytes instead of replacing them with U+FFFD. Attackers can split tokens like &amp;lt;scr\xFFipt&amp;gt; with bytes such as 0xFF to evade raw-byte tag filters and inject script elements into rendered output.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-144957 — Masterminds html5-php before 2.12.0 CPU Exhaustion via Parse-Error Position Tracking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144957</link>
+<guid isPermaLink="false">CVE-2026-144957</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Masterminds html5-php before 2.12.0 contains a denial of service vulnerability that allows remote attackers to exhaust CPU through quadratic parse-error position tracking in Tokenizer::parseError. Attackers can submit small HTML documents with repeated '&amp;amp;;' sequences that trigger full-buffer rescans in Scanner::currentLine and Scanner::columnOffset, consuming seconds of CPU per document.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-144958 — Masterminds html5-php before 2.12.0 XSS via Unescaped xmlns Attribute Serialization</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144958</link>
+<guid isPermaLink="false">CVE-2026-144958</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Masterminds html5-php before 2.12.0 contains a cross-site scripting vulnerability in OutputRules::namespaceAttrs, which writes xmlns:* namespace declaration values into double-quoted attributes without escaping. Attackers can supply HTML with an xmlns:x value containing a double quote to bypass DOM-walking sanitizers and inject script into output re-serialized with saveHTML.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1670 — Une vulnérabilité a été découverte dans MongoDB PHP Driver.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1670</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1670</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, PHP&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-137571 — Iceburg CRM through 5.0.0 Information Disclosure via public/v.php phpinfo()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137571</link>
+<guid isPermaLink="false">CVE-2026-137571</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Iceburg CRM through 5.0.0 contains an information disclosure vulnerability that allows unauthenticated attackers to view server configuration through public/v.php calling phpinfo(). Attackers can request v.php directly, bypassing Laravel routing, to obtain PHP version, extensions, INI settings, DOCUMENT_ROOT, and environment variables.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-125896 — Synoptic Web Designer &lt;= 1.12 - Unauthenticated Privilege Escalation to Administrator via wdh_edit_field_db</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125896</link>
+<guid isPermaLink="false">CVE-2026-125896</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;The Synoptic Web Designer: best WordPress design tool WordPress plugin through 1.12 does not perform any capability, authentication, or nonce check on an action that is also exposed to unauthenticated visitors, and it builds a database UPDATE statement by concatenating unvalidated request input, allowing unauthenticated attackers to overwrite arbitrary database records, including an administrator's password, and take over the site.
+This is only exploitable on PHP 7.x.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-136214 — Astra Theme before 4.14.0 Stored CSS Injection via overlay-opacity</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136214</link>
+<guid isPermaLink="false">CVE-2026-136214</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Astra WordPress theme before 4.14.0 contains an improper input neutralization vulnerability that allows authenticated attackers with contributor-level privileges to inject unescaped CSS by submitting a crafted overlay-opacity value in the ast-page-background-meta or ast-content-background-meta REST fields. Attackers can store a malicious payload that, when rendered, causes an uncaught TypeError leading to a fatal error and HTTP 500 denial of service on PHP 8.0+, or injects arbitrary CSS into the page's style block on PHP 7.x enabling UI redress and content spoofing.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1606 — De multiples vulnérabilités ont été découvertes dans MongoDB.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1606</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1606</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, PHP, Node.js, Python&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-55372 — NukeViet CMS: Pre-authentication SSRF via X-Forwarded-Host in NukeViet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55372</link>
+<guid isPermaLink="false">CVE-2026-55372</guid>
+<pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;NukeViet CMS is a multi Content Management System. Prior to 4.5.09, an unauthenticated attacker can submit the __serverInfoUpdate=1 field while controlling X-Forwarded-Host and X-Forwarded-Proto. NukeViet\Core\Server::standardizeHost() did not validate the forwarded host against my_domains, and a trailing slash could preserve an attacker-selected port that server_info_update() used to construct a cURL request in includes/ini.php before authentication. The blind, HEAD-only request uses a fixed path, but it permits internal host and port discovery and can poison cached server_headers. This issue is fixed in version 4.5.09.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-132607 — GCM authentication tag length downgrade in Amazon S3 Encryption Client for PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132607</link>
+<guid isPermaLink="false">CVE-2026-132607</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Insufficient verification of data authenticity in the decryption component of Amazon S3 Encryption Client for PHP in AWS SDK for PHP before 3.383.1 might allow an authenticated remote user to forge ciphertext that decrypts to arbitrary plaintext via manipulation of the GCM authentication tag length metadata.
+
+
+
+To remediate this issue, users should upgrade to AWS SDK for PHP version 3.383.1 or later.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-48841 — Multiples vulnérabilités dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48841</link>
+<guid isPermaLink="false">CVE-2026-48841</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-126714 — Partially overwritten session files can lead to remote code execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126714</link>
+<guid isPermaLink="false">CVE-2026-126714</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Partially overwritten session files can lead to remote code execution.
+
+The files session save handler, which is the default, writes updated session data into the existing session file without first clearing it. If a write is interrupted, the file can contain the beginning of the new session followed by the end of the old one, and bytes of an ordinary string can later be unserialized as objects. An attacker who can influence the session data, for example through session upload progress, and interrupt a write at a suitable point may inject objects, which can lead to code execution when the application contains a suitable gadget chain. Session data can also be corrupted.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-129291 — PHP-FPM epoll use-after-free can lead to local privilege escalation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129291</link>
+<guid isPermaLink="false">CVE-2026-129291</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;PHP-FPM epoll use-after-free can lead to local privilege escalation.
+
+When catch_workers_output is enabled and the epoll event backend is used, the PHP-FPM master can close a worker's output pipe in fpm_child_close() without removing the associated event, and the delayed cleanup can free the worker record while its epoll registration is still active. A later event is then dispatched through a pointer into freed memory. A local attacker who can execute PHP code in an FPM worker can crash the master or execute code with its privileges, commonly root. catch_workers_output is disabled by default but enabled in the official PHP-FPM Docker images.
+
+This issue affects PHP versions from 8.1.20 through 8.1.34, from 8.2.7 before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-127960 — Denial of service through folded HTTP response headers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127960</link>
+<guid isPermaLink="false">CVE-2026-127960</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Denial of service through folded HTTP response headers.
+
+The HTTP stream wrapper joins each continuation line of a folded response header to the accumulated value by allocating a new string and copying the whole value, so a response with many short continuation lines takes disproportionate CPU time to parse. An attacker who controls an HTTP or HTTPS response fetched through file_get_contents(), fopen() or other stream functions, by making the application request a chosen URL or by influencing a server it already contacts, can keep PHP workers busy. Repeated or concurrent requests can cause a denial of service.
+
+This issue affects PHP versions from 8.1.32 through 8.1.34, from 8.2.28 before 8.2.36, from 8.3.18 before 8.3.37, from 8.4.5 before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-129438 — Incorrect RFC 3986 URI serialization for oversized input</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129438</link>
+<guid isPermaLink="false">CVE-2026-129438</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Incorrect RFC 3986 URI serialization for oversized input.
+
+The Uri\Rfc3986\Uri class does not correctly handle the output-size limit and errors of the uriparser library when converting a URI back to a string. For a URI whose string representation reaches approximately 2 GiB, toString(), toRawString() and other serializing operations can return a truncated or invalid string instead of an error. An application that accepts attacker-controlled URI data of that size, has enough memory to process it and trusts the result may make incorrect validation or routing decisions, and the large allocations can exhaust memory. parse_url() and Uri\WhatWg\Url are not affected.
+
+This issue affects PHP versions 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-129481 — Use-after-free after interrupted session shutdown</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129481</link>
+<guid isPermaLink="false">CVE-2026-129481</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Use-after-free after interrupted session shutdown.
+
+The session extension records the filename of the executing script when a session starts. If a fatal error occurs in an application callback while the session variables are destroyed at shutdown, such as stream_close() of a user-defined stream wrapper, the pointer is retained after the request memory is freed, and a later request handled by the same worker can free the stale string. An attacker who can trigger such a failing cleanup may crash the worker or corrupt memory; code execution has not been demonstrated. This requires the filename to be allocated in request memory, for example when the script is not cached by OPcache.
+
+This issue affects PHP versions 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-129496 — Timezone cache use-after-free can lead to remote code execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129496</link>
+<guid isPermaLink="false">CVE-2026-129496</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Timezone cache use-after-free can lead to remote code execution.
+
+In non-thread-safe builds, a diagnostic written to a file-based error_log during module startup, for example for an invalid date.timezone value or a session configuration warning, causes the timezone cache to be allocated in startup memory that is freed while a reference to it is kept. A diagnostic raised early in the first request of a worker, such as the max_input_vars warning, then accesses the freed cache. On such a deployment an unauthenticated remote attacker can crash PHP-FPM, Apache mod_php or CGI workers with a crafted request. Arbitrary code execution may be possible and has been demonstrated with known memory addresses.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-15353 — SOAP information disclosure through malformed array dimensions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-15353</link>
+<guid isPermaLink="false">CVE-2026-15353</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;SOAP information disclosure through malformed array dimensions.
+
+The SOAP extension reads an uninitialized array position when decoding an encoded array whose arraySize attribute is empty, whitespace-only or non-numeric, or when such dimensions come from a WSDL definition. Four bytes of unrelated heap data can then be used as an integer key in the decoded array. An unauthenticated remote client can trigger this with a crafted request to a SoapServer endpoint, and a malicious SOAP server with a response to SoapClient. Heap memory is disclosed only if the application returns or otherwise exposes the decoded array.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-128090 — PHAR OpenSSL signature bypass via algorithm downgrade</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128090</link>
+<guid isPermaLink="false">CVE-2026-128090</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL, PHP&lt;/p&gt;&lt;p&gt;PHAR OpenSSL signature bypass via algorithm downgrade.
+
+The Phar extension selects the signature verification method from the signature type stored in the archive, and only the OpenSSL types consult the separate .pubkey file holding the trusted public key. An attacker who can modify an OpenSSL-signed Phar archive, but not its public key file, can switch the signature type to a keyless hash such as SHA-256 with a recomputed digest, so the altered archive passes verification even with phar.require_hash enabled. An application that loads the archive may then execute attacker-controlled PHP code. Native, tar-based and zip-based phars are affected.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-129292 — PHP-FPM status endpoint XSS via unescaped user and script fields</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129292</link>
+<guid isPermaLink="false">CVE-2026-129292</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;PHP-FPM status endpoint XSS via unescaped user and script fields.
+
+The PHP-FPM full status output includes the request method, authentication user and script filename of each worker without escaping them for the HTML, XML or JSON format. When the status endpoint is enabled, an unauthenticated remote attacker can store markup in a worker's scoreboard entry with an ordinary request, for example through the username of an HTTP Basic authentication header that the web server forwards to PHP-FPM, or through the script filename where the attacker can influence it. When a user views the full status page as HTML, the injected JavaScript runs in the origin of that page. The attacker does not need access to the status endpoint. Malformed XML or JSON output can also disrupt monitoring tools.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-129538 — PHP-CGI out-of-bounds read and write during PATH_INFO correction</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129538</link>
+<guid isPermaLink="false">CVE-2026-129538</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;PHP-CGI out-of-bounds read and write during PATH_INFO correction.
+
+The PHP CGI binary (php-cgi), in CGI and FastCGI mode with cgi.fix_pathinfo enabled (the default), can perform an out-of-bounds read and write when the path removed from SCRIPT_FILENAME or PATH_TRANSLATED is longer than the supplied PATH_INFO, or when PATH_INFO is empty. This requires a web server mapping that passes such inconsistent values, or a FastCGI listener reachable by untrusted clients. An unauthenticated remote attacker can crash the process, may obtain process memory if the application exposes PATH_INFO or PATH_TRANSLATED, and may corrupt memory. PHP-FPM and the Apache module are not affected.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-129289 — PHP-FPM request smuggling through an unread HTTP request body</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129289</link>
+<guid isPermaLink="false">CVE-2026-129289</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx, PHP&lt;/p&gt;&lt;p&gt;PHP-FPM request smuggling through an unread HTTP request body.
+
+PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen parameters such as SCRIPT_FILENAME, REMOTE_ADDR and PHP_ADMIN_VALUE, which can lead to execution of attacker-controlled PHP code. With LSAPI, subsequent requests on the connection can be disrupted.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-128064 — Mixed-case HTTPS and FTPS URLs can expose data in plaintext</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128064</link>
+<guid isPermaLink="false">CVE-2026-128064</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Mixed-case HTTPS and FTPS URLs can expose data in plaintext.
+
+The HTTP and FTP stream wrappers recognise URL schemes case-insensitively, but enable TLS only when the scheme contains a lowercase "s" at a fixed position. A URL such as HTTPS:// or FTPS:// passed to file_get_contents(), fopen() or other stream functions, or received as an HTTP redirect target, is therefore handled over unencrypted HTTP or FTP. An attacker able to observe the network traffic can read data the application expected TLS to protect, including credentials, request bodies and transferred files.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-129182 — Use-after-free via repopulation of last_fatal_error_backtrace global after shutdown</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129182</link>
+<guid isPermaLink="false">CVE-2026-129182</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Use-after-free via repopulation of last_fatal_error_backtrace global after shutdown.
+
+A fatal error raised while modified INI settings are restored during request shutdown can repopulate the stored fatal error backtrace after the executor has been cleaned up. The request memory is then freed, and a diagnostic emitted before executor initialization in a later request handled by the same PHP-FPM or mod_php worker can access the stale backtrace. The shutdown error requires per-path configuration of max_memory_limit, or of zlib.output_compression together with output_handler (which .user.ini can also set). The early diagnostic requires Apache per-directory configuration or, for PHP-FPM, a PHP_VALUE or PHP_ADMIN_VALUE parameter sent by the front end. This can cause memory corruption and worker crashes, and may allow remote code execution.
+
+This issue affects PHP versions 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-129506 — SOAP use-after-free when processing DTD entity references</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129506</link>
+<guid isPermaLink="false">CVE-2026-129506</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;SOAP use-after-free when processing DTD entity references.
+
+The SOAP extension frees the document type definition (DTD) of a parsed XML document while attribute values can still refer to entities it owns, and can then read freed memory. Removing the DTD also bypasses the SOAP server's rejection of documents that contain one. An unauthenticated remote attacker who can send a crafted request to a SOAP endpoint, or who controls a WSDL or schema document loaded by the application, can crash the PHP process and cause denial of service. Memory disclosure and code execution have not been confirmed.
+
+This issue affects PHP versions before 8.2.36, 8.3.* before 8.3.37, 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-129474 — Use-after-free in magic method backtraces can lead to remote code execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129474</link>
+<guid isPermaLink="false">CVE-2026-129474</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Use-after-free in magic method backtraces can lead to remote code execution.
+
+When collecting the arguments of a method call handled by __call() or __callStatic() for a backtrace, PHP can read stale values that may refer to freed memory. If a fatal error such as exceeding memory_limit occurs while an application enters such a call, with fatal_error_backtraces enabled (the default) and zend.exception_ignore_args disabled, a remote attacker who controls enough request data to influence memory allocation may cause memory corruption, crash the PHP worker or, with knowledge of memory addresses, execute arbitrary code. php.ini-production enables zend.exception_ignore_args, which prevents this.
+
+This issue affects PHP versions 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-129501 — Double free during DOM XML serialization</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129501</link>
+<guid isPermaLink="false">CVE-2026-129501</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Double free during DOM XML serialization.
+
+The XML serializer of Dom\XMLDocument and Dom\HTMLDocument can share ownership of a generated namespace prefix between the namespace-prefix maps of an element and a descendant, so the prefix is used after being freed and then freed a second time. The document does not need to be malformed. An application that parses attacker-controlled XML or HTML with these classes and serializes it with saveXml() can be crashed, and repeated requests can cause denial of service. Code execution has not been demonstrated.
+
+This issue affects PHP versions 8.4.* before 8.4.28 and 8.5.* before 8.5.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-118064 — Advance Guest Post &lt;= 1.9 - Unauthenticated Arbitrary File Upload via featured_action</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118064</link>
+<guid isPermaLink="false">CVE-2026-118064</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;The Advance Guest Post WordPress plugin through 1.9 does not properly restrict or validate file uploads, authorizing an upload action with a nonce exposed to every front-end visitor and checking only a file's leading bytes, allowing unauthenticated users to upload arbitrary PHP files and execute code remotely.
+
+Successful exploitation additionally requires the target to run PHP 7.x; on PHP 8.0 and later the vulnerable code path raises a fatal error before the file is written.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-111120 — VikRentCar Car Rental Management System &lt;= 1.4.8 - Cross-Site Request Forgery to Remote Code Execution via 'condtext_update_tmpl' AJAX Task</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111120</link>
+<guid isPermaLink="false">CVE-2026-111120</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;The VikRentCar Car Rental Management System plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and including, 1.4.8. This is due to missing or incorrect nonce validation on the condtext_update_tmpl function. This makes it possible for unauthenticated attackers to write arbitrary PHP code to the plugin's executable template files such as site/helpers/email_tmpl.php, which are later include()d by loadEmailTemplate() and loadPdfTemplate(), achieving remote code execution on the server via a forged request granted they can trick a site administrator into performing an action such as clicking on a link. The injected PHP payload bypasses sanitization because the plugin's own __PHP_OPEN__/__PHP_CLOSE__ placeholder expansion and cleanPHPSourceCode() logic explicitly reverse both sanitize_text_field filtering and saveHTML() HTML-encoding, restoring a literal &amp;lt;?php...?&amp;gt; payload to live PHP before it is written to disk. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2022-37454 — The Keccak XKCP SHA-3 reference implementation before fdc6fef has an integer overflow and resultant buffer overflow that allows attackers to execute arbitrar…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-37454</link>
+<guid isPermaLink="false">CVE-2022-37454</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), PHP, Python&lt;/p&gt;&lt;p&gt;The Keccak XKCP SHA-3 reference implementation before fdc6fef has an integer overflow and resultant buffer overflow that allows attackers to execute arbitrary code or eliminate expected cryptographic properties. This occurs in the sponge function interface.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2015-8390 — PCRE before 8.38 mishandles the [: and \\ substrings in character classes, which allows remote attackers to cause a denial of service (uninitialized memory r…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2015-8390</link>
+<guid isPermaLink="false">CVE-2015-8390</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;PCRE before 8.38 mishandles the [: and \\ substrings in character classes, which allows remote attackers to cause a denial of service (uninitialized memory read) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2015-8394 — PCRE before 8.38 mishandles the (?(&lt;digits&gt;) and (?(R&lt;digits&gt;) conditions, which allows remote attackers to cause a denial of service (integer overflow) or p…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2015-8394</link>
+<guid isPermaLink="false">CVE-2015-8394</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;PCRE before 8.38 mishandles the (?(&amp;lt;digits&amp;gt;) and (?(R&amp;lt;digits&amp;gt;) conditions, which allows remote attackers to cause a denial of service (integer overflow) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2015-8383 — PCRE before 8.38 mishandles certain repeated conditional groups, which allows remote attackers to cause a denial of service (buffer overflow) or possibly hav…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2015-8383</link>
+<guid isPermaLink="false">CVE-2015-8383</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;PCRE before 8.38 mishandles certain repeated conditional groups, which allows remote attackers to cause a denial of service (buffer overflow) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2015-8393 — pcregrep in PCRE before 8.38 mishandles the -q option for binary files, which might allow remote attackers to obtain sensitive information via a crafted file…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2015-8393</link>
+<guid isPermaLink="false">CVE-2015-8393</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;pcregrep in PCRE before 8.38 mishandles the -q option for binary files, which might allow remote attackers to obtain sensitive information via a crafted file, as demonstrated by a CGI script that sends stdout data to a client.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2015-8386 — PCRE before 8.38 mishandles the interaction of lookbehind assertions and mutually recursive subpatterns, which allows remote attackers to cause a denial of s…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2015-8386</link>
+<guid isPermaLink="false">CVE-2015-8386</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;PCRE before 8.38 mishandles the interaction of lookbehind assertions and mutually recursive subpatterns, which allows remote attackers to cause a denial of service (buffer overflow) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2015-8387 — PCRE before 8.38 mishandles (?123) subroutine calls and related subroutine calls, which allows remote attackers to cause a denial of service (integer overflo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2015-8387</link>
+<guid isPermaLink="false">CVE-2015-8387</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;PCRE before 8.38 mishandles (?123) subroutine calls and related subroutine calls, which allows remote attackers to cause a denial of service (integer overflow) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2015-8391 — The pcre_compile function in pcre_compile.c in PCRE before 8.38 mishandles certain [: nesting, which allows remote attackers to cause a denial of service (CP…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2015-8391</link>
+<guid isPermaLink="false">CVE-2015-8391</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, PHP&lt;/p&gt;&lt;p&gt;The pcre_compile function in pcre_compile.c in PCRE before 8.38 mishandles certain [: nesting, which allows remote attackers to cause a denial of service (CPU consumption) or possibly have unspecified other impact via a crafted regular expression, as demonstrated by a JavaScript RegExp object encountered by Konqueror.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Red Hat Enterprise Linux</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/rhel.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Red Hat Enterprise Linux</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 1.9] CVE-2026-155269 — Déni de service via Use-After-Free dans shim au démarrage</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155269</link>
+<guid isPermaLink="false">CVE-2026-155269</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le composant shim lors de l'amorçage du système. Elle est provoquée par le chargement et déchargement répété d'une image de second chargeur d'amorçage sans son exécution.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-149713 — Fractionnement de réponse HTTP dans Undertow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149713</link>
+<guid isPermaLink="false">CVE-2026-149713</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le serveur web Undertow. Il n'assainit pas les caractères de retour chariot et saut de ligne (CRLF) dans les en-têtes de réponse HTTP qui dépassent la taille limite du tampon interne. Cette faiblesse permet de contourner le mécanisme de nettoyage pour réaliser une attaque par fractionnement de réponse HTTP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-151236 — Dépassement de tampon par troncature numérique dans libtalloc</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151236</link>
+<guid isPermaLink="false">CVE-2026-151236</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une erreur de troncature numérique a été identifiée dans la fonction _talloc_realloc_array du fichier talloc.c de la bibliothèque libtalloc. Sur une architecture 64 bits, un nombre d'éléments dépassant 4 Go est tronqué à ses 32 bits de poids faible avant la vérification de taille, allouant un tampon plus petit que nécessaire. L'écriture ultérieure basée sur la taille initiale dépasse la fin du tampon et fait planter le processus appelant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-155765 — Écriture hors limites sur le tas dans Edinburgh Speech Tools</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155765</link>
+<guid isPermaLink="false">CVE-2026-155765</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été détectée dans Edinburgh Speech Tools (speech-tools). Les chargeurs de formes d'onde dans EST_wave_io.cc exploitent des valeurs d'échantillons d'en-tête non vérifiées pour allouer des tampons sur le tas. Le traitement d'un fichier audio malveillant déclenche une écriture mémoire hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-155736 — Divulgation d'informations dans le répondeur ACME de Dogtag PKI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155736</link>
+<guid isPermaLink="false">CVE-2026-155736</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le répondeur ACME de Dogtag PKI. Certains points de terminaison ne procèdent pas à la validation des jetons d'authentification JWS (JSON Web Signature) sur les requêtes entrantes. Cela permet d'interroger ces services sans vérification d'identité préalable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2026-155735 — Cross-Site Scripting dans la console d'administration Dogtag PKI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155735</link>
+<guid isPermaLink="false">CVE-2026-155735</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de type Cross-Site Scripting (XSS) affecte Dogtag PKI. Un utilisateur habilité à créer des comptes peut insérer un script malveillant dans le champ de l'identifiant utilisateur. Ce script n'est pas neutralisé lors de l'affichage de la boîte de dialogue de confirmation de suppression d'utilisateur dans la console d'administration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-155683 — Élévation de privilèges vers root dans accountsservice</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155683</link>
+<guid isPermaLink="false">CVE-2026-155683</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le service système accountsservice. En envoyant des données de mot de passe contenant des saut de ligne au service D-Bus, un manque de validation des entrées permet de modifier les enregistrements de mots de passe de n'importe quel compte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur (non précisé dans les sources : consulter l'avis de l'éditeur).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-155799 — Élévation de privilèges dans le composant TPS de Dogtag PKI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155799</link>
+<guid isPermaLink="false">CVE-2026-155799</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de contrôle d'accès a été détectée dans le Token Processing System (TPS) de Dogtag PKI. Le filtre ACL de l'API REST considère les ressources non associées comme non protégées, accordant ainsi des accès sans vérification adéquate des autorisations. Cette vulnérabilité permet d'outrepasser les restrictions d'accès du système.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-13085 — Élévation locale de privilèges dans PackageKit avec backend DNF</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13085</link>
+<guid isPermaLink="false">CVE-2026-13085</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoires affecte PackageKit lorsqu'il est configuré avec le backend DNF classique. La fonction UpgradeSystem n'assainit pas la valeur distro_id transmise par l'appelant avant de l'exploiter dans les chemins de cache root sous /var/cache/PackageKit. Lorsque les options ONLY_DOWNLOAD ou SIMULATE ignorent l'autorisation Polkit, librepo peut suivre un lien symbolique contrôlé par l'attaquant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.9] CVE-2026-155352 — Déni de service via Use-After-Free dans shim en cas d'échec d'amorçage</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155352</link>
+<guid isPermaLink="false">CVE-2026-155352</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille dans la gestion des erreurs de shim laisse les gestionnaires de protocole système enregistrés tout en libérant leurs allocations mémoire sous-jacentes lors d'un échec de chargement d'image d'amorçage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-135229 — Corruption de mémoire et déni de service dans NetworkManager DHCPv6</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135229</link>
+<guid isPermaLink="false">CVE-2026-135229</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le mécanisme de détection d'adresses en double DHCPv6 de NetworkManager. Un attaquant non authentifié présent sur le même réseau local et exploitant un serveur DHCPv6 malveillant peut déclencher une corruption de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité pour NetworkManager fournies par l'éditeur (Red Hat Enterprise Linux).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-16457 — Boucle infinie dans l'implémentation de la file d'attente virtqueue de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16457</link>
+<guid isPermaLink="false">CVE-2026-16457</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans l'implémentation de la file d'attente virtuelle empaquetée (packed virtqueue) de QEMU. Lorsqu'un descripteur malformé provoque une erreur, la boucle du gestionnaire de périphériques se bloque à 100% d'utilisation du processeur hôte indéfiniment.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-132787 — Déni de service dans NetworkManager via paquet DHCP malformé</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132787</link>
+<guid isPermaLink="false">CVE-2026-132787</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans NetworkManager. Un attaquant présent sur le même réseau local peut provoquer un déni de service en envoyant un paquet DHCP malformé lors de la configuration du réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-147383 — Corruption de mémoire dans Wasmtime Cranelift</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147383</link>
+<guid isPermaLink="false">CVE-2026-147383</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le générateur de code Cranelift de Wasmtime, où un attaquant distant peut fournir un module WebAssembly contenant des cadres de fonction anormalement grands. Cela provoque un dépassement dans le calcul des décalages pour les emplacements de stockage temporaire de la pile, entraînant une corruption de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-15578 — Déni de service par division par zéro dans le serveur VNC de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-15578</link>
+<guid isPermaLink="false">CVE-2026-15578</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été identifiée dans le serveur VNC de QEMU, où un client VNC distant peut envoyer un message SetPixelFormat avec des valeurs maximales RGB fixées à 0x0100. Ces valeurs sont tronquées sans validation et utilisées comme diviseurs lors de la normalisation de la palette Tight PNG, entraînant une division par zéro.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63319 — Boucle infinie ou division par zéro dans le sous-système de redirection USB de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63319</link>
+<guid isPermaLink="false">CVE-2026-63319</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille affecte le sous-système de redirection USB de QEMU. Un pair malveillant usbredir peut envoyer un message ep_info réinitialisant max_packet_size à 0 après le début de la réception en bloc.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-18609 — Déni de service dans QEMU via un transfert USB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18609</link>
+<guid isPermaLink="false">CVE-2026-18609</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité réside dans la gestion des transferts d'interruption USB IN par QEMU. Un message RDR_to_PC_NotifySlotChange de moins de 2 octets déclenche un échec d'assertion dans la fonction usb_packet_copy().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.2] CVE-2026-123071 — Écriture hors limites dans le backend console Xen de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123071</link>
+<guid isPermaLink="false">CVE-2026-123071</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le backend de console Xen de QEMU (xen_console). Lors du traitement de la fonction buffer_append(), une mauvaise calculation de la destination de memmove() peut intervenir si la taille du tampon dépasse le double de la limite max_capacity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-147386 — Dépassement d'entier dans Wasmtime Cranelift</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147386</link>
+<guid isPermaLink="false">CVE-2026-147386</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été trouvée dans le composant de génération de code Cranelift de Wasmtime, impliquant une vulnérabilité de dépassement dans les calculs de décalage de saut lors du traitement de code proche des limites extrêmes de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-123069 — Vulnérabilité Use-After-Free dans l'émulation KVM Xen de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123069</link>
+<guid isPermaLink="false">CVE-2026-123069</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de type use-after-free a été découverte dans l'émulation KVM Xen de QEMU. Les minuteurs par vCPU alloués conservent un pointeur CPUState obsolète lors de la destruction du vCPU, ce qui permet à un système invité de manipuler un minuteur pointant vers un objet X86CPU libéré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour fournies par Red Hat Enterprise Linux dès leur disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-16043 — Accès mémoire hors limites dans le contrôleur xHCI sysbus de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16043</link>
+<guid isPermaLink="false">CVE-2026-16043</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans la variante sysbus du contrôleur xHCI de QEMU. L'index du registre d'interrupteurs n'est pas vérifié par rapport à la propriété numintrs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-145196 — Défaut de lecture hors limites dans l'analyseur NAL H.264 de GStreamer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145196</link>
+<guid isPermaLink="false">CVE-2026-145196</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans l'analyseur d'unités NAL H.264 de GStreamer. Des unités NAL de préfixe ou d'extension de tranche sous-dimensionnées peuvent provoquer un sous-dépassement d'entier suivi d'une lecture hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.8] CVE-2026-18204 — Divulgation d'informations dans l'émulation usb-ccid de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18204</link>
+<guid isPermaLink="false">CVE-2026-18204</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Un défaut a été découvert dans l'émulation du lecteur de carte à puce CCID (usb-ccid) de QEMU. Une mauvaise gestion des curseurs dans les tampons d'entrée peut mener à une lecture hors limites et à une divulgation d'informations du tas de l'hôte vers l'invité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.2] CVE-2026-63109 — Fuite de mémoire tas QEMU dans le périphérique virtio-gpu</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63109</link>
+<guid isPermaLink="false">CVE-2026-63109</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le périphérique virtio-gpu de QEMU. Le chemin d'analyse blob valide que l'offset + stride * height se trouve dans blob_size mais ne vérifie pas que stride est au moins égal à width * bytes_per_pixel, ce qui permet à un invité de définir un stride très petit avec une largeur importante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-145197 — Race condition dans le serveur RTSP de GStreamer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145197</link>
+<guid isPermaLink="false">CVE-2026-145197</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type race condition a été identifiée dans le serveur RTSP de GStreamer entre la gestion des requêtes SETUP/RECORD et la suppression simultanée (TEARDOWN) de la même session. Cela peut libérer des données de session multimédia alors qu'elles sont encore en cours d'utilisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.8] CVE-2026-18054 — Divulgation d'informations dans l'émulation virtio-gpu de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18054</link>
+<guid isPermaLink="false">CVE-2026-18054</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Un défaut a été trouvé dans l'émulation du périphérique virtio-gpu de QEMU. Une requête de contrôle contenant moins de 24 octets peut laisser des données de commande partiellement initialisées et entraîner la fuite d'un pointeur de tas de l'hôte vers l'invité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-18410 — Déni de service dans le lecteur de carte à puce USB CCID de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18410</link>
+<guid isPermaLink="false">CVE-2026-18410</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le dispositif de lecteur de carte à puce USB CCID de QEMU. Un système invité peut envoyer des messages USB PC_to_RDR_XfrBlock plus rapidement que le backend de la carte asynchrone ne les traite, provoquant le remplissage du tampon circulaire et un plantage par assertion.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145199 — Récursion non contrôlée dans GStreamer (analyse de chaînes et métadonnées FLV)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145199</link>
+<guid isPermaLink="false">CVE-2026-145199</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une récursion non contrôlée dans l'analyse des chaînes caps/value ainsi que dans l'analyse des métadonnées FLV AMF peut conduire à un épuisement de pile (stack exhaustion) dans GStreamer.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-17516 — Écriture hors-limites de tas dans l'émulation du périphérique VGA standard de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-17516</link>
+<guid isPermaLink="false">CVE-2026-17516</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans l'émulation du périphérique VGA standard de QEMU. En alternant les modes graphiques et textuels, un système invité peut contourner la réallocation du tampon, entraînant une écriture hors-limites de tas lors de l'utilisation du défilement horizontal PEL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour fournies par Red Hat Enterprise Linux dès leur disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145198 — Déni de service dans la gestion des politiques de sécurité MIKEY de GStreamer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145198</link>
+<guid isPermaLink="false">CVE-2026-145198</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le traitement des politiques de sécurité MIKEY de GStreamer au sein des attributs de gestion des clés SDP. Des données MIKEY contrefaites contenant des paramètres de politique de sécurité de longueur nulle peuvent provoquer un déréférencement de pointeur NULL lors de la conversion du message. Un attaquant distant peut provoquer un déni de service en faisant planté les applications traitant du contenu SDP ou MIKEY non sécurisé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-66899 — Utilisation de mémoire après libération inter-thread dans virtio-balloon de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66899</link>
+<guid isPermaLink="false">CVE-2026-66899</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le dispositif virtio-balloon de QEMU lorsqu'un invité déclenche un débranchement à chaud (hot-unplug) PCIe pendant que la fonction d'assistance de libération de pages s'exécute sur un IOThread. La suppression asynchrone ne bloque pas la fin du rappel en cours, entraînant une corruption et une utilisation de mémoire après libération inter-thread.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.2] CVE-2026-63318 — Contournement de vérification en lecture seule dans 9pfs de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63318</link>
+<guid isPermaLink="false">CVE-2026-63318</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le système de fichiers 9pfs filesystem passthrough de QEMU. La vérification de lecture seule teste l'octet brut du mode d'ouverture 9P par rapport aux constantes Linux O_TRUNC/O_APPEND, mais 9P2000.u utilise des valeurs de fanions différentes, ce qui fait que la vérification au niveau du bit réussit toujours.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.2] CVE-2026-18237 — Dépassement de tampon tas dans le chemin virtio-net de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18237</link>
+<guid isPermaLink="false">CVE-2026-18237</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le chemin Receive Segment Coalescing (RSC) de virtio-net dans QEMU. Un traitement incorrect des octets de remplissage (padding) lors de la copie de paquets conduit à un dépassement de tampon de tas lors d'un appel memmove().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-16288 — Contournement de sécurité dans le périphérique uefi-vars de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16288</link>
+<guid isPermaLink="false">CVE-2026-16288</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été trouvée dans le périphérique uefi-vars de QEMU, où la fonction uefi_vars_check_secure_boot() ne protège pas SetupMode en lecture seule. Un système invité peut réactiver le mode configuration et contourner la vérification PKCS7.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.8] CVE-2026-132127 — Lecture hors limites dans l'émulation SCSI spapr-vscsi de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132127</link>
+<guid isPermaLink="false">CVE-2026-132127</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une valeur cdb_offset contrôlée par l'invité n'est pas vérifiée avant son utilisation dans vscsi_fetch_desc(). Un invité malveillant peut provoquer une lecture de tas hors limites sur l'adaptateur SCSI virtuel PAPR (machine pseries avec le périphérique spapr-vscsi).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-127014 — Corruption de mémoire et déni de service dans GStreamer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127014</link>
+<guid isPermaLink="false">CVE-2026-127014</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans GStreamer. En convaincant un utilisateur d'ouvrir, de lire ou de générer une vignette pour un fichier multimédia MOV ou MP4 spécialement conçu, un attaquant distant peut déclencher une vulnérabilité de confusion de types dans le démultiplexeur multimédia en raison de métadonnées de chiffrement conflictuelles.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-61402 — Déni de service dans la bibliothèque libvduse de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61402</link>
+<guid isPermaLink="false">CVE-2026-61402</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans la bibliothèque libvduse de QEMU. La fonction vduse_queue_enable() accepte la taille du vring sans la valider, ce qui provoque des écritures hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-66022 — Utilisation de mémoire après libération dans le dispositif virtio-net de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66022</link>
+<guid isPermaLink="false">CVE-2026-66022</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été trouvée dans le dispositif virtio-net de QEMU en raison d'une mauvaise utilisation du verrou de protection, permettant à un invité de contourner la protection de réentrance DMA. Un invité malveillant peut exploiter cela pour déclencher des conditions d'utilisation de mémoire après libération (use-after-free).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-155065 — Vulnérabilité XSS dans Cockpit via les noms de cookies HTTP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155065</link>
+<guid isPermaLink="false">CVE-2026-155065</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans Cockpit où le système ne nettoie ni n'échappe correctement les caractères spéciaux dans les noms de cookies HTTP fournis par le client. Un attaquant distant contrôlant un hôte frère sous le même nom de domaine peut tromper un utilisateur authentique en l'amenant à visiter un lien forgé pour injecter des noms de cookies malveillants dans le contexte de session de la victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63110 — Déni de service par dépassement de tampon dans libvhost-user de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63110</link>
+<guid isPermaLink="false">CVE-2026-63110</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été trouvée dans la bibliothèque libvhost-user de QEMU. La fonction vu_check_queue_inflights() présente des discordances de prédicats et une utilisation de last_batch_head sans vérification des limites, pouvant mener à un dépassement de tampon de tas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63321 — Qemu-kvm: virtio-net: rsc receive path reads past short raw frame</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63321</link>
+<guid isPermaLink="false">CVE-2026-63321</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's virtio-net RSC receive path. The length check uses host_hdr_len but the subsequent Ethernet header dereference uses guest_hdr_len. When RSC is enabled with a network backend that supplies raw Ethernet frames, a short frame can pass the length check but cause an out-of-bounds read at the guest header offset.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-58581 — Qemu-kvm: uefi-vars: short varcheckpolicy register request causes heap out-of-bounds read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58581</link>
+<guid isPermaLink="false">CVE-2026-58581</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's uefi-vars device. The VarCheckPolicy REGISTER handler reads the variable_policy_entry size field before verifying that the request buffer is large enough to contain the fixed header, resulting in a heap out-of-bounds read.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-154626 — Shim: shim 16.1: ignored startimage uninstall error causes signed-chain boot uaf</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154626</link>
+<guid isPermaLink="false">CVE-2026-154626</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in shim. shim_start_image() may free loaded-image protocol structures even when uninstalling those protocols fails, leaving dangling protocol pointers and a use-after-free condition in the boot path.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63320 — Qemu-kvm: virtio-net: receive_filter reads past short network frames</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63320</link>
+<guid isPermaLink="false">CVE-2026-63320</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's virtio-net receive filter. When promiscuous mode is disabled, receive_filter() reads Ethernet and VLAN header fields at fixed offsets without checking that the received packet is long enough. A short frame from the network backend can cause a heap out-of-bounds read.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63322 — Qemu-kvm: qxl: use-after-free in vm_change_state_handler on device hot-unplug</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63322</link>
+<guid isPermaLink="false">CVE-2026-63322</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's QXL display device. The vm_change_state handler and bottom halves registered during device realization are never unregistered or deleted on hot-unplug. After a secondary QXL device is hot-unplugged, the dangling handler dereferences freed memory on the next VM state change.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-61403 — Qemu-kvm: xen_xenstore: partial request header can overflow host heap buffer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61403</link>
+<guid isPermaLink="false">CVE-2026-61403</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's KVM Xen XenStore ring emulation. When a XenStore request header is only partially received, the get_req() function copies XENSTORE_HEADER_SIZE bytes instead of only the remaining bytes. This can cause an unsigned integer underflow in the subsequent length computation, leading to a heap buffer overflow.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-58582 — Qemu-kvm: uefi-vars: non-nul policy name causes heap out-of-bounds read in print_policy_entry</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58582</link>
+<guid isPermaLink="false">CVE-2026-58582</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's uefi-vars device. The print_policy_entry() debug function uses an unbounded while loop to print a variable policy name, but policy names are explicitly allowed to be non-NUL-terminated. A registered policy with a non-NUL-terminated name causes a heap out-of-bounds read during subsequent variable operations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-66021 — Qemu-kvm: virtio-gpu: oob access in blob resource creation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66021</link>
+<guid isPermaLink="false">CVE-2026-66021</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's virtio-gpu blob resource creation. The guest-controlled blob_size is stored without validation against the total iov backing size, and an integer overflow in the scanout offset computation can bypass bounds checks. This can lead to out-of-bounds memory access during display operations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-154193 — Cryptsetup: cryptsetup: forged luks2 hw-opal segment discloses the volume key to the drive</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154193</link>
+<guid isPermaLink="false">CVE-2026-154193</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in cryptsetup. An attacker with write access to an unmounted encrypted volume header can insert a forged hardware encryption segment. When an authorized user subsequently unlocks the volume, cryptsetup improperly validates the segment attributes and transmits the volume encryption key to the storage drive interface. This allows an attacker with access to the host-device interface, such as compromised storage backend firmware or a malicious host system, to obtain the encryption key and compromise protected data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146567 — Sssd: idp provider maps entra id groups by displayname, allowing tenant members to match privileged local groups</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146567</link>
+<guid isPermaLink="false">CVE-2026-146567</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in SSSD. This flaw allows privilege escalation to root on host systems configured with the Microsoft Entra ID identity provider. When default short-name group mapping is enabled, SSSD derives local Linux system group names directly from group display names defined in Entra ID. An unprivileged user can create an Entra ID security group with a display name matching privileged local system groups, gaining unauthorized root privileges upon logging in.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-154196 — Cryptsetup: cryptsetup: luks2 in-place encryption leaves plaintext before data offset</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154196</link>
+<guid isPermaLink="false">CVE-2026-154196</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in cryptsetup. An unauthorized individual with read access to the underlying raw storage device can retrieve unencrypted sensitive data left on the disk following an in-place disk encryption operation. Under non-default re-encryption parameters, cryptsetup fails to completely overwrite the original data area after relocating it, leading to an information disclosure of residual plaintext.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-154195 — Cryptsetup: cryptsetup: heap buffer overflow in opal activation via oversized opal_key_size</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154195</link>
+<guid isPermaLink="false">CVE-2026-154195</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in cryptsetup. A local attacker could exploit this vulnerability by persuading a user or administrator to open a specially crafted Linux Unified Key Setup (LUKS2) storage volume on a system with OPAL self-encrypting drive support. Processing the oversized key triggers a heap buffer overflow during volume activation, which could allow an attacker to execute arbitrary code or cause a denial of service (DoS) with root privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-154236 — Webkitgtk: cookie policy and samesite bypass via file: documents and blob: popups</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154236</link>
+<guid isPermaLink="false">CVE-2026-154236</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in WebKitGTK. Opening local 'file:' documents or cross-origin 'blob:' popups can cause credentialed cross-site requests to improperly include protected cookies, such as SameSite=Strict, SameSite=Lax and __Host- cookies, and allow third-party cookies to be stored despite blocking policies. Processing maliciously crafted web content may lead to Cross-Site Request Forgery (CSRF) or bypass of third-party cookie restrictions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-154192 — Cryptsetup: cryptsetup: luks2 backup segments outside reencryption allow silent decryption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154192</link>
+<guid isPermaLink="false">CVE-2026-154192</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in cryptsetup. An attacker with direct write access to a closed Linux Unified Key Setup (LUKS2) disk header can insert unauthorized reencryption metadata. When the device owner later executes a reencryption command, cryptsetup processes the tampered metadata without proper validation. This can result in the silent decryption of the storage volume, leading to full data disclosure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.0] CVE-2026-154198 — Cryptsetup: cryptsetup: luks1 null cipher detection bypass stores volume key unencrypted</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154198</link>
+<guid isPermaLink="false">CVE-2026-154198</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in cryptsetup. An attacker with write access to a raw Linux Unified Key Setup (LUKS) header can tamper with cipher configuration fields to bypass encryption validation checks. When a user subsequently unlocks the storage volume or adds a key slot, cryptsetup fails to enforce proper encryption, resulting in sensitive data disclosure through unencrypted key storage or plaintext writes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-152660 — Pki-core: dogtag-pki: redhat-pki: pki-core: kra key recovery allows retrieval of another owner's archived private key</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152660</link>
+<guid isPermaLink="false">CVE-2026-152660</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in pki-core. The Key Recovery Authority (KRA) key-recovery retrieval endpoint does not verify that the requesting agent is the owner of the referenced, already-approved recovery request, allowing any agent with general key-recovery-agent privileges to retrieve another owner's archived private key.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-123070 — Qemu-kvm: xen_evtchn: missing pirq bounds checks in physdevop_eoi and irq_status_query</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123070</link>
+<guid isPermaLink="false">CVE-2026-123070</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's KVM Xen event channel emulation. xen_physdev_eoi_pirq() and xen_physdev_query_pirq() access the PIRQ bitmap and array using a guest-controlled PIRQ number without first checking that it is within the allocated bounds, resulting in a heap out-of-bounds read.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-154191 — Cryptsetup: cryptsetup: luks2 digest verification bypass via forged reencryption recovery</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154191</link>
+<guid isPermaLink="false">CVE-2026-154191</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in cryptsetup. An attacker with write access to the raw Linux Unified Key Setup (LUKS2) header of a closed storage device can supply a malformed header digest that improperly bypasses verification checks. When an authorized user subsequently unlocks the volume using a valid passphrase, cryptsetup may execute unintended in-place data decryption and store subsequent data writes in plaintext. This results in information disclosure and compromised data integrity on encrypted volumes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-61475 — Qemu-kvm: vnc: out-of-bounds write in lossy refresh dirty bitmap at 2160p display height</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61475</link>
+<guid isPermaLink="false">CVE-2026-61475</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;An out-of-bounds write vulnerability was found in QEMU's VNC server. When lossy updates are enabled and the display surface height is 2160 pixels, vnc_refresh_lossy_rect() unconditionally marks a full 64-row tile of the dirty bitmap for the last partial tile row, writing past the end of the VNC_MAX_HEIGHT-sized array.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-137554 — Absence de contrôle d'autorisation dans le backend dynamique de certificats Red Hat</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137554</link>
+<guid isPermaLink="false">CVE-2026-137554</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Le backend de certificats dynamiques ne réalise pas de contrôles d'autorisation sur les opérations LDAP modifiant le magasin de confiance des certificats NSS du serveur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs de sécurité fournis par Red Hat (non précisé dans les sources : consulter l'avis de l'éditeur).&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

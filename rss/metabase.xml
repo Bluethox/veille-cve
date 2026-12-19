@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Metabase</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/metabase.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Metabase</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:39 +0000</lastBuildDate>
+<item>
+<title>CERTFR-2026-AVI-1403 — De multiples vulnérabilités ont été découvertes dans Metabase.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1403</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1403</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans Metabase. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-103928 — Metabase: Arbitrary File Read/Write via Unsafe H2 Built-in Functions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-103928</link>
+<guid isPermaLink="false">CVE-2026-103928</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase is an open source business intelligence and analytics platform. From 1.55.0 until 1.58.16, 1.59.13, 1.60.9, and 1.61.4, native queries and actions against an H2 data source are passed through without restricting host-facing built-in functions. A user authorized to run native queries or actions can invoke FILE_READ, FILE_WRITE, CSVREAD, CSVWRITE, or LINK_SCHEMA to read or write arbitrary files on the Metabase server or link other databases. The default sample database uses H2, so the vulnerable surface is exposed by default. This issue is fixed in versions 1.58.16, 1.59.13, 1.60.9, and 1.61.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-92813 — Metabase through 0.63.18 SSRF via GeoJSON URL validation bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92813</link>
+<guid isPermaLink="false">CVE-2026-92813</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase through 0.63.18 fails to properly validate the unspecified address 0.0.0.0 in custom GeoJSON URLs, allowing unauthenticated attackers to reach loopback services. Attackers can save a malicious GeoJSON entry with 0.0.0.0 and trigger requests that return loopback service responses to unauthenticated callers.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-86116 — Metabase before 0.63.1 Missing Function-Level Authorization on the Glossary Management API</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-86116</link>
+<guid isPermaLink="false">CVE-2026-86116</guid>
+<pubDate>Sat, 05 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase versions before 0.63.1 fail to enforce data analyst permission checks on glossary API endpoints, allowing any authenticated user to create, modify, and delete glossary entries. Attackers can submit requests to POST, PUT, and DELETE glossary endpoints to tamper with instance-wide business glossary data without proper authorization.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-72900 — Metabase information exposure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-72900</link>
+<guid isPermaLink="false">CVE-2026-72900</guid>
+<pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase allows an authenticated, low-privileged attacker to read the entire Metabase application database.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 10.0] CVE-2026-72899 — Metabase SQL injection via public card or dashboard</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-72899</link>
+<guid isPermaLink="false">CVE-2026-72899</guid>
+<pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase allows an unauthenticated attacker to inject arbitrary SQL via a publicly shared card or dashboard that exposes a field-filter (dimension) parameter.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 10.0] CVE-2026-72898 — Metabase SQL Injection Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-72898</link>
+<guid isPermaLink="false">CVE-2026-72898</guid>
+<pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase allows a remote, unauthenticated attacker to inject arbitrary SQL via the '/reset_password' database endpoint and gain administrator access to the connected Metabase instance.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-50147 — Metabase: Arbitrary File Read via MySQL Connection Property Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50147</link>
+<guid isPermaLink="false">CVE-2026-50147</guid>
+<pubDate>Wed, 15 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase is an open-source business intelligence and embedded analytics tool. From 1.57.0 until 1.57.19.1, 1.58.14.1, 1.59.10, and 1.60.4, an attacker who can configure a Metabase database connection can read arbitrary files from the Metabase server's filesystem by adding unsafe JDBC parameters to a MySQL or MariaDB connection, causing the driver to read files from the Metabase host and expose the contents through queries against the connected database or through validation error messages. This issue is fixed in versions 1.57.19.1, 1.58.14.1, 1.59.10, and 1.60.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-50148 — Metabase: Remote Code Execution via Snowflake JDBC Driver Arbitrary File Write</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50148</link>
+<guid isPermaLink="false">CVE-2026-50148</guid>
+<pubDate>Wed, 15 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase is an open-source business intelligence and embedded analytics tool. From 1.54.0 until 1.54.24, 1.55.24, 1.56.25, 1.57.19, 1.58.14, 1.59.10, and 1.60.4, a Metabase user with permission to add or edit a database connection can achieve remote code execution on the Metabase server by configuring a Snowflake connection to an attacker-controlled server, because a flaw in the Snowflake JDBC driver can write arbitrary files anywhere on the Metabase host, including replacing one of Metabase's own database driver files that later executes inside the Metabase process. This issue is fixed in versions 1.54.24, 1.55.24, 1.56.25, 1.57.19, 1.58.14, 1.59.10, and 1.60.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-59826 — Metabase: Arbitrary Code Execution via Database Connection Detail Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59826</link>
+<guid isPermaLink="false">CVE-2026-59826</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase is an open-source business intelligence and embedded analytics tool. From 1.55.0 until 1.58.15.1, 1.59.12, 1.60.6.3, and 1.61.2, Metabase did not validate unsafe H2 connection properties on one database-creation code path, allowing an authenticated administrator to register a crafted H2 database connection and execute arbitrary Java code on the Metabase server. This issue is fixed in versions 1.58.15.1, 1.59.12, 1.60.6.3, and 1.61.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-59827 — Metabase: Unsafe Deserialization of H2 Query Results</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59827</link>
+<guid isPermaLink="false">CVE-2026-59827</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Metabase&lt;/p&gt;&lt;p&gt;Metabase is an open-source business intelligence and embedded analytics tool. Prior to 1.58.15, 1.59.12, 1.60.6.3, and 1.61.1.4, Metabase instances with an H2 database connection, including the default sample database, deserialize arbitrary Java objects returned in H2 native query result columns of type OTHER without validation, allowing an authenticated user who can run native H2 queries to execute code on the Metabase server. This issue is fixed in versions 1.58.15, 1.59.12, 1.60.6.3, and 1.61.1.4.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

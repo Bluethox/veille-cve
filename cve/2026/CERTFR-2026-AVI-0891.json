@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-0891","vu_le":"2026-12-18T23:00:39Z","certfr":["CERTFR-2026-AVI-0891"],"produits_certfr":[],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Ruby on Rails. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS).","publie":"2026-07-16","produits":[],"date":"2026-07-16"}

@@ -1,0 +1,1283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — toutes les alertes</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/global.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité pour tous les produits du catalogue</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.8] CVE-2026-128977 — Élévation de privilèges dans le pilote GPU NXP Vivante/Galcore</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128977</link>
+<guid isPermaLink="false">CVE-2026-128977</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation de mémoire après libération (Use-after-free) affecte le pont DRM/Galcore du pilote noyau GPU NXP Vivante/Galcore. Le code vulnérable est présent uniquement lorsque l'option gcdENABLE_DRM est activée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le pilote vers la version 6.4.11.p4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-152009 — Exécution de code avec privilèges du serveur dans Budibase</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152009</link>
+<guid isPermaLink="false">CVE-2026-152009</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans la plateforme low-code open-source Budibase. Le chargeur de plugins de source de données utilise la fonction require() de Node.js pour charger un plugin dans le processus serveur principal après son téléversement. Cela permet l'exécution de code arbitraire avec les privilèges du serveur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Budibase vers la version 4.0.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-154246 — Fuite de données de santé dans l'application Sinocare iCan CGM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154246</link>
+<guid isPermaLink="false">CVE-2026-154246</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android Sinocare iCan CGM expose des informations médicales et personnelles lors de son processus de synchronisation cloud. Même lorsqu'un utilisateur désactive la synchronisation cloud et retire son consentement, les mesures de glycémie continuent d'être téléversées automatiquement vers le cloud de l'éditeur. Les tentatives de contact avec l'éditeur sont restées infructueuses.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-155725 — Déni de service par blocage CPU dans Starlette MultiPartParser</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155725</link>
+<guid isPermaLink="false">CVE-2026-155725</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;Le composant MultiPartParser de Starlette lit le paramètre charset de l'en-tête Content-Type d'une requête multipart/form-data et le transmet au registre de codecs de Python pour décoder les champs et noms de fichiers de manière synchrone. L'utilisation d'un codec comme punycode entraîne un décodage à complexité quadratique qui bloque la boucle d'événements ASGI. De plus, la recherche répétée de charsets inconnus provoque une croissance non bornée du cache encodings._cache de CPython.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque Starlette vers la version 1.11.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-125457 — Divulgation d'informations sensibles dans Microsoft 365 Copilot</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125457</link>
+<guid isPermaLink="false">CVE-2026-125457</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'exposition d'informations sensibles a été découverte dans Microsoft 365 Copilot. La faille permet d'exposer des données confidentielles à un tiers non autorisé à travers le réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-155440 — Déni de service dans le multiplexeur HTTP/2 de HAProxy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155440</link>
+<guid isPermaLink="false">CVE-2026-155440</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille affecte le multiplexeur HTTP/2 (mux-h2) de HAProxy. Le multiplexeur ne rejette pas les trames HEADERS reçues sur un flux qui se trouve déjà dans un état d'erreur. Les versions antérieures à la branche 3.4 sont également touchées mais ne semblent pas provoquer d'interruption de service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau HAProxy vers la version 3.4.10 ou 3.5.1 selon la branche déployée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.9] CVE-2026-155269 — Déni de service via Use-After-Free dans shim au démarrage</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155269</link>
+<guid isPermaLink="false">CVE-2026-155269</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le composant shim lors de l'amorçage du système. Elle est provoquée par le chargement et déchargement répété d'une image de second chargeur d'amorçage sans son exécution.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-149713 — Fractionnement de réponse HTTP dans Undertow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149713</link>
+<guid isPermaLink="false">CVE-2026-149713</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le serveur web Undertow. Il n'assainit pas les caractères de retour chariot et saut de ligne (CRLF) dans les en-têtes de réponse HTTP qui dépassent la taille limite du tampon interne. Cette faiblesse permet de contourner le mécanisme de nettoyage pour réaliser une attaque par fractionnement de réponse HTTP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-151236 — Dépassement de tampon par troncature numérique dans libtalloc</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151236</link>
+<guid isPermaLink="false">CVE-2026-151236</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une erreur de troncature numérique a été identifiée dans la fonction _talloc_realloc_array du fichier talloc.c de la bibliothèque libtalloc. Sur une architecture 64 bits, un nombre d'éléments dépassant 4 Go est tronqué à ses 32 bits de poids faible avant la vérification de taille, allouant un tampon plus petit que nécessaire. L'écriture ultérieure basée sur la taille initiale dépasse la fin du tampon et fait planter le processus appelant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.4] CVE-2026-124706 — Injection de script dans Progress Telerik UI via les options d'URL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124706</link>
+<guid isPermaLink="false">CVE-2026-124706</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Une vulnérabilité réside dans Progress Telerik UI for ASP.NET Core et Telerik UI for ASP.NET MVC. L'initialiseur JavaScript côté serveur intègre des valeurs textuelles pour les options d'URL sans appliquer d'encodage spécifique aux chaînes JavaScript. Si l'application utilise des URL contrôlées par un tiers, du code malveillant peut être injecté dans le script d'initialisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-150089 — Lecture arbitraire de fichiers via vertx-mysql-client dans Eclipse Vert.x</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150089</link>
+<guid isPermaLink="false">CVE-2026-150089</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Le composant vertx-mysql-client d'Eclipse Vert.x annonce systématiquement le support de CLIENT_LOCAL_FILES et interprète toute réponse 0xFB (requête LOCAL INFILE) à une commande COM_QUERY comme une demande légitime. Le client renvoie alors le contenu intégral du fichier désigné par le serveur, sans possibilité de désactivation ni restriction de répertoire. Une simple requête SELECT permet de déclencher ce mécanisme.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-154579 — Élévation de privilèges dans RHACM multiclusterhub-operator</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154579</link>
+<guid isPermaLink="false">CVE-2026-154579</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans l'opérateur multiclusterhub-operator de Red Hat Advanced Cluster Management for Kubernetes (RHACM). Entre l'installation de l'opérateur et la première création de la ressource personnalisée MulticlusterHub, un utilisateur disposant des droits de modification sur un espace de noms peut y créer cette ressource, ce qui amène l'opérateur à y déployer ses ressources privilégiées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant selon les indications de l'éditeur (non précisé dans les sources : consulter l'avis de l'éditeur).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-149239 — Transmission de mot de passe en clair dans vertx-mysql-client d'Eclipse Vert.x</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149239</link>
+<guid isPermaLink="false">CVE-2026-149239</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été identifiée dans la fonction SqlConnection.changeUser du client vertx-mysql-client pour Eclipse Vert.x. Lors de l'émission d'un paquet COM_CHANGE_USER, le mot de passe du nouvel utilisateur est transmis en texte clair au lieu d'être brouillé selon les attentes du serveur. La connexion initiale n'est pas touchée par ce comportement.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-154212 — Divulgation de données médicales dans l'application SIBIONICS GS3</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154212</link>
+<guid isPermaLink="false">CVE-2026-154212</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android SIBIONICS GS3 stocke des rapports médicaux sensibles et des journaux de diagnostic dans le stockage externe de l'application au lieu du stockage interne privé. Cette mauvaise configuration permet l'accès à ces éléments par des personnes non autorisées. La vulnérabilité est résolue dans la dernière version de l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application Android SIBIONICS GS3 vers la version 01.12.00.00.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-155765 — Écriture hors limites sur le tas dans Edinburgh Speech Tools</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155765</link>
+<guid isPermaLink="false">CVE-2026-155765</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été détectée dans Edinburgh Speech Tools (speech-tools). Les chargeurs de formes d'onde dans EST_wave_io.cc exploitent des valeurs d'échantillons d'en-tête non vérifiées pour allouer des tampons sur le tas. Le traitement d'un fichier audio malveillant déclenche une écriture mémoire hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-124115 — Divulgation d'informations à distance dans Microsoft 365 Copilot</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124115</link>
+<guid isPermaLink="false">CVE-2026-124115</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une faille de neutralisation incorrecte d'éléments spéciaux a été identifiée dans Microsoft 365 Copilot. Cette faiblesse permet de contourner les restrictions prévues lors du traitement des données. Elle expose le service à des fuites de données non autorisées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-155369 — Injection NoSQL dans Rocket.Chat</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155369</link>
+<guid isPermaLink="false">CVE-2026-155369</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection NoSQL affecte Rocket.Chat. En fournissant des objets opérateurs MongoDB (tels que $ne ou $regex) dans le paramètre integrationId, le contrôle d'appartenance est contourné lors de l'exécution de findOneAndUpdate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Rocket.Chat vers la version 9.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-124132 — Injection de commande et divulgation d'informations dans M365 Copilot</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124132</link>
+<guid isPermaLink="false">CVE-2026-124132</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot présente une vulnérabilité de neutralisation incorrecte d'éléments spéciaux utilisés dans une commande (injection de commande). Ce défaut de traitement fragilise l'exécution des instructions internes. La faille peut être exploitée à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-124707 — Cross-Site Scripting (XSS) dans Progress Telerik UI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124707</link>
+<guid isPermaLink="false">CVE-2026-124707</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; .NET Framework / .NET&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans Progress Telerik UI for ASP.NET Core et Telerik UI for ASP.NET MVC. Lors du traitement des modèles côté client, notamment avec ToClientTemplate() et les paramètres de grille, l'application effectue un décodage HTML de contenus préalablement encodés. Dans une application intégrant des données contrôlées par un tiers, ce comportement permet de transformer du contenu encodé en balises actives exécutables.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-137347 — Élévation de privilèges dans Flexera Snow Inventory Agent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137347</link>
+<guid isPermaLink="false">CVE-2026-137347</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS&lt;/p&gt;&lt;p&gt;Une gestion non sécurisée des fichiers temporaires est présente dans le mécanisme de mise à jour automatique de Flexera Snow Inventory Agent. Lors du processus de mise à jour, un utilisateur local peut altérer ces fichiers temporaires. La vulnérabilité concerne les versions Linux, Unix et macOS ; l'agent pour Windows n'est pas affecté.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Snow Inventory Agent pour Linux, Unix et macOS vers la version 26.2.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-155412 — Corruption de tas dans le composant Maglev de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155412</link>
+<guid isPermaLink="false">CVE-2026-155412</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une implémentation inappropriée dans Maglev au sein de Google Chrome permet de déclencher une corruption de mémoire dans le tas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 154.0.8037.57 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-96621 — Déni de service dans l'analyseur d'en-têtes du serveur Haraka</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-96621</link>
+<guid isPermaLink="false">CVE-2026-96621</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le serveur de messagerie Node.js Haraka contient une vulnérabilité liée à l'analyse des en-têtes d'e-mails entrants. L'analyseur utilise une expression régulière non ancrée dont le temps de traitement dans le pire des cas augmente de manière quadratique avec la longueur de l'en-tête. Cette charge bloque la boucle d'événements du worker Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Haraka vers la version 1.4.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-155736 — Divulgation d'informations dans le répondeur ACME de Dogtag PKI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155736</link>
+<guid isPermaLink="false">CVE-2026-155736</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le répondeur ACME de Dogtag PKI. Certains points de terminaison ne procèdent pas à la validation des jetons d'authentification JWS (JSON Web Signature) sur les requêtes entrantes. Cela permet d'interroger ces services sans vérification d'identité préalable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2026-155735 — Cross-Site Scripting dans la console d'administration Dogtag PKI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155735</link>
+<guid isPermaLink="false">CVE-2026-155735</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de type Cross-Site Scripting (XSS) affecte Dogtag PKI. Un utilisateur habilité à créer des comptes peut insérer un script malveillant dans le champ de l'identifiant utilisateur. Ce script n'est pas neutralisé lors de l'affichage de la boîte de dialogue de confirmation de suppression d'utilisateur dans la console d'administration.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-155413 — Corruption de mémoire dans Maglev dans Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155413</link>
+<guid isPermaLink="false">CVE-2026-155413</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'implémentation inappropriée a été découverte dans Maglev au sein de Google Chrome. Un attaquant distant peut exploiter cette faille via une page HTML contrefaite pour provoquer une corruption de tas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 156.0.8078.47 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-132558 — Contrôle d'accès défaillant dans Temporal Server avec Elasticsearch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132558</link>
+<guid isPermaLink="false">CVE-2026-132558</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Dans Temporal Server avec visibilité Elasticsearch, les opérations OperatorService AddSearchAttributes et RemoveSearchAttributes modifient les définitions d'attributs de recherche personnalisés lues par tous les namespaces du cluster, bien qu'elles soient autorisées au niveau d'un namespace spécifique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur. Le réajout d'un attribut supprimé avec son type d'origine permet de restaurer le service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-154210 — Clé cryptographique codée en dur dans l'application Android SIBIONICS GS3</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154210</link>
+<guid isPermaLink="false">CVE-2026-154210</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android SIBIONICS GS3 intègre une clé cryptographique codée en dur dans sa bibliothèque native libdata-handle-lib2.so. Il s'agit d'une clé RC4 statique et identique sur l'ensemble des appareils, employée pour chiffrer et déchiffrer les données de glycémie transmises en Bluetooth Low Energy (BLE). La vulnérabilité compromet la confidentialité des mesures médicales.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur (l'éditeur travaille activement sur un correctif).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-155683 — Élévation de privilèges vers root dans accountsservice</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155683</link>
+<guid isPermaLink="false">CVE-2026-155683</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le service système accountsservice. En envoyant des données de mot de passe contenant des saut de ligne au service D-Bus, un manque de validation des entrées permet de modifier les enregistrements de mots de passe de n'importe quel compte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur (non précisé dans les sources : consulter l'avis de l'éditeur).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-155799 — Élévation de privilèges dans le composant TPS de Dogtag PKI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155799</link>
+<guid isPermaLink="false">CVE-2026-155799</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de contrôle d'accès a été détectée dans le Token Processing System (TPS) de Dogtag PKI. Le filtre ACL de l'API REST considère les ressources non associées comme non protégées, accordant ainsi des accès sans vérification adéquate des autorisations. Cette vulnérabilité permet d'outrepasser les restrictions d'accès du système.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-13085 — Élévation locale de privilèges dans PackageKit avec backend DNF</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13085</link>
+<guid isPermaLink="false">CVE-2026-13085</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoires affecte PackageKit lorsqu'il est configuré avec le backend DNF classique. La fonction UpgradeSystem n'assainit pas la valeur distro_id transmise par l'appelant avant de l'exploiter dans les chemins de cache root sous /var/cache/PackageKit. Lorsque les options ONLY_DOWNLOAD ou SIMULATE ignorent l'autorisation Polkit, librepo peut suivre un lien symbolique contrôlé par l'attaquant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-155660 — Défaut d'authentification sur l'API runner de Robusta</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155660</link>
+<guid isPermaLink="false">CVE-2026-155660</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'absence d'authentification affecte Robusta avant la version 0.55.0. Le point de terminaison POST /api/trigger du runner ne valide pas les accès entrants. Cela permet l'appel non contrôlé d'actions de playbooks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Robusta vers la version 0.55.0 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.9] CVE-2026-155352 — Déni de service via Use-After-Free dans shim en cas d'échec d'amorçage</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155352</link>
+<guid isPermaLink="false">CVE-2026-155352</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille dans la gestion des erreurs de shim laisse les gestionnaires de protocole système enregistrés tout en libérant leurs allocations mémoire sous-jacentes lors d'un échec de chargement d'image d'amorçage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-155439 — Déni de service dans le multiplexeur QUIC de HAProxy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155439</link>
+<guid isPermaLink="false">CVE-2026-155439</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans le multiplexeur QUIC (mux-quic) de HAProxy. Le composant peut laisser un flux en tête de liste d'envoi après n'avoir émis qu'une trame STOP_SENDING alors que des données restent à transmettre. Si un autre flux requiert ensuite l'envoi d'une trame STOP_SENDING ou RESET_STREAM, une assertion interne BUG_ON() échoue et provoque l'arrêt immédiat du processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau HAProxy vers l'une des versions corrigées (3.2.29, 3.3.20, 3.4.10 ou 3.5.1 selon la branche utilisée).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-81183 — Création d'un utilisateur administrateur dans OSP Director Operator Dev Tools</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81183</link>
+<guid isPermaLink="false">CVE-2026-81183</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;La démonstration CNOSP fournie dans OSP Director Operator Dev Tools pour OpenStack Kubernetes Operators crée un utilisateur OpenShift nommé 'demo'. Cet utilisateur se voit attribuer des accès de type cluster-admin.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le patch correspondant au commit 35a1c6d946fb9de6fa91e4c61666d871431abf48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-81184 — Contournement d'isolement de conteneur dans OSP Director Operator Dev Tools</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81184</link>
+<guid isPermaLink="false">CVE-2026-81184</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;La démonstration CNOSP dans OSP Director Operator Dev Tools accorde une politique d'accès OpenShift SecurityContextConstraints très permissive à tous les principaux authentifiés. Cela permet de passer outre l'isolement standard des conteneurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif correspondant au commit 34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-146652 — Élévation de privilèges dans le greffon ConnectWise RMM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146652</link>
+<guid isPermaLink="false">CVE-2026-146652</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le greffon de script de ConnectWise RMM sous Windows. Les permissions appliquées au répertoire permettent à un utilisateur local d'élever ses privilèges. Les environnements Linux et macOS ne sont pas affectés par ce problème.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; La mise à jour vers la version 1247 est déployée automatiquement par ConnectWise ; aucune action n'est requise de la part des utilisateurs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-154245 — Clés AES statiques dans l'application Sinocare iCan CGM Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154245</link>
+<guid isPermaLink="false">CVE-2026-154245</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android Sinocare iCan CGM stocke des clés AES en dur utilisées pour chiffrer les communications Bluetooth LE (BLE). Ces clés sont statiques sur l'ensemble des appareils.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur (les tentatives de contact avec le fournisseur ont échoué).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-155240 — Élévation de privilèges via l'opérateur Node Feature Discovery (NFD)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155240</link>
+<guid isPermaLink="false">CVE-2026-155240</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans l'opérateur Node Feature Discovery (NFD) lorsqu'il est déployé via OLMv0 avec l'agrégation de rôles activée. Par défaut, le composant maître NFD traite les ressources NodeFeature et NodeFeatureRule depuis l'ensemble des espaces de noms en utilisant ses propres permissions. Un utilisateur restreint à un seul namespace peut ainsi altérer la configuration du cluster au niveau des nœuds.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2024-8928 — Épuisement d'espace disque par des fichiers temporaires dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-8928</link>
+<guid isPermaLink="false">CVE-2024-8928</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Les fichiers temporaires laissés par des requêtes avortées peuvent saturer le disque. Les SAPI CGI, FPM et LiteSpeed omettent l'arrêt de la requête lorsque son initialisation échoue, empêchant la suppression des fichiers temporaires de requêtes et d'en-têtes, ce qui permet à un attaquant non authentifié de saturer l'espace disque ou les inodes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-135229 — Corruption de mémoire et déni de service dans NetworkManager DHCPv6</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135229</link>
+<guid isPermaLink="false">CVE-2026-135229</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le mécanisme de détection d'adresses en double DHCPv6 de NetworkManager. Un attaquant non authentifié présent sur le même réseau local et exploitant un serveur DHCPv6 malveillant peut déclencher une corruption de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité pour NetworkManager fournies par l'éditeur (Red Hat Enterprise Linux).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-16457 — Boucle infinie dans l'implémentation de la file d'attente virtqueue de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16457</link>
+<guid isPermaLink="false">CVE-2026-16457</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans l'implémentation de la file d'attente virtuelle empaquetée (packed virtqueue) de QEMU. Lorsqu'un descripteur malformé provoque une erreur, la boucle du gestionnaire de périphériques se bloque à 100% d'utilisation du processeur hôte indéfiniment.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2026-145394 — Problème de logique dans iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145394</link>
+<guid isPermaLink="false">CVE-2026-145394</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de logique a été corrigé par l'amélioration de vérifications dans iPadOS. Cette vulnérabilité affecte le système et peut être exploitée par une personne se trouvant à proximité physique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers iPadOS 26.7.4&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-132787 — Déni de service dans NetworkManager via paquet DHCP malformé</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132787</link>
+<guid isPermaLink="false">CVE-2026-132787</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans NetworkManager. Un attaquant présent sur le même réseau local peut provoquer un déni de service en envoyant un paquet DHCP malformé lors de la configuration du réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-149566 — Injection de commande dans le flux sendmail de VMware vCenter Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149566</link>
+<guid isPermaLink="false">CVE-2026-149566</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contient une vulnérabilité d'injection de commande authentifiée dans le flux de travail sendmail. Un acteur malveillant disposant d'un accès réseau à vCenter et de privilèges administratifs peut exécuter des commandes arbitraires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par l'éditeur (passer en version 9.1.2.0100 pour la branche 9.1, ou 8.0 U3n pour la branche 8.0 ; consulter l'avis pour les autres produits affectés).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-155246 — Absence d'autorisation dans WebUI de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155246</link>
+<guid isPermaLink="false">CVE-2026-155246</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une absence d'autorisation dans WebUI de Google Chrome a permis à un attaquant distant ayant compromis le processus de rendu d'obtenir des données inter-origines via une page HTML forgée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-147383 — Corruption de mémoire dans Wasmtime Cranelift</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147383</link>
+<guid isPermaLink="false">CVE-2026-147383</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le générateur de code Cranelift de Wasmtime, où un attaquant distant peut fournir un module WebAssembly contenant des cadres de fonction anormalement grands. Cela provoque un dépassement dans le calcul des décalages pour les emplacements de stockage temporaire de la pile, entraînant une corruption de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155254 — Vulnérabilité Use-after-free dans Layout de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155254</link>
+<guid isPermaLink="false">CVE-2026-155254</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type libération de mémoire après utilisation (use-after-free) a été identifiée dans le composant Layout de Google Chrome. Elle permet à un attaquant distant de potentiellement exécuter du code arbitraire via une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-149567 — Falsification de requête côté serveur (SSRF) dans l'API Gateway de vCenter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149567</link>
+<guid isPermaLink="false">CVE-2026-149567</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contient une vulnérabilité de type Server-Side Request Forgery (SSRF) au niveau de l'API Gateway. Un acteur malveillant disposant d'un accès réseau à vCenter peut atteindre certains services internes sans authentification.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par l'éditeur (passer en version 9.1.2.0100 pour la branche 9.1, ou 8.0 U3n pour la branche 8.0 ; consulter l'avis pour les autres produits affectés).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-15578 — Déni de service par division par zéro dans le serveur VNC de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-15578</link>
+<guid isPermaLink="false">CVE-2026-15578</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été identifiée dans le serveur VNC de QEMU, où un client VNC distant peut envoyer un message SetPixelFormat avec des valeurs maximales RGB fixées à 0x0100. Ces valeurs sont tronquées sans validation et utilisées comme diviseurs lors de la normalisation de la palette Tight PNG, entraînant une division par zéro.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-150239 — Injection de commande OS dans rsyncwrapper</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150239</link>
+<guid isPermaLink="false">CVE-2026-150239</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque rsyncwrapper assemble systématiquement l'appel rsync sous forme de chaîne de commande unique et l'exécute via un shell (/bin/sh -c ou cmd.exe /s /c). La fonction d'assainissement escapeSpaces() ne filtre que les espaces sur certaines options spécifiques, tandis que d'autres options (host, port, privateKey, sshCmdArgs) sont interpolées sans aucun échappement, permettant le passage de métacaractères de shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque rsyncwrapper vers la version 4.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-140344 — Injection SQL via spamd et base de données SQL dans Apache SpamAssassin</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140344</link>
+<guid isPermaLink="false">CVE-2026-140344</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MariaDB&lt;/p&gt;&lt;p&gt;Un attaquant distant peut choisir les préférences utilisateur appliquées à un message ou faire passer un message sans analyse en l'envoyant à une adresse de destinataire forgée. Cela affecte spamd lorsqu'il lit les préférences utilisateur à partir d'une base de données SQL via un pilote qui n'échappe pas les antislashes, tel que DBD::ODBC avec MySQL ou MariaDB.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Apache SpamAssassin vers la version 4.0.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63319 — Boucle infinie ou division par zéro dans le sous-système de redirection USB de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63319</link>
+<guid isPermaLink="false">CVE-2026-63319</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille affecte le sous-système de redirection USB de QEMU. Un pair malveillant usbredir peut envoyer un message ep_info réinitialisant max_packet_size à 0 après le début de la réception en bloc.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-155250 — Validation d'état incorrecte dans le stockage de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155250</link>
+<guid isPermaLink="false">CVE-2026-155250</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une validation d'état incorrecte dans le stockage de Google Chrome permet à un attaquant distant d'obtenir des données inter-origines. L'exploitation nécessite qu'un utilisateur consulte une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-150387 — Vulnérabilité XSS sur la page d'état de PHP-FPM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150387</link>
+<guid isPermaLink="false">CVE-2026-150387</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;La page d'état d'exemple (status.html) installée avec PHP-FPM insère les valeurs de réponse JSON directement sous forme de HTML. Un attaquant distant non authentifié peut injecter du balisage exécuté en tant que JavaScript dans le navigateur d'un opérateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-18609 — Déni de service dans QEMU via un transfert USB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18609</link>
+<guid isPermaLink="false">CVE-2026-18609</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité réside dans la gestion des transferts d'interruption USB IN par QEMU. Un message RDR_to_PC_NotifySlotChange de moins de 2 octets déclenche un échec d'assertion dans la fonction usb_packet_copy().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155253 — Vulnérabilité Use-after-free dans Browser de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155253</link>
+<guid isPermaLink="false">CVE-2026-155253</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free dans le composant Browser de Google Chrome permet à un attaquant distant, en tirant parti de l'ingénierie sociale, d'exécuter du code arbitraire en dehors du bac à sable via une extension Chrome piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155249 — Dépassement de tampon dans Media de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155249</link>
+<guid isPermaLink="false">CVE-2026-155249</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Un dépassement de tampon (buffer overflow) a été découvert dans le composant Media de Google Chrome. Cette faille permet à un attaquant distant d'exécuter du code arbitraire à l'intérieur du bac à sable via une page HTML conçue pour l'occasion.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-155257 — Contournement de politique d'origine dans Google Chrome Scroll</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155257</link>
+<guid isPermaLink="false">CVE-2026-155257</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une autorisation incorrecte dans la fonctionnalité Scroll de Google Chrome, pour les versions antérieures à 159.0.8154.112, permet à un attaquant distant de contourner la politique d'origine web vers une page privilégiée via une page HTML manipulée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.2] CVE-2026-123071 — Écriture hors limites dans le backend console Xen de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123071</link>
+<guid isPermaLink="false">CVE-2026-123071</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le backend de console Xen de QEMU (xen_console). Lors du traitement de la fonction buffer_append(), une mauvaise calculation de la destination de memmove() peut intervenir si la taille du tampon dépasse le double de la limite max_capacity.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151083 — Lecture hors-limites dans le pilote natif MySQL de PHP (mysqlnd)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151083</link>
+<guid isPermaLink="false">CVE-2026-151083</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL, PHP&lt;/p&gt;&lt;p&gt;Le pilote natif MySQL de PHP (mysqlnd), utilisé par mysqli et PDO_MySQL, lit au-delà de la fin d'une trame de salutation du serveur ou d'une trame de définition de colonne. Un serveur MySQL malveillant ou compromis peut récupérer jusqu'à 11 octets de mémoire de pile ou de tas par connexion si le mot de passe ou son hachage est connu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure) fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-147386 — Dépassement d'entier dans Wasmtime Cranelift</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147386</link>
+<guid isPermaLink="false">CVE-2026-147386</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été trouvée dans le composant de génération de code Cranelift de Wasmtime, impliquant une vulnérabilité de dépassement dans les calculs de décalage de saut lors du traitement de code proche des limites extrêmes de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-150185 — Déni de service par état multioctet persistant dans PHP (ZTS)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150185</link>
+<guid isPermaLink="false">CVE-2026-150185</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Un état multioctet persistant dans l'échappement de shell peut bloquer les requêtes sur les constructions thread-safe (ZTS). Sur ces versions, un argument se terminant par un caractère multioctet incomplet, échappé après la sélection d'une locale multioctet, laisse l'état en attente, provoquant le blocage des requêtes suivantes sur le même thread.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions corrigées (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155243 — Vulnérabilité Use-after-free dans XML de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155243</link>
+<guid isPermaLink="false">CVE-2026-155243</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été détectée dans le traitement XML de Google Chrome. Elle permet à un attaquant distant d'exécuter du code arbitraire à l'intérieur du bac à sable à l'aide d'une page HTML manipulée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-149556 — Accès mémoire hors limites dans le périphérique SVGA de VMware</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149556</link>
+<guid isPermaLink="false">CVE-2026-149556</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'accès mémoire hors limites de type heap dans le périphérique SVGA affecte VMware ESX, Workstation et Fusion. Un acteur malveillant disposant de privilèges administratifs sur une machine virtuelle dotée de l'accélération 3D activée peut exploiter cette faille pour exécuter du code sur l'hôte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par VMware selon les versions indiquées dans l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-155252 — Dépassement d'entier dans Scroll de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155252</link>
+<guid isPermaLink="false">CVE-2026-155252</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Un dépassement d'entier dans le composant Scroll de Google Chrome antérieur à la version 159.0.8154.112 permettait de contourner la politique de même origine (web origin policy).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-123069 — Vulnérabilité Use-After-Free dans l'émulation KVM Xen de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123069</link>
+<guid isPermaLink="false">CVE-2026-123069</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de type use-after-free a été découverte dans l'émulation KVM Xen de QEMU. Les minuteurs par vCPU alloués conservent un pointeur CPUState obsolète lors de la destruction du vCPU, ce qui permet à un système invité de manipuler un minuteur pointant vers un objet X86CPU libéré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour fournies par Red Hat Enterprise Linux dès leur disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.4] CVE-2026-155136 — Divulgation de jeton d'accès dans le module BBOT gitlab_onprem</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155136</link>
+<guid isPermaLink="false">CVE-2026-155136</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Le module `gitlab_onprem` de BBOT envoie son jeton d'accès configuré à tout serveur web inclus dans le périmètre qui s'identifie comme étant GitLab. Le module traite un hôte comme une instance GitLab auto-hébergée lorsqu'une réponse transporte un en-tête `X-Gitlab-Meta`, puis interroge l'API de cet hôte avec le jeton dans un en-tête `Authorization`. Les versions antérieures à 2.7.2 présentent le même comportement dans le module `gitlab`, que `gitlab_onprem` a remplacé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 2.7.2 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-16043 — Accès mémoire hors limites dans le contrôleur xHCI sysbus de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16043</link>
+<guid isPermaLink="false">CVE-2026-16043</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans la variante sysbus du contrôleur xHCI de QEMU. L'index du registre d'interrupteurs n'est pas vérifié par rapport à la propriété numintrs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-155000 — Injection de lien et exécution de code dans l'intégration MongoDB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155000</link>
+<guid isPermaLink="false">CVE-2026-155000</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Un défaut de neutralisation des caractères spéciaux dans du texte fourni de l'extérieur permet à un point de terminaison distant de contrôler le contenu d'une notification d'éditeur de code, incluant l'intégration d'un lien cliquable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-145196 — Défaut de lecture hors limites dans l'analyseur NAL H.264 de GStreamer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145196</link>
+<guid isPermaLink="false">CVE-2026-145196</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans l'analyseur d'unités NAL H.264 de GStreamer. Des unités NAL de préfixe ou d'extension de tranche sous-dimensionnées peuvent provoquer un sous-dépassement d'entier suivi d'une lecture hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.8] CVE-2026-18204 — Divulgation d'informations dans l'émulation usb-ccid de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18204</link>
+<guid isPermaLink="false">CVE-2026-18204</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Un défaut a été découvert dans l'émulation du lecteur de carte à puce CCID (usb-ccid) de QEMU. Une mauvaise gestion des curseurs dans les tampons d'entrée peut mener à une lecture hors limites et à une divulgation d'informations du tas de l'hôte vers l'invité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.2] CVE-2026-63109 — Fuite de mémoire tas QEMU dans le périphérique virtio-gpu</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63109</link>
+<guid isPermaLink="false">CVE-2026-63109</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le périphérique virtio-gpu de QEMU. Le chemin d'analyse blob valide que l'offset + stride * height se trouve dans blob_size mais ne vérifie pas que stride est au moins égal à width * bytes_per_pixel, ce qui permet à un invité de définir un stride très petit avec une largeur importante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-145197 — Race condition dans le serveur RTSP de GStreamer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145197</link>
+<guid isPermaLink="false">CVE-2026-145197</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type race condition a été identifiée dans le serveur RTSP de GStreamer entre la gestion des requêtes SETUP/RECORD et la suppression simultanée (TEARDOWN) de la même session. Cela peut libérer des données de session multimédia alors qu'elles sont encore en cours d'utilisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-155247 — Vulnérabilité d'utilisation après libération (UAF) dans Prerender de Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155247</link>
+<guid isPermaLink="false">CVE-2026-155247</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type 'Use After Free' (utilisation après libération) dans le composant Prerender de Google Chrome permet à un attaquant distant d'exécuter du code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.8] CVE-2026-18054 — Divulgation d'informations dans l'émulation virtio-gpu de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18054</link>
+<guid isPermaLink="false">CVE-2026-18054</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Un défaut a été trouvé dans l'émulation du périphérique virtio-gpu de QEMU. Une requête de contrôle contenant moins de 24 octets peut laisser des données de commande partiellement initialisées et entraîner la fuite d'un pointeur de tas de l'hôte vers l'invité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-18410 — Déni de service dans le lecteur de carte à puce USB CCID de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18410</link>
+<guid isPermaLink="false">CVE-2026-18410</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le dispositif de lecteur de carte à puce USB CCID de QEMU. Un système invité peut envoyer des messages USB PC_to_RDR_XfrBlock plus rapidement que le backend de la carte asynchrone ne les traite, provoquant le remplissage du tampon circulaire et un plantage par assertion.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151112 — Divulgation de mémoire non initialisée dans le pilote PDO Firebird de PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151112</link>
+<guid isPermaLink="false">CVE-2026-151112</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Lors de la récupération d'une colonne BLOB, le pilote PDO Firebird alloue une chaîne de la longueur annoncée par le serveur sans la nettoyer. Si la lecture échoue ou si moins d'octets sont reçus, la valeur renvoyée contient de la mémoire de tas non initialisée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-153824 — Contournement de liaison de canal dans Eclipse Vert.x PostgreSQL Client</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153824</link>
+<guid isPermaLink="false">CVE-2026-153824</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Dans Eclipse Vert.x, l'option ChannelBinding.REQUIRE n'est pas appliquée en dehors du chemin d'authentification SCRAM dans le client PostgreSQL. Un attaquant en position d'homme du milieu (MitM) peut exploiter cette faille pour usurper l'identité du serveur PostgreSQL et obtenir le mot de passe en clair ou une réponse MD5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151055 — Déni de service par récursion WSDL dans l'extension SOAP de PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151055</link>
+<guid isPermaLink="false">CVE-2026-151055</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;L'extension SOAP accepte une déclaration xsd:attribute de niveau supérieur avec une référence 'ref' pointant sur elle-même dans le schéma d'un document WSDL. La résolution de cette référence provoque une récursion infinie qui épuise la pile native et termine brutalement le processus PHP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145199 — Récursion non contrôlée dans GStreamer (analyse de chaînes et métadonnées FLV)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145199</link>
+<guid isPermaLink="false">CVE-2026-145199</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une récursion non contrôlée dans l'analyse des chaînes caps/value ainsi que dans l'analyse des métadonnées FLV AMF peut conduire à un épuisement de pile (stack exhaustion) dans GStreamer.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-154331 — Conflit d'interprétation dans l'analyse des en-têtes multipart de Python</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154331</link>
+<guid isPermaLink="false">CVE-2026-154331</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;La fonction parse_options_header (et _parseparam) compte mal les guillemets lors de la division des paramètres d'en-tête sur le point-virgule. Cela entraîne un conflit d'interprétation (CWE-436) entre le composant d'inspection et l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-155242 — Libération de mémoire après utilisation dans FileAPI de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155242</link>
+<guid isPermaLink="false">CVE-2026-155242</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été identifiée dans le composant FileAPI de Google Chrome, permettant à un attaquant distant d'exécuter du code arbitraire en dehors du bac à sable (sandbox) au moyen d'une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-17516 — Écriture hors-limites de tas dans l'émulation du périphérique VGA standard de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-17516</link>
+<guid isPermaLink="false">CVE-2026-17516</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans l'émulation du périphérique VGA standard de QEMU. En alternant les modes graphiques et textuels, un système invité peut contourner la réallocation du tampon, entraînant une écriture hors-limites de tas lors de l'utilisation du défilement horizontal PEL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour fournies par Red Hat Enterprise Linux dès leur disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-150580 — Compression de certificat TLS activée par défaut dans Apache Traffic Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150580</link>
+<guid isPermaLink="false">CVE-2026-150580</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;Apache Traffic Server compilé avec OpenSSL 3.2 ou version ultérieure négocie la compression de certificat TLS avec les origines et les clients mTLS, même lorsque les paramètres de l'algorithme sont désactivés. Cette faille concerne Apache Traffic Server des versions 10.2.0 à 10.2.1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Apache Traffic Server vers la version 10.2.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145198 — Déni de service dans la gestion des politiques de sécurité MIKEY de GStreamer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145198</link>
+<guid isPermaLink="false">CVE-2026-145198</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le traitement des politiques de sécurité MIKEY de GStreamer au sein des attributs de gestion des clés SDP. Des données MIKEY contrefaites contenant des paramètres de politique de sécurité de longueur nulle peuvent provoquer un déréférencement de pointeur NULL lors de la conversion du message. Un attaquant distant peut provoquer un déni de service en faisant planté les applications traitant du contenu SDP ou MIKEY non sécurisé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-66899 — Utilisation de mémoire après libération inter-thread dans virtio-balloon de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66899</link>
+<guid isPermaLink="false">CVE-2026-66899</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le dispositif virtio-balloon de QEMU lorsqu'un invité déclenche un débranchement à chaud (hot-unplug) PCIe pendant que la fonction d'assistance de libération de pages s'exécute sur un IOThread. La suppression asynchrone ne bloque pas la fin du rappel en cours, entraînant une corruption et une utilisation de mémoire après libération inter-thread.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.2] CVE-2026-63318 — Contournement de vérification en lecture seule dans 9pfs de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63318</link>
+<guid isPermaLink="false">CVE-2026-63318</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le système de fichiers 9pfs filesystem passthrough de QEMU. La vérification de lecture seule teste l'octet brut du mode d'ouverture 9P par rapport aux constantes Linux O_TRUNC/O_APPEND, mais 9P2000.u utilise des valeurs de fanions différentes, ce qui fait que la vérification au niveau du bit réussit toujours.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-155244 — Défaut d'autorisation dans les téléchargements de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155244</link>
+<guid isPermaLink="false">CVE-2026-155244</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'autorisation incorrecte existe dans le composant de téléchargement (Downloads) de Google Chrome. Elle permet d'accéder à des données situées sur d'autres origines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-154863 — Path traversal dans Wazuh core configuration</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154863</link>
+<guid isPermaLink="false">CVE-2026-154863</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été découverte dans les versions de Wazuh jusqu'à la version 4.14.10 au niveau de plusieurs fonctions du fichier framework/wazuh/core/configuration.py. Une manipulation de l'argument group_id conduit à un contournement de répertoire (path traversal). L'attaque peut être initiée à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Wazuh vers la version 4.14.11 ou appliquer le correctif associé (patch c710e6a80eb5b53f925c76242961c5f0e5bf3977).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-155251 — Exécution concurrente avec synchronisation incorrecte dans Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155251</link>
+<guid isPermaLink="false">CVE-2026-155251</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une exécution concurrente utilisant une ressource partagée avec une synchronisation incorrecte dans les interstitiels de Google Chrome permet à un attaquant distant d'obtenir des données inter-origines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.2] CVE-2026-18237 — Dépassement de tampon tas dans le chemin virtio-net de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18237</link>
+<guid isPermaLink="false">CVE-2026-18237</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le chemin Receive Segment Coalescing (RSC) de virtio-net dans QEMU. Un traitement incorrect des octets de remplissage (padding) lors de la copie de paquets conduit à un dépassement de tampon de tas lors d'un appel memmove().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-155255 — Exécution de code dans TrustedWebActivities de Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155255</link>
+<guid isPermaLink="false">CVE-2026-155255</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une transformation de données non équivalente dans TrustedWebActivities de Google Chrome sur Android, antérieur à la version 159.0.8154.112, permet à un attaquant local d'exécuter potentiellement du code arbitraire hors du bac à sable via une application co-installée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-154890 — Élévation de privilèges dans Kubernetes OLMv0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154890</link>
+<guid isPermaLink="false">CVE-2026-154890</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille d'élévation de privilèges a été identifiée dans l'agrégation de rôles d'Operator Lifecycle Manager v0 (OLMv0) utilisé par OpenShift Data Foundation. OLMv0 agrège automatiquement les permissions pour les ressources personnalisées dans les rôles Kubernetes par défaut, permettant à un utilisateur doté d'un rôle affecté via un RoleBinding de namespace de déclencher des actions privilégiées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-16288 — Contournement de sécurité dans le périphérique uefi-vars de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16288</link>
+<guid isPermaLink="false">CVE-2026-16288</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été trouvée dans le périphérique uefi-vars de QEMU, où la fonction uefi_vars_check_secure_boot() ne protège pas SetupMode en lecture seule. Un système invité peut réactiver le mode configuration et contourner la vérification PKCS7.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-151056 — Déni de service par références de groupes WSDL sans limite de profondeur</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151056</link>
+<guid isPermaLink="false">CVE-2026-151056</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;L'extension SOAP suit les références xsd:group et xsd:attributeGroup dans les schémas WSDL sans limite de profondeur. Un groupe circulaire ou une longue chaîne de références croisées épuise la pile native et termine le processus PHP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers la version corrigée (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieure).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.8] CVE-2026-132127 — Lecture hors limites dans l'émulation SCSI spapr-vscsi de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132127</link>
+<guid isPermaLink="false">CVE-2026-132127</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une valeur cdb_offset contrôlée par l'invité n'est pas vérifiée avant son utilisation dans vscsi_fetch_desc(). Un invité malveillant peut provoquer une lecture de tas hors limites sur l'adaptateur SCSI virtuel PAPR (machine pseries avec le périphérique spapr-vscsi).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-149565 — Injection de commande dans VMware vCenter Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149565</link>
+<guid isPermaLink="false">CVE-2026-149565</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contient une vulnérabilité d'injection de commande au niveau du flux de travail SMB. Un acteur malveillant disposant d'un accès en écriture au référentiel de sauvegarde basé sur des fichiers peut altérer les données de sauvegarde pour exécuter des commandes arbitraires sur vCenter.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour en installant la version corrigée (9.1.2.0100 ou 8.0 U3n selon la branche) ou consulter l'avis de l'éditeur pour les autres produits affectés.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-127014 — Corruption de mémoire et déni de service dans GStreamer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127014</link>
+<guid isPermaLink="false">CVE-2026-127014</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans GStreamer. En convaincant un utilisateur d'ouvrir, de lire ou de générer une vignette pour un fichier multimédia MOV ou MP4 spécialement conçu, un attaquant distant peut déclencher une vulnérabilité de confusion de types dans le démultiplexeur multimédia en raison de métadonnées de chiffrement conflictuelles.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-61402 — Déni de service dans la bibliothèque libvduse de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61402</link>
+<guid isPermaLink="false">CVE-2026-61402</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans la bibliothèque libvduse de QEMU. La fonction vduse_queue_enable() accepte la taille du vring sans la valider, ce qui provoque des écritures hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-132405 — Divulgation de mémoire dans macOS et iOS/iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132405</link>
+<guid isPermaLink="false">CVE-2026-132405</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'initialisation de la mémoire a été corrigé grâce à une gestion améliorée de la mémoire dans macOS et iOS/iPadOS. Le traitement d'un fichier vidéo malveillant peut entraîner la divulgation de la mémoire d'un processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers iPadOS 26.7.4, macOS Tahoe 26.7.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-155248 — Vulnérabilité d'utilisation après libération (UAF) dans FileSystem de Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155248</link>
+<guid isPermaLink="false">CVE-2026-155248</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type 'Use After Free' (utilisation après libération) dans le composant FileSystem de Google Chrome permet à un attaquant distant d'exécuter du code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-127225 — Intégration d'un secret HS256 statique dans l'application Android Govee Home</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127225</link>
+<guid isPermaLink="false">CVE-2026-127225</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android Govee Home intègre en dur la clé secrète HS256 utilisée pour signer les jetons de session acceptés par l'API cloud app2.govee.com. Des attaquants non authentifiés peuvent extraire ce secret du paquet de l'application pour forger des jetons de session valides pour n'importe quel compte, entraînant une compromission globale des données des utilisateurs (inventaires d'appareils, adresses e-mail, coordonnées GPS).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Govee a déployé un correctif côté serveur le 5 novembre 2026 pour rejeter les jetons forgés. Mettre à jour l'application mobile depuis le store officiel.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155245 — Vulnérabilité Use-After-Free dans Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155245</link>
+<guid isPermaLink="false">CVE-2026-155245</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Un problème de type Use-After-Free dans Paint au sein de Google Chrome permettait à un attaquant distant de lire de la mémoire à l'intérieur du bac à sable (sandbox) via une page HTML malveillante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-150690 — Confusion de type dans le cache partagé OPcache de PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150690</link>
+<guid isPermaLink="false">CVE-2026-150690</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une confusion de type dans le cache partagé OPcache peut provoquer le plantage des processus PHP. Un attaquant distant non authentifié peut augmenter le risque de plantage en envoyant des requêtes concurrentes lors du chargement de scripts non mis en cache.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-150728 — Fuite d'existence de chemin dans le gestionnaire de fichiers de session PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150728</link>
+<guid isPermaLink="false">CVE-2026-150728</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Lorsque session.use_strict_mode est activé, le gestionnaire de fichiers de session vérifie l'existence d'un ID de session avant d'en valider les caractères. Des séquences de traversée de répertoires permettent d'atteindre des chemins situés en dehors de session.save_path et de déterminer l'existence de fichiers ou dossiers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-150739 — Boucle non bornée dans DateTimeZone::getTransitions() de PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150739</link>
+<guid isPermaLink="false">CVE-2026-150739</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une boucle non bornée dans les fonctions DateTimeZone::getTransitions() et timezone_transitions_get() de PHP peut entraîner un déni de service. Cette vulnérabilité se produit lorsque des requêtes contrôlées par l'utilisateur transmettent un horodatage avec des règles d'heure d'été, provoquant une charge CPU élevée ou un épuisement de la mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PHP vers les versions corrigées (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-150240 — Injection de commandes OS dans l'agent Android de Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150240</link>
+<guid isPermaLink="false">CVE-2026-150240</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Les versions de Tapflow @tapflowio/android-agent antérieures à 0.35.0 contiennent une vulnérabilité d'injection de commandes OS dans le wrapper adb. Les valeurs reçues du relais sont validées de manière insuffisante et placées sans guillemets après adb shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow @tapflowio/android-agent vers la version 0.35.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-66022 — Utilisation de mémoire après libération dans le dispositif virtio-net de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66022</link>
+<guid isPermaLink="false">CVE-2026-66022</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été trouvée dans le dispositif virtio-net de QEMU en raison d'une mauvaise utilisation du verrou de protection, permettant à un invité de contourner la protection de réentrance DMA. Un invité malveillant peut exploiter cela pour déclencher des conditions d'utilisation de mémoire après libération (use-after-free).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-155002 — Neutralisation incorrecte de caractères dans l'URL de MongoDB Compass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155002</link>
+<guid isPermaLink="false">CVE-2026-155002</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;MongoDB Compass ne neutralise pas correctement les caractères de substitution spéciaux pouvant apparaître dans la partie hôte d'une URL de connexion avant sa reconstruction. Cela permet à un lien de connexion contrefait d'activer silencieusement des options de connexion qui contournent la politique de contrôle.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-155065 — Vulnérabilité XSS dans Cockpit via les noms de cookies HTTP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155065</link>
+<guid isPermaLink="false">CVE-2026-155065</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans Cockpit où le système ne nettoie ni n'échappe correctement les caractères spéciaux dans les noms de cookies HTTP fournis par le client. Un attaquant distant contrôlant un hôte frère sous le même nom de domaine peut tromper un utilisateur authentique en l'amenant à visiter un lien forgé pour injecter des noms de cookies malveillants dans le contexte de session de la victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-155256 — Fausse représentation d'interface dans l'animation de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155256</link>
+<guid isPermaLink="false">CVE-2026-155256</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une fausse représentation de l'interface utilisateur dans l'animation de Google Chrome permet à un attaquant distant de réaliser de l'usurpation d'éléments d'interface. L'attaque nécessite des techniques d'ingénierie sociale via une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-74910 — Exécution de code à distance dans RackTables</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74910</link>
+<guid isPermaLink="false">CVE-2026-74910</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MariaDB&lt;/p&gt;&lt;p&gt;Une exécution de code à distance non authentifiée est possible dans RackTables en raison d'une combinaison de deux faiblesses dans le programme d'installation. La fonction init_config() stocke les paramètres de connexion MySQL/MariaDB sans les échapper et n'vérifie pas si le fichier de configuration possède déjà du contenu, permettant l'injection de code PHP et l'écrasement du fichier.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63110 — Déni de service par dépassement de tampon dans libvhost-user de QEMU</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63110</link>
+<guid isPermaLink="false">CVE-2026-63110</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été trouvée dans la bibliothèque libvhost-user de QEMU. La fonction vu_check_queue_inflights() présente des discordances de prédicats et une utilisation de last_batch_head sans vérification des limites, pouvant mener à un dépassement de tampon de tas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-141223 — Contournement de chemin dans RARLAB UnRAR et RAR pour Unix</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141223</link>
+<guid isPermaLink="false">CVE-2026-141223</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS&lt;/p&gt;&lt;p&gt;Une limitation incorrecte d'un chemin d'accès dans le code de conversion des noms de fichier (unicode.cpp) de RARLAB UnRAR et RAR pour Unix permet à un attaquant de créer un fichier hors du répertoire d'extraction ou de copier un fichier lisible lors de l'extraction d'une archive RAR5 contrefaite.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour UnRAR / RAR vers la version 7.30 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2021-25632 — Contournement de liste noire dans LibreOffice sur macOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-25632</link>
+<guid isPermaLink="false">CVE-2021-25632</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS&lt;/p&gt;&lt;p&gt;LibreOffice possède une fonctionnalité où les hyperliens dans un document peuvent être activés par CTRL+clic, et sous macOS le lien peut être transmis à l'utilitaire système 'open'. La liste noire utilisée pour bloquer le passage d'extensions exécutables à 'open' ne comprenait pas l'extension .fileloc dans certaines versions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour LibreOffice vers la version 7.0.6, 7.1.3 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-150691 — Corruption de mémoire JIT dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150691</link>
+<guid isPermaLink="false">CVE-2026-150691</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une corruption de mémoire liée au JIT d'OPcache peut survenir si un processus est interrompu pendant la compilation. Les autres processus PHP partageant l'instance OPcache utilisent alors des pointeurs obsolètes, ce qui peut provoquer des plantages ou une corruption de mémoire menant potentiellement à une exécution de code à distance. Cette vulnérabilité nécessite que le JIT soit activé et ne peut pas être déclenchée directement par un attaquant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP vers les versions corrigées (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 ou supérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-150630 — Corruption de mémoire et exécution de code dans le module PHP pour Apache</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150630</link>
+<guid isPermaLink="false">CVE-2026-150630</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une vulnérabilité de corruption de mémoire affecte PHP lorsqu'il fonctionne en tant que module Apache (apache2handler). Lorsqu'un script inclus via virtual() ou SSI est interrompu (erreur fatale, temps d'exécution dépassé ou déconnexion client), le script principal continue son exécution alors que les variables partagées et la pile sont dans un état invalide. PHP-FPM et PHP-CGI ne sont pas affectés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de l'éditeur et appliquer la version de correctif appropriée (8.2.37, 8.3.38, 8.4.29, 8.5.14 ou 8.6.1).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-128988 — Contournement d'échappement de shell avec les jeux de caractères hérités dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128988</link>
+<guid isPermaLink="false">CVE-2026-128988</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Les fonctions escapeshellcmd(), escapeshellarg() ainsi que l'échappement du cinquième argument de mail() copient les octets de caractères multiboctets selon la locale LC_CTYPE sans vérifier les métacaractères de shell, en supposant que le shell utilise le même jeu de caractères. Avec des jeux de caractères dont les octets de fin incluent l'ASCII (tels que GBK, GB18030, Big5 ou Shift_JIS), un attaquant contrôlant des données ainsi échappées peut injecter des métacaractères non échappés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP vers les versions corrigées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-151070 — Contournement d'échappement de chaîne MySQL avec le charset gb18030 dans PHP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151070</link>
+<guid isPermaLink="false">CVE-2026-151070</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MySQL, PHP&lt;/p&gt;&lt;p&gt;Un contournement de l'échappement de chaînes de caractères MySQL utilisant le jeu de caractères gb18030 peut conduire à une injection SQL dans PHP. Le pilote natif MySQL (mysqlnd) n'échappe pas correctement un octet de tête gb18030 lorsqu'il n'est pas suivi d'un caractère de continuation valide, permettant à un attaquant de terminer prématurément un littéral de chaîne et d'injecter des commandes SQL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-143945 — Corruption de mémoire dans l'analyseur JSON de Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143945</link>
+<guid isPermaLink="false">CVE-2026-143945</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type libération de mémoire après utilisation (use-after-free) a été découverte dans le moteur JavaScript V8 intégré à Node.js lors du traitement de documents JSON malformés et profondément imbriqués. Lorsqu'un tel document est rejeté par la méthode JSON.parse(), les blocs de gestion (HandleScopes) sont fermés dans le désordre, corrompant la mémoire du processus tout en levant une exception SyntaxError. Un attaquant distant non authentifié peut exploiter cette faille en envoyant du contenu JSON malformé pour provoquer un déni de service ou une exécution de code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour Node.js.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-151113 — Utilisation de mémoire après libération (Use-After-Free) dans le module Apache de PHP lors de redirections internes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151113</link>
+<guid isPermaLink="false">CVE-2026-151113</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Lorsque PHP s'exécute en tant que module Apache (apache2handler), il peut démarrer et arrêter une seconde requête PHP si Apache redirige en interne une requête que PHP est encore en train de traiter. Cet arrêt imbriqué libère de la mémoire et un état de requête que la première requête continue d'utiliser. PHP-FPM et PHP-CGI ne sont pas affectés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et mettre à jour PHP vers les versions corrigées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-152654 — Contournement d'authentification dans SonicWall SMA 1000 Series</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152654</link>
+<guid isPermaLink="false">CVE-2026-152654</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; SonicOS&lt;/p&gt;&lt;p&gt;La console de gestion REST API des équipements SonicWall SMA 1000 Series exécutant le micrologiciel 12.4.x présente une vulnérabilité de contournement d'authentification. Un attaquant distant non authentifié et capable d'atteindre l'interface de gestion peut lire la configuration et modifier des paramètres de sécurité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par l'éditeur via son bulletin de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-154578 — Rhacm2/volsync-rhel9: volsync: olmv0 rbac aggregation authorization review and hardening</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154578</link>
+<guid isPermaLink="false">CVE-2026-154578</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;This issue tracks authorization boundaries and hardening opportunities related to OLMv0 RBAC aggregation in backube/volsync. Both owned CRDs are Namespaced and OLM-aggregation tenant-reachable, but every effect of a tenant-created ReplicationSource/ReplicationDestination is pinned to the CR's own namespace by deliberate, consistently applied same-namespace controls, so the CVE-2026-133354 escalation path has no ungated elevated target here. Two gated primitives remain and are recorded as low-severity findings: an unconditional copy of operator-namespace registry pull secrets into the requesting tenant's namespace (active only when deployed with --mover-image-pull-secrets, non-default, plausibly set in downstream builds), and the per-CR mover ServiceAccount in tenant namespaces granted use of a loose-but-host-denying SCC (active only in admin-annotated namespaces).
+
+Although there is no evidence of an additional exploitable path for the findings reviewed in this record, the engineering team must double-check the shipped implementation, supported installation modes, and tenant-controlled inputs. Preserve or strengthen the documented authorization boundaries.
+
+Related issue and scope: CVE-2026-141515 (existing flaw 475f070d-f627-4d88-bf5a-58c96e4cf70e) already tracks a confirmed VolSync volume-populator prime-PVC forgery and cross-namespace PersistentVolume hijack. Its tenant PVC input path is separate from the audit notes reviewed here. CVE-2026-18874 (flaw 0354d1d5-ce8f-46fc-a81b-b8db09a3a6d5) concerns YAML injection in the separate volsync-addon-controller, which is excluded from this record's affect mapping. The absence of additional exploitability evidence for this record must not be read as a claim that VolSync has no known exploitable issues.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63321 — Qemu-kvm: virtio-net: rsc receive path reads past short raw frame</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63321</link>
+<guid isPermaLink="false">CVE-2026-63321</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's virtio-net RSC receive path. The length check uses host_hdr_len but the subsequent Ethernet header dereference uses guest_hdr_len. When RSC is enabled with a network backend that supplies raw Ethernet frames, a short frame can pass the length check but cause an out-of-bounds read at the guest header offset.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-58581 — Qemu-kvm: uefi-vars: short varcheckpolicy register request causes heap out-of-bounds read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58581</link>
+<guid isPermaLink="false">CVE-2026-58581</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's uefi-vars device. The VarCheckPolicy REGISTER handler reads the variable_policy_entry size field before verifying that the request buffer is large enough to contain the fixed header, resulting in a heap out-of-bounds read.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-153332 — @kubernetes/client-node: legacy gcp and azure auth providers bypass ExecCredentialPluginPolicy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153332</link>
+<guid isPermaLink="false">CVE-2026-153332</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;A security issue was discovered in @kubernetes/client-node version 2.0.2 where the legacy gcp and azure kubeconfig auth-provider authenticators bypass the opt-in, defense-in-depth ExecCredentialPluginPolicy (DenyAll or Allowlist). Kubeconfigs are normally trusted executable input, and default configurations (AllowAll) are unaffected. However, KubeConfig.setExecCredentialPluginPolicy() and KubeConfig.loadExecCredentialPluginPolicyFromKuberc() only apply the policy to exec credential plugins, while AzureAuth and GoogleCloudPlatformAuth are registered ahead of ExecAuth and execute cmd-path and cmd-args via Node's child_process.execSync (through a shell) without consulting the policy whenever an access token is missing or expired. A low-privileged user permitted to supply a crafted local kubeconfig to an application that enabled DenyAll or Allowlist may still be able to execute arbitrary local commands as the application process. Versions 2.0.1 and earlier did not include ExecCredentialPluginPolicy. This issue is fixed in 2.0.3 by removing the deprecated gcp and azure authenticators.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-154626 — Shim: shim 16.1: ignored startimage uninstall error causes signed-chain boot uaf</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154626</link>
+<guid isPermaLink="false">CVE-2026-154626</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in shim. shim_start_image() may free loaded-image protocol structures even when uninstalling those protocols fails, leaving dangling protocol pointers and a use-after-free condition in the boot path.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63320 — Qemu-kvm: virtio-net: receive_filter reads past short network frames</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63320</link>
+<guid isPermaLink="false">CVE-2026-63320</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's virtio-net receive filter. When promiscuous mode is disabled, receive_filter() reads Ethernet and VLAN header fields at fixed offsets without checking that the received packet is long enough. A short frame from the network backend can cause a heap out-of-bounds read.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-63322 — Qemu-kvm: qxl: use-after-free in vm_change_state_handler on device hot-unplug</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63322</link>
+<guid isPermaLink="false">CVE-2026-63322</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's QXL display device. The vm_change_state handler and bottom halves registered during device realization are never unregistered or deleted on hot-unplug. After a secondary QXL device is hot-unplugged, the dangling handler dereferences freed memory on the next VM state change.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-61403 — Qemu-kvm: xen_xenstore: partial request header can overflow host heap buffer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61403</link>
+<guid isPermaLink="false">CVE-2026-61403</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's KVM Xen XenStore ring emulation. When a XenStore request header is only partially received, the get_req() function copies XENSTORE_HEADER_SIZE bytes instead of only the remaining bytes. This can cause an unsigned integer underflow in the subsequent length computation, leading to a heap buffer overflow.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-58582 — Qemu-kvm: uefi-vars: non-nul policy name causes heap out-of-bounds read in print_policy_entry</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58582</link>
+<guid isPermaLink="false">CVE-2026-58582</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's uefi-vars device. The print_policy_entry() debug function uses an unbounded while loop to print a variable policy name, but policy names are explicitly allowed to be non-NUL-terminated. A registered policy with a non-NUL-terminated name causes a heap out-of-bounds read during subsequent variable operations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-66021 — Qemu-kvm: virtio-gpu: oob access in blob resource creation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66021</link>
+<guid isPermaLink="false">CVE-2026-66021</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in QEMU's virtio-gpu blob resource creation. The guest-controlled blob_size is stored without validation against the total iov backing size, and an integer overflow in the scanout offset computation can bypass bounds checks. This can lead to out-of-bounds memory access during display operations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-153288 — Improper state validation in History in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153288</link>
+<guid isPermaLink="false">CVE-2026-153288</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Improper state validation in History in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153311 — Information leak in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted HTML page.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153311</link>
+<guid isPermaLink="false">CVE-2026-153311</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Information leak in Paint in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146155 — ntfs: validate and reserve bad clusters at mount</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146155</link>
+<guid isPermaLink="false">CVE-2026-146155</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ntfs: validate and reserve bad clusters at mount
+
+The cluster allocator only consults $Bitmap and never loads
+$BadClus:$Bad. A free bitmap bit for a known bad cluster can therefore
+place that cluster in the free-space cache and make it available for
+new file allocations.
+
+Load the named nonresident $Bad stream and map every attribute extent
+before validating full-volume coverage and identity mappings for bad
+runs. Reserve only free bits in $Bitmap on writable mounts and flush
+the corrections before the initial free-space scan. Keep bad-cluster
+counts diagnostic so reservations are accounted for exactly once.
+
+Force read-only mounts with repair advice when $Bad cannot be loaded
+or validated, and prevent read-write remounts after such errors. Leave
+the bitmap unchanged on read-only mounts and fail mounts on memory
+allocation failure. Suppress errors=panic while loading $BadClus so
+damaged metadata can fall back to read-only.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-151446 — Postgrex accepts AuthenticationOk without the SCRAM server signature when channel binding is required</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151446</link>
+<guid isPermaLink="false">CVE-2026-151446</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Missing Critical Step in Authentication vulnerability in elixir-ecto postgrex allows an attacker in the network path to impersonate a PostgreSQL server to a client that sets channel_binding: :require.
+
+When the server sends AuthenticationOk, Postgrex.Protocol.auth_recv/3 in lib/postgrex/protocol.ex checks only that the client selected SCRAM-SHA-256-PLUS. It does not check that the server sent AuthenticationSASLFinal and that Postgrex.SCRAM.verify_server/3 accepted the server signature. A server that answers the client final message with AuthenticationOk completes the handshake without proof that it knows the password verifier or the channel binding data. The client then sends its queries to that server and accepts the results. An application is affected when it relies on channel binding to authenticate the server, for example with ssl: [verify: :verify_none].
+
+This issue affects postgrex: from 0.23.0 before 0.23.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-154193 — Cryptsetup: cryptsetup: forged luks2 hw-opal segment discloses the volume key to the drive</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154193</link>
+<guid isPermaLink="false">CVE-2026-154193</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;A flaw was found in cryptsetup. An attacker with write access to an unmounted encrypted volume header can insert a forged hardware encryption segment. When an authorized user subsequently unlocks the volume, cryptsetup improperly validates the segment attributes and transmits the volume encryption key to the storage drive interface. This allows an attacker with access to the host-device interface, such as compromised storage backend firmware or a malicious host system, to obtain the encryption key and compromise protected data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153265 — Débordement de mémoire tampon dans V8 pour Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153265</link>
+<guid isPermaLink="false">CVE-2026-153265</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Un débordement de mémoire tampon (buffer overflow) a été identifié dans le moteur V8 de Google Chrome antérieur à la version 159.0.8154.107. La faille peut être exploitée à distance en incitant l'utilisateur à visiter une page Web piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145935 — USB: cdc-acm: fix NULL-deref on hangup</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145935</link>
+<guid isPermaLink="false">CVE-2026-145935</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+USB: cdc-acm: fix NULL-deref on hangup
+
+Make sure to take a reference to the port tty when processing carrier
+detect changes to avoid dereferencing a NULL pointer when the port is
+being hung up.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145982 — bpf: Add the symbol of a prog before its id</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145982</link>
+<guid isPermaLink="false">CVE-2026-145982</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Add the symbol of a prog before its id
+
+A prog can be taken by its id and run before bpf_prog_kallsyms_add().
+bpf_throw() does not find the main prog and oopses:
+
+  KASAN: null-ptr-deref in range [0x0000000000000568-0x000000000000056f]
+  RIP: 0010:bpf_throw+0x129/0x220
+
+The exception table is found by the same symbol.
+
+Add the symbol first. bpf_prog_free() removes it when there is no id.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153313 — Incorrect authorization in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted HTML page.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153313</link>
+<guid isPermaLink="false">CVE-2026-153313</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Incorrect authorization in Media in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to obtain cross-origin data via a crafted HTML page. (Chromium security severity: High)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146127 — btrfs: zoned: don't treat a negative zone reservation as free zones</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146127</link>
+<guid isPermaLink="false">CVE-2026-146127</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+btrfs: zoned: don't treat a negative zone reservation as free zones
+
+reserved_active_zones goes negative when more metadata and system block
+groups are active than were reserved. btrfs_can_activate_zone() then
+reports a free active zone for data even when none is left, so the
+allocator neither finishes a zone nor waits for one. find_free_extent()
+fails with -ENOSPC on a device with plenty of space and cow_file_range()
+drops the dirty range; only the next fsync() or syncfs() reports it.
+
+A negative reservation holds nothing back. Treat it as zero for data
+block groups.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153188 — Exécution de code à distance dans CSS de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153188</link>
+<guid isPermaLink="false">CVE-2026-153188</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type réutilisation de mémoire après libération (Use after free) a été identifiée dans le composant CSS de Google Chrome. Elle concerne toutes les versions antérieures à 159.0.8154.107. Un attaquant peut l'exploiter en incitant un utilisateur à consulter une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153278 — Exécution de code à distance dans WebCodecs de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153278</link>
+<guid isPermaLink="false">CVE-2026-153278</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type réutilisation de mémoire après libération (Use after free) réside dans le composant WebCodecs de Google Chrome. Elle affecte les versions du navigateur antérieures à 159.0.8154.107. L'exploitation nécessite la visite d'une page HTML malveillante par un utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146154 — xfrm: keep the mode module pinned until destroy_state returns</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146154</link>
+<guid isPermaLink="false">CVE-2026-146154</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+xfrm: keep the mode module pinned until destroy_state returns
+
+An IPTFS state keeps its mode module referenced while mode_data exists.
+However, iptfs_destroy_state() drops that reference before returning to
+xfrm_state_gc_destroy(), which has no reference covering the callback's
+return path.
+
+With CONFIG_XFRM_IPTFS=m and module unloading enabled, deleting the last
+IPTFS SA can overlap with ordinary module removal in this order:
+
+  XFRM GC worker                      rmmod xfrm_iptfs
+  iptfs_destroy_state()
+    free mode_data
+    module_put(owner)
+    &amp;lt;preempted&amp;gt;
+                                      delete_module()
+                                        xfrm_iptfs_fini()
+                                          unregister mode callbacks
+                                        free_module()
+    resume in freed module text
+
+An unload started after the put can finish before the callback resumes.
+GC invokes the callback outside an RCU read-side critical section, after
+its grace period. The RCU waits in mode unregistration and module
+freeing therefore do not protect the callback. The GC mutex only
+serializes GC with device state flushes. Resuming the callback can cause
+an instruction-fetch fault in the freed module text.
+
+The Oops below was observed on an earlier kernel with scheduling probes
+holding the worker in module_put() after the decrement until ordinary
+rmmod completed. The fixture created and deleted the SA over
+NETLINK_XFRM.
+
+Take an additional reference to the already pinned owner before calling
+destroy_state(), and release it in XFRM core after the callback returns.
+Cache the owner before the call so releasing the extra reference does
+not need to access the callback table after the callback has finished.
+
+Oops report as below:
+    BUG: unable to handle page fault for address: ffffffffc0407455
+    #PF: supervisor instruction fetch in kernel mode
+    #PF: error_code(0x0010) - not-present page
+    PGD 80a9067 P4D 80a9067 PUD 80ab067 PMD 0
+    Oops: Oops: 0010 [#1] SMP KASAN NOPTI
+    CPU: 3 UID: 0 PID: 53 Comm: kworker/3:1 Not tainted 7.2.0-rc5-pmb-xfrm-functional-v1+ #11 PREEMPT(lazy)
+    Hardware name: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+    Workqueue: events xfrm_state_gc_task
+    RIP: 0010:0xffffffffc0407455
+    Code: Unable to access opcode bytes at 0xffffffffc040742b.
+    RSP: 0018:ffff8881013e7aa0 EFLAGS: 00010282
+    RAX: 0000000000000000 RBX: ffffffffc02199c0 RCX: ffffffff816fc84e
+    RDX: ffff8881013c0000 RSI: 0000000000000000 RDI: ffffffff86338344
+    RBP: ffff8881013e7ba8 R08: 0000000000000001 R09: 0000000000000001
+    R10: ffffffff893e0257 R11: ffff8881013c0000 R12: ffff888107e9ec00
+    R13: ffff888102b07980 R14: ffff888107412ec0 R15: ffff8881013e7ae0
+    FS:  0000000000000000(0000) GS:ffff8881fd929000(0000) knlGS:0000000000000000
+    CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+    CR2: ffffffffc040742b CR3: 00000000080a6006 CR4: 0000000000770ef0
+    PKRU: 55555554
+    Call Trace:
+     &amp;lt;TASK&amp;gt;
+     ? pmbd_gate_maybe+0x47/0x60
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? lock_is_held_type+0x8f/0x100
+     xfrm_state_gc_task+0x17e/0x790
+     ? lock_acquire+0x17b/0x2f0
+     ? __pfx_xfrm_state_gc_task+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? lock_release+0xc8/0x280
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     process_one_work+0x908/0x19c0
+     ? __pfx_process_one_work+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? lock_is_held_type+0x8f/0x100
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     worker_thread+0x65c/0xe40
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __kthread_parkme+0x175/0x220
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __pfx_worker_thread+0x10/0x10
+     kthread+0x34f/0x460
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __pfx_kthread+0x10/0x10
+     ret_f
+---truncated---&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-153253 — Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbit…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153253</link>
+<guid isPermaLink="false">CVE-2026-153253</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Race condition in V8 in Google Chrome prior to 159.0.8154.107 allowed a remote attacker who had compromised the renderer process to potentially execute arbitrary code outside the sandbox via a crafted HTML page. (Chromium security severity: Medium)&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145941 — sched/core: Do not touch SMT siblings that have not joined the core yet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145941</link>
+<guid isPermaLink="false">CVE-2026-145941</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+sched/core: Do not touch SMT siblings that have not joined the core yet
+
+When a CPU comes online, it is added to cpu_smt_mask() of its siblings
+before sched_core_cpu_starting() sets its rq-&amp;gt;core to the core leader.
+For example, on x86, ap_starting() calls set_cpu_sibling_map() first,
+and calls notify_cpu_starting() after that. This order is intended.
+
+Before sched_core_cpu_starting() runs, rq-&amp;gt;core of the new CPU still
+points to its own rq. But rq-&amp;gt;core_enabled of the new CPU is already
+set. __sched_core_flip() sets it for all possible CPUs, also for
+offline CPUs, and CPU offline does not clear it. So __rq_lockp() of the
+new CPU returns its own rq-&amp;gt;__lock. It does not return the core wide
+lock.
+
+If a sibling CPU runs pick_next_task() for SCHED_CORE at this time, it
+checks all CPUs in cpu_smt_mask(). It calls update_rq_clock() and
+pick_task() for the rq of the new CPU. But it holds only its own core
+lock, not the lock of the new CPU. Then lockdep shows this warning in
+update_rq_clock().
+
+  debug_locks &amp;amp;&amp;amp; !(lock_is_held(&amp;amp;(__rq_lockp(rq))-&amp;gt;dep_map) != 0)
+  WARNING: kernel/sched/sched.h:1666 at update_rq_clock+0x40a/0xd20 kernel/sched/core.c:875, CPU#0: syz-executor251/5712
+  Call Trace:
+   &amp;lt;TASK&amp;gt;
+   pick_next_task kernel/sched/core.c:6375 [inline]
+   __schedule+0x1c69/0x6920 kernel/sched/core.c:7199
+   preempt_schedule_irq+0x4e/0x90 kernel/sched/core.c:7606
+
+The next loops in pick_next_task() also change rq_i-&amp;gt;core_pick of this
+rq, and can call resched_curr() for it, without its lock.
+resched_curr() has the same lockdep_assert_rq_held() check.
+__sched_core_account_forceidle() also checks all CPUs in the same mask.
+
+CPU offline does not have this problem. remove_siblinginfo() and
+sched_core_cpu_dying() both run in take_cpu_down() under stop_machine.
+So no sibling CPU can be in pick_next_task() at that time.
+
+Fix this. In these loops, skip a sibling CPU if its rq-&amp;gt;core is
+different from our rq-&amp;gt;core. At run time, rq-&amp;gt;core of a CPU is changed
+by sched_core_cpu_starting(), sched_core_cpu_deactivate() and
+sched_core_cpu_dying(). The first two hold sched_core_lock(), and
+sched_core_lock() takes the rq locks of all CPUs in the SMT mask. The
+last one runs under stop_machine, as written above. So while we hold
+our core lock, the result of this check does not change. A CPU that is
+not in the core yet will pick its own tasks. The comment in the
+reschedule loop of pick_next_task() already expects this case.
+
+I tested this with the syzbot C reproducer in QEMU. The two vCPUs were
+SMT siblings (-smp 2,sockets=1,cores=1,threads=2). Without this patch,
+the warning came after about 100 seconds. Just before the warning, a
+debug print showed that the loop on CPU 0 saw CPU 1 with rq-&amp;gt;core
+pointing to CPU 1 itself, and cpu_online() was false for CPU 1. With
+this patch, the same state still happened, but there was no warning
+in more than 2 hours.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153217 — Exécution de code à distance dans DOMStorage de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153217</link>
+<guid isPermaLink="false">CVE-2026-153217</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type réutilisation de mémoire après libération (Use after free) touche le composant DOMStorage de Google Chrome. Elle est présente dans les versions antérieures à 159.0.8154.107. Elle permet une attaque à distance lors du chargement d'une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-146238 — KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146238</link>
+<guid isPermaLink="false">CVE-2026-146238</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KVM: x86/mmu: Flush TLBs if child SPTE is zapped when splitting a huge SPTE
+
+Queue a TLB flush when eagerly splitting a huge SPTE and adding a child
+SPTE to the rmap fails due to hitting the recycle threshold.  If adding to
+the rmap fails, __rmap_add() zaps the entire list of rmaps, including the
+recently-added child SPTE.  Eliding the flush in that case is unsafe as the
+huge SPTE is still PRESENT, after the TLB flush  performed by __rmap_add(),
+i.e. can be (re)cached by running vCPUs.
+
+Push the TLB flush out from __rmap_add() to its two callers by returning a
+bool to indicate that a TLB flush is needed.  Return "TLB flush needed"
+instead of success/failuire so that a feature cleanup can simply return the
+result of kvm_zap_all_rmap_sptes() (which *should* always be true; if there
+isn't at least one rmap entry, then things have really gone sideways).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146112 — gpio: loongson: Fix potential use-after-free on unbind</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146112</link>
+<guid isPermaLink="false">CVE-2026-146112</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+gpio: loongson: Fix potential use-after-free on unbind
+
+The GPIO chip is allocated with devres but its registration is not
+managed. Unbinding the platform driver frees a chip still registered
+with the GPIO core.
+
+Use managed registration to remove the chip before freeing it.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

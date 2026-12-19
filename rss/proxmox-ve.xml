@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Proxmox VE</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/proxmox-ve.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Proxmox VE</description>
+<language>fr</language>
+<lastBuildDate>Sat, 19 Dec 2026 14:48:38 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.1] CVE-2026-99744 — net: atl1c: drop oversized RX frames instead of panicking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-99744</link>
+<guid isPermaLink="false">CVE-2026-99744</guid>
+<pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Noyau Linux, MikroTik RouterOS, Proxmox VE&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: atl1c: drop oversized RX frames instead of panicking
+
+atl1c sizes its receive buffers from the netdev MTU plus a fixed set of L2
+overheads, which comes to 1522 bytes at the default MTU.  A link partner
+that sends a longer frame - in practice a MikroTik CCR2004-1G-2XS-PCIe,
+whose RouterOS side defaults to l2mtu 1600 while the host stays at MTU 1500
+- makes the length reported by the RX return descriptor exceed what the
+hardware wrote, and skb_put() then either includes bytes that were never
+received or trips skb_over_panic and takes the host down.
+
+Compare the descriptor length against buffer_info-&amp;gt;length, the length the
+hardware was given, rather than against skb_tailroom(): the skb carries 64
+bytes of slack for the DMA erratum, so tailroom is larger than the DMA
+buffer and a frame in between would pass the check and still be delivered
+with a tail the device never wrote.  The same test rejects frames shorter
+than ETH_HLEN + ETH_FCS_LEN; before this change a reported length below
+ETH_FCS_LEN underflowed in skb_put().
+
+The frame is dropped with kfree_skb_reason(SKB_DROP_REASON_PKT_TOO_BIG) so
+drop_monitor and the kfree_skb tracepoint see it, and counted through
+dev_core_stats_rx_dropped_inc(), which survives atl1c_get_stats()
+overwriting the hardware counters on every read.  It also counts as work:
+atl1c_clean_rfd() has already recycled the RFD, and the refill at the end
+of the poll only runs when work_done is non-zero, so sustained oversized
+traffic would otherwise drain the ring and stop RX.
+
+Tested on a MikroTik CCR2004-1G-2XS-PCIe (4x AR8151) in a Proxmox VE host,
+with atl1c built from a DKMS tree carrying this change: the l2mtu-1600
+traffic that panics the stock driver is dropped and counted with the patch
+applied, and received normally once the host MTU is raised to match.
+
+This complements commit 36c2009d90f2 ("net: atl1c: fix soft lockup on
+out-of-range tpd_cons read"), which fixed the TX side of the same
+"host dies while the card resets" problem.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-98489 — net: atl1c: fix soft lockup on out-of-range tpd_cons read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-98489</link>
+<guid isPermaLink="false">CVE-2026-98489</guid>
+<pubDate>Sun, 18 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux, Proxmox VE&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: atl1c: fix soft lockup on out-of-range tpd_cons read
+
+The hardware can report an out-of-range tpd_cons (seen as 0xffff)
+while the PCIe link/MAC is resetting. An out-of-range value can
+never be reached and the loop below would spin forever. To avoid
+a soft lockup treat it as "nothing new to clean" instead.
+
+Reproduced on two machines, same NIC (Qualcomm Atheros AR8151 v2.0,
+4-port), triggered by rebooting a Mikrotik CCR2004 PCIe card that
+the ports are directly linked to:
+
+- Ubuntu 26.04.1 LTS, kernel 7.0.0-31-generic. The link-flap
+  precursor, before the lockup was captured with a full trace
+  elsewhere:
+
+    atl1c 0000:05:00.0 enp5s0f0: NETDEV WATCHDOG: CPU: 4: transmit queue 2 timed out 489984 ms
+    atl1c 0000:05:00.0: MAC state machine can't be idle since disabled for 10ms second
+    atl1c 0000:05:00.0: atl1c: enp5s0f0 NIC Link is Up&amp;lt;65535 Mbps Full Duplex&amp;gt;
+
+  65535 (0xffff) here is the same value tpd_cons reads back once the
+  loop below gets stuck.
+
+- Proxmox VE, kernel 7.0.14-11-pve. Same NIC/trigger, this time
+  caught by the soft lockup watchdog with a full stack trace:
+
+    watchdog: BUG: soft lockup - CPU#12 stuck for 354s! [napi/eth%d-0:329]
+    CPU: 12 UID: 0 PID: 329 Comm: napi/eth%d-0 Tainted: P O L 7.0.14-11-pve #1 PREEMPT(lazy)
+    RIP: 0010:atl1c_clean_tx+0x142/0x2d0 [atl1c]
+    Call Trace:
+     &amp;lt;TASK&amp;gt;
+     __napi_poll+0x32/0x1e0
+     napi_threaded_poll_loop+0x286/0x2e0
+     napi_threaded_poll+0xfd/0x140
+     kthread+0xf7/0x130
+     ret_from_fork+0x2da/0x3a0
+     ret_from_fork_asm+0x1a/0x30
+     &amp;lt;/TASK&amp;gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.4] CVE-2026-94588 — In Proxmox pmg-api, an argument injection vulnerability exists in the package changelog retrieval functionality.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-94588</link>
+<guid isPermaLink="false">CVE-2026-94588</guid>
+<pubDate>Mon, 21 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Proxmox VE&lt;/p&gt;&lt;p&gt;In Proxmox pmg-api, an argument injection vulnerability exists in the package changelog retrieval functionality. This is caused by improper handling of user-supplied input passed to the underlying apt-get command when fetching package changelogs. It requires authentication but can be exploited in a CSRF-style attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1154 — De multiples vulnérabilités ont été découvertes dans les produits Veeam.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1154</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1154</guid>
+<pubDate>Thu, 10 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Proxmox VE, Veeam Backup &amp;amp; Replication&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans les produits Veeam. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2023-54391 — Proxmox VE 7.0-8.0 Authentication Bypass via tfa-challenge Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-54391</link>
+<guid isPermaLink="false">CVE-2023-54391</guid>
+<pubDate>Wed, 02 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Proxmox VE&lt;/p&gt;&lt;p&gt;Proxmox Virtual Environment (VE) 7.0 through 8.0 contains an authentication bypass vulnerability in libpve-access-control before 8.0.4 that allows unauthenticated attackers to authenticate as any existing enabled user without a configured second factor by supplying an arbitrary tfa-challenge value in the API login endpoint. Attackers can send a POST request to the access ticket API endpoint with any value in the tfa-challenge parameter to completely skip password verification, gaining unauthorized access including to the root@pam account. All affected releases are end of life.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-45694 — LibreNMS: Reflected XSS in the Proxmox app view via unsanitized instance/vmid parameters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-45694</link>
+<guid isPermaLink="false">CVE-2026-45694</guid>
+<pubDate>Tue, 04 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Proxmox VE&lt;/p&gt;&lt;p&gt;LibreNMS is a network monitoring system. In versions up to and including 26.4.0, the Proxmox application view is vulnerable to reflected cross-site scripting through the user-supplied instance and vmid GET parameters, which are reflected into the page title without adequate encoding. The parameters are placed into the page title with only strip_tags applied, and the title is then written into an inline document.title assignment through string interpolation, so a single quote terminates the JavaScript string and the remaining input runs as script. An attacker who lures an authenticated user into following a crafted link can execute script in that user's session, enabling actions such as theft of session data. This issue is fixed in version 26.5.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-51081 — A cross-site scripting (XSS) vulnerability in Proxmox Virtual Environment (PVE) 9.x 5.1.8 and Proxmox Virtual Environment (PVE) 8.x 4.3.16 allows attackers t…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-51081</link>
+<guid isPermaLink="false">CVE-2026-51081</guid>
+<pubDate>Fri, 17 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Proxmox VE&lt;/p&gt;&lt;p&gt;A cross-site scripting (XSS) vulnerability in Proxmox Virtual Environment (PVE) 9.x 5.1.8 and Proxmox Virtual Environment (PVE) 8.x 4.3.16 allows attackers to execute arbitrary web scripts or HTML via injecting a crafted payload.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-51083 — Incorrect access control in Proxmox Virtual Environment (PVE) 9.x qemu-server before 9.1.8 and 8.x before 8.4.8 allows users within limited privileges to obt…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-51083</link>
+<guid isPermaLink="false">CVE-2026-51083</guid>
+<pubDate>Fri, 17 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Proxmox VE&lt;/p&gt;&lt;p&gt;Incorrect access control in Proxmox Virtual Environment (PVE) 9.x qemu-server before 9.1.8 and 8.x before 8.4.8 allows users within limited privileges to obtain hashed passwords via the cloudinit/dump API.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-51082 — A race condition between the vncproxy and vncwebsocket API calls in Proxmox Virtual Environment (PVE) 9.x pve-manager before 9.1.9 and 8.x before 8.4.19; qem…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-51082</link>
+<guid isPermaLink="false">CVE-2026-51082</guid>
+<pubDate>Fri, 17 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Proxmox VE&lt;/p&gt;&lt;p&gt;A race condition between the vncproxy and vncwebsocket API calls in Proxmox Virtual Environment (PVE) 9.x pve-manager before 9.1.9 and 8.x before 8.4.19; qemu-server 9.x before 9.1.7 and 8.x before 8.4.7; and pve-container before 6.1.3 (PVE 9.x) and before 5.3.4 (PVE 8.x) allows an attacker with privileges to call "vncproxy" to hijack a VNC session that is established in parallel by a different user for a different VM.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
