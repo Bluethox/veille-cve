@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Zyxel (pare-feu, routeurs, NAS)</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/zyxel.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Zyxel (pare-feu, routeurs, NAS)</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2022-0342 — Contournement d'authentification dans les pare-feu Zyxel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-0342</link>
+<guid isPermaLink="false">CVE-2022-0342</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'authentification dans le programme CGI des gammes de produits Zyxel USG, USG FLEX, ATP, VPN et NSG permet à un attaquant de contourner l'authentification Web.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour conformément aux instructions du fournisseur (consulter l'avis de l'éditeur).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-124634 — Dépassement de tampon dans les commutateurs Zyxel GS1900-8</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124634</link>
+<guid isPermaLink="false">CVE-2026-124634</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement de tampon dans la fonction de traitement des attributs ZDP des commutateurs Zyxel GS1900-8 peut être exploitée via un accès LAN adjacent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour appliquer la mise à jour corrective.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-146445 — **UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_web_cgi” CGI program of Zyxel NR2101 running customized fir…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146445</link>
+<guid isPermaLink="false">CVE-2026-146445</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;**UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_web_cgi” CGI program of Zyxel NR2101 running customized firmware version V1.00(ABUS.4)C0 could allow an authenticated adjacent attacker on the WLAN to execute operating system (OS) commands by intercepting a valid session token and impersonating an administrator.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-146444 — **UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_auth” CGI program of Zyxel NR2101 running customized firmwa…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146444</link>
+<guid isPermaLink="false">CVE-2026-146444</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;**UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_auth” CGI program of Zyxel NR2101 running customized firmware version V1.00(ABUS.4)C0 could allow an authenticated adjacent attacker on the WLAN to execute operating system (OS) commands by intercepting a valid session token and impersonating an administrator.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.5] CVE-2026-109100 — A post-authentication buffer overflow vulnerability in the system name setting CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109100</link>
+<guid isPermaLink="false">CVE-2026-109100</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A post-authentication buffer overflow vulnerability in the system name setting CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow a LAN-based authenticated attacker with administrator privileges to trigger a denial-of-service (DoS) condition on an affected device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-109103 — A post-authentication buffer overflow vulnerability in the password modification CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109103</link>
+<guid isPermaLink="false">CVE-2026-109103</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A post-authentication buffer overflow vulnerability in the password modification CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow an authenticated attacker on the LAN with administrator privileges to overwrite a return address and enable the debug function.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-109101 — A post-authentication buffer overflow vulnerability in the configuration-restoration CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(AC…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109101</link>
+<guid isPermaLink="false">CVE-2026-109101</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A post-authentication buffer overflow vulnerability in the configuration-restoration CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow an authenticated attacker on the LAN with administrator privileges to overwrite a return address and enable the debug function.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-109099 — A post-authentication cross-site request forgery (CSRF) vulnerability in the password change CGI program of Zyxel GS1200-5v3 switch firmware versions through…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109099</link>
+<guid isPermaLink="false">CVE-2026-109099</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A post-authentication cross-site request forgery (CSRF) vulnerability in the password change CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow a LAN-based authenticated attacker with administrator’s privileges to modify a specific user’s password by sending crafted HTTP requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-109102 — A buffer overflow vulnerability in the logon CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow an unauthenticated a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109102</link>
+<guid isPermaLink="false">CVE-2026-109102</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A buffer overflow vulnerability in the logon CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow an unauthenticated attacker on the LAN to overwrite a return address and enable the debug function.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.5] CVE-2026-109104 — A post-authentication out-of-bounds write vulnerability in the ZON function of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109104</link>
+<guid isPermaLink="false">CVE-2026-109104</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A post-authentication out-of-bounds write vulnerability in the ZON function of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS.4)C0 could allow a LAN-based authenticated attacker with administrator privileges to overwrite the ZDP protocol context’s callback table.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-86676 — A post-authentication command injection vulnerability in the “Description” parameter of a CGI program  in Zyxel DX3300-T0 firmware versions through 5.50(ABVY…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-86676</link>
+<guid isPermaLink="false">CVE-2026-86676</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A post-authentication command injection vulnerability in the “Description” parameter of a CGI program  in Zyxel DX3300-T0 firmware versions through 5.50(ABVY.8.3)C0 could allow an authenticated attacker with administrator privileges to execute OS commands by sending a crafted HTTP request.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-79614 — An out-of-bounds write vulnerability in “libclinkc.so” in Zyxel DX3301-T0/EX3301-T0 firmware versions through 5.50(ABVY.8.3)C0 could allow an unauthenticated…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-79614</link>
+<guid isPermaLink="false">CVE-2026-79614</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;An out-of-bounds write vulnerability in “libclinkc.so” in Zyxel DX3301-T0/EX3301-T0 firmware versions through 5.50(ABVY.8.3)C0 could allow an unauthenticated attacker to elevate privileges and potentially execute arbitrary commands by sending a crafted HTTP request. WAN access is disabled by default on these devices.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-12487 — An incorrect authorization vulnerability in the SNMP parameter of Zyxel EE5301-00 customized firmware version 5.63(ACLD.2)b3_D0 could allow an unauthenticate…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12487</link>
+<guid isPermaLink="false">CVE-2026-12487</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;An incorrect authorization vulnerability in the SNMP parameter of Zyxel EE5301-00 customized firmware version 5.63(ACLD.2)b3_D0 could allow an unauthenticated attacker to cause a denial-of-service (DoS) condition on an affected device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-107441 — An out-of-bounds write vulnerability in the CGI program of Zyxel GS1900-24E firmware versions through 2.90(AAHK.2)C0 could allow an unauthenticated adjacent…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107441</link>
+<guid isPermaLink="false">CVE-2026-107441</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;An out-of-bounds write vulnerability in the CGI program of Zyxel GS1900-24E firmware versions through 2.90(AAHK.2)C0 could allow an unauthenticated adjacent attacker  to exploit the flaw and potentially execute OS commands via a crafted HTTP request.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-76955 — A buffer overflow vulnerability in the zdp_wtp binary in Zyxel NWA110AX firmware versions through 7.12(ABTG.0)C0 could allow a LAN-based attacker to escalate…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76955</link>
+<guid isPermaLink="false">CVE-2026-76955</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A buffer overflow vulnerability in the zdp_wtp binary in Zyxel NWA110AX firmware versions through 7.12(ABTG.0)C0 could allow a LAN-based attacker to escalate privileges on an affected device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-12489 — An incorrect authorization vulnerability in the Data Access Layer (DAL) of Zyxel EX3501-T0 firmware versions through 5.44(ACHR.6)C0 could allow an authentica…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12489</link>
+<guid isPermaLink="false">CVE-2026-12489</guid>
+<pubDate>Tue, 20 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;An incorrect authorization vulnerability in the Data Access Layer (DAL) of Zyxel EX3501-T0 firmware versions through 5.44(ACHR.6)C0 could allow an authenticated attacker to escalate privileges by modifying the login_privilege data on an affected device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.8] CVE-2026-7273 — Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-7273</link>
+<guid isPermaLink="false">CVE-2026-7273</guid>
+<pubDate>Mon, 21 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A stack-based buffer overflow vulnerability in the CGI program of Zyxel GS1900-48HPv2 firmware versions through 2.90(ABTQ.1)C0 could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-12984 — Exposure of Sensitive Information to an Unauthorized Actor in Zyxel's WAH7601</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12984</link>
+<guid isPermaLink="false">CVE-2026-12984</guid>
+<pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;Insufficiently Protected Credentials vulnerability in Zyxel Networks WAH7601 allows Retrieve Embedded Sensitive Data.
+
+This issue affects WAH7601: through 20072026.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-6373 — Sensitive Data Exposure in Zyxel WAH7601 Router</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6373</link>
+<guid isPermaLink="false">CVE-2026-6373</guid>
+<pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;Exposure of sensitive system information to an unauthorized control sphere vulnerability in Zyxel Networks WAH7601 allows Web Application Fingerprinting.
+
+This issue affects WAH7601: through 20072026.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-13206 — Multiple Vulnerabilities in Zyxel's WAH7601 - OS Command Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13206</link>
+<guid isPermaLink="false">CVE-2026-13206</guid>
+<pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;Improper neutralization of special elements used in an OS command ('OS command injection') vulnerability in Zyxel Networks WAH7601 allows OS Command Injection.
+
+This issue affects WAH7601: through 20072026.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-6374 — Hardcoded Credentials in Zyxel WAH7601 Router</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6374</link>
+<guid isPermaLink="false">CVE-2026-6374</guid>
+<pubDate>Mon, 10 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;Use of Hard-coded Credentials vulnerability in Zyxel Networks WAH7601 allows Read Sensitive Constants Within an Executable.
+
+This issue affects WAH7601: through 20.07.2026.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-14818 — A path traversal vulnerability in the CLI command used to execute configuration files in Zyxel ATP series firmware versions from V4.32 through V5.42 Patch 1,…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-14818</link>
+<guid isPermaLink="false">CVE-2026-14818</guid>
+<pubDate>Tue, 04 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A path traversal vulnerability in the CLI command used to execute configuration files in Zyxel ATP series firmware versions from V4.32 through V5.42 Patch 1, USG FLEX series firmware versions from V4.50 through V5.42 Patch 1, USG FLEX 50(W) series firmware versions from V4.16 through V5.42 Patch 1, and USG20(W)-VPN series firmware versions from V4.16 through V5.42 Patch 1 could allow an authenticated attacker with administrator privileges to execute a crafted malicious configuration file on an affected device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-8508 — An improper authentication vulnerability in the "social_login.cgi" CGI program in Zyxel WAX650S firmware versions through 7.10(ABRM.4)C0 could allow an attac…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-8508</link>
+<guid isPermaLink="false">CVE-2026-8508</guid>
+<pubDate>Tue, 04 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;An improper authentication vulnerability in the "social_login.cgi" CGI program in Zyxel WAX650S firmware versions through 7.10(ABRM.4)C0 could allow an attacker on the WLAN to bypass captive portal authentication.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-6837 — A post-authentication command injection vulnerability in the "export-cgi" CGI program in Zyxel WAX650S firmware versions through 7.10(ABRM.4)C0 could allow a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6837</link>
+<guid isPermaLink="false">CVE-2026-6837</guid>
+<pubDate>Tue, 04 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A post-authentication command injection vulnerability in the "export-cgi" CGI program in Zyxel WAX650S firmware versions through 7.10(ABRM.4)C0 could allow an authenticated attacker with administrator privileges to execute OS commands on an affected device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-6952 — A post-authentication command injection vulnerability in the "LogServer" field of the syslog component in Zyxel AX7501-B1 firmware versions through 5.17(ABPC…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6952</link>
+<guid isPermaLink="false">CVE-2026-6952</guid>
+<pubDate>Tue, 21 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zyxel (pare-feu, routeurs, NAS)&lt;/p&gt;&lt;p&gt;A post-authentication command injection vulnerability in the "LogServer" field of the syslog component in Zyxel AX7501-B1 firmware versions through 5.17(ABPC.7.2)C0 could allow an authenticated attacker with administrator privileges to execute OS commands on an affected device.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

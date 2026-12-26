@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/chrome.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Google Chrome</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.8] CVE-2026-155413 — Corruption de mémoire dans Maglev dans Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155413</link>
+<guid isPermaLink="false">CVE-2026-155413</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'implémentation inappropriée a été découverte dans Maglev au sein de Google Chrome. Un attaquant distant peut exploiter cette faille via une page HTML contrefaite pour provoquer une corruption de tas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 156.0.8078.47 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155412 — Corruption de tas dans le composant Maglev de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155412</link>
+<guid isPermaLink="false">CVE-2026-155412</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une implémentation inappropriée dans Maglev au sein de Google Chrome permet de déclencher une corruption de mémoire dans le tas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 154.0.8037.57 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-155250 — Validation d'état incorrecte dans le stockage de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155250</link>
+<guid isPermaLink="false">CVE-2026-155250</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une validation d'état incorrecte dans le stockage de Google Chrome permet à un attaquant distant d'obtenir des données inter-origines. L'exploitation nécessite qu'un utilisateur consulte une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-155242 — Libération de mémoire après utilisation dans FileAPI de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155242</link>
+<guid isPermaLink="false">CVE-2026-155242</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été identifiée dans le composant FileAPI de Google Chrome, permettant à un attaquant distant d'exécuter du code arbitraire en dehors du bac à sable (sandbox) au moyen d'une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-155244 — Défaut d'autorisation dans les téléchargements de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155244</link>
+<guid isPermaLink="false">CVE-2026-155244</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'autorisation incorrecte existe dans le composant de téléchargement (Downloads) de Google Chrome. Elle permet d'accéder à des données situées sur d'autres origines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-155256 — Fausse représentation d'interface dans l'animation de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155256</link>
+<guid isPermaLink="false">CVE-2026-155256</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une fausse représentation de l'interface utilisateur dans l'animation de Google Chrome permet à un attaquant distant de réaliser de l'usurpation d'éléments d'interface. L'attaque nécessite des techniques d'ingénierie sociale via une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155249 — Dépassement de tampon dans Media de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155249</link>
+<guid isPermaLink="false">CVE-2026-155249</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Un dépassement de tampon (buffer overflow) a été découvert dans le composant Media de Google Chrome. Cette faille permet à un attaquant distant d'exécuter du code arbitraire à l'intérieur du bac à sable via une page HTML conçue pour l'occasion.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-155255 — Exécution de code dans TrustedWebActivities de Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155255</link>
+<guid isPermaLink="false">CVE-2026-155255</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une transformation de données non équivalente dans TrustedWebActivities de Google Chrome sur Android, antérieur à la version 159.0.8154.112, permet à un attaquant local d'exécuter potentiellement du code arbitraire hors du bac à sable via une application co-installée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-155247 — Vulnérabilité d'utilisation après libération (UAF) dans Prerender de Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155247</link>
+<guid isPermaLink="false">CVE-2026-155247</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type 'Use After Free' (utilisation après libération) dans le composant Prerender de Google Chrome permet à un attaquant distant d'exécuter du code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155243 — Vulnérabilité Use-after-free dans XML de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155243</link>
+<guid isPermaLink="false">CVE-2026-155243</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été détectée dans le traitement XML de Google Chrome. Elle permet à un attaquant distant d'exécuter du code arbitraire à l'intérieur du bac à sable à l'aide d'une page HTML manipulée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-155248 — Vulnérabilité d'utilisation après libération (UAF) dans FileSystem de Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155248</link>
+<guid isPermaLink="false">CVE-2026-155248</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type 'Use After Free' (utilisation après libération) dans le composant FileSystem de Google Chrome permet à un attaquant distant d'exécuter du code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-155251 — Exécution concurrente avec synchronisation incorrecte dans Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155251</link>
+<guid isPermaLink="false">CVE-2026-155251</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une exécution concurrente utilisant une ressource partagée avec une synchronisation incorrecte dans les interstitiels de Google Chrome permet à un attaquant distant d'obtenir des données inter-origines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-155252 — Dépassement d'entier dans Scroll de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155252</link>
+<guid isPermaLink="false">CVE-2026-155252</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Un dépassement d'entier dans le composant Scroll de Google Chrome antérieur à la version 159.0.8154.112 permettait de contourner la politique de même origine (web origin policy).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-155257 — Contournement de politique d'origine dans Google Chrome Scroll</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155257</link>
+<guid isPermaLink="false">CVE-2026-155257</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une autorisation incorrecte dans la fonctionnalité Scroll de Google Chrome, pour les versions antérieures à 159.0.8154.112, permet à un attaquant distant de contourner la politique d'origine web vers une page privilégiée via une page HTML manipulée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155245 — Vulnérabilité Use-After-Free dans Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155245</link>
+<guid isPermaLink="false">CVE-2026-155245</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Un problème de type Use-After-Free dans Paint au sein de Google Chrome permettait à un attaquant distant de lire de la mémoire à l'intérieur du bac à sable (sandbox) via une page HTML malveillante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-155246 — Absence d'autorisation dans WebUI de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155246</link>
+<guid isPermaLink="false">CVE-2026-155246</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une absence d'autorisation dans WebUI de Google Chrome a permis à un attaquant distant ayant compromis le processus de rendu d'obtenir des données inter-origines via une page HTML forgée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155253 — Vulnérabilité Use-after-free dans Browser de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155253</link>
+<guid isPermaLink="false">CVE-2026-155253</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free dans le composant Browser de Google Chrome permet à un attaquant distant, en tirant parti de l'ingénierie sociale, d'exécuter du code arbitraire en dehors du bac à sable via une extension Chrome piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-155254 — Vulnérabilité Use-after-free dans Layout de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155254</link>
+<guid isPermaLink="false">CVE-2026-155254</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type libération de mémoire après utilisation (use-after-free) a été identifiée dans le composant Layout de Google Chrome. Elle permet à un attaquant distant de potentiellement exécuter du code arbitraire via une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.112 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-153305 — Lecture hors limites dans Skia dans Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153305</link>
+<guid isPermaLink="false">CVE-2026-153305</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une lecture hors limites dans Skia dans Google Chrome avant la version 159.0.8154.107 permettait à un attaquant distant ayant compromis le processus de rendu de lire de la mémoire en dehors du bac à sable via une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153166 — Lecture hors limites dans CacheStorage de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153166</link>
+<guid isPermaLink="false">CVE-2026-153166</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte le composant CacheStorage de Google Chrome. Elle permet à un attaquant distant d'exécuter potentiellement du code arbitraire à l'intérieur du bac à sable (sandbox). L'exploitation repose sur l'ouverture par la victime d'une page HTML spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153282 — Utilisation de mémoire après libération dans Media de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153282</link>
+<guid isPermaLink="false">CVE-2026-153282</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'utilisation de mémoire après libération (use after free) a été identifiée dans le composant Media de Google Chrome. Cette faille permet à un attaquant distant d'exécuter du code arbitraire dans le bac à sable (sandbox). L'attaque nécessite l'affichage d'une page HTML malveillante par un utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153227 — Déréférencement de pointeur expiré dans Tint pour Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153227</link>
+<guid isPermaLink="false">CVE-2026-153227</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type déréférencement de pointeur expiré (expired pointer dereference) a été découverte dans Tint au sein de Google Chrome sur Android. Elle permet à un attaquant distant d'exécuter potentiellement du code arbitraire en dehors du bac à sable à l'aide d'une page HTML spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.107 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153218 — Contournement de la politique d'origine dans WebSQL de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153218</link>
+<guid isPermaLink="false">CVE-2026-153218</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une transformation de données non équivalente a été identifiée dans le composant WebSQL de Google Chrome. Cette faille permet de contourner la politique de même origine (web origin policy). Le problème concerne les versions de Google Chrome antérieures à 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153225 — Vulnérabilité Use-After-Free dans Media de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153225</link>
+<guid isPermaLink="false">CVE-2026-153225</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free (utilisation de mémoire libérée) a été identifiée dans le composant Media de Google Chrome. Elle permet à un attaquant distant de potentiellement exécuter du code arbitraire en dehors du bac à sable en incitant la victime à consulter une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153104 — Utilisation de mémoire après libération dans Parser de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153104</link>
+<guid isPermaLink="false">CVE-2026-153104</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation de mémoire après libération affecte le composant Parser de Google Chrome. Un attaquant distant peut tirer parti de ce défaut pour exécuter du code arbitraire au sein du bac à sable (sandbox). La faille est déclenchée lors de la consultation d'une page HTML spécifiquement forgée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153188 — Exécution de code à distance dans CSS de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153188</link>
+<guid isPermaLink="false">CVE-2026-153188</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type réutilisation de mémoire après libération (Use after free) a été identifiée dans le composant CSS de Google Chrome. Elle concerne toutes les versions antérieures à 159.0.8154.107. Un attaquant peut l'exploiter en incitant un utilisateur à consulter une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153278 — Exécution de code à distance dans WebCodecs de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153278</link>
+<guid isPermaLink="false">CVE-2026-153278</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type réutilisation de mémoire après libération (Use after free) réside dans le composant WebCodecs de Google Chrome. Elle affecte les versions du navigateur antérieures à 159.0.8154.107. L'exploitation nécessite la visite d'une page HTML malveillante par un utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153112 — Utilisation de mémoire après libération dans CSS de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153112</link>
+<guid isPermaLink="false">CVE-2026-153112</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type utilisation de mémoire après libération est présente dans la gestion du CSS de Google Chrome. Elle offre la possibilité à un attaquant distant d'exécuter du code arbitraire dans l'environnement confiné du bac à sable (sandbox). L'exploitation nécessite d'amener l'utilisateur à charger une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153149 — Fuite de données inter-origines dans Offline de Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153149</link>
+<guid isPermaLink="false">CVE-2026-153149</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une erreur de validation d'origine affecte le composant Offline de Google Chrome sur Android. La vulnérabilité permet d'accéder à des données inter-origines (cross-origin). Elle a été corrigée dans la version 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153202 — Utilisation de mémoire après libération dans DOM de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153202</link>
+<guid isPermaLink="false">CVE-2026-153202</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'utilisation de mémoire après libération touche le composant DOM de Google Chrome. Elle permet à un attaquant distant d'exécuter potentiellement du code arbitraire au sein du bac à sable (sandbox). La compromission s'effectue via le traitement d'une page HTML spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-153214 — Contournement de la politique d'origine dans Google Chrome Bindings</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153214</link>
+<guid isPermaLink="false">CVE-2026-153214</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une autorisation incorrecte dans le composant Bindings de Google Chrome permet à un attaquant distant de contourner la politique d'origine web via une page HTML piégée. Cette vulnérabilité affecte les versions de Google Chrome antérieures à 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153222 — Confusion de type dans les Workers de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153222</link>
+<guid isPermaLink="false">CVE-2026-153222</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type confusion de type a été identifiée dans le composant Workers de Google Chrome. Cette faille permet à un attaquant distant d'exécuter potentiellement du code arbitraire au sein du bac à sable. L'exploitation est rendue possible par l'incitation d'une victime à consulter une page HTML spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153229 — Vulnérabilité Use-After-Free dans WebGL de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153229</link>
+<guid isPermaLink="false">CVE-2026-153229</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type use-after-free a été découverte dans le composant WebGL de Google Chrome. Un attaquant distant peut exploiter cette vulnérabilité via une page HTML contrefaite pour potentiellement exécuter du code arbitraire en dehors du bac à sable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153330 — Usurpation d'éléments d'interface dans Autofill de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153330</link>
+<guid isPermaLink="false">CVE-2026-153330</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de représentation d'interface utilisateur a été détectée dans le composant Autofill de Google Chrome. Elle permet d'usurper des éléments graphiques de l'interface. Cette vulnérabilité est résolue à partir de la version 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-153262 — Contournement de la politique d'origine dans Google Chrome Loader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153262</link>
+<guid isPermaLink="false">CVE-2026-153262</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une autorisation incorrecte dans le composant Loader de Google Chrome permet à un attaquant distant de contourner la politique d'origine web via une page HTML piégée. Cette vulnérabilité affecte les versions de Google Chrome antérieures à 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153120 — Vulnérabilité Use-After-Free dans Downloads de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153120</link>
+<guid isPermaLink="false">CVE-2026-153120</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free est présente dans le composant Downloads de Google Chrome. En exploitant cette faille et en combinant de l'ingénierie sociale avec une page HTML spécifique, un attaquant distant peut potentiellement exécuter du code arbitraire en dehors du bac à sable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-153224 — Conditions de競爭 (race condition) dans Turbolev de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153224</link>
+<guid isPermaLink="false">CVE-2026-153224</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une condition de concurrence (race condition) dans Turbolev au sein de Google Chrome, pour les versions antérieures à 159.0.8154.107, permettait à un attaquant distant d'exécuter du code arbitraire à l'intérieur du bac à sable (sandbox) via une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153147 — Confusion de type dans le moteur V8 de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153147</link>
+<guid isPermaLink="false">CVE-2026-153147</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de confusion de type affecte le moteur JavaScript V8 de Google Chrome. Elle permet à un attaquant distant d'exécuter du code arbitraire à l'intérieur du bac à sable applicatif. L'attaque nécessite l'ouverture par un utilisateur d'une page HTML malveillante préparée à cet effet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153310 — Défaut d'autorisation dans le composant Cache de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153310</link>
+<guid isPermaLink="false">CVE-2026-153310</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'autorisation incorrecte a été découverte dans le composant Cache de Google Chrome. Elle permet l'accès non autorisé à des données sensibles entre origines différentes. Les versions précédant la 159.0.8154.107 sont touchées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153139 — Utilisation de mémoire après libération dans le composant SVG de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153139</link>
+<guid isPermaLink="false">CVE-2026-153139</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation de mémoire après libération (Use-After-Free) a été découverte dans le composant SVG de Google Chrome. Cette faille permet à un attaquant distant d'exécuter du code arbitraire dans le bac à sable. L'exploitation repose sur le traitement d'une page HTML spécialement forgée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-153131 — Exécution de code hors du sandbox dans Google Chrome sur Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153131</link>
+<guid isPermaLink="false">CVE-2026-153131</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de concurrence lors de l'accès à une ressource partagée avec une synchronisation incorrecte a été identifiée dans le composant Core de Google Chrome sur Windows.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Windows vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-153116 — Vulnérabilité Use-After-Free dans Core de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153116</link>
+<guid isPermaLink="false">CVE-2026-153116</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free affecte le composant Core de Google Chrome. Elle permet à un attaquant distant d'exploiter la faille via une page HTML contrefaite.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153243 — Vulnérabilité Use-after-free dans Permissions de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153243</link>
+<guid isPermaLink="false">CVE-2026-153243</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free affecte le composant Permissions dans Google Chrome. Elle permet à un attaquant distant d'exploiter de l'ingénierie sociale via une page HTML conçue spécifiquement.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-153111 — Exécution de code arbitraire dans FileSystem de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153111</link>
+<guid isPermaLink="false">CVE-2026-153111</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'exécution concurrente utilisant une ressource partagée avec une synchronisation incorrecte (CWE-362) a été identifiée dans le composant FileSystem de Google Chrome. Un attaquant distant ayant compromis le processus de rendu peut exploiter cette faille via une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153313 — Autorisation incorrecte dans le composant Media de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153313</link>
+<guid isPermaLink="false">CVE-2026-153313</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Un problème d'autorisation incorrecte a été identifié dans le composant Media de Google Chrome. Cette faille permet de déroger aux règles d'accès aux données entre origines distinctes. Elle concerne les versions du navigateur antérieures à 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-153125 — Vulnérabilité Use-After-Free dans Serial de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153125</link>
+<guid isPermaLink="false">CVE-2026-153125</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type use-after-free (CWE-416) affecte le composant Serial de Google Chrome. L'exploitation de cette vulnérabilité nécessite l'utilisation conjointe d'une compromission du processus de rendu et d'ingénierie sociale.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153285 — Vulnérabilité Use-after-free dans Navigation de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153285</link>
+<guid isPermaLink="false">CVE-2026-153285</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été identifiée dans le composant Navigation de Google Chrome. Un attaquant distant peut l'exploiter à l'aide d'une page HTML conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153270 — Utilisation critique de mémoire après libération dans le composant SVG de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153270</link>
+<guid isPermaLink="false">CVE-2026-153270</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de sécurité par utilisation de mémoire après libération (Use-After-Free) touche le traitement SVG au sein de Google Chrome. Elle permet à un attaquant distant d'exécuter du code arbitraire au sein de l'environnement du bac à sable. L'attaque est déclenchée lors de la consultation par la cible d'une page HTML forgée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-153290 — Lecture de mémoire hors bac à sable dans Google Chrome Dawn</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153290</link>
+<guid isPermaLink="false">CVE-2026-153290</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une ressource non initialisée dans le composant Dawn de Google Chrome permet à un attaquant distant de lire de la mémoire en dehors du bac à sable via une page HTML piégée. Cette vulnérabilité concerne les versions de Google Chrome antérieures à 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-153212 — Lecture de mémoire hors bac à sable via ServiceWorker dans Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153212</link>
+<guid isPermaLink="false">CVE-2026-153212</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une ressource non initialisée dans ServiceWorker au sein de Google Chrome permet à un attaquant distant, ayant préalablement compromis le processus de rendu, de lire de la mémoire hors du bac à sable via une page HTML piégée. Cette faille touche les versions antérieures à 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-153300 — Vulnérabilité d'utilisation de mémoire après libération dans AppManifest de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153300</link>
+<guid isPermaLink="false">CVE-2026-153300</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free affecte le composant AppManifest de Google Chrome. Elle peut être déclenchée à l'aide d'une page HTML malveillante par un attaquant distant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153318 — Vulnérabilité Use-after-free dans OptimizationGuide de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153318</link>
+<guid isPermaLink="false">CVE-2026-153318</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free affecte le composant OptimizationGuide de Google Chrome. Elle permet à un attaquant distant d'exécuter du code via une page HTML malveillante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153179 — Utilisation de mémoire après libération dans le composant CSS de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153179</link>
+<guid isPermaLink="false">CVE-2026-153179</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation de mémoire après libération (Use-After-Free) est présente dans la gestion du CSS de Google Chrome. Un attaquant distant peut exploiter ce défaut pour exécuter du code arbitraire dans le bac à sable. La compromission s'opère par l'intermédiaire d'une page HTML spécifiquement préparée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153193 — Vulnérabilité Use-after-free dans Auth de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153193</link>
+<guid isPermaLink="false">CVE-2026-153193</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille de type use-after-free est présente dans le composant Auth de Google Chrome. Elle peut être exploitée par un attaquant distant couplée à des techniques d'ingénierie sociale.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-153277 — Défaut d'autorisation dans TrustedWebActivities de Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153277</link>
+<guid isPermaLink="false">CVE-2026-153277</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une autorisation incorrecte dans TrustedWebActivities de Google Chrome sur Android, pour les versions antérieures à 159.0.8154.107, permettait à un attaquant local de contourner les restrictions d'accès du système via une application co-installée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome pour Android vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153312 — Fuite d'informations dans le composant Loader de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153312</link>
+<guid isPermaLink="false">CVE-2026-153312</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille causant une fuite d'informations a été identifiée dans le composant Loader de Google Chrome. Le problème permet la divulgation non autorisée de données inter-origines. La vulnérabilité est corrigée dans la version 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153259 — Défaut d'autorisation dans SiteIsolation de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153259</link>
+<guid isPermaLink="false">CVE-2026-153259</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une faille liée à une absence d'autorisation a été découverte dans le composant SiteIsolation de Google Chrome. Elle permet d'accéder à des informations protégées entre différents domaines. Cette vulnérabilité affecte les versions du navigateur antérieures à 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153320 — Exécution de code arbitraire via Use-After-Free dans Google Chrome (Layout)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153320</link>
+<guid isPermaLink="false">CVE-2026-153320</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation de mémoire après libération (Use-After-Free) a été identifiée dans le composant Layout de Google Chrome. Elle peut être exploitée à distance par le biais d'une page HTML spécialement conçue. Cette faille permet d'exécuter du code arbitraire au sein du bac à sable (sandbox).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-153247 — Exécution de code arbitraire via Use-After-Free dans Google Chrome (Inline)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153247</link>
+<guid isPermaLink="false">CVE-2026-153247</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'utilisation de mémoire après libération (Use-After-Free) affecte le composant Inline de Google Chrome. Un attaquant distant peut tirer parti de cette faiblesse en incitant l'utilisateur à visiter une page HTML forgée. Elle permet l'exécution de code arbitraire confiné au bac à sable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153216 — Vulnérabilité Use-after-free dans Web Authentication de Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153216</link>
+<guid isPermaLink="false">CVE-2026-153216</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free affecte le composant Web Authentication (Passkeys &amp;amp; Security Keys) dans Google Chrome. Un attaquant peut en tirer parti via une page HTML forgée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

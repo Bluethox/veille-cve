@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Spring Framework</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/spring.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Spring Framework</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 5.6] CVE-2026-59430 — Spring Framework Unintended Constructor and Method Invocation via Type Conversion in SpEL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59430</link>
+<guid isPermaLink="false">CVE-2026-59430</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications which accept user-supplied Spring Expression Language (SpEL) expressions
+and evaluate them with a SimpleEvaluationContext may be vulnerable to the invocation of
+constructors or methods through implicit type conversion, bypassing the restrictions on
+constructor and method invocations.
+
+ Specifically, an application is vulnerable when all the following conditions are met:
+
+ 
+ The application accepts and evaluates untrusted or user-controlled SpEL expressions using
+ SimpleEvaluationContext . 
+ The SimpleEvaluationContext uses its default type converter, or it is configured with a
+ TypeConverter or ConversionService that includes the default converters of
+ DefaultConversionService — for example, a DefaultConversionService or a
+ ConversionService populated via DefaultConversionService.addDefaultConverters() .&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-59394 — Spring Framework Open Redirect in UrlHandlerFilter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59394</link>
+<guid isPermaLink="false">CVE-2026-59394</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring Framework's UrlHandlerFilter can be used to issue redirects that send users
+to an unintended, attacker-chosen location. This is a follow-up to CVE-2026-47883.
+
+ An application is affected if it uses UrlHandlerFilter to redirect requests to remove
+trailing slashes. In that case, a specially crafted request URL can cause the filter to
+generate a redirect response that browsers interpret as pointing to a different origin.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-59431 — Spring Framework Denial of Service via SpEL Collection Selection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59431</link>
+<guid isPermaLink="false">CVE-2026-59431</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications which accept user-supplied Spring Expression Language (SpEL) expressions may
+be vulnerable to a Denial of Service (DoS) attack.
+
+ Specifically, an application is vulnerable when the following condition is met:
+
+ 
+ The application accepts and evaluates untrusted or user-controlled SpEL expressions. 
+ 
+ When this condition is met, an attacker can supply an expression that uses the collection
+selection operator to perform significantly more work than permitted by the maximum
+operations limit introduced for
+ CVE-2026-41850 , which can lead to excessive CPU
+consumption.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-59419 — Spring Framework Denial of Service with HTTP client observations</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59419</link>
+<guid isPermaLink="false">CVE-2026-59419</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring applications that send HTTP client requests with an HTTP method derived from untrusted input
+may be vulnerable to a denial of service attack.
+
+ Specifically, an application is vulnerable when all the following conditions are met:
+
+ 
+ The application is using RestClient , RestTemplate or WebClient with an ObservationRegistry configured
+and Micrometer metrics enabled 
+ The application uses the default ClientRequestObservationConvention 
+ The application sends HTTP client requests with an HTTP method chosen by a remote user,
+for example by forwarding the method of an incoming request to a downstream service 
+ The configured ClientHttpRequestFactory or ClientHttpConnector accepts non-standard HTTP methods 
+ 
+ When all conditions are met, an attacker can send many requests with distinct HTTP methods
+that each create a new http.client.requests metric, eventually exhausting the application memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-59389 — Spring Framework multipart part smuggling vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59389</link>
+<guid isPermaLink="false">CVE-2026-59389</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring WebFlux applications that parse multipart request are vulnerable to part smuggling when relaying multipart to downstream services.
+
+ Specifically, an application is vulnerable when all the following conditions are met:
+
+ 
+ The application is using Spring WebFlux 
+ The application is receiving multipart requests from untrusted sources 
+ The application is performing checks against the multipart content 
+ The application is relaying those multipart requests to downstream services 
+ 
+ When all conditions are met, an attacker can send a malicious multipart request that works around application checks
+and triggers unwanted behavior on the downstream service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-59391 — Spring Framework Message Smuggling with External STOMP Broker</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59391</link>
+<guid isPermaLink="false">CVE-2026-59391</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring Framework's STOMP broker relay can allow an authenticated user to bypass message
+authorization rules when an external STOMP broker is used.
+
+ An application is affected if it uses the STOMP broker relay with an external broker and
+relies on Spring Security message authorization to restrict access to destinations.
+In that case, a specially crafted sequence of STOMP frames can cause the broker to
+process commands that the application's authorization rules would otherwise deny,
+potentially allowing a user to send or receive messages on restricted destinations.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-59398 — Spring Framework Denial of Service with Parameter-based Content Negotiation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59398</link>
+<guid isPermaLink="false">CVE-2026-59398</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and Spring WebFlux applications that resolve the requested media type from a query parameter
+may be vulnerable to a denial of service attack.
+
+ Specifically, an application is vulnerable when all the following conditions are met:
+
+ 
+ The application is using Spring MVC or Spring WebFlux 
+ The application enables parameter-based content negotiation (for example, the format query parameter) 
+ For Spring MVC applications, content negotiation is not restricted to registered extensions only ( useRegisteredExtensionsOnly ) 
+ 
+ When all conditions are met, an attacker can send crafted requests that cause the application to consume
+memory without limit, eventually leading to a denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-59390 — Spring Framework No Origin Validation If WebSocket Handling Configured Directly</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59390</link>
+<guid isPermaLink="false">CVE-2026-59390</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring Framework's WebSocket support does not validate the Origin header by
+default if WebSocketHttpRequestHandler is configured directly by the application, rather
+than through the WebSocket config via WebSocketHandlerRegistry .
+
+ An application is affected if it configures WebSocket handling this way without adding
+an origin check. In that case, a page served from a different origin can open a WebSocket
+connection resulting in cross-site WebSocket hijacking. Applications that use
+the WebSocket config via WebSocketHandlerRegistry are not affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-59393 — Spring Framework maxInMemorySize Bypassed in Jaxb2Decoder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59393</link>
+<guid isPermaLink="false">CVE-2026-59393</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring Framework's WebFlux XML decoding can exceed the configured maxInMemorySize limit.
+This is a follow-up to CVE-2026-47891.
+
+ An application is affected if it decodes XML request or response bodies with WebFlux
+using the Aalto XML parser. In that case, a specially crafted XML payload can cause memory
+consumption to grow beyond the configured limit, potentially leading to denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-59429 — Spring Framework Denial of Service via PathPattern</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59429</link>
+<guid isPermaLink="false">CVE-2026-59429</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications may be vulnerable to a Regular Expression Denial of Service (ReDoS) attack
+if they use PathPattern with a pattern that contains a {name:regex} variable,
+and that regular expression is prone to excessive backtracking.
+
+ This applies to request mappings in Spring MVC and Spring WebFlux applications, as well as
+ PathPatternParser being used directly by applications.
+
+ When those conditions are met, an attacker can send crafted request paths that consume
+excessive CPU time during request matching.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-59392 — Spring Framework STOMP Message Disclosure with SockJS Transport</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59392</link>
+<guid isPermaLink="false">CVE-2026-59392</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring Framework's STOMP over SockJS support can expose messages intended for
+one user to another user.
+
+ An application is affected if it uses STOMP messaging with the SockJS transport
+and sends messages to specific users, for example, with
+ SimpMessagingTemplate.convertAndSendToUser . In that case, an authenticated user can
+craft a SockJS session in a way that causes them to receive messages intended for
+another user's active session.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-59418 — Spring Framework Denial of Service with streaming text decoding in WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59418</link>
+<guid isPermaLink="false">CVE-2026-59418</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring WebFlux applications that decode a request body as a stream of text lines
+may be vulnerable to a denial of service attack.
+
+ Specifically, an application is vulnerable when all the following conditions are met:
+
+ 
+ The application is using Spring WebFlux on Reactor Netty 
+ The application decodes request bodies as a stream of String values, for example with bodyToFlux(String.class) 
+or a Flux&amp;lt;String&amp;gt; request body 
+ The application configures a maxInMemorySize codec limit that is lower than the size of buffers
+produced by the server (8KB by default with HTTP/1.1) 
+ 
+ When all conditions are met, an attacker can send crafted requests that exceed the configured limit
+and cause the application to leak pooled memory, eventually leading to a denial of service.
+Applications using the default maxInMemorySize of 256KB with default server settings are not affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-59273 — Spring Security ELRequestMatcher allows Remote Code Execution via unrestricted SpEL evaluation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59273</link>
+<guid isPermaLink="false">CVE-2026-59273</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;ELRequestMatcher evaluates a provided SpEL expression against an unrestricted evaluation context that grants full reflection, type references, and arbitrary method invocation, rather than a context limited to its documented request-matching operations.
+
+
+
+ Because Spring Framework's data binding auto-discovers a property editor for this type by naming convention, an application that binds untrusted input to a bean property of this matcher type can have that input evaluated as a SpEL expression under this permissive context, if invoked by the application.
+
+
+
+ This can allow an attacker who controls such bound input to achieve remote code execution in the application's process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-59374 — Spring Framework Data Binding vulnerability on indexed data types</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59374</link>
+<guid isPermaLink="false">CVE-2026-59374</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring Framework applications that use DataBinder 's allowedFields / disallowedFields 
+mechanism to restrict which properties may be set through data binding may be vulnerable to
+a data binding rules bypass when targeting indexed data types.
+
+ Specifically, an application is vulnerable when all the following conditions are met:
+
+ 
+ The application uses Spring's data binding infrastructure to bind user-supplied request parameters onto a target object. 
+ The application configures an exact disallowedFields pattern (or a restrictive
+ allowedFields pattern) to exclude one or more nested, map-keyed, or list-indexed properties
+from binding. 
+ The application does not configure any wildcard disallowedFields pattern, or no stricter allowedFields pattern. 
+ 
+ When all conditions are met, an attacker can submit malicious form fields that will write
+data on fields that are explicitly excluded from data binding by the application configuration.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2016-1000027 — Pivotal Spring Framework through 5.3.16 suffers from a potential remote code execution (RCE) issue if used for Java deserialization of untrusted data.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2016-1000027</link>
+<guid isPermaLink="false">CVE-2016-1000027</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Pivotal Spring Framework through 5.3.16 suffers from a potential remote code execution (RCE) issue if used for Java deserialization of untrusted data. Depending on how the library is implemented within a product, this issue may or not occur, and authentication may be required. NOTE: the vendor's position is that untrusted data is not an intended use case. The product's behavior will not be changed because some users rely on deserialization of trusted data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2024-38820 — CVE-2024-38820: Spring Framework DataBinder Case Sensitive Match Exception</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-38820</link>
+<guid isPermaLink="false">CVE-2024-38820</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;The fix for CVE-2022-22968 made disallowedFields patterns in DataBinder case insensitive. However, String.toLowerCase() has some Locale dependent exceptions that could potentially result in fields not protected as expected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2024-38819 — Applications serving static resources through the functional web frameworks WebMvc.fn or WebFlux.fn are vulnerable to path traversal attacks.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-38819</link>
+<guid isPermaLink="false">CVE-2024-38819</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications serving static resources through the functional web frameworks WebMvc.fn or WebFlux.fn are vulnerable to path traversal attacks. An attacker can craft malicious HTTP requests and obtain any file on the file system that is also accessible to the process in which the Spring application is running.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-41847 — Spring Framework Security Filter Bypass in WebFlux Kotlin Router DSL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41847</link>
+<guid isPermaLink="false">CVE-2026-41847</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring WebFlux applications may be vulnerable to a security bypass when using the Kotlin Router DSL.
+
+Affected versions:
+Spring Framework 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-22745 — CVE-2026-22745 : Denial of service in static resource handling on Windows platforms</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-22745</link>
+<guid isPermaLink="false">CVE-2026-22745</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications are vulnerable to Denial of Service attacks when resolving static resources.
+
+
+More precisely, an application can be vulnerable when all the following are true:
+
+  *  the application is using Spring MVC or Spring WebFlux
+  *  the application is serving static resources from the file system
+  *  the application is running on a Windows platform
+
+
+When all the conditions above are met, the attacker can send malicious requests that are slow to resolve and that can keep HTTP connections in use. This can cause a Denial of Service on the application.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-22741 — Static resource cache poisoning in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-22741</link>
+<guid isPermaLink="false">CVE-2026-22741</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications are vulnerable to cache poisoning when resolving static resources.
+
+
+More precisely, an application can be vulnerable when all the following are true:
+
+  *  the application is using Spring MVC or Spring WebFlux
+  *  the application is configuring the  resource chain support https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-config/static-resources.html#page-title  with caching enabled
+  *  the application adds support for encoded resources resolution
+  *  the resource cache must be empty when the attacker has access to the application
+
+
+When all the conditions above are met, the attacker can send malicious requests and poison the resource cache with resources using the wrong encoding. This can cause a denial of service by breaking the front-end application for clients.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.6] CVE-2026-22735 — Server Sent Event stream corruption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-22735</link>
+<guid isPermaLink="false">CVE-2026-22735</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications are vulnerable to stream corruption when using Server-Sent Events (SSE). This issue affects Spring Foundation: from 7.0.0 through 7.0.5, from 6.2.0 through 6.2.16, from 6.1.0 through 6.1.25, from 5.3.0 through 5.3.46.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-22737 — Spring Framework Improper Path Limitation with Script View Templates</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-22737</link>
+<guid isPermaLink="false">CVE-2026-22737</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Use of Java scripting engine enabled (e.g. JRuby, Jython) template views in Spring MVC and Spring WebFlux applications can result in disclosure of content from files outside the configured locations for script template views. This issue affects Spring Framework: from 7.0.0 through 7.0.5, from 6.2.0 through 6.2.16, from 6.1.0 through 6.1.25, from 5.3.0 through 5.3.46.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-41849 — Spring Framework Denial of Service via Integer Overflow in SpEL Expressions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41849</link>
+<guid isPermaLink="false">CVE-2026-41849</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;An integer overflow vulnerability exists in the evaluation logic of the Spring Expression Language (SpEL). An attacker can exploit this by supplying a specially crafted SpEL expression that triggers excessive resource consumption, resulting in a Denial of Service (DoS).
+
+Affected versions:
+Spring Framework 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-22740 — Spring Framework DoS with Multipart Temp Files in WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-22740</link>
+<guid isPermaLink="false">CVE-2026-22740</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A WebFlux server application that processes multipart requests creates temp files for parts larger than 10 K. Under some circumstances, temp files may remain not deleted after the request is fully processed. This allows an attacker to consume available disk space.
+
+Older, unsupported versions are also affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2025-41249 — CVE-2025-41249: Spring Framework Annotation Detection Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-41249</link>
+<guid isPermaLink="false">CVE-2025-41249</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;The Spring Framework annotation detection mechanism may not correctly resolve annotations on methods within type hierarchies with a parameterized super type with unbounded generics. This can be an issue if such annotations are used for authorization decisions.
+
+Your application may be affected by this if you are using Spring Security's @EnableMethodSecurity feature.
+
+You are not affected by this if you are not using @EnableMethodSecurity or if you do not use security annotations on methods in generic superclasses or generic interfaces.
+
+This CVE is published in conjunction with  CVE-2025-41248 https://spring.io/security/cve-2025-41248 .&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2025-41254 — Spring Framework STOMP CSRF Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-41254</link>
+<guid isPermaLink="false">CVE-2025-41254</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;STOMP over WebSocket applications may be vulnerable to a security bypass that allows an attacker to send unauthorized messages.
+
+Affected Spring Products and VersionsSpring Framework:
+
+  *  6.2.0 - 6.2.11
+  *  6.1.0 - 6.1.23
+  *  6.0.x - 6.0.29
+  *  5.3.0 - 5.3.45
+  *  Older, unsupported versions are also affected.
+
+
+MitigationUsers of affected versions should upgrade to the corresponding fixed version.
+
+Affected version(s)Fix versionAvailability6.2.x6.2.12OSS6.1.x6.1.24 Commercial https://enterprise.spring.io/ 6.0.xN/A Out of support https://spring.io/projects/spring-framework#support 5.3.x5.3.46 Commercial https://enterprise.spring.io/ No further mitigation steps are necessary.
+
+CreditThis vulnerability was discovered and responsibly reported by Jannis Kaiser.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2025-22233 — Spring Framework DataBinder Case Sensitive Match Exception</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-22233</link>
+<guid isPermaLink="false">CVE-2025-22233</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;CVE-2024-38820 ensured Locale-independent, lowercase conversion for both the configured disallowedFields patterns and for request parameter names. However, there are still cases where it is possible to bypass the disallowedFields checks.
+
+Affected Spring Products and Versions
+
+Spring Framework:
+  *  6.2.0 - 6.2.6
+
+  *  6.1.0 - 6.1.19
+
+  *  6.0.0 - 6.0.27
+
+  *  5.3.0 - 5.3.42
+  *  Older, unsupported versions are also affected
+
+
+
+Mitigation
+
+Users of affected versions should upgrade to the corresponding fixed version.
+
+Affected version(s)Fix Version Availability 6.2.x
+ 6.2.7
+OSS6.1.x
+ 6.1.20
+OSS6.0.x
+ 6.0.28
+ Commercial https://enterprise.spring.io/ 5.3.x
+ 5.3.43
+ Commercial https://enterprise.spring.io/ 
+No further mitigation steps are necessary.
+
+
+Generally, we recommend using a dedicated model object with properties only for data binding, or using constructor binding since constructor arguments explicitly declare what to bind together with turning off setter binding through the declarativeBinding flag. See the Model Design section in the reference documentation.
+
+For setting binding, prefer the use of allowedFields (an explicit list) over disallowedFields.
+
+Credit
+
+This issue was responsibly reported by the TERASOLUNA Framework Development Team from NTT DATA Group Corporation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2025-41242 — CVE-2025-41242: Path traversal vulnerability on non-compliant Servlet containers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-41242</link>
+<guid isPermaLink="false">CVE-2025-41242</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache Tomcat, Spring Framework&lt;/p&gt;&lt;p&gt;Spring Framework MVC applications can be vulnerable to a “Path Traversal Vulnerability” when deployed on a non-compliant Servlet container.
+
+An application can be vulnerable when all the following are true:
+
+  *  the application is deployed as a WAR or with an embedded Servlet container
+  *  the Servlet container  does not reject suspicious sequences https://jakarta.ee/specifications/servlet/6.1/jakarta-servlet-spec-6.1.html#uri-path-canonicalization 
+  *  the application  serves static resources https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-config/static-resources.html#page-title  with Spring resource handling
+
+
+We have verified that applications deployed on Apache Tomcat or Eclipse Jetty are not vulnerable, as long as default security features are not disabled in the configuration. Because we cannot check exploits against all Servlet containers and configuration variants, we strongly recommend upgrading your application.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-41851 — Spring Framework Denial of Service via Unbounded Cache in SpEL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41851</link>
+<guid isPermaLink="false">CVE-2026-41851</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications which accept user-supplied Spring Expression Language (SpEL) expressions may be vulnerable to a Denial of Service (DoS) attack if the evaluation of a SpEL expression triggers unbounded cache growth.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-41850 — Spring Framework Algorithmic Denial of Service via SpEL Expressions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41850</link>
+<guid isPermaLink="false">CVE-2026-41850</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications that evaluate user-supplied Spring Expression Language (SpEL) expressions are vulnerable to an Algorithmic Denial of Service (DoS). By providing a specially crafted expression, an attacker can trigger excessive resource consumption during evaluation, leading to application degradation or unavailability.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-41848 — Spring Framework Denial of Service via AntPathMatcher</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41848</link>
+<guid isPermaLink="false">CVE-2026-41848</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications may be vulnerable to a Regular Expression Denial of Service (ReDoS) attack if an attacker is able to provide a pattern which is then directly or indirectly supplied to one of the following methods in AntPathMatcher: match(String pattern, String path), matchStart(String pattern, String path), extractUriTemplateVariables(String pattern, String path).
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-41841 — Spring Framework Information Disclosure via Static Resource Cache in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41841</link>
+<guid isPermaLink="false">CVE-2026-41841</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications are vulnerable to Information Disclosure attacks when resolving static resources.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-41845 — Spring Framework Cross-site Scripting via JavaScriptUtils</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41845</link>
+<guid isPermaLink="false">CVE-2026-41845</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Due to incorrect escaping, the use of JavaScriptUtils.javaScriptEscape() may lead to JavaScript code injection in the browser, potentially resulting in a cross-site scripting (XSS) vulnerability.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-41839 — Spring Framework Escalation via Session Fixation in WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41839</link>
+<guid isPermaLink="false">CVE-2026-41839</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A WebFlux application with a compromised subdomain (for example, compromised via cross-site scripting (XSS)) is vulnerable to an escalation attack exchanging a known session ID for that of an authenticated user.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-41843 — Spring Framework Path Traversal via Versioned Static Resources in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41843</link>
+<guid isPermaLink="false">CVE-2026-41843</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications are vulnerable to Path Traversal attacks when resolving static resources.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-41852 — Spring Framework Arbitrary Method Invocation in SpEL Expressions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41852</link>
+<guid isPermaLink="false">CVE-2026-41852</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A vulnerability in Spring Expression Language (SpEL) evaluation logic allows for arbitrary zero-argument method invocation, even within restricted or read-only contexts, which may allow an attacker to invoke unintended application logic.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-41840 — Spring WebFlux applications are vulnerable to Denial of Service (DoS) attacks when processing multipart requests.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41840</link>
+<guid isPermaLink="false">CVE-2026-41840</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring WebFlux applications are vulnerable to Denial of Service (DoS) attacks when processing multipart requests.
+Affected versions: Spring Framework 7.0.0 through 7.0.7, 6.2.0 through 6.2.18, 6.1.0 through 6.1.27, 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-41854 — Spring Framework Server-Side Request Forgery via UriComponentsBuilder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41854</link>
+<guid isPermaLink="false">CVE-2026-41854</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Due to incorrect host parsing, applications that rely on UriComponentsBuilder to parse and validate an externally provided URL string may be exposed to a server-side request forgery (SSRF) attack.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-41838 — Spring Framework Predictable Session ID in WebSocket Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41838</link>
+<guid isPermaLink="false">CVE-2026-41838</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;IDs for WebSocket sessions in the spring-websocket module are not cryptographically unpredictable, which may be possible to exploit in combination with inadequate authorization rules.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-41853 — Spring Framework Multipart Request Smuggling in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41853</link>
+<guid isPermaLink="false">CVE-2026-41853</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications are vulnerable to Multipart request smuggling attacks.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-41844 — Spring Framework Open Redirect in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41844</link>
+<guid isPermaLink="false">CVE-2026-41844</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A Spring MVC or Spring WebFlux application which configures a mapping for "/**" where the view name is not explicitly specified allows an attacker to craft a link resulting in a 302 redirect to an arbitrary external host via the redirect: prefix.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-41842 — Spring Framework Denial of Service via Versioned Resources in Spring MVC and WebFlux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41842</link>
+<guid isPermaLink="false">CVE-2026-41842</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications are vulnerable to Denial of Service (DoS) attacks when resolving static resources.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-41846 — Spring Framework Cross-site Scripting via JSP Form Tags</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41846</link>
+<guid isPermaLink="false">CVE-2026-41846</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC applications which accept user-supplied values in the cssClass, cssErrorClass, or cssStyle attributes of JSP form tags allow arbitrary HTML/JavaScript code injection, potentially resulting in a cross-site scripting (XSS) vulnerability.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-41855 — Spring Framework Unsafe Deserialization via Jackson JMS Converters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41855</link>
+<guid isPermaLink="false">CVE-2026-41855</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;In an untrusted JMS environment, org.springframework.jms.support.converter.MappingJackson2MessageConverter and org.springframework.jms.support.converter.JacksonJsonMessageConverter allow arbitrary class instantiation, which can lead to unauthorized actions via gadget class deserialization.
+
+Affected versions:
+Spring Framework 7.0.0 through 7.0.7; 6.2.0 through 6.2.18; 6.1.0 through 6.1.27; 5.3.0 through 5.3.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-47887 — Spring Framework Open Redirect in UrlFileNameViewController</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47887</link>
+<guid isPermaLink="false">CVE-2026-47887</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A Spring MVC application that uses UrlFileNameViewController that is mapped with an end-of-path, and does not have a configured prefix is vulnerable to an open redirect.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-59282 — Spring Framework Denial of Service via Unbounded List Growth in Data Binding</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59282</link>
+<guid isPermaLink="false">CVE-2026-59282</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring Framework applications that use Spring's data binding infrastructure to apply user-supplied property paths onto a target object may be vulnerable to a Denial of Service (DoS) attack.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-47888 — Spring Framework Memory Leak via SETUP Frame in RSocketMessageHandler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47888</link>
+<guid isPermaLink="false">CVE-2026-47888</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A Spring RSocket application is exposed to a memory leak via a malformed SETUP frame.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.0.RELEASE - 5.2.25.RELEASE&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-47885 — Spring Framework maxPartSize Ignored in PartEventHttpMessageReader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47885</link>
+<guid isPermaLink="false">CVE-2026-47885</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;The PartEventHttpMessageReader in Spring WebFlux does not enforce the maxPartSize limit when maxInMemorySize is set to -1.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-47889 — Spring Framework sameSite Attribute Dropped in JettyCoreServerHttpResponse</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47889</link>
+<guid isPermaLink="false">CVE-2026-47889</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A WebFlux application running on the Jetty 12 Core reactive adapter serializes response cookies without the sameSite attribute.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-47892 — Spring Framework Header Predicate Bypass in WebFlux Functional Endpoints</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47892</link>
+<guid isPermaLink="false">CVE-2026-47892</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A WebFlux application using functional endpoints and deployed with DispatcherServlet may be vulnerable to a header predicate bypass in a pre-flight request.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.5.RELEASE - 5.2.25.RELEASE&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-47884 — Spring Framework Improper Path Limitation in XsltView</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47884</link>
+<guid isPermaLink="false">CVE-2026-47884</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Use of XsltView in a Spring MVC application can result in SSRF and RCE attack if the application has an "/**" mapping that results in view rendering, and where the view name is not explicitly specified.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-47883 — Spring Framework Open Redirect in UrlHandlerFilter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47883</link>
+<guid isPermaLink="false">CVE-2026-47883</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;UrlHandlerFilter can be vulnerable to an open redirect when configured with very broadly matching patterns. The issue applies to the filter variants in both Spring MVC and Spring WebFlux.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-47890 — Spring Framework Server Sent Event stream corruption while rendering fragments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47890</link>
+<guid isPermaLink="false">CVE-2026-47890</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications are vulnerable to stream corruption when using Server-Sent Events (SSE) with view fragments.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-59313 — Server Sent Event stream corruption in Spring MVC functional web framework</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59313</link>
+<guid isPermaLink="false">CVE-2026-59313</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC applications using the functional web framework are vulnerable to stream corruption when using Server-Sent Events (SSE).
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-47891 — Spring Framework maxInMemorySize Bypassed in Jaxb2Decoder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47891</link>
+<guid isPermaLink="false">CVE-2026-47891</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A Spring WebFlux application that relies on the Aalto XML processor to parse XML input does not correctly enforce the maxInMemorySize limit.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-59314 — Spring Framework response splitting in ContentDisposition</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59314</link>
+<guid isPermaLink="false">CVE-2026-59314</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications that build a Content-Disposition header value from untrusted input may be vulnerable to HTTP response splitting when the input is a malicious file name.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-47893 — Spring Framework Request Headers Included in Exception Reasons in HandshakeWebsocketService</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47893</link>
+<guid isPermaLink="false">CVE-2026-47893</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;A Spring WebFlux application that supports WebSocket connections may expose indirectly sensitive user information by including request headers in an exception reason.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-59283 — Spring Framework Safety Guard Bypass via SpEL Expression Compilation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59283</link>
+<guid isPermaLink="false">CVE-2026-59283</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications that evaluate Spring Expression Language (SpEL) expressions using SimpleEvaluationContext may be vulnerable to a safety guard bypass when the SpEL expression compiler is active.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-59280 — Spring Framework Path Traversal via Backslash in SpringTemplateLoader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59280</link>
+<guid isPermaLink="false">CVE-2026-59280</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Applications using Spring Framework's FreeMarker integration may be vulnerable to a path traversal attack when a controller returns a view name derived from untrusted input and FreeMarker is configured to resolve templates through SpringTemplateLoader.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-59281 — Spring Framework Cross-site Scripting via EscapedErrors</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59281</link>
+<guid isPermaLink="false">CVE-2026-59281</guid>
+<pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Spring Framework&lt;/p&gt;&lt;p&gt;Spring MVC and WebFlux applications that obtain a data-binding Errors instance with HTML escaping enabled and then render field errors using the no-argument Errors.getFieldErrors() or Errors.getFieldError() accessors are vulnerable to arbitrary HTML/JavaScript code injection, potentially resulting in a reflected cross-site scripting (XSS) vulnerability.
+Spring Framework 7.0.0 - 7.0.8
+Spring Framework 6.2.0 - 6.2.19
+Spring Framework 6.1.0 - 6.1.28
+Spring Framework 6.0.0 - 6.0.30
+Spring Framework 5.3.0 - 5.3.49
+Spring Framework 5.2.25.RELEASE and earlier&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

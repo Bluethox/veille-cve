@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Cisco ASA / FTD</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/cisco-asa.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Cisco ASA / FTD</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:23 +0000</lastBuildDate>
+<item>
+<title>[CVSS 5.3] CVE-2026-131529 — Détournement de session VPN dans Cisco ASA et FTD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131529</link>
+<guid isPermaLink="false">CVE-2026-131529</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;Une faille dans la fonctionnalité d'authentification SSL VPN d'accès à distance affecte Cisco Secure Firewall ASA et Cisco Secure FTD. L'anomalie est causée par une comparaison de chaînes de caractères insuffisante lors du traitement du trafic HTTP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour logicielles et correctifs indiqués par Cisco (se référer au bulletin cisco-sa-asaftd-authbypass-h79qD82x).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-131526 — Déni de service dans le processus SSL VPN de Cisco Secure Firewall ASA et FTD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131526</link>
+<guid isPermaLink="false">CVE-2026-131526</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le processus de connexion SSL VPN d'accès distant de Cisco Secure Firewall ASA Software et Cisco Secure FTD Software permet à un attaquant distant non authentifié d'annuler l'authentification multifacteur ou le défi de mot de passe en cours d'un autre utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et appliquer les mises à jour recommandées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-131527 — Détournement de session dans Cisco Secure Firewall ASA et FTD SSL-VPN</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131527</link>
+<guid isPermaLink="false">CVE-2026-131527</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le processus de connexion SSL-VPN d'accès distant de Cisco Secure Firewall ASA Software et Cisco Secure FTD Software permet à un attaquant non authentifié et distant de détourner une tentative de connexion en cours d'un autre utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et appliquer les mises à jour préconisées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-131525 — Contournement d'authentification dans Cisco Secure Firewall ASA et FTD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131525</link>
+<guid isPermaLink="false">CVE-2026-131525</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le processus d'authentification utilisateur du VPN SSL d'accès distant de Cisco Secure Firewall ASA Software et Cisco Secure FTD Software permet à un attaquant distant non authentifié d'obtenir une connexion VPN SSL sans aucune authentification requise. Cette faille est due à une erreur de logique lors de l'authentification où un jeton d'authentification obsolète peut être réutilisé après l'échec d'un mot de passe.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs et appliquer les mises à jour recommandées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 10.0] CVE-2026-131524 — Exécution de code à distance dans le serveur Web VPN de Cisco ASA et FTD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131524</link>
+<guid isPermaLink="false">CVE-2026-131524</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le serveur Web VPN de Cisco Secure Firewall Adaptive Security Appliance (ASA) et de Secure Firewall Threat Defense (FTD) permet à un attaquant non authentifié d'exécuter du code arbitraire ou de provoquer un déni de service. Cette vulnérabilité est due à une mauvaise gestion d'un tampon interne lors de l'envoi de requêtes HTTP forgées, et fait l'objet d'une exploitation active.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les équipements vers les versions logicielles corrigées les plus récentes fournies par Cisco.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.6] CVE-2026-76418 — Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76418</link>
+<guid isPermaLink="false">CVE-2026-76418</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in the Remote Access SSL VPN service of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition. This vulnerability is due to logic errors when secondary authentication is configured on a tunnel group. An attacker could exploit this vulnerability by sending a crafted request when connecting to the SSL remote access VPN. A successful exploit could allow the attacker to cause the affected device to reload, resulting in a DoS condition.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-20248 — Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software TCP DNS Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20248</link>
+<guid isPermaLink="false">CVE-2026-20248</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in the DNS over TCP implementation of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to cause the TCP DNS&amp;amp;nbsp;response handler to unexpectedly restart, causing the device to reload.
+
+This vulnerability is due to a logic error when parsing a DNS query and tracking the size of the incoming buffers. An attacker could exploit this vulnerability by formatting a crafted reply to a DNS query sent from the targeted device. A successful exploit could allow the attacker to cause the device to reload, causing a denial of service (DoS) condition.
+Note: The attacker must be able to respond to DNS queries from the device, either by controlling the DNS service or through a machine-in-the-middle attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-20121 — CIsco FTD Bypass Access List</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20121</link>
+<guid isPermaLink="false">CVE-2026-20121</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in the access control list (ACL) Object Group Search (OGS) implementation of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass configured access controls.
+
+This vulnerability is due to a logic error in populating group access control policies (ACPs) with OGS configured. An attacker could exploit this vulnerability by sending traffic that should be blocked through the device. A successful exploit could allow the attacker to bypass access controls and reach devices in protected networks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-20120 — Cisco FTD ACL bypass vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20120</link>
+<guid isPermaLink="false">CVE-2026-20120</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in the access control list (ACL) Object Group Search (OGS) implementation of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass configured access controls.
+
+This vulnerability is due to a logic error in populating group access control policies (ACPs) with OGS configured. An attacker could exploit this vulnerability by sending traffic that should be blocked through the device. A successful exploit could allow the attacker to bypass access controls and reach devices in protected networks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-20329 — Cisco Secure Adaptive Security Appliance Software, Secure Firewall Threat Defense Software and Secure Firewall Management Center Software Hardening Release - Exceptional Conditions Handling Vulnerabil</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20329</link>
+<guid isPermaLink="false">CVE-2026-20329</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Secure Adaptive Security Appliance Software, Cisco Secure Firewall Threat Defense Software and Cisco Secure Firewall Management Center Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities. &amp;amp;nbsp;
+
+The vulnerabilities tracked by CVE-2026-20329 are related to issues concerning improper handling of exceptional conditions that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-703.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-20332 — Cisco Secure Adaptive Security Appliance Software, Secure Firewall Threat Defense Software and Secure Firewall Management Center Software Hardening Release - Improper Access Control Vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20332</link>
+<guid isPermaLink="false">CVE-2026-20332</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Secure Adaptive Security Appliance Software, Cisco Secure Firewall Threat Defense Software and Cisco Secure Firewall Management Center Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities. &amp;amp;nbsp;
+
+The vulnerabilities tracked by CVE-2026-20332 are related to improper access control issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-284.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20249 — Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20249</link>
+<guid isPermaLink="false">CVE-2026-20249</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in the certification authentication feature of Internet Key Exchange version 2 (IKEv2)&amp;amp;nbsp;for Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to cause an affected device to reload unexpectedly.
+
+This vulnerability is due to a logic error during the certificate authentication phase of the IKEv2 connection setup. An attacker could exploit this vulnerability by attempting to establish an IKEv2 VPN connection with a crafted certificate. A successful exploit could allow the attacker to cause the IKEv2 process to crash, causing a denial of service (DoS) condition.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-20335 — Cisco Secure Adaptive Security Appliance Software, Secure Firewall Threat Defense Software and Secure Firewall Management Center Software Hardening Release - Incorrect Calculation Vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20335</link>
+<guid isPermaLink="false">CVE-2026-20335</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Secure Adaptive Security Appliance Software, Cisco Secure Firewall Threat Defense Software and Cisco Secure Firewall Management Center Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20335 are related to incorrect calculation issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-682.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-20330 — Cisco Secure Adaptive Security Appliance Software, Secure Firewall Threat Defense Software and Secure Firewall Management Center Software Hardening Release - Improper Neutralization Vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20330</link>
+<guid isPermaLink="false">CVE-2026-20330</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Secure Adaptive Security Appliance Software, Cisco Secure Firewall Threat Defense Software and Cisco Secure Firewall Management Center Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities. &amp;amp;nbsp;
+
+The vulnerabilities tracked by CVE-2026-20330 are related to improper neutralization issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-707.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-20336 — Cisco Secure Adaptive Security Appliance Software, Secure Firewall Threat Defense Software and Secure Firewall Management Center Software Hardening Release - Resource Lifetime Management Vulnerabiliti</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20336</link>
+<guid isPermaLink="false">CVE-2026-20336</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Secure Adaptive Security Appliance Software, Cisco Secure Firewall Threat Defense Software and Cisco Secure Firewall Management Center Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20336 are related to issues concerning improper control of a resource through its lifetime that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-664.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-20333 — Cisco Secure Adaptive Security Appliance Software, Secure Firewall Threat Defense Software and Secure Firewall Management Center Software Hardening Release - Incorrect Comparison Vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20333</link>
+<guid isPermaLink="false">CVE-2026-20333</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Secure Adaptive Security Appliance Software, Cisco Secure Firewall Threat Defense Software and Cisco Secure Firewall Management Center Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20333 are related to incorrect comparison conditions that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-697.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20154 — Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software Logging Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20154</link>
+<guid isPermaLink="false">CVE-2026-20154</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in the system rate-limiting process for syslog message 419002 of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to cause high CPU utilization on an affected device, resulting in a denial of service (DoS) condition.
+
+This vulnerability is due to improper rate limiting for syslog message 419002. An attacker could exploit this vulnerability by sending a flood of TCP synchronization (SYN) packets to an affected device. A successful exploit could allow the attacker to cause high CPU utilization, resulting in performance degradation.&amp;amp;nbsp;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-20222 — Cisco Secure Adaptive Security Appliance Software and Secure Firewall Threat Defense Software EIGRP Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20222</link>
+<guid isPermaLink="false">CVE-2026-20222</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in the EIGRP implementation in Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, adjacent attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.
+
+This vulnerability is due to improper resource management when handling EIGRP update messages. An attacker could exploit this vulnerability by sending crafted EIGRP updates at a high rate to an affected device. A successful exploit could allow the attacker to trigger a memory leak that will eventually cause the affected device to reload unexpectedly.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-20334 — Cisco Secure Adaptive Security Appliance Software, Secure Firewall Threat Defense Software and Secure Firewall Management Center Software Hardening Release - Coding Standards Vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20334</link>
+<guid isPermaLink="false">CVE-2026-20334</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Secure Adaptive Security Appliance Software, Cisco Secure Firewall Threat Defense Software and Cisco Secure Firewall Management Center Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities.
+
+The vulnerabilities tracked by CVE-2026-20334 are related to issues concerning improper adherence to coding standards that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-710.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-20331 — Cisco Secure Adaptive Security Appliance Software, Secure Firewall Threat Defense Software and Secure Firewall Management Center Software Hardening Release - Protection Mechanism Failure Vulnerabiliti</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20331</link>
+<guid isPermaLink="false">CVE-2026-20331</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;As part of Cisco's ongoing commitment to proactive security and product quality, the Cisco Secure Adaptive Security Appliance Software, Cisco Secure Firewall Threat Defense Software and Cisco Secure Firewall Management Center Software engineering team has conducted a comprehensive internal security review. This review resulted in a software hardening release that addresses multiple internally discovered vulnerabilities. &amp;amp;nbsp;
+
+The vulnerabilities tracked by CVE-2026-20331 are related to the failure of protection mechanisms issues that are grouped under the Common Weakness Enumeration (CWE) Pillar CWE-693.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-20250 — Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software for Firepower 3100 and 4200 Series DTLS Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20250</link>
+<guid isPermaLink="false">CVE-2026-20250</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in Datagram TLS (DTLS) message handling of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software for Cisco Secure Firewall 3100 Series and 4200 Series devices could allow an unauthenticated, remote attacker to cause a denial of service (DoS) condition on an affected device.
+
+This vulnerability is due to improper resource management when processing certain DTLS messages. An attacker could exploit this vulnerability by sending a crafted stream of DTLS traffic to an affected device. A successful exploit could allow the attacker to cause the device to reload, resulting in a DoS condition.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.6] CVE-2026-20349 — Cisco Secure Firewall Adaptive Security Appliance (ASA) and Secure Firewall Threat Defense (FTD) Heap Inspection Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-20349</link>
+<guid isPermaLink="false">CVE-2026-20349</guid>
+<pubDate>Tue, 11 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Cisco ASA / FTD&lt;/p&gt;&lt;p&gt;A vulnerability in the Remote Access SSL VPN service for Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.&amp;amp;nbsp;
+
+This vulnerability is due to insufficient error checking when processing HTTP requests. An attacker could exploit this vulnerability by sending a crafted HTTP request to the Remote Access SSL VPN service on an affected device. A successful exploit could allow the attacker to cause the affected device to reload, resulting in a DoS condition.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

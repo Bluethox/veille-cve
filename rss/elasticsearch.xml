@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Elasticsearch / Kibana</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/elasticsearch.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Elasticsearch / Kibana</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 3.7] CVE-2026-159196 — Divulgation d'informations dans Forgejo concernant des dépôts publics</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159196</link>
+<guid isPermaLink="false">CVE-2026-159196</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Dans Forgejo, l'implémentation de la recherche (pour bleve, elasticsearch et meilisearch) permet de révéler des informations sur un problème concernant un dépôt public avec un propriétaire privé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Forgejo vers la version 15.0.15, 17.0.5 ou supérieure selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146782 — Injection CRLF dans Apache Beam Java SDK ElasticsearchIO</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146782</link>
+<guid isPermaLink="false">CVE-2026-146782</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de séquences CRLF affecte le connecteur Apache Beam Java SDK ElasticsearchIO (de la version 0.5.0 avant la version 2.79.0). Le composant interpole directement les éléments d'entrée dans les requêtes _bulk délimitées par des retours à la ligne de Elasticsearch et dans les enveloppes d'action JSON sans valider si chaque élément est un objet JSON unique ou sans neutraliser les sauts de ligne bruts.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour org.apache.beam:beam-sdks-java-io-elasticsearch vers la version 2.79.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-156665 — Défaut de neutralisation des entrées dans Kibana Agent Builder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156665</link>
+<guid isPermaLink="false">CVE-2026-156665</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité de mauvaise neutralisation des entrées a été découverte dans Kibana Agent Builder. Un attaquant capable de placer du contenu spécialement conçu dans des données ingérées par le déploiement peut amener l'agent d'IA à effectuer des actions non autorisées lorsqu'un utilisateur lui demande de traiter ces données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-156814 — Contournement de validation et élévation de privilèges dans Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156814</link>
+<guid isPermaLink="false">CVE-2026-156814</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Un problème a été découvert dans Kibana où un point de terminaison d'API du produit n'applique pas systématiquement les règles de validation lors de la mise à jour des politiques de paquets Fleet. Un attaquant disposant de permissions de gestion Fleet peut contourner les restrictions prévues en fournissant une charge utile spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-151015 — Validation incorrecte des entrées dans Kibana Fleet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151015</link>
+<guid isPermaLink="false">CVE-2026-151015</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Un problème de validation incorrecte des entrées a été découvert dans Kibana Fleet. Un attaquant disposant des privilèges de gestion des politiques d'agents Fleet peut fournir une configuration de politique contournant la validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-156666 — Déni de service par consommation de mémoire dans Kibana Agent Builder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156666</link>
+<guid isPermaLink="false">CVE-2026-156666</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Un problème a été identifié dans Kibana Agent Builder où aucune limite n'est imposée sur les ressources allouées lors du traitement des requêtes. Si un connecteur d'IA est configuré, un attaquant authentifié disposant de privilèges de lecteur peut émettre des requêtes spécialement conçues pour consommer une mémoire excessive.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-150776 — Absence d'autorisation dans Kibana pour la suppression de politiques Fleet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150776</link>
+<guid isPermaLink="false">CVE-2026-150776</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'absence d'autorisation a été identifiée dans Kibana. Un utilisateur authentifié disposant de certains privilèges non administratifs peut accéder à un point de terminaison d'API interne pour supprimer des politiques de paquets Fleet arbitraires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-151014 — Consommation excessive de ressources via ES|QL dans Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151014</link>
+<guid isPermaLink="false">CVE-2026-151014</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans Kibana où le traitement d'une charge utile spécialement conçue peut entraîner une consommation asymétrique des ressources. Un utilisateur authentifié peut soumettre une requête ES|QL malveillante provoquant une utilisation excessive du CPU.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-151016 — Contournement d'autorisation dans la fonctionnalité Workflows de Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151016</link>
+<guid isPermaLink="false">CVE-2026-151016</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Un problème de contournement d'autorisation a été découvert dans la fonctionnalité Workflows de Kibana. Un utilisateur authentifié disposant des privilèges d'exécution de workflows dans un espace Kibana peut envoyer une requête spécialement conçue pour lancer un workflow activé dans un autre espace où il ne détient aucun privilège.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-151690 — Contournement d'autorisation pour l'accès à la télémétrie du Task Manager dans Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151690</link>
+<guid isPermaLink="false">CVE-2026-151690</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité de manqué d'autorisation a été découverte dans Kibana. Un utilisateur authentifié sans privilèges de gestion du Task Manager ni de surveillance du cluster peut accéder à la télémétrie opérationnelle interne et aux métadonnées du Task Manager via des points de terminaison d'API. De plus, dans Kibana 8.10.0 et versions ultérieures, cet utilisateur peut réinitialiser les métriques du Task Manager.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-132558 — Contrôle d'accès défaillant dans Temporal Server avec Elasticsearch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132558</link>
+<guid isPermaLink="false">CVE-2026-132558</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Dans Temporal Server avec visibilité Elasticsearch, les opérations OperatorService AddSearchAttributes et RemoveSearchAttributes modifient les définitions d'attributs de recherche personnalisés lues par tous les namespaces du cluster, bien qu'elles soient autorisées au niveau d'un namespace spécifique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur. Le réajout d'un attribut supprimé avec son type d'origine permet de restaurer le service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-136774 — Security Advisory 0233</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136774</link>
+<guid isPermaLink="false">CVE-2026-136774</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;On affected versions of DANZ Monitoring Fabric (DMF) Analytics Node, an unauthenticated remote attacker with network access to the appliance could abuse the ElasticSearch alert feature to trigger actions from pre-configured Kibana webhooks which sends emails, HTTP requests or syslog messages to any internal service or any remote server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-136773 — Security Advisory 0233</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136773</link>
+<guid isPermaLink="false">CVE-2026-136773</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;On affected versions of DANZ Monitoring Fabric (DMF) Analytics Node, any authenticated Kibana user, regardless of their assigned permissions, may read, modify and/or delete any ElasticSearch index, including system and internal indexes that store security configuration and analytic data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-111556 — Apache Camel: Camel-Elasticsearch discloses configured credentials to cross-origin redirect targets</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111556</link>
+<guid isPermaLink="false">CVE-2026-111556</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel Elasticsearch component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-elasticsearch followed cross-origin redirects and re-sent the configured credentials to the redirect target, disclosing them to a host the operator did not configure. The fixed releases bind the credentials to the configured host and do not forward them to a cross-origin redirect target.
+
+
+
+Upgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-111557 — Apache Camel: Camel-Elasticsearch-Rest-Client discloses configured credentials to cross-origin redirect targets</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111557</link>
+<guid isPermaLink="false">CVE-2026-111557</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache Camel Elasticsearch Rest Client component.
+
+
+
+This issue affects Apache Camel: from 4.3.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-elasticsearch-rest-client followed cross-origin redirects and re-sent the configured credentials to the redirect target, disclosing them to a host the operator did not configure. The fixed releases bind the credentials to the configured host and do not forward them on a cross-origin redirect.
+
+
+
+Upgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-141149 — Missing Authorization in Kibana Leading to Unauthorized Modification of Fleet Package Policies</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141149</link>
+<guid isPermaLink="false">CVE-2026-141149</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A missing authorization vulnerability in Kibana Fleet allows a user with Integrations All and Agent Policies All privileges in one space to uninstall an integration package and delete its associated package policies in other spaces without authorization. Both the single-package and bulk-uninstall paths are affected. Kibana 8.19 deployments that explicitly enable the experimental useSpaceAwareness flag through xpack.fleet.enableExperimental are also vulnerable. That experimental configuration is outside the supported affected-version ranges covered by this advisory. No 8.19 fixed release is identified.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-139853 — Kibana Missing Authorization Flaw</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139853</link>
+<guid isPermaLink="false">CVE-2026-139853</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A missing authorization flaw was discovered in Kibana when Fleet space awareness is enabled. An attacker with both Integrations: All and Fleet Agent policies: All privileges in one Kibana space can submit a specially crafted request to delete index templates and ingest pipelines belonging to an input package policy in another space. This can degrade data ingestion in the victim space.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-139906 — Kibana Improper Neutralization of Special Elements in Data Query Logic</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139906</link>
+<guid isPermaLink="false">CVE-2026-139906</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Kibana where a user with privileges to create an index could supply a specially crafted index name. When the Kibana Index Management feature constructs a data query to retrieve index details, this malformed name is interpolated without proper quoting. As a result, the query fails, causing the Index Management user interface to degrade and become unavailable for all users viewing the affected indices.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-139899 — Improperly Controlled Modification of Dynamically-Determined Object Attributes in Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139899</link>
+<guid isPermaLink="false">CVE-2026-139899</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue in Kibana Fleet allows an authenticated user with Agent policies: All privileges to modify an agent policy in a way that corrupts its identity. This can prevent access to the affected policy and prevent enrolled Elastic Agents from receiving policy updates, resulting in a denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-139854 — Missing Authorization in Kibana Leading to Unauthorized Cross-Space Alert Tag Modification</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139854</link>
+<guid isPermaLink="false">CVE-2026-139854</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Missing Authorization (CWE-862) in Kibana can lead to unauthorized cross-space data modification via Accessing Functionality Not Properly Constrained by ACLs (CAPEC-1). A user with limited space access and permission to update alert tags could submit a specially crafted request to an internal product API endpoint, allowing them to add or remove tags from alerts across all spaces in the deployment. This could result in the unintended modification of alert metadata in spaces the user is not authorized to access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-119256 — Kibana Asymmetric Resource Consumption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119256</link>
+<guid isPermaLink="false">CVE-2026-119256</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Kibana where a specially crafted request can lead to a denial of service (DoS). An authenticated user can submit a request that causes asymmetric resource consumption, rendering the product unresponsive.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-139851 — Document-level Security Bypass in Elasticsearch Transform Configuration Migration</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139851</link>
+<guid isPermaLink="false">CVE-2026-139851</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Incorrect authorization in Elasticsearch transform configuration migration can bypass document-level security. An automatic migration of a transform configuration can drop the stored security headers associated with the transform. Subsequent source searches can run without the original user's document-level restrictions, allowing a user who can access the transform destination to obtain source documents they are not authorized to read.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-141152 — Incorrect Authorization in Kibana Fleet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141152</link>
+<guid isPermaLink="false">CVE-2026-141152</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An incorrect authorization vulnerability in Kibana Fleet allows a user with the Fleet Settings All sub-feature privilege in one space to delete shared global outputs, download sources, or Fleet Server hosts without authorization in every affected space. Deleting these objects can clear references in agent and package policies belonging to other spaces, causing unauthorized configuration changes. Kibana 8.19 deployments that explicitly enable the experimental useSpaceAwareness flag through xpack.fleet.enableExperimental are also vulnerable. That experimental configuration is outside the supported affected-version ranges covered by this advisory. No 8.19 fixed release is identified.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-72646 — Allocation of Resources Without Limits or Throttling in Kibana Leading to Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-72646</link>
+<guid isPermaLink="false">CVE-2026-72646</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An allocation-of-resources vulnerability in Kibana alerting rule snooze schedules allows an authenticated user with privileges to manage alerting rules to submit a specially crafted request that causes excessive memory consumption. This can terminate the Kibana process, causing a denial of service for all users and spaces on that instance.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-139908 — Kibana Server-Side Request Forgery (SSRF) Allowlist Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139908</link>
+<guid isPermaLink="false">CVE-2026-139908</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Kibana where the allowlist validation for HTTP-based connectors can be bypassed. When the connector allowlist is configured to restrict outbound connections, an authenticated user with privileges to use connectors could provide a specially crafted URL that bypasses the allowlist. This can lead to a Server-Side Request Forgery (SSRF), allowing the attacker to make Kibana send outbound HTTP requests to unauthorized internal network destinations and read the responses.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-118062 — Relative Path Traversal in Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118062</link>
+<guid isPermaLink="false">CVE-2026-118062</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A relative path traversal vulnerability was identified in Kibana. A low-privileged attacker with permissions to manage Fleet download sources can inject a path traversal payload into a download source attribute during an update operation. When an administrator subsequently deletes the crafted download source, the deletion request is redirected, which can lead to the unauthorized deletion of unintended organizational resources, such as workspaces.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-118499 — Relative Path Traversal in Kibana Leading to Unauthorized Resource Deletion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118499</link>
+<guid isPermaLink="false">CVE-2026-118499</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A relative path traversal vulnerability was identified in Kibana's Fleet output management functionality. An attacker with privileges to manage Fleet outputs could create a legitimate output and then use the update API to replace its identifier with a malicious path traversal payload. When an administrator subsequently attempts to delete this output through the Kibana interface, the deletion request is redirected to an unintended internal endpoint. This could result in the unauthorized deletion of workspaces, users, or other organizational resources. Exploitation requires an administrator to perform a delete action on the maliciously crafted Fleet output.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-139867 — Missing Authorization in Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139867</link>
+<guid isPermaLink="false">CVE-2026-139867</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A missing authorization flaw was discovered in Kibana. An attacker with access to the Security Solution Entity Analytics management feature can configure a Privilege Monitoring data source to point to an index they are not authorized to read. By abusing this configuration, the attacker can leverage an internal scheduled task to read information from the unauthorized index.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-139864 — Kibana Fleet Agent Reporting Improper Neutralization of Special Elements in Data Query Logic</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139864</link>
+<guid isPermaLink="false">CVE-2026-139864</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A query construction issue was identified in Kibana's Fleet agent CSV report generation feature that could allow an attacker to bypass space restrictions. An authenticated user with Fleet reporting privileges in a single Kibana space could exploit this issue by submitting a specially crafted payload. This allows the user to generate a report containing the metadata of agents assigned to other spaces, potentially disclosing internal hostnames, IP addresses, and operational tags they are not authorized to view.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-139879 — Kibana Fleet Agent Policy Information Exposure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139879</link>
+<guid isPermaLink="false">CVE-2026-139879</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An incorrect authorization flaw in Kibana Fleet allows an authenticated user with Fleet Agent policies: Read privileges, but without Integrations: Read privileges, to retrieve compiled agent policies containing integration configuration and credentials. This could disclose internal credentials and allow the injection of unintended observability events.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-141150 — Elasticsearch Point-in-Time Authorization Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141150</link>
+<guid isPermaLink="false">CVE-2026-141150</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An authorization bypass vulnerability in Elasticsearch allows an authenticated user with read access to an index to manipulate a Point-in-Time (PIT) identifier. A crafted identifier can combine an authorized shard identifier with a reader context from another index, bypassing the required shard-consistency check and returning documents the user is not authorized to read. This advisory covers the unauthorized-read path.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-119150 — Uncontrolled Recursion in Elasticsearch Leading to Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119150</link>
+<guid isPermaLink="false">CVE-2026-119150</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Elasticsearch where a specially crafted search query can drive uncontrolled recursion in a specific internal component. An authenticated user with read access can submit a query that exhausts the available thread stack memory. This results in a fatal error that abruptly terminates the node process, leading to a denial of service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-119257 — Kibana Allocation of Resources Without Limits</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119257</link>
+<guid isPermaLink="false">CVE-2026-119257</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Kibana where a specially crafted request to an API endpoint can lead to the unbounded allocation of resources. An authenticated user with machine learning privileges can send a request containing a large number of items that cause the system to generate excessive internal objects. This exhausts available memory and can crash the Kibana process, resulting in a denial of service (DoS) for all users.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-139870 — Uncontrolled Resource Consumption in Kibana Leading to Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139870</link>
+<guid isPermaLink="false">CVE-2026-139870</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Kibana where a specially crafted request can lead to uncontrolled resource consumption. An authenticated attacker with Elasticsearch read privileges on at least one index that holds documents can supply an unbounded number of elements in a user-supplied input field to a specific product API endpoint. Processing this input causes Kibana to allocate an excessive amount of memory, which can exhaust available heap memory and crash the process, leading to a denial of service for all users.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-141144 — Integer Overflow in Elasticsearch SQL INSERT Result-size Validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141144</link>
+<guid isPermaLink="false">CVE-2026-141144</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An integer overflow vulnerability in Elasticsearch SQL INSERT string processing can bypass the result-size limit and lead to denial of service. An authenticated user able to execute SQL queries can supply specially crafted string-length arguments that overflow the size calculation before allocation. This can cause excessive memory allocation and terminate the Elasticsearch process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-139896 — Kibana Uncontrolled Resource Consumption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139896</link>
+<guid isPermaLink="false">CVE-2026-139896</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A vulnerability was identified in the Machine Learning feature of Kibana. An authenticated attacker with the required Machine Learning privileges could submit a specially crafted payload that leads to uncontrolled resource consumption. This can cause the Kibana process to crash, resulting in a denial of service.
+
+On the 8.19 line from 8.19.21, the 9.4 line from 9.4.6, and the 9.5 line from 9.5.2, exploitation requires Machine Learning: All and an Elasticsearch cluster privilege that permits pipeline simulation, such as read_pipeline. On earlier affected releases, Machine Learning: Read is sufficient.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-139909 — Kibana Missing Authorization in Detection Rule Enablement</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139909</link>
+<guid isPermaLink="false">CVE-2026-139909</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A missing authorization issue was discovered in Kibana. An attacker with privileges to enable or disable detection rules could enable a rule containing endpoint response actions that they are not authorized to use. If a privileged user previously created a disabled rule with these actions, the attacker could cause those actions to execute on managed endpoints when the rule fires.
+
+A user with Saved Objects Management: All and Rules and Exceptions: Read with the Enable/Disable sub-feature can also import a crafted alert saved object containing an Endpoint response action and enable it. When the imported rule fires, the action executes without the corresponding Endpoint response-action privilege.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-141147 — Missing Authorization in Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141147</link>
+<guid isPermaLink="false">CVE-2026-141147</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A missing authorization vulnerability in Kibana allows a user with Stack Rules All privileges in one space to mark active Stack alerts in other spaces as untracked. Both the bulk-untrack and bulk-untrack-by-query operations lack the required space isolation; the by-query operation does not require the attacker to know a target alert UUID. This can suppress updates and actions for existing alerts outside the user's authorized space. Security detection alerts are not affected, and rule execution continues.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-139865 — Missing Authorization in Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139865</link>
+<guid isPermaLink="false">CVE-2026-139865</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A missing authorization flaw in Kibana allows an authenticated user with low privileges to retrieve stream-derived output for data streams they are not authorized to read. An attacker who has read access to the Streams feature but no Elasticsearch index privileges on a target stream can call a specific internal product API endpoint to obtain completed onboarding data. This data may include raw sampled log fields from the target data stream, leading to an unauthorized loss of confidentiality.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2025-15709 — Memory Allocation with Excessive Size Value in Elasticsearch ES|QL Leading to Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-15709</link>
+<guid isPermaLink="false">CVE-2025-15709</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Elasticsearch where a specific ES|QL function does not properly control memory allocation. An authenticated user could submit a specially crafted query that causes excessive memory allocation, leading to an out-of-memory error and a denial of service condition.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2025-15710 — Elasticsearch Arbitrary File Read via Malicious Machine Learning Model</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-15710</link>
+<guid isPermaLink="false">CVE-2025-15710</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Elasticsearch where a specially crafted machine learning model could read files accessible to the machine learning native inference process. An authenticated attacker with the manage_ml privilege could upload and deploy a malicious trained model and invoke inference to read files outside their authorized model access, potentially exposing sensitive information within the operating-system permissions of the inference process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-77230 — Camunda 8 Insecure Deserialization via Web Session Storage</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77230</link>
+<guid isPermaLink="false">CVE-2026-77230</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Camunda 8.8.0 before 8.8.47, 8.9.0 before 8.9.29, 8.10.0 before 8.10.10, and 8.11.0-alpha1 contain an insecure deserialization vulnerability in the persistent web session feature, which stores session attributes as Java-serialized data in secondary storage and deserializes them via an ObjectInputStream without an ObjectInputFilter. Attackers with write access to the web session index, such as an unauthenticated Elasticsearch cluster deployed via Camunda's docker-compose files, can plant a crafted serialized object and trigger deserialization by presenting a matching session cookie, which combined with a gadget chain like the bundled Commons Collections 3.1-RC1 library can lead to code execution as the Camunda service account.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-133930 — Cross-user Data Disclosure in Elasticsearch ES|QL Arrow Responses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133930</link>
+<guid isPermaLink="false">CVE-2026-133930</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A pooled-buffer lifetime error in Elasticsearch ES|QL Arrow response formatting can disclose data from other users' concurrent requests. An authenticated user with read access to an index who requests Arrow output containing an affected column type can receive data from indices they are not authorized to access. A temporary block can be released to a shared memory pool before deferred response writers finish using it, allowing concurrent requests to reuse the same memory. The attacker cannot select which concurrent data is disclosed.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-123886 — Spring Data Elasticsearch SpEL Expression Injection through String-based Query Method Arguments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123886</link>
+<guid isPermaLink="false">CVE-2026-123886</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Spring Data Elasticsearch replaces positional placeholders in string-based @Query methods with the method arguments before it evaluates SpEL expressions in the resulting query string.
+
+
+
+As a result, an argument that contains a SpEL expression is evaluated as part of the query, even if the declared query does not use SpEL.
+
+
+
+ An application is affected if it passes untrusted input as an argument to a repository query method that declares a @Query with positional placeholders.
+
+
+
+In that case, a remote attacker can execute arbitrary code in the application, and repeated requests can exhaust memory through the unbounded expression cache.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-115291 — Missing Ownership Check in Kibana AI Assistant Conversation Deletion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115291</link>
+<guid isPermaLink="false">CVE-2026-115291</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Missing authorization in Kibana Security AI Assistant conversation deletion can allow an authenticated user with access to the assistant to delete other users' conversations in the same space. The delete-all operation can issue a query without an ownership filter using the assistant's internal Elasticsearch client. A user can consequently delete conversation history that they do not own or have permission to modify.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-82303 — Buffer Over-read in Elasticsearch LZ4 Transport Decompression</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82303</link>
+<guid isPermaLink="false">CVE-2026-82303</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A buffer over-read vulnerability in Elasticsearch transport decompression can expose data from other requests. The LZ4 decoder can read beyond the declared compressed block into a shared network buffer. A remote attacker who can reach an affected transport interface can send a specially crafted compressed request and obtain data from outside their own request. Exploitation of the exposed remote-cluster transport interface does not require authentication.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-133926 — Kibana Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133926</link>
+<guid isPermaLink="false">CVE-2026-133926</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Kibana where a user with the Synthetics All privilege in one space can access Fleet agent policy metadata from other spaces through a product API endpoint. This could lead to the unauthorized disclosure of operational metadata across spaces the user is not authorized to view.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-133857 — Uncontrolled Resource Allocation in Kibana Exception-list Filter Creation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133857</link>
+<guid isPermaLink="false">CVE-2026-133857</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Uncontrolled resource allocation in Kibana exception-list filter creation can lead to denial of service. An authenticated user with access to the Security solution can submit a specially crafted request containing a large number of exception-list identifiers. Kibana can create an unbounded number of concurrent operations while resolving those identifiers, exhausting memory and crashing the Kibana process.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-133925 — Elasticsearch Uncontrolled Resource Consumption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133925</link>
+<guid isPermaLink="false">CVE-2026-133925</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Uncontrolled resource consumption in Elasticsearch query parsing can lead to denial of service. An authenticated user with search permissions can submit a specially crafted query containing an excessive number of clauses. Expanding those clauses in memory before enforcing query complexity limits can exhaust heap memory and crash an Elasticsearch node.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-133891 — Field-level Security Bypass for Elasticsearch Columnar geo_shape Values</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133891</link>
+<guid isPermaLink="false">CVE-2026-133891</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Incorrect authorization in Elasticsearch columnar indices can bypass field-level security for geo_shape values. An authenticated user with access to an affected index can obtain denied geometry values through the internal source-geometry representation even when field-level security excludes the corresponding field. This discloses field data that the user is not authorized to read.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-115296 — Missing Ownership Check in Kibana Security AI Assistant Shared-conversation Deletion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115296</link>
+<guid isPermaLink="false">CVE-2026-115296</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Missing authorization in the Elastic AI Assistant for Security in Kibana can allow an authenticated assistant user to permanently delete a shared or global Security AI Assistant conversation owned by another user in the same space. The individual-delete path can treat read access to a shared conversation as permission to delete it without checking ownership. The deleted conversation history is lost to its legitimate owner.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-133935 — Unconstrained S3 Endpoints in Elasticsearch ES|QL Data Sources</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133935</link>
+<guid isPermaLink="false">CVE-2026-133935</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Unconstrained S3 endpoint settings in Elasticsearch ES|QL data sources can cause requests containing storage credentials to be sent to an attacker-controlled host. A user with data-source management privileges can configure a custom endpoint without the intended host restriction. On opted-in commercial Elastic Cloud Hosted deployments, the issue can also disclose workload-identity tokens and expose customer cloud resources outside Elasticsearch. Self-managed deployments are affected by the storage-endpoint path only.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-133917 — Storage-location Disclosure in Elasticsearch ES|QL Query Responses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133917</link>
+<guid isPermaLink="false">CVE-2026-133917</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Elasticsearch ES|QL query responses can disclose dataset storage locations and provider identity details to users who are allowed to query a dataset but cannot read its definition. Storage paths and storage-client error text can appear in read-failure messages or query-profile plan strings. An authenticated dataset reader can obtain this information without permission to view the dataset configuration. This issue does not disclose stored credentials or the dataset contents beyond the caller's query access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-133858 — Kibana Exposure of Sensitive Information</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133858</link>
+<guid isPermaLink="false">CVE-2026-133858</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Certain Fleet APIs in Kibana expose stored credentials to authenticated users who do not have the Fleet Settings: Read privilege. For example, a user with the Fleet Agent policies: Read privilege can retrieve credentials through Fleet output and agent binary download source APIs. The disclosed credentials could allow the attacker to authenticate to connected backend systems.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-133984 — Missing Authorization in Kibana Cases Alert Attachments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133984</link>
+<guid isPermaLink="false">CVE-2026-133984</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Missing authorization in Kibana Cases alert attachments can allow an authenticated user with permission to add case comments or attachments to modify case-link metadata in documents they are not authorized to access. An attacker can add false case links and prevent legitimate case linkage by exhausting the alert's case-link limit. Writes are limited to the kibana.alert.case_ids field in indices that Kibana's internal account can read and update and whose mappings accept that field. One of the two authorization defects was fixed earlier in 8.19.22, 9.4.8 and 9.5.5; the fixed versions listed in this advisory address both defects.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-134059 — Relative Path Traversal in Kibana Fleet and Elastic Agent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134059</link>
+<guid isPermaLink="false">CVE-2026-134059</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;A relative path traversal vulnerability in Kibana Fleet and Elastic Agent allows an authenticated user with both Fleet Integrations: All and Agent policies: All privileges to distribute a malicious integration policy to managed Elastic Agents. A vulnerable Elastic Agent processing that policy for a component that runs in an isolated unit can modify or delete files outside the component's intended runtime directory with the privileges of the Elastic Agent process. This can cause loss of files or persistent denial of service on affected hosts.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-133860 — Privilege Escalation via Directly Uploaded Integration Packages in Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133860</link>
+<guid isPermaLink="false">CVE-2026-133860</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue in Kibana allows Elasticsearch transforms in directly uploaded integration packages to run with Kibana's internal system identity instead of the installing user's privileges. A user with Integrations: All and Agent policies: All privileges in a single Kibana space could access or modify data they are not authorized to access, including agent policies from other spaces. This could disclose sensitive information or lead to command execution on managed Elastic Agent hosts.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-133919 — Memory Exhaustion in Elasticsearch Mapping Updates</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133919</link>
+<guid isPermaLink="false">CVE-2026-133919</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Uncontrolled resource allocation in Elasticsearch mapping updates can lead to denial of service. An authenticated user with index-management privileges can submit specially crafted mapping updates that are expanded into multiple large in-memory representations. The amplification during request parsing and mapping updates can exhaust heap memory and crash an Elasticsearch node.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-133981 — Elasticsearch Unreachable Exit Condition ('Infinite Loop') Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133981</link>
+<guid isPermaLink="false">CVE-2026-133981</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;An issue was discovered in Elasticsearch where specially crafted compressed payloads can cause an infinite loop. A low-privileged authenticated user can submit a malformed payload to a product API endpoint that causes the node to enter a permanent CPU loop, occupying a request-processing thread indefinitely. This can progressively exhaust the node's processing capacity, degrading or denying access to product features, and requiring a restart of the affected node to recover.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.4] CVE-2026-133918 — Credential Disclosure in Elasticsearch ES|QL Data-source Audit Logging</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133918</link>
+<guid isPermaLink="false">CVE-2026-133918</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Elasticsearch ES|QL data-source and dataset registration can write storage credentials or pre-signed URL signatures to the audit log in plaintext. In affected versions, request definitions are not appropriately filtered before request-body or URL-query auditing. An attacker with access to these logs can obtain credentials for the customer's external storage. The issue affects deployments with ES|QL federation enabled and audit logging configured to record the affected request information.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

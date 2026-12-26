@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Synology DSM</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/synology.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Synology DSM</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.2] CVE-2026-19690 — An incorrect authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote attackers to…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19690</link>
+<guid isPermaLink="false">CVE-2026-19690</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An incorrect authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote attackers to read arbitrary files and write limited files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-19689 — An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19689</link>
+<guid isPermaLink="false">CVE-2026-19689</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper limitation of a pathname to a restricted directory vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users with administrator privileges to write arbitrary files and conduct denial-of-service attacks in DSM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-19214 — An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19214</link>
+<guid isPermaLink="false">CVE-2026-19214</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-13660 — A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary file…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13660</link>
+<guid isPermaLink="false">CVE-2026-13660</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing authorization vulnerability in Central Management System package in DSM before 3.2.0-1257 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks in DSM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-18919 — An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18919</link>
+<guid isPermaLink="false">CVE-2026-18919</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-19216 — An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19216</link>
+<guid isPermaLink="false">CVE-2026-19216</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-19215 — An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19215</link>
+<guid isPermaLink="false">CVE-2026-19215</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an SQL command vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks in DSM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-16549 — A missing authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated u…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16549</link>
+<guid isPermaLink="false">CVE-2026-16549</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing authorization vulnerability in Central Management System package in DSM before 2.1.5-0744, 3.1.2-1025, and 3.2.1-1259 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-13615 — An improper encoding or escaping of output vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to write…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13615</link>
+<guid isPermaLink="false">CVE-2026-13615</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper encoding or escaping of output vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to write limited files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-141947 — A missing authentication for critical functionality vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141947</link>
+<guid isPermaLink="false">CVE-2026-141947</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing authentication for critical functionality vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to write limited files and conduct limited denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-13637 — A stack-based buffer overflow vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to read or write arbi…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13637</link>
+<guid isPermaLink="false">CVE-2026-13637</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A stack-based buffer overflow vulnerability in Secure SignIn Service package in DSM before 1.1.7-0455 allows remote authenticated users to read or write arbitrary files  and conduct denial-of-service attacks in DSM with prior knowledge of the process memory layout.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-120382 — An improper neutralization of argument delimiters in a command vulnerability in the OAuth API in Synology DiskStation Manager (DSM) before 6.2.4-25556-9, 7.1…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120382</link>
+<guid isPermaLink="false">CVE-2026-120382</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of argument delimiters in a command vulnerability in the OAuth API in Synology DiskStation Manager (DSM) before 6.2.4-25556-9, 7.1.1-42962-10, 7.2.1-69057-14, 7.2.2-72806-11, 7.3.2-86009-6, and 7.4.1-90080-2 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2025-15716 — An incorrect implementation of authentication algorithm vulnerability in the SSO API in Synology DiskStation Manager (DSM) before 7.2.2-72806-5 and 7.3.1-860…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-15716</link>
+<guid isPermaLink="false">CVE-2025-15716</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An incorrect implementation of authentication algorithm vulnerability in the SSO API in Synology DiskStation Manager (DSM) before 7.2.2-72806-5 and 7.3.1-86003-1 (7.2.1-69057 is not affected) allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks with prior knowledge of the distinguished name (DN).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2024-10441 — Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-10441</link>
+<guid isPermaLink="false">CVE-2024-10441</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;Improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) before 1.1-65374 and Synology DiskStation Manager (DSM) before 7.2-64570-4, 7.2.1-69057-6 and 7.2.2-72806-1 allows remote attackers to execute arbitrary code via unspecified vectors.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-124993 — An incorrect authorization vulnerability in the Security Advisor in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124993</link>
+<guid isPermaLink="false">CVE-2026-124993</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An incorrect authorization vulnerability in the Security Advisor in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers to read specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-88266 — An external control of system or configuration setting vulnerability in the synomount in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88266</link>
+<guid isPermaLink="false">CVE-2026-88266</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An external control of system or configuration setting vulnerability in the synomount in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to write specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-76954 — An improper neutralization of special elements used in an SQL command vulnerability in the Auth API in Synology DiskStation Manager (DSM) before 7.2.1-69057-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76954</link>
+<guid isPermaLink="false">CVE-2026-76954</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an SQL command vulnerability in the Auth API in Synology DiskStation Manager (DSM) before 7.2.1-69057-13, 7.2.2-72806-10, 7.3.2-86009-5, and 7.4.1-90080-1 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-74857 — A missing critical step in authentication vulnerability in the Auth API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows r…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74857</link>
+<guid isPermaLink="false">CVE-2026-74857</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing critical step in authentication vulnerability in the Auth API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-92379 — An improper neutralization of input during web page generation vulnerability in the Notification API in Synology DiskStation Manager (DSM) before 7.3.2-86009…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92379</link>
+<guid isPermaLink="false">CVE-2026-92379</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of input during web page generation vulnerability in the Notification API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-75785 — An improper neutralization of special elements used in an OS command vulnerability in the VPN API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-75785</link>
+<guid isPermaLink="false">CVE-2026-75785</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an OS command vulnerability in the VPN API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users with administrator privileges to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-13672 — An authorization bypass through user-controlled key vulnerability in the SSOAuth in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13672</link>
+<guid isPermaLink="false">CVE-2026-13672</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An authorization bypass through user-controlled key vulnerability in the SSOAuth in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-85098 — A reachable assertion vulnerability in the synoscgi in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers to c…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85098</link>
+<guid isPermaLink="false">CVE-2026-85098</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A reachable assertion vulnerability in the synoscgi in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers to conduct limited denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-81558 — A missing authorization vulnerability in the SocketIo API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenti…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81558</link>
+<guid isPermaLink="false">CVE-2026-81558</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing authorization vulnerability in the SocketIo API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to write specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-15201 — An improper certificate validation vulnerability in the Support Form in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows man-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-15201</link>
+<guid isPermaLink="false">CVE-2026-15201</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper certificate validation vulnerability in the Support Form in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows man-in-the-middle attackers to read arbitrary files and write specific files during support form submission.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-86343 — An improper neutralization of CRLF sequences vulnerability in the SNMP API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allow…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-86343</link>
+<guid isPermaLink="false">CVE-2026-86343</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of CRLF sequences vulnerability in the SNMP API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users with administrator privileges to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-81584 — An improper neutralization of special elements used in an SQL command vulnerability in the User API in Synology DiskStation Manager (DSM) before 7.3.2-86009-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81584</link>
+<guid isPermaLink="false">CVE-2026-81584</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an SQL command vulnerability in the User API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers with control over a compromised LDAP or Active Directory server to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-74850 — An improper limitation of a pathname to a restricted directory vulnerability in the contentextract in Synology DiskStation Manager (DSM) before 7.3.2-86009-5…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74850</link>
+<guid isPermaLink="false">CVE-2026-74850</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper limitation of a pathname to a restricted directory vulnerability in the contentextract in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-81559 — A missing authorization vulnerability in the TaskScheduler API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote aut…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81559</link>
+<guid isPermaLink="false">CVE-2026-81559</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing authorization vulnerability in the TaskScheduler API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to write specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-85101 — An authentication bypass using an alternate path or channel vulnerability in the rsync in Synology DiskStation Manager (DSM) before 7.2.1-69057-13, 7.2.2-728…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85101</link>
+<guid isPermaLink="false">CVE-2026-85101</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An authentication bypass using an alternate path or channel vulnerability in the rsync in Synology DiskStation Manager (DSM) before 7.2.1-69057-13, 7.2.2-72806-10, 7.3.2-86009-5, and 7.4.1-90080-1 allows remote attackers to read specific files, write arbitrary files, and conduct limited denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-77738 — A server-side request forgery vulnerability in the Credential API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77738</link>
+<guid isPermaLink="false">CVE-2026-77738</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A server-side request forgery vulnerability in the Credential API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-18633 — An access of uninitialized pointer vulnerability in the nfsd in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attac…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18633</link>
+<guid isPermaLink="false">CVE-2026-18633</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An access of uninitialized pointer vulnerability in the nfsd in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers to conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-19414 — A missing authorization vulnerability in the Promotion API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authent…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19414</link>
+<guid isPermaLink="false">CVE-2026-19414</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing authorization vulnerability in the Promotion API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to write specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-18596 — An authentication bypass using an alternate path or channel vulnerability in the OTP in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-900…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18596</link>
+<guid isPermaLink="false">CVE-2026-18596</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An authentication bypass using an alternate path or channel vulnerability in the OTP in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers with valid user credentials to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-18792 — An improper limitation of a pathname to a restricted directory vulnerability in the Sharing API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 an…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18792</link>
+<guid isPermaLink="false">CVE-2026-18792</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper limitation of a pathname to a restricted directory vulnerability in the Sharing API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-15198 — A missing authentication for critical functionality vulnerability in the Webdav API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-9008…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-15198</link>
+<guid isPermaLink="false">CVE-2026-15198</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing authentication for critical functionality vulnerability in the Webdav API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers to read specific files and conduct limited denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-87801 — An insertion of sensitive information into sent data vulnerability in the API framework in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-87801</link>
+<guid isPermaLink="false">CVE-2026-87801</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An insertion of sensitive information into sent data vulnerability in the API framework in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read arbitrary files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-16550 — An external control of file name or path vulnerability in the Media Parser in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allow…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16550</link>
+<guid isPermaLink="false">CVE-2026-16550</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An external control of file name or path vulnerability in the Media Parser in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to write arbitrary files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-81557 — An improper neutralization of input during web page generation vulnerability in the DSMNotify in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81557</link>
+<guid isPermaLink="false">CVE-2026-81557</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of input during web page generation vulnerability in the DSMNotify in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-19048 — An improper link resolution before file access vulnerability in the thumb in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19048</link>
+<guid isPermaLink="false">CVE-2026-19048</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper link resolution before file access vulnerability in the thumb in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-19833 — A missing authorization vulnerability in the ACL API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19833</link>
+<guid isPermaLink="false">CVE-2026-19833</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A missing authorization vulnerability in the ACL API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-13656 — An improper neutralization of input during web page generation vulnerability in the Audio Player in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13656</link>
+<guid isPermaLink="false">CVE-2026-13656</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of input during web page generation vulnerability in the Audio Player in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write specific files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-100555 — OpenClaw before 2026.8.1 DNS Rebinding via attachment delivery</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-100555</link>
+<guid isPermaLink="false">CVE-2026-100555</guid>
+<pubDate>Sat, 26 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;OpenClaw is an npm-distributed gateway application. In versions &amp;gt;= 2026.7.1 and &amp;lt; 2026.8.1, Synology Chat attachment delivery could lose DNS pinning: the Gateway validated a single DNS result for a supplied file URL but then passed the original hostname to the Synology NAS, where it could resolve to a different destination. When attachment delivery accepted a remotely influenced hostname, an attacker could use DNS rebinding to make the NAS fetch a private or otherwise policy-denied resource and return its contents to the addressed conversation (server-side request forgery). Practical impact depends on NAS routing, resolver behavior, and the response available at the private destination. The issue is fixed in 2026.8.1; as a workaround, disable remote URL attachment forwarding in Synology Chat.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-100572 — OpenClaw before 2026.8.1 Denial of Service via Rate Limit</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-100572</link>
+<guid isPermaLink="false">CVE-2026-100572</guid>
+<pubDate>Sat, 26 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;OpenClaw versions &amp;gt;= 2026.3.25 and &amp;lt; 2026.8.1 apply invalid-token rate limiting for Synology Chat webhooks before authentication and key the limit on the raw proxy socket address. In deployments where OpenClaw sits behind a trusted reverse proxy or tunnel and multiple external clients share a single socket address, an unauthenticated sender can exhaust the shared invalid-token budget, causing subsequent legitimate Synology Chat webhook callbacks to be rejected until the rate-limit window expires. The attacker cannot obtain a valid token or read message data; the impact is temporary loss of channel availability. Fixed in 2026.8.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-40533 — An exposure of sensitive information through data queries vulnerability in Desktop API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-728…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40533</link>
+<guid isPermaLink="false">CVE-2026-40533</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An exposure of sensitive information through data queries vulnerability in Desktop API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote attackers to obtain non-sensitive information.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-40534 — An improper neutralization of input during web page generation ('cross-site scripting') vulnerability in Video API in Synology DiskStation Manager (DSM) befo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40534</link>
+<guid isPermaLink="false">CVE-2026-40534</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of input during web page generation ('cross-site scripting') vulnerability in Video API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote authenticated users to read or write limited files when the player is launched.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-40537 — A server-side request forgery (SSRF) vulnerability in PersonMail API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-860…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40537</link>
+<guid isPermaLink="false">CVE-2026-40537</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A server-side request forgery (SSRF) vulnerability in PersonMail API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote authenticated users to obtain non-sensitive information.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-40538 — An improper restriction of excessive authentication attempts vulnerability in Auto block in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-7…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40538</link>
+<guid isPermaLink="false">CVE-2026-40538</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper restriction of excessive authentication attempts vulnerability in Auto block in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote attackers to read limited files via brute-force attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-40530 — An improper neutralization of CRLF sequences ('CRLF injection') vulnerability in User API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40530</link>
+<guid isPermaLink="false">CVE-2026-40530</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of CRLF sequences ('CRLF injection') vulnerability in User API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks after the system is rebooted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-4036 — An improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Sharing API in Synology DiskStation Manager (DSM) be…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-4036</link>
+<guid isPermaLink="false">CVE-2026-4036</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Sharing API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote authenticated users to obtain arbitrary sharing files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-40535 — An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Desktop API in Synology DiskStation Manager (DSM) before 7…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40535</link>
+<guid isPermaLink="false">CVE-2026-40535</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Desktop API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote attackers to write limited files and conduct limited denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-40536 — An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Audio API in Synology DiskStation Manager (DSM) before 7.2…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40536</link>
+<guid isPermaLink="false">CVE-2026-40536</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Audio API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote authenticated users to obtain non-sensitive information.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-40531 — An integer overflow or wraparound vulnerability in File Operation in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40531</link>
+<guid isPermaLink="false">CVE-2026-40531</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An integer overflow or wraparound vulnerability in File Operation in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote authenticated users to conduct limited denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-40539 — An improper certificate validation vulnerability in Email API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 al…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40539</link>
+<guid isPermaLink="false">CVE-2026-40539</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper certificate validation vulnerability in Email API in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows man-in-the-middle attackers to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-40532 — A direct request ('forced browsing') vulnerability in Wallpaper Path in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-860…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-40532</link>
+<guid isPermaLink="false">CVE-2026-40532</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;A direct request ('forced browsing') vulnerability in Wallpaper Path in Synology DiskStation Manager (DSM) before 7.2.1-69057-10, 7.2.2-72806-7 and 7.3.2-86009-2 allows remote authenticated users to obtain sensitive information.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-13639 — An insufficient entropy vulnerability in login logic in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-4 and 7.4-90075…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13639</link>
+<guid isPermaLink="false">CVE-2026-13639</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An insufficient entropy vulnerability in login logic in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-4 and 7.4-90075 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-6205 — An external control of file name or path vulnerability in Upload API in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-6205</link>
+<guid isPermaLink="false">CVE-2026-6205</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An external control of file name or path vulnerability in Upload API in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-4 and 7.4-90075 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.7] CVE-2026-13683 — An improper neutralization of special elements used in an SQL command ('SQL Injection') vulnerability in EventScheduler API in Synology DiskStation Manager (…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13683</link>
+<guid isPermaLink="false">CVE-2026-13683</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper neutralization of special elements used in an SQL command ('SQL Injection') vulnerability in EventScheduler API in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-4 and 7.4-90075 allows remote authenticated users with administrator privileges to obtain non-sensitive information.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-13684 — An improper encoding or escaping of output vulnerability in SCGI in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-4 an…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13684</link>
+<guid isPermaLink="false">CVE-2026-13684</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper encoding or escaping of output vulnerability in SCGI in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-4 and 7.4-90075 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-13635 — An improper encoding or escaping of output vulnerability in Auth API in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13635</link>
+<guid isPermaLink="false">CVE-2026-13635</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An improper encoding or escaping of output vulnerability in Auth API in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-4 and 7.4-90075 allows remote attackers to obtain non-sensitive information.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-13673 — An incorrect permission assignment for critical resource vulnerability in LDAP API in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13673</link>
+<guid isPermaLink="false">CVE-2026-13673</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Synology DSM&lt;/p&gt;&lt;p&gt;An incorrect permission assignment for critical resource vulnerability in LDAP API in Synology DiskStation Manager (DSM) before 7.2.1-69057-12, 7.2.2-72806-9, 7.3.2-86009-4 and 7.4-90075 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

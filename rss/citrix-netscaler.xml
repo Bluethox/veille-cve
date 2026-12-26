@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Citrix NetScaler ADC / Gateway</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/citrix-netscaler.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Citrix NetScaler ADC / Gateway</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 9.4] CVE-2026-141110 — An unauthenticated attacker can bypass authentication controls to access restricted resources on the appliance</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141110</link>
+<guid isPermaLink="false">CVE-2026-141110</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler SVM.
+
+This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-141119 — Memory corruption in Application Firewall / API Security data decompression and inspection leading to Denial of Service.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141119</link>
+<guid isPermaLink="false">CVE-2026-141119</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-141112 — Multiple memory-overflow vulnerabilities in Load Balancing (LB) and Content Switching (CS) virtual-server traffic handling, leading to unpredictable or erroneous behavior including Denial of Service, </title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141112</link>
+<guid isPermaLink="false">CVE-2026-141112</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-141121 — Privilege escalation in the NetScaler management plane</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141121</link>
+<guid isPermaLink="false">CVE-2026-141121</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-141114 — Multiple memory-safety vulnerabilities in the dynamic routing daemon (OSPFv3, IS-IS, RIP) can lead to unpredictable or erroneous behavior including Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141114</link>
+<guid isPermaLink="false">CVE-2026-141114</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-141115 — Multiple memory-overflow vulnerabilities in SSL/TLS/DTLS processing can lead to unpredictable or erroneous behavior including Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141115</link>
+<guid isPermaLink="false">CVE-2026-141115</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-141117 — Memory corruption, HTTP request smuggling and Denial-of-Service defects in NetScaler HTTP/1.x, HTTP/2 and HTTP/3 (QUIC) request handling leading to unpredictable or erroneous behavior, request desynch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141117</link>
+<guid isPermaLink="false">CVE-2026-141117</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141120 — Multiple memory-safety vulnerabilities in core packet processing (IPv6, ICMP, L3 datapath) can lead to unpredictable or erroneous behavior, information disclosure and Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141120</link>
+<guid isPermaLink="false">CVE-2026-141120</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Out-of-bounds read vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-141111 — Multiple memory-overflow vulnerabilities in NetScaler Gateway and AAA virtual-server handling can lead to unpredictable or erroneous behavior including Denial of Service and potential remote code exec</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141111</link>
+<guid isPermaLink="false">CVE-2026-141111</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-141116 — Memory corruption / improper handling in GSLB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141116</link>
+<guid isPermaLink="false">CVE-2026-141116</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-141118 — Memory corruption in advanced-policy expression evaluation and WASM module processing leading to DoS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141118</link>
+<guid isPermaLink="false">CVE-2026-141118</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-141122 — Multiple memory-overflow vulnerabilities in NetScaler Console and NetScaler Console Agent can lead to unpredictable or erroneous behavior, Denial of Service and potential remote code execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141122</link>
+<guid isPermaLink="false">CVE-2026-141122</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler Console.
+
+This issue affects NetScaler Console: before 14.1-74.36.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-141123 — Multiple injection vulnerabilities in NetScaler Console and NetScaler Console Agent could allow a low-privileged user/attacker to escalate privileges to root</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141123</link>
+<guid isPermaLink="false">CVE-2026-141123</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler Console.
+
+This issue affects NetScaler Console: before 14.1-74.36.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-141113 — Multiple memory-safety vulnerabilities in feature-specific data paths can lead to unpredictable or erroneous behavior including information disclosure, Denial of Service and potential remote code exec</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141113</link>
+<guid isPermaLink="false">CVE-2026-141113</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-120861 — Memory overflow / improper handling in GSLB and geolocation (MEP, static-proximity, config-sync) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120861</link>
+<guid isPermaLink="false">CVE-2026-120861</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow / improper handling in GSLB and geolocation (MEP, static-proximity, config-sync) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-111341 — Memory overflow in client-certificate authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111341</link>
+<guid isPermaLink="false">CVE-2026-111341</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in client-certificate authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-107414 — Memory overflow in WebAuth authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107414</link>
+<guid isPermaLink="false">CVE-2026-107414</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in WebAuth authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-120865 — Memory overflow in HTTP/3 (QUIC) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120865</link>
+<guid isPermaLink="false">CVE-2026-120865</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in HTTP/3 (QUIC) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-120860 — Memory overflow in protocol load-balancing traffic handling (Diameter, SIP-over-TCP, MQTT, RADIUS) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citr</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120860</link>
+<guid isPermaLink="false">CVE-2026-120860</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in protocol load-balancing traffic handling (Diameter, SIP-over-TCP, MQTT, RADIUS) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-111334 — Memory overflow in Endpoint Analysis (EPA/EPAS) can lead to unpredictable or erroneous behavior or a Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111334</link>
+<guid isPermaLink="false">CVE-2026-111334</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in Endpoint Analysis (EPA/EPAS) can lead to unpredictable or erroneous behavior or a Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-107410 — Memory overflow in NetScaler Push can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107410</link>
+<guid isPermaLink="false">CVE-2026-107410</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in NetScaler Push can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-120862 — Memory overflow in SIP ALG (LSN) and DNS answer-section logging datapaths can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120862</link>
+<guid isPermaLink="false">CVE-2026-120862</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in SIP ALG (LSN) and DNS answer-section logging datapaths can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-120864 — Memory overflow in ICA proxy can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120864</link>
+<guid isPermaLink="false">CVE-2026-120864</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in ICA proxy can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-120868 — Memory overflow in Packet Processing can lead to unpredictable or erroneous behavior or Denial of Service in NetScaler ADC and NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120868</link>
+<guid isPermaLink="false">CVE-2026-120868</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in Packet Processing can lead to unpredictable or erroneous behavior or Denial of Service in NetScaler ADC and NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-111333 — Memory overflow in an authentication request can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111333</link>
+<guid isPermaLink="false">CVE-2026-111333</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in an authentication request can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-107411 — Memory overflow in RTSP ALG can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107411</link>
+<guid isPermaLink="false">CVE-2026-107411</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in RTSP ALG can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-111337 — Memory overflow in Base64 decoding in advanced policy expressions leading to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111337</link>
+<guid isPermaLink="false">CVE-2026-111337</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in Base64 decoding in advanced policy expressions leading to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-107409 — Memory corruption in DNS-over-HTTPS (DoH) can lead to unpredictable or erroneous behavior or a Denial of Service in Citrix NetScaler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107409</link>
+<guid isPermaLink="false">CVE-2026-107409</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory corruption in DNS-over-HTTPS (DoH) can lead to unpredictable or erroneous behavior or a Denial of Service in Citrix NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-120866 — Memory overflow / improper handling in BGP dynamic routing can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120866</link>
+<guid isPermaLink="false">CVE-2026-120866</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow / improper handling in BGP dynamic routing can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-107413 — Memory overflow in SAML authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107413</link>
+<guid isPermaLink="false">CVE-2026-107413</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in SAML authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-111339 — Memory overflow in Application Firewall data decompression/inspection can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111339</link>
+<guid isPermaLink="false">CVE-2026-111339</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in Application Firewall data decompression/inspection can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-111338 — Sensitive authentication material written to a log file in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111338</link>
+<guid isPermaLink="false">CVE-2026-111338</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Sensitive authentication material written to a log file in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-120863 — Memory overflow in the management plane can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120863</link>
+<guid isPermaLink="false">CVE-2026-120863</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in the management plane can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-120867 — Memory overflow in SSL/TLS/DTLS can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120867</link>
+<guid isPermaLink="false">CVE-2026-120867</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in SSL/TLS/DTLS can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-111340 — Memory overflow in KBA (knowledge-based authentication) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111340</link>
+<guid isPermaLink="false">CVE-2026-111340</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in KBA (knowledge-based authentication) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-107415 — Memory overflow in Email OTP authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107415</link>
+<guid isPermaLink="false">CVE-2026-107415</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in Email OTP authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-111342 — Memory overflow in LDAP authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111342</link>
+<guid isPermaLink="false">CVE-2026-111342</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in LDAP authentication can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.5] CVE-2026-107412 — Multiple Memory overflow vulnerabilities can lead to unpredictable or erroneous behavior and Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107412</link>
+<guid isPermaLink="false">CVE-2026-107412</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Multiple Memory overflow vulnerabilities can lead to unpredictable or erroneous behavior and Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-107408 — Memory corruption in DNS / DNS-over-HTTPS (DoH) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107408</link>
+<guid isPermaLink="false">CVE-2026-107408</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory corruption in DNS / DNS-over-HTTPS (DoH) can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-111335 — Improper request handling can lead to a denial-of-service / reboot-loop condition in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111335</link>
+<guid isPermaLink="false">CVE-2026-111335</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Improper request handling can lead to a denial-of-service / reboot-loop condition in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-107407 — Memory overflow in SMPP traffic can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107407</link>
+<guid isPermaLink="false">CVE-2026-107407</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in SMPP traffic can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-111336 — Memory overflow in HTTP/2 handling can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111336</link>
+<guid isPermaLink="false">CVE-2026-111336</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow in HTTP/2 handling can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-120869 — An unauthenticated attacker can bypass authentication controls to access restricted resources on the Citrix NetScaler Console appliance</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120869</link>
+<guid isPermaLink="false">CVE-2026-120869</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;An unauthenticated attacker can bypass authentication controls to access restricted resources on the Citrix NetScaler Console appliance&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.5] CVE-2026-107406 — Memory overflow vulnerability leading to Remote Code Execution or Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107406</link>
+<guid isPermaLink="false">CVE-2026-107406</guid>
+<pubDate>Fri, 09 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow vulnerability leading to Remote Code Execution or Denial of Service Vulnerability in NetScaler ADC.
+
+
+NetScaler ADC or NetScaler Gateway must be configured as a SAML SP or SAML IdP, subject to the following version-specific requirements:
+
+
+
+ 
+
+  *  For the following versions: Applicable only when configured as a SAML IdP:
+  *  NetScaler ADC and NetScaler Gateway between 14.1-73.37 and 14.1-73.41, inclusive
+  *  NetScaler ADC 14.1-FIPS between 14.1-73.37 FIPS and 14.1-73.41 FIPS, inclusive
+  *  NetScaler ADC and NetScaler Gateway between 13.1-64.23 and 13.1-64.28, inclusive
+  *  NetScaler ADC 13.1-FIPS between 13.1-NDcPP 13.1-37.279 and 13.1- 37.282, inclusive
+
+
+
+
+ 
+
+
+
+For the following versions: Applicable only when configured as a SAML SP or SAML IdP:
+
+  *  NetScaler ADC and NetScaler Gateway before 14.1-73.37 
+  *  NetScaler ADC 14.1-FIPS before 14.1-73.37 FIPS 
+  *  NetScaler ADC and NetScaler Gateway before 13.1-64.23
+  *  NetScaler ADC 13.1-FIPS before13.1-NDcPP 13.1-37.279&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.7] CVE-2026-88779 — Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88779</link>
+<guid isPermaLink="false">CVE-2026-88779</guid>
+<pubDate>Mon, 28 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in NetScaler ADC and NetScaler Gateway.
+
+This issue affects ADC: before 14.1-73.41, before 13.1-64.28, before 14.1-73.41 FIPS, and before 13.1-37.282; Gateway: before 14.1-73.41 and before 13.1-64.28.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-88775 — Memory overflow vulnerability leading to unpredictable or erroneous behavior or Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88775</link>
+<guid isPermaLink="false">CVE-2026-88775</guid>
+<pubDate>Sun, 27 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23 leading Memory overflow vulnerability leading to unpredictable or erroneous behavior or Denial of Service&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-88777 — Memory overflow vulnerability leading to unpredictable or erroneous behavior or Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88777</link>
+<guid isPermaLink="false">CVE-2026-88777</guid>
+<pubDate>Sun, 27 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow vulnerability vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23  leading to unpredictable or erroneous behavior or Denial of Service&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-88774 — Feature policy bypass due to improper HTTP URL based expression usage</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88774</link>
+<guid isPermaLink="false">CVE-2026-88774</guid>
+<pubDate>Sun, 27 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23 leading to a feature policy bypass due to improper HTTP URL based expression usage.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-88773 — HTTP Request Smuggling</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88773</link>
+<guid isPermaLink="false">CVE-2026-88773</guid>
+<pubDate>Sun, 27 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1-37.279 and NDcPP; Gateway: before 14.1-73.37 FIPS and before 13.1-64.23.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-88776 — Memory overflow vulnerability leading to unpredictable or erroneous behavior or Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88776</link>
+<guid isPermaLink="false">CVE-2026-88776</guid>
+<pubDate>Sun, 27 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Memory overflow vulnerability vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23  leading to unpredictable or erroneous behavior or Denial of Service&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-88778 — TCP Initial Sequence Number (ISN) prediction</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88778</link>
+<guid isPermaLink="false">CVE-2026-88778</guid>
+<pubDate>Sun, 27 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Predictable exact value from previous values vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.5] CVE-2026-88771 — Citrix NetScaler Improper Input Validation Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88771</link>
+<guid isPermaLink="false">CVE-2026-88771</guid>
+<pubDate>Sun, 27 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23 leading to an unauthenticated attacker to execute arbitrary commands.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.5] CVE-2026-88772 — Citrix NetScaler Improper Restriction of Operations within the Bounds of a Memory Buffer Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-88772</link>
+<guid isPermaLink="false">CVE-2026-88772</guid>
+<pubDate>Sun, 27 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.
+
+This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23 leading to Remote Code Execution or Denial of Service&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-19489 — Vulnerability in NetScaler ADC and NetScaler Gateway.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19489</link>
+<guid isPermaLink="false">CVE-2026-19489</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in NetScaler ADC and NetScaler Gateway.
+
+This issue affects ADC: from 14.1 through 73.32 and from 13.1 through 63.21; Gateway: from 14.1 through 73.32 and from 13.1 through 63.21.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.3] CVE-2026-19490 — Citrix NetScaler Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19490</link>
+<guid isPermaLink="false">CVE-2026-19490</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Vulnerability in NetScaler ADC and NetScaler Gateway.
+
+This issue affects ADC: from 14.1 through 73.32 and from 13.1 through 63.21; Gateway: from 14.1 through 73.32 and from 13.1 through 63.21.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-13474 — Denial of service via malformed HTTP/2 requests</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13474</link>
+<guid isPermaLink="false">CVE-2026-13474</guid>
+<pubDate>Tue, 30 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Denial of service via malformed HTTP/2 requests in NetScaler ADC and NetScaler Gateway if HTTP/2 is enabled in HTTP Profile and associated with the virtual server (of type LB, CS, VPN) or the service configured on NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-10817 — Insufficient input validation leading to memory overread</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-10817</link>
+<guid isPermaLink="false">CVE-2026-10817</guid>
+<pubDate>Tue, 30 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Insufficient input validation leading to memory overread in NetScaler ADC and NetScaler Gateway if the TCP TimeStamp is enabled in TCP Profile and is associated with the virtual server (of type LB, CS, VPN) or the service configured on NetScaler&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-8451 — Insufficient input validation leading to memory overread</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-8451</link>
+<guid isPermaLink="false">CVE-2026-8451</guid>
+<pubDate>Tue, 30 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Insufficient input validation in NetScaler ADC and NetScaler Gateway leading to memory overread if NetScaler ADC or NetScaler Gateway is configured as a SAML IDP&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-8655 — Multiple Memory overflow vulnerabilities leading to unpredictable or erroneous behavior and Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-8655</link>
+<guid isPermaLink="false">CVE-2026-8655</guid>
+<pubDate>Tue, 30 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Multiple Memory overflow vulnerabilities in NetScaler ADC and NetScaler Gateway leading to unpredictable or erroneous behavior and Denial of Service if NetScaler ADC is configured as an LB of type Oracle OR NetScaler ADC is configured as a DNS Proxy OR NetScaler ADC is configured as a DNS recursive resolver deployment&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-10816 — Arbitrary File Read (Unauthenticated)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-10816</link>
+<guid isPermaLink="false">CVE-2026-10816</guid>
+<pubDate>Tue, 30 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Citrix NetScaler ADC / Gateway&lt;/p&gt;&lt;p&gt;Arbitrary File Read (Unauthenticated) in NetScaler ADC and NetScaler Gateway if the access to NSIP, Cluster Management IP or SNIP with management access is enabled&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

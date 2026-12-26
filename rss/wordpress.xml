@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — WordPress</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/wordpress.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant WordPress</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 5.4] CVE-2026-120682 — XSS stocké dans l'extension AMP for WP de WordPress</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120682</link>
+<guid isPermaLink="false">CVE-2026-120682</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension AMP for WP – Accelerated Mobile Pages pour WordPress est vulnérable à un XSS stocké via le paramètre 'comment'. Cette faille provient d'un filtrage des entrées et d'un échappement des sorties insuffisants lors du rendu de la page.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour la mise à jour.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-151963 — Cross-Site Scripting stocké dans Event Booking Manager for WooCommerce</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151963</link>
+<guid isPermaLink="false">CVE-2026-151963</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension Event Booking Manager for WooCommerce pour WordPress est vulnérable à un Cross-Site Scripting stocké via le paramètre 'mep_event_location_cart' en raison d'un filtrage insuffisant des entrées et d'un échappement des sorties.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour la version corrective.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147763 — Élévation de privilèges dans le plugin WordPress GiveWP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147763</link>
+<guid isPermaLink="false">CVE-2026-147763</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;Une vulnérabilité de prise de contrôle de compte administrateur affecte le plugin GiveWP pour WordPress. Le point de terminaison `give_action=preview_email` lit directement le paramètre `user_id` sans vérifier les autorisations de l'utilisateur demandeur. Cela permet de générer et d'afficher une URL de réinitialisation de mot de passe valide pour n'importe quel compte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GiveWP vers une version corrigée dès qu'elle est disponible.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-142514 — XSS stocké dans l'extension Swift Performance Lite de WordPress</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142514</link>
+<guid isPermaLink="false">CVE-2026-142514</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension Swift Performance Lite pour WordPress est vulnérable à un XSS stocké via le paramètre 'comment' via wp-comments-post.php. La faille est due à un assainissement insuffisant, permettant à une charge utile de contourner le mécanisme de sauvegarde grâce à un ré-analyseur DOM de l'extension.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour la mise à jour.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-147790 — Cross-Site Scripting stocké dans l'extension Essential Addons for Elementor</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147790</link>
+<guid isPermaLink="false">CVE-2026-147790</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension Essential Addons for Elementor pour WordPress est vulnérable à un Cross-Site Scripting stocké via le paramètre 'cart_item_data[i][name]' en raison d'un filtrage insuffisant des entrées et d'un échappement des sorties.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour la version corrective.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-147719 — Injection de scripts intersites persistante dans Product Option Kit pour WordPress</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147719</link>
+<guid isPermaLink="false">CVE-2026-147719</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension Product Option Kit – Product Options &amp;amp; Addons for WooCommerce pour WordPress est vulnérable à une injection de scripts intersites (XSS) persistante via le paramètre 'pkset_field_data'. Cette faille découle d'un filtrage des entrées et d'un échappement des sorties insuffisants. La vulnérabilité concerne toutes les versions jusqu'à la version 1.6.0 incluse.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-135662 — Cross-Site Scripting stocké dans le plugin WordPress wpuntexturize</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135662</link>
+<guid isPermaLink="false">CVE-2026-135662</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;Le plugin wpuntexturize pour WordPress présente une vulnérabilité de Cross-Site Scripting (XSS) stocké via le paramètre 'comment'. Un assainissement des entrées et un échappement des sorties insuffisants permettent de rompre la structure de la balise HTML des liens dans les commentaires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-123275 — Temporary Login Without Password &lt;= 1.9.11 - Authenticated (Subscriber+) Stored Cross-Site Scripting via Temporary-Login User Email</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123275</link>
+<guid isPermaLink="false">CVE-2026-123275</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Temporary Login Without Password plugin for WordPress is vulnerable to Stored Cross-Site Scripting in all versions up to, and including, 1.9.11 A user holding an active temporary login as a non-administrator role can set their own e-mail address via the WordPress core REST endpoint POST /wp-json/wp/v2/users/me. sanitize_email() preserves single quotes, so the value is stored verbatim with no administrator involvement. On the Users -&amp;gt; Temporary Logins admin screen, generate_mailto_link() interpolates the raw e-mail into the 'Email login link' href='mailto:{email}?...' as a single-quoted attribute with no output escaping, so the single quotes break out of the attribute and inject autofocus/onfocus. When an administrator opens that screen the attacker's JavaScript executes in the administrator's session, enabling full site takeover (e.g. creating a new administrator account).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-149866 — Custom Checkout Fields for WooCommerce &lt;= 1.9.7 - Unauthenticated Stored Cross-Site Scripting via Custom Checkout Field</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149866</link>
+<guid isPermaLink="false">CVE-2026-149866</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Custom Checkout Fields for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order_alg_wc_checkout_field_1' parameter in all versions up to, and including, 1.9.7 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload is normalised by wp_kses_post() into a legitimate .tagsdiv element, which WordPress core's wp-admin/js/tags-box.js then processes via quickClicks(), decoding the attacker-controlled id attribute and parsing it as HTML, triggering execution of an embedded &amp;amp;lt;img onerror&amp;amp;gt; breakout.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-137118 — Easy SwipeBox &lt;= 1.1.2 - Unauthenticated Stored Cross-Site Scripting via Comment Link 'href' Attribute</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137118</link>
+<guid isPermaLink="false">CVE-2026-137118</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Easy SwipeBox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (an &amp;lt;a href&amp;gt;) submitted via wp-comments-post.php' parameter in all versions up to, and including, 1.1.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. WordPress core's wp_kses preserves HTML-entity-encoded characters verbatim inside the saved href attribute, but the plugin's openMedia function re-emits the browser-decoded attribute value at render time, bypassing save-time sanitization entirely.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-136600 — Check &amp; Log Email &lt;= 2.0.19 - Unauthenticated Stored Cross-Site Scripting via Comment Moderation Email Log</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136600</link>
+<guid isPermaLink="false">CVE-2026-136600</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Check &amp;amp; Log Email – Easy Email Testing &amp;amp; Mail logging plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.0.19 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload reaches storage without authentication by submitting a comment whose body contains HTML written as character entities, which WordPress core's wp_notify_moderator() decodes into real HTML tags before Check &amp;amp; Log Email intercepts and stores the email body via wp_kses_post(). Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-132182 — wpForo Forum &lt;= 3.2.5 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting via Topic/Reply Body 'data-copy-wpf-furl' Attribute</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132182</link>
+<guid isPermaLink="false">CVE-2026-132182</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The wpForo Forum plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'thread[body] / post[body]' parameter in all versions up to, and including, 3.2.5 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload survives server-side filtering because wpforo_kses() in 'post' mode inherits WordPress core's allowance of data-* attributes on common tags such as &amp;lt;span&amp;gt;, and the URL-encoded malicious value contains no literal &amp;lt;, &amp;gt;, or " characters; execution is triggered client-side when any visitor clicks the attacker-styled element, as the delegated click handler in frontend.js decodes and concatenates the attribute value without escaping before passing it to jQuery .html(). Successful exploitation additionally requires an action by a subscriber — the attacker cannot trigger the vulnerability on their own.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-116560 — LuckyWP Table of Contents &lt;= 2.1.14 - Authenticated (Subscriber+) Stored Cross-Site Scripting via Heading-derived Anchor ID</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116560</link>
+<guid isPermaLink="false">CVE-2026-116560</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The LuckyWP Table of Contents plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'display_name' parameter in all versions up to, and including, 2.1.14 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires three non-default conditions to be met simultaneously: the site administrator must have set the plugin's Hash Format to asheadingwotransliterate, the target page must combine the [lwptoc] shortcode with the WordPress core Comments block, and the Discussion setting requiring a previously approved comment must be enabled with at least one prior approved comment from the attacker.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-137278 — Ultimate Classified Listings &lt;= 2.5 - Authenticated (Subscriber+) Privilege Escalation to Administrator via allow_attachment_actions() 'user_has_cap' Callback</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137278</link>
+<guid isPermaLink="false">CVE-2026-137278</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Ultimate Classified Listings – Classifieds, Directory &amp;amp; Marketplace plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 2.5 This is due to the `allow_attachment_actions()` function being registered as a global filter on WordPress Core's `user_has_cap` hook without validating which capability is being evaluated, whether the queried post belongs to the requesting user, or whether the caller holds an appropriate role — unconditionally granting any requested capability whenever `$args[2]` resolves to an attachment post via `get_post()`. This makes it possible for authenticated attackers, with subscriber-level access and above, to elevate their privileges to Administrator by obtaining `edit_users` and `promote_users` capabilities, enabling full user management including creating, modifying, and deleting other accounts. Exploitation requires that a `wp_posts` attachment row share the same numeric ID as the target user record; this condition can be deliberately produced through the plugin's unauthenticated seller-registration upload path, which advances the `wp_posts` AUTO_INCREMENT, or by any authenticated user with media upload rights. Successful exploitation causes the attacker's own account to receive the complete Administrator role.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-137150 — WP Photo Album Plus &lt;= 9.3.08.001 - Authenticated (Subscriber+) Stored Cross-Site Scripting via User Display Name</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137150</link>
+<guid isPermaLink="false">CVE-2026-137150</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'display_name' parameter in all versions up to, and including, 9.3.08.001 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Because WordPress core's sanitize_text_field() preserves HTML character-entity references in display names, a Subscriber can store an entity-encoded breakout payload that bypasses server-side wp_kses processing and is subsequently revived into executable HTML by the plugin's own client-side wppaEntityDecode() function before being passed to jQuery().&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-144399 — Elemailer Lite &lt;= 2.8.1 - Authenticated (Author+) Stored Cross-Site Scripting via Attachment 'post_title'</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144399</link>
+<guid isPermaLink="false">CVE-2026-144399</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Elemailer Lite – Elementor email template &amp;amp; campaign builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_title (attachment)' parameter in all versions up to, and including, 2.8.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit requires an attacker with Author-level access to upload an attachment whose post_title contains a crafted HTML-comment-wrapped payload via the WordPress core Media REST endpoint; the script executes when a higher-privileged user such as an administrator or editor builds or previews an Elemailer email template referencing that attachment.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-146616 — Xagio SEO &amp; AEO &lt;= 7.1.0.60 - Authenticated (Contributor+) Stored DOM-Based Cross-Site Scripting via 'post_title' Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146616</link>
+<guid isPermaLink="false">CVE-2026-146616</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Xagio SEO &amp;amp; AEO – AI SEO for Google Rankings &amp;amp; AI Visibility plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'post_title' parameter in all versions up to, and including, 7.1.0.60 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. A Contributor-level attacker can store the payload by creating a pending post with a crafted title containing a single quote followed by event-handler attributes — WordPress core's wp_filter_kses strips tags but preserves bare single quotes, allowing the payload to survive storage and break out of the data-text attribute context when rendered in the SILO Builder or Project Planner DataTables view.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-128820 — WP STAGING &lt; 4.22.0 - Unauthenticated RCE via Reopened Installer on Deleted Staging Site</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128820</link>
+<guid isPermaLink="false">CVE-2026-128820</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The WP STAGING  WordPress plugin before 4.22.0 does not make a staging copy non-bootable when it deletes the copy's database tables, so WordPress core's installer becomes reachable again on the still web-served copy, allowing unauthenticated visitors to reinstall the copy with credentials of their choosing and, since the copy shares the live site's database credentials and sits inside the live web root, execute arbitrary PHP on the server hosting the live site. The exposed state persists when an administrator deletes a staging site while keeping its folder, and exists transiently during a full delete between the table removal and the file removal.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-136878 — MP3 Audio Player &lt;= 5.17.2 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'button_animation' Shortcode Attribute</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136878</link>
+<guid isPermaLink="false">CVE-2026-136878</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The MP3 Audio Player – Music Player, Podcast Player &amp;amp; Radio by Sonaar plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'button_animation' parameter in all versions up to, and including, 5.17.2 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Because shortcode syntax contains no HTML tags, a malicious button_animation value survives WordPress core's wp_kses_post filtering on post_content save, allowing a Contributor to store the payload in a pending post that executes against any user — including administrators — who previews or views it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-148626 — SureForms &lt; 2.14.1: CSS injection via the maskCustomShape.url attribute of the srfm/image block</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148626</link>
+<guid isPermaLink="false">CVE-2026-148626</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;In the SureForms plugin for WordPress before 2.14.1, the get_image_css() function in modules/gutenberg/classes/class-spec-block-helper.php interpolates the maskCustomShape.url attribute of the srfm/image block into the mask-image property of the inline CSS generated for the post, without escaping or validating it. An authenticated user with Author-level privileges or higher can break out of the url() value and inject arbitrary CSS rules, which are served to every visitor of the page that renders the post. Whether the injection can go further and close the style element to run JavaScript depends on the sanitization that WordPress core applies to block attributes on save: for users without the unfiltered_html capability, current WordPress versions remove the HTML tags from the attribute value, which limits the issue to CSS injection. The vendor fixed the issue independently in SureForms 2.14.1 by validating CSS values when the block CSS is generated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 10.0] CVE-2026-118044 — Black-Desk &lt; 1.10.14 - Unauthenticated SQLi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-118044</link>
+<guid isPermaLink="false">CVE-2026-118044</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Black-Desk WordPress plugin before 1.10.14 does not perform capability or nonce checks on a request handler and does not validate the database identifiers it receives before using them in schema-altering SQL statements, allowing unauthenticated attackers to delete columns from and rename arbitrary database tables, including WordPress core tables, resulting in data loss and site unavailability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-93837 — Sucuri Security &lt;= 2.8.1 - Unauthenticated Stored Cross-Site Scripting via SiteCheck Scan Results (Events Reporting)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93837</link>
+<guid isPermaLink="false">CVE-2026-93837</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;Sucuri Security is vulnerable to second-order Stored Cross-Site Scripting via its SiteCheck malware-scan results in all versions up to, and including, 2.8.1 When no custom Malware Scan Target is set, targetURL() falls back to SucuriScan::getDomain() (src/sitecheck.lib.php), so the plugin scans the site root by default. The hosted SiteCheck service fetches the target page, extracts its links and returns them with HTML entities decoded in LINKS.URL; the plugin then concatenates these values into an HTML string and injects them into the authenticated admin interface via jQuery .html() (inc/tpl/*.html.tpl) with no context-appropriate encoding. An unauthenticated attacker who can influence content on a scanned page — e.g. a comment surfaced on the site root via the WordPress Core 'Latest Comments' block, auto-published without admin approval when 'comment author must have a previously approved comment' is enabled — stores an entity-encoded anchor that remains inert on the public page. SiteCheck decodes it to executable markup, and the payload runs in the administrator's browser (site origin) when the admin performs a normal Malware Scan and opens Events Reporting.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-137053 — Post Meta Data Manager &lt;= 1.5.0 - Authenticated (Subscriber+) Stored Cross-Site Scripting via User Meta Array Keys</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137053</link>
+<guid isPermaLink="false">CVE-2026-137053</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Post Meta Data Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'meta.persisted_preferences (array key)' parameter in all versions up to, and including, 1.5.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is stored via the WordPress REST API endpoint POST /wp-json/wp/v2/users/me, which permits any authenticated user to write arbitrary object keys into the wp_persisted_preferences meta field because WordPress core registers that field with additionalProperties: true; the injected script then fires in an administrator's browser when they visit the target user's profile in wp-admin.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-130149 — The GDPR Framework By Data443 &lt;= 2.5.3 - Authenticated (Subscriber+) Insufficient Verification of Data Authenticity to Arbitrary Comment Deletion via 'forget' Action via Mutable user_email</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130149</link>
+<guid isPermaLink="false">CVE-2026-130149</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The GDPR Framework By Data443 plugin for WordPress is vulnerable to Arbitrary Comment Deletion in all versions up to, and including, 2.5.3. This is due to the plugin's `forget` action resolving the data-subject identity by reading the authenticated user's `user_email` field via `DataSubjectManager::getByLoggedInUser` and treating it as verified proof of ownership over all comments sharing that address, without confirming the user actually controls the email — a gap that is exploitable because WordPress Core's REST endpoint `POST /wp/v2/users/me` permits Subscribers to overwrite their own `user_email` with any arbitrary address without triggering the confirmation flow that `profile.php` enforces. The plugin's existing protections — a valid `gdpr_nonce` nonce, `manage_options` checks in `renderDeleteForm`, and `gdpr_is_forget_protected` — do not address this core flaw, allowing an authenticated attacker with Subscriber-level access or above to set their account email to a target guest's address, submit the Privacy Tools forget form, and cause `WordpressComments::deleteComments` to permanently delete every comment whose `comment_author_email` matches that address via `wp_delete_comment`. Exploitation requires the site's `gdpr_delete_action` option to be configured as `delete`, `delete_and_notify`, or `anonymize`, and the targeted email address must not be registered to another WordPress user account.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-135944 — WordPress Desktop Mode plugin &lt; 1.1.22 - Cross Site Scripting (XSS) vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135944</link>
+<guid isPermaLink="false">CVE-2026-135944</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WordPress.org Desktop Mode desktop-mode allows Stored XSS.This issue affects Desktop Mode: from n/a before 1.1.22.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-141419 — MainWP Child Reports &lt;= 2.3.1 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting via User Display Name</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141419</link>
+<guid isPermaLink="false">CVE-2026-141419</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The MainWP Child Reports plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'display_name' parameter in all versions up to, and including, 2.3.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. WordPress core kses filtering preserves HTML-entity-encoded payloads in a Subscriber's display name because entity-encoded text does not constitute a raw tag; the browser's HTML parser later decodes those entities inside the select2 option's text content, producing a raw HTML string that is fed into the DOM sink when an administrator opens the 'Show all users' filter dropdown on the Child Reports screen. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-142462 — Wp Post Views &lt;= 1.23.5 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'entry_views' Post Meta</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142462</link>
+<guid isPermaLink="false">CVE-2026-142462</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Wp Post Views – WordPress Post views counter plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'entry_views' parameter in all versions up to, and including, 1.23.5 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Because the entry_views meta key is unprotected, a Contributor can write arbitrary HTML into it via WordPress core's wp_ajax_add-meta handler on their own post, then embed the [WPPV-TOTAL-VIEWS] shortcode in the post body — bypassing save-time wp_kses_post filtering, which only sanitizes post content, not post meta.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-116760 — The Plus Addons for Elementor &lt;= 6.6.1 - Unauthenticated Stored Cross-Site Scripting via 'replytocom' Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116760</link>
+<guid isPermaLink="false">CVE-2026-116760</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The The Plus Addons for Elementor – Mega Menu, Header Footer, Post Grid, AI Widgets &amp;amp; Templates plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'replytocom' parameter in all versions up to, and including, 6.6.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The attacker-supplied payload is stored unauthenticated by exploiting WordPress core's pingback auto-approval mechanism, which allows a crafted XML-RPC pingback to persist a format-specifier-bearing string as the comment_author field without any capability check or nonce verification.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-142640 — FireBox &lt;= 3.1.17 - Unauthenticated Privilege Escalation via Administrator Account Takeover</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142640</link>
+<guid isPermaLink="false">CVE-2026-142640</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin &amp;amp; Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress function names — before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-142132 — BuddyX &lt;= 5.3.0 - Authenticated (Subscriber+) Stored Cross-Site Scripting via Comment Content</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142132</link>
+<guid isPermaLink="false">CVE-2026-142132</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The BuddyX theme for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 5.3.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit bypasses WordPress core's save-time kses sanitization because the theme's html_entity_decode() call undoes entity encoding at render time; once a Subscriber's first comment is approved, subsequent malicious comments auto-approve under default Discussion settings, requiring no further administrator interaction to deliver the payload.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-142685 — Essential Widgets &lt;= 3.2.1 - Unauthenticated Privilege Escalation via Account Takeover</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142685</link>
+<guid isPermaLink="false">CVE-2026-142685</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to `wp_tag_cloud()` without any `function_exists()`, `is_callable()`, or allowlist check — a validation step that is present in the widget's own `update()` method in `class-ew-tags.php` but was omitted from the shortcode handler. WordPress core's `wp_generate_tag_cloud()` then executes `call_user_func($args['topic_count_scale_callback'], $tag-&amp;gt;count)`, invoking any named PHP function with a taxonomy term's post count as the first integer argument. This makes it possible for unauthenticated attackers to supply `topic_count_scale_callback=wp_set_auth_cookie` and arrange for a taxonomy term whose count matches a target user's ID — such as user ID 1 for the default administrator — causing WordPress to mint and set valid authentication cookies for that account, granting the attacker full administrative access. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-136988 — Extra Product Options &amp; Add-Ons for WooCommerce &lt;= 7.6.2 - Unauthenticated Arbitrary File Upload via 'wc_bookings_calculate_costs' AJAX Action</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136988</link>
+<guid isPermaLink="false">CVE-2026-136988</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Extra Product Options &amp;amp; Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin's extension and MIME allow-list check existing exclusively inside the `woocommerce_add_to_cart_validation()` callback, which is never triggered when EPO's `adjust_booking_cost()` method calls `tm_add_cart_item_data()` directly — a path that reaches `wp_handle_upload()` with `test_type=false` and `ALLOW_UNFILTERED_UPLOADS` defined as `true`, fully bypassing WordPress core's filetype checks. This makes it possible for unauthenticated attackers to upload files of any extension, including `.php`, to the `wp-content/uploads/extra_product_options/` directory, potentially enabling remote code execution on the server. Exploitation requires WooCommerce Bookings or Easy Booking to be active and at least one bookable product to be configured with an EPO file-upload element.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-127920 — Flexible Checkout Fields for WooCommerce &lt;= 4.1.46 - Unauthenticated Stored Cross-Site Scripting via Custom Checkout Text Field</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127920</link>
+<guid isPermaLink="false">CVE-2026-127920</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Flexible Checkout Fields for WooCommerce – WooCommerce Checkout Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_probe (or any merchant-defined custom Text field name)' parameter in all versions up to, and including, 4.1.46 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is stored via the publicly accessible woocommerce_checkout_create_order hook, which any unauthenticated guest can reach through the standard checkout form without any authorization barrier; detonation occurs via an mXSS parser-differential triggered by WordPress core's tags-box.js on the admin order edit screen.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-126712 — Username Changer &lt;= 3.3.1 - Unauthenticated Privilege Escalation to Stale site_admins Entry After Super Admin Rename</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126712</link>
+<guid isPermaLink="false">CVE-2026-126712</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Username Changer plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3.3.1 The vulnerability exists because `username_changer_process()` overwrites the `user_login` column via a direct SQL `UPDATE` without first calling `revoke_super_admin()` on the old login, leaving the prior login name as a stale, unclaimed entry in the `site_admins` network option. Because WordPress core's `is_super_admin()` resolves Super Admin status by matching `user_login` against the `site_admins` array, any user whose login matches that orphaned entry is immediately granted full network administrator privileges. This makes it possible for unauthenticated attackers — on a WordPress multisite network with public user registration enabled — to register the released login name through the standard `/wp-signup.php` endpoint and inherit complete Super Admin access over the entire network, provided a Super Admin has voluntarily renamed their own account through the plugin.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-137105 — Simple Colorbox &lt;= 1.6.2 - Unauthenticated Stored Cross-Site Scripting via Anchor 'title' Attribute in Comments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137105</link>
+<guid isPermaLink="false">CVE-2026-137105</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Simple Colorbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.6.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. WordPress core comment kses permits the &amp;amp;lt;a&amp;amp;gt; tag with a title attribute and preserves entity-encoded content within it, so a payload such as &amp;amp;lt;img src=x onerror=...&amp;amp;gt; survives save-time sanitization; the browser decodes the attribute into the raw DOM .title property at render time, bypassing the save-time encoding before it reaches the .html() sink. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-137004 — MathML Block &lt;= 1.2.4 - Unauthenticated Stored DOM-Based Cross-Site Scripting via Comment Field</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137004</link>
+<guid isPermaLink="false">CVE-2026-137004</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The MathML Block plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.2.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the targeted post to contain the plugin's MathML block, and after one initial comment approval by a moderator, WordPress core's default comment_previously_approved behavior will auto-approve subsequent comments from the same visitor, making the payload live without further moderator action.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-135496 — VS Event List before 20.6 Stored XSS via event-summary Post Meta</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135496</link>
+<guid isPermaLink="false">CVE-2026-135496</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;VS Event List plugin for WordPress before 20.6 contains a stored cross-site scripting vulnerability in the event-summary post meta that allows authenticated attackers with Author privileges to inject arbitrary script. The plugin sanitizes event-summary only in its own metabox save handler, so an attacker can write the value through the WordPress core custom fields endpoint, and vsel-template.php renders it with apply_filters('the_excerpt') without escaping. The script executes in the browser of any user who views an event list configured to display event summaries.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-131579 — Hippoo Mobile App for WooCommerce &lt;= 1.13.0 - Missing or Incorrect Authorization to Authenticated (Subscriber+) Unauthorized Action via '/wc-hippoo/v1/ext/wp/v2/settings' REST Endpoint</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131579</link>
+<guid isPermaLink="false">CVE-2026-131579</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Hippoo Mobile App for WooCommerce plugin for WordPress is vulnerable to Missing Authorization via the `wc-hippoo/v1/ext/wp/v2/settings` REST endpoint in all versions up to, and including, 1.13.0. This is due to the `hippoo_rest_re_register_external_routes()` function copying every non-Hippoo REST route — including WordPress core routes such as `/wp/v2/settings`, `/wp/v2/users`, `/wp/v2/plugins`, and `/wp/v2/themes` — into the `wc-hippoo/v1/ext/` namespace and replacing each route's `permission_callback` with `__return_true` via the `hippoo_extension_permission_check` filter whenever the requesting role has `access_extensions` enabled and the extensions allowlist is empty, without re-applying the original core route's capability requirement. This makes it possible for authenticated attackers with subscriber-level access and above to modify arbitrary `manage_options`-gated site options — including `blogname`, `blogdescription`, and any other setting exposed by the WordPress core REST Settings controller — effectively granting administrator-equivalent control over all core REST endpoints mirrored into the plugin's namespace. Exploitation requires that an administrator has configured the attacker's role in the Hippoo Role &amp;amp; Permissions screen with both "Enable access" and "Access extensions" enabled, and that the "Limit to selected extensions" allowlist is empty, which is the default state on sites without any Hippoo extension plugins installed.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-136215 — All-in-One Video Gallery &lt;= 5.2.0 - Authenticated (Subscriber+) Stored Cross-Site Scripting via 'content' Shortcode Attribute</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136215</link>
+<guid isPermaLink="false">CVE-2026-136215</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The All-in-One Video Gallery – Video Player &amp;amp; Galleries for YouTube, Vimeo &amp;amp; Self-Hosted Videos plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content' parameter in all versions up to, and including, 5.2.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload must be encoded as C-style escape sequences (e.g. \x3c/\x3e) at storage time so that wp_kses_post — applied on save for users lacking unfiltered_html — passes it through without stripping angle brackets; WordPress core's shortcode_parse_atts() then decodes the escapes into real HTML characters at render time.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-109586 — WP STAGING &lt;= 4.17.0 - Unauthenticated Authorization Bypass via 'rest_route' Query Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109586</link>
+<guid isPermaLink="false">CVE-2026-109586</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The WP STAGING – Backups &amp;amp; Restore, Migration &amp;amp; Clone Plugin – Cloud Backups, Scheduled Backups plugin for WordPress is vulnerable to Authorization Bypass in all versions up to, and including, 4.17.0 via the `REQUEST_URI` query parameter. This is due to a parser-differential flaw in `showLoginForm()`: the plugin's `isRestUrl()` function performs an unanchored `strpos()` prefix match against the full `REQUEST_URI` — including the query string — and short-circuits all authorization checks (including `isStagingSite()` and `current_user_can('manage_options')`) whenever it detects a REST-like URL, while WordPress core only treats a request as a REST API call when the `rest_route` query variable is non-empty. This makes it possible for unauthenticated attackers to bypass the staging-site login gate entirely by appending an empty `rest_route` parameter (e.g. `/wp-json/?rest_route=`), causing the plugin to skip its gate while core proceeds to render the ordinary theme front end, exposing the full theme-rendered contents of the staging site — including private post content, page-builder output, WooCommerce pages, and site search results over the staging database. This bypass only affects staging sites where the login gate is active, which is the default state for any site cloned by the plugin when the `wpstg_is_staging_site` option is set to `true` or the `.wp-staging` marker file is present in `ABSPATH`.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-136519 — Advanced Product Fields (Product Addons) for WooCommerce &lt;= 1.7.4 - Unauthenticated Stored Cross-Site Scripting via Product Add-on Field Value</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136519</link>
+<guid isPermaLink="false">CVE-2026-136519</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Advanced Product Fields (Product Addons) for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wapf[field_&amp;lt;id&amp;gt;]' parameter in all versions up to, and including, 1.7.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload survives sanitization via a whitespace-prefixed tag gadget, is normalized into real HTML elements by wp_kses_post() and force_balance_tags() at render time, and is then executed by WordPress core's tags-box.js when it encounters the forged #tagsdiv-post_tag element on the order screen.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-110702 — EWWW Image Optimizer &lt;= 8.9.0 - Unauthenticated Stored Cross-Site Scripting via Comment Content via Lazy Load '--background' Attribute Rewriter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110702</link>
+<guid isPermaLink="false">CVE-2026-110702</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The EWWW Image Optimizer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 8.9.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. WordPress core comment kses permits the payload's tag and attribute structure unchanged at save time, meaning the malicious content bypasses save-time sanitization and is only activated when the plugin's output-buffer filter processes the page on render.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-130056 — W4 Post List &lt;= 3.1.0 - Authenticated (Custom+) Stored Cross-Site Scripting via 'post_meta' Template Tag</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130056</link>
+<guid isPermaLink="false">CVE-2026-130056</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The W4 Post List plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'metavalue (for metakeyinput=&amp;lt;attacker-chosen key&amp;gt;)' parameter in all versions up to, and including, 3.1.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with custom-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the attacker's post to be included in the W4 Post List query and the active list template to reference the attacker's chosen meta key via a [post_meta key="..."] tag; because WordPress core applies no kses filtering to custom field values on save, a raw XSS payload is preserved in the database unmodified and rendered verbatim on every page load.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-121153 — UpdraftPlus (Free &amp; Pro) - Subscriber+ PHP Object Injection via Search and Replace Recursion Limit</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121153</link>
+<guid isPermaLink="false">CVE-2026-121153</guid>
+<pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 1.26.16 do not keep a serialized value inert when their database search and replace reaches its recursion limit, allowing users with a role as low as Subscriber to plant data in their own user meta that is rewritten into a live PHP object when an administrator later runs a search and replace or a migration restore, and is then instantiated by WordPress on a later read.
+
+This is distinct from CVE-2024-10957, whose fix restricted the unserialize call but left this path in place. No gadget chain is present in WordPress core or the UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 1.26.16 themselves; further impact depends on a suitable class from another installed UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 1.26.16 or .&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-119177 — Real Cookie Banner: GDPR &amp; ePrivacy Cookie Consent &lt;= 5.4.2 - Unauthenticated Stored Cross-Site Scripting via Comment Content via Regex Boundary Consumption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119177</link>
+<guid isPermaLink="false">CVE-2026-119177</guid>
+<pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Real Cookie Banner: GDPR &amp;amp; ePrivacy Cookie Consent plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 5.4.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires that the cookie banner has been activated by the site administrator (the plugin's primary onboarding step) and that at least one prior comment from the same name and email identity has already been approved, after which WordPress core's comment_previously_approved default auto-approves subsequent comments without administrator action.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-125932 — Coupon Creator &lt;= 3.6.5 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'cctor_expiration' Post Meta</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125932</link>
+<guid isPermaLink="false">CVE-2026-125932</guid>
+<pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Coupon Creator plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'metavalue (with metakeyinput=cctor_expiration)' parameter in all versions up to, and including, 3.6.5 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit is possible because the cctor_coupon post type advertises 'custom-fields' support, enabling WordPress core's Custom Fields metabox for Contributors, and the unregistered cctor_expiration meta key causes sanitize_meta() to be a no-op, allowing raw HTML to be stored verbatim in the database via a single AJAX request.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-120679 — Redux Framework &lt;= 4.5.17 - Authenticated (Subscriber+) Stored Cross-Site Scripting via Color Field Validator Warning Message</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120679</link>
+<guid isPermaLink="false">CVE-2026-120679</guid>
+<pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Redux Framework plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '&amp;lt;opt_name&amp;gt;[&amp;lt;color-field-id&amp;gt;]' parameter in all versions up to, and including, 4.5.17 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The wp_kses_post() sanitization applied via Redux_Helpers::sanitize_array() is bypassed — not broken — because an &amp;amp;lt;a class="thickbox" title="&amp;amp;amp;lt;img onerror=...&amp;amp;amp;gt;"&amp;amp;gt; payload uses only kses-allowed tags and attributes, with the entity-encoded onerror handler surviving storage as inert text that the browser decodes when WordPress core's thickbox.js reads the title attribute and writes it into the modal as HTML. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-121151 — UpdraftPlus (Free &amp; Pro) - Subscriber+ PHP Object Injection via Database Restore Whitespace Trimming</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121151</link>
+<guid isPermaLink="false">CVE-2026-121151</guid>
+<pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 1.26.16 do not preserve long database values byte-for-byte when restoring a database backup, allowing users with a role as low as Subscriber to plant a serialized value that becomes a PHP Object Injection once an administrator backs up and restores the database.
+
+No gadget chain is known in the UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 2.26.16.26, UpdraftPlus: WP Backup &amp;amp; Migration Plugin WordPress plugin before 1.26.16 or WordPress core, so the demonstrated effect is instantiation of an attacker-chosen class in the attacker's own requests. Exploitation requires the planted data to line up exactly with how the backup is read back, which depends on details of the attacker's row and the database dump format.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-120494 — Toocheke Companion &lt;= 2.39 - Authenticated (Author+) Stored Cross-Site Scripting via 'meta[][value]' Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120494</link>
+<guid isPermaLink="false">CVE-2026-120494</guid>
+<pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Toocheke Companion plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'meta[&amp;lt;meta_id&amp;gt;][value]' parameter in all versions up to, and including, 2.39 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is possible because omitting the comic_blog_post_editor field from the POST request bypasses the plugin's sanitization callback entirely, causing WordPress core to store the raw payload byte-for-byte via update_post_meta().&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-131645 — Kognetiks Chatbot &lt;= 2.5.9 - Unauthenticated Stored DOM-Based Cross-Site Scripting via 'comment' Parameter via MathJax Rendering</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131645</link>
+<guid isPermaLink="false">CVE-2026-131645</guid>
+<pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Kognetiks Chatbot plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.5.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The TeX payload survives WordPress core comment kses intact because it contains no HTML tags, and MathJax is active on fresh installs by default due to the 'chatbot_chatgpt_enable_mathjax' option defaulting to 'Yes' with no page or shortcode presence guard on enqueue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-125085 — Nexter Extension &lt;= 4.9.0 - Authenticated (Subscriber+) Privilege Escalation to 'reset-view' Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125085</link>
+<guid isPermaLink="false">CVE-2026-125085</guid>
+<pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Nexter Extension – Security, Performance, Code Snippets &amp;amp; Site Toolkit plugin for WordPress is vulnerable to Privilege Escalation in versions up to, and including, 4.9.0 This is due to the role_switcher_to_view_admin_as() function handling the `reset-view` branch without a capability check or nonce when the caller's own login is supplied, combined with an incomplete cleanup hook (maybe_prevent_switchback_to_administrator) that exits early when the user's current roles equal the stored view role and that is never triggered when WordPress core's WP_User::set_role() short-circuits because the account already has only the target role. This makes it possible for authenticated attackers, with subscriber-level access and above, to elevate their privileges to Administrator.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-123971 — Slimbox Plugin &lt;= 1.3 - Authenticated (Subscriber+) Stored DOM-Based Cross-Site Scripting via Link 'title' Attribute via Slimbox Caption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123971</link>
+<guid isPermaLink="false">CVE-2026-123971</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Slimbox Plugin plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'el.title (HTML-decoded title attribute of a stored &amp;lt;a rel^=lightbox&amp;gt; element)' parameter in all versions up to, and including, 1.3 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires a companion plugin such as bbPress that permits low-privileged users to store anchor elements with arbitrary title and rel attributes, as WordPress core comment handling does not preserve rel on anchor tags by default.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-123968 — Slimbox &lt;= 1.0.8 - Unauthenticated Stored Cross-Site Scripting via Comment Anchor title Attribute</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123968</link>
+<guid isPermaLink="false">CVE-2026-123968</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Slimbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (anchor title within comment HTML)' parameter in all versions up to, and including, 1.0.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. WordPress core comment KSES permits unauthenticated commenters to post anchor elements with href and title attributes, so an entity-encoded payload stored in the title attribute survives sanitization verbatim; the browser then decodes the entities when populating the DOM .title property, and the Slimbox library's jQuery .html() caption sink renders it as executable HTML.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1574 — De multiples vulnérabilités ont été découvertes dans WordPress.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1574</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1574</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans WordPress. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-125053 — WEB-Translation &lt;= 2.0.7 - Unauthenticated Stored Cross-Site Scripting via Comment Content via `#!etmst#`/`#!etmen#` Delimiter Substitution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125053</link>
+<guid isPermaLink="false">CVE-2026-125053</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The WEB-Translation – eTranslation Multilingual plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.0.7 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit requires that at least one secondary language is configured in the plugin and that comments are open on the target post; because the stored payload contains no literal HTML brackets at save-time, WordPress core KSES filtering does not remove it, and the malicious script is only materialized when a visitor loads the post under a secondary-language URL slug.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-129218 — WP Coder &lt;= 5.0 - Authenticated (Author+) Stored Cross-Site Scripting via '_wp_attachment_image_alt' Attachment Meta via Image-type Shortcode Attribute</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129218</link>
+<guid isPermaLink="false">CVE-2026-129218</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The WP Coder – Insert &amp;amp; Manage Code Snippets plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alt_text (WP media REST) → _wp_attachment_image_alt post meta' parameter in all versions up to, and including, 5.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires that an admin-authored image-type snippet exists on the site, as the attacker uploads an image via the standard WordPress media REST endpoint, sets its Alt Text to a double-quote-based payload that survives WordPress core's sanitize_text_field(), and then publishes a post embedding the shortcode.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-126009 — (Simply) Guest Author Name &lt;= 4.42 - Authenticated (Subscriber+) Stored Cross-Site Scripting via Biographical Info</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126009</link>
+<guid isPermaLink="false">CVE-2026-126009</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The (Simply) Guest Author Name plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the user Biographical Info (description) field in versions up to, and including, 4.42. The plugin unconditionally calls remove_filter('pre_user_description', 'wp_filter_kses') at plugin load (sfly-guest-author.php:17), which strips WordPress core's sanitization of the user description field for users who lack the unfiltered_html capability (Subscribers, Contributors, Authors). This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in their own profile Biographical Info that will execute whenever a user accesses a page rendering that author's description (such as an author archive or a single-post author bio in default WordPress themes like Twenty Seventeen and Twenty Fifteen).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-120566 — WP Delicious &lt;= 1.10.10 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'recipeTitle' Block Attribute</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120566</link>
+<guid isPermaLink="false">CVE-2026-120566</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The WP Delicious – Recipe Plugin for Food Bloggers (formerly Delicious Recipes) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'recipeTitle' parameter in all versions up to, and including, 1.10.10 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. WordPress core's block-attribute kses pass strips HTML tags but preserves bare double-quote characters, allowing a payload such as x" onerror="alert(1) to survive both the save pipeline and the render-time strip_tags() call, breaking out of the alt attribute of the rendered img element.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-123699 — Security For WooCommerce &lt;= 1.0.16 - Unauthenticated Forced Plugin, Theme and Core Updates</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123699</link>
+<guid isPermaLink="false">CVE-2026-123699</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Security For WooCommerce WordPress plugin through 1.0.16 does not check that the requester is authorised before running bulk Security For WooCommerce WordPress plugin through 1.0.16,  and WordPress core updates, allowing unauthenticated users to force every pending update to be installed on the site.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-120560 — Active Woot Products Tables for WooCommerce. 100% FREE &lt;= 2.1.5 - Unauthenticated File Deletion via 'wp_columns_actions' and 'table_id' Parameters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120560</link>
+<guid isPermaLink="false">CVE-2026-120560</guid>
+<pubDate>Sat, 07 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;The Active Woot Products Tables for WooCommerce. 100% FREE plugin for WordPress is vulnerable to Media Library File Deletion in all versions up to, and including, 2.1.5 This is due to the `get_table_data()` AJAX handler — registered for unauthenticated access via `wp_ajax_nopriv_woot_get_table_data` — performing no nonce verification and no capability check before passing the attacker-supplied `wp_columns_actions` parameter directly to `apply_filters()` alongside an attacker-controlled integer derived from the `table_id` parameter. This makes it possible for unauthenticated attackers to delete any WordPress media library attachment and its underlying file in the uploads directory by supplying a known or guessed numeric attachment ID, enabling complete erasure of a site's media library. Exploitation is achievable because WordPress core registers `wp_delete_attachment()` as a callback on hooks such as `upgrader_scheduled_cleanup` and `importer_scheduled_cleanup`, which `sanitize_key()` does not strip; notably, only attachment posts reachable by numeric ID are affected, and files outside `wp-content/uploads` — such as `wp-config.php` or plugin PHP files — cannot be targeted through this path.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

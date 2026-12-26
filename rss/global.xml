@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — toutes les alertes</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/global.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité pour tous les produits du catalogue</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:23 +0000</lastBuildDate>
+<item>
+<title>[CVSS 9.2] CVE-2026-156691 — Injection SQL non authentifiée dans l'extension JS Jobs pour Joomla</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156691</link>
+<guid isPermaLink="false">CVE-2026-156691</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection SQL non authentifiée a été identifiée dans l'extension JS Jobs pour Joomla exécutée sur des versions de PHP antérieures à 8.1. Les valeurs des filtres de champs personnalisés de type case à cocher et sélection multiple n'étaient soumises qu'à un échappement HTML, insuffisant pour neutraliser les guillemets simples sur ces versions de PHP. Un attaquant peut ainsi manipuler la requête SQL listant les offres d'emploi.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'extension JS Jobs vers la version 1.6.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160214 — Déni de service par complexité algorithmique dans @inverz/shield</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160214</link>
+<guid isPermaLink="false">CVE-2026-160214</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de complexité algorithmique inefficace (CWE-407) est présente dans la fonction setNested() du fichier src/body.js de la bibliothèque @inverz/shield. Le traitement d'un corps de requête contenant des clés de tableau répétées consomme excessivement les ressources. Cela entraîne le blocage de la boucle d'événements de Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @inverz/shield vers la version 0.4.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160211 — Déni de service distant dans Engine.IO via une exception non interceptée</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160211</link>
+<guid isPermaLink="false">CVE-2026-160211</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée (CWE-248) affecte la fonction Server.handleUpgrade() de la bibliothèque Engine.IO. Le problème survient car aucun gestionnaire d'erreur n'est attaché pendant la vérification asynchrone de la mise à niveau. Le processus Node.js peut ainsi être interrompu pour l'ensemble des clients.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Engine.IO vers la version 3.6.3 (pour la branche 3.x) ou vers une version supérieure à 6.6.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-160131 — Injection de commandes OS dans @smenikdov/libreoffice-convert</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160131</link>
+<guid isPermaLink="false">CVE-2026-160131</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de commandes du système d'exploitation a été identifiée dans la fonction convertWordFiles() du paquet @smenikdov/libreoffice-convert. La faille provient de l'absence de guillemets pour le paramètre outputDir et d'une validation insuffisante de l'argument extOutput. Ces paramètres non assainis sont directement passés à la commande soffice exécutée via execSync().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @smenikdov/libreoffice-convert vers la version 1.0.6 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160132 — Déni de service dans css-select via une complexité algorithmique inefficace</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160132</link>
+<guid isPermaLink="false">CVE-2026-160132</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de complexité algorithmique inefficace affecte la bibliothèque css-select. Elle se situe dans le comparateur sibling() du fichier src/general.ts, qui réévalue les éléments frères sans mettre en cache les résultats. Un attaquant fournissant du HTML à des applications utilisant selectAll ou selectOne avec des sélecteurs de frères chaînés peut soumettre une liste d'éléments provoquant un traitement au cube qui bloque la boucle d'événements Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-160086 — Contournement d'authentification dans authentik proxy outpost avec nginx</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160086</link>
+<guid isPermaLink="false">CVE-2026-160086</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'authentification affecte le gestionnaire forward-auth nginx du proxy outpost d'authentik. Elle permet à des requêtes malveillantes d'outrepasser les vérifications de session applicatives. Les attaquants peuvent exploiter des chemins forgés débutant par /outpost.goauthentik.io contenant des séquences de traversée de répertoires encodées résolues par nginx vers les ressources protégées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour authentik vers la version 2026.5.9, 2026.8.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-111431 — Déni de service dans KDE Connect sur Android via des paquets malformés</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111431</link>
+<guid isPermaLink="false">CVE-2026-111431</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité présente dans KDE Connect sur Android permet d'entraîner le plantage de l'application. Elle est causée par un défaut de traitement des paquets contenant un document JSON fortement imbriqué transmis sur le réseau local. L'attaque peut être répétée après chaque redémarrage de l'application par Android.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application KDE Connect pour Android vers la version 1.37.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160126 — Déni de service par ReDoS dans le hook XML de @inverz/shield</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160126</link>
+<guid isPermaLink="false">CVE-2026-160126</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de complexité algorithmique d'expression régulière (ReDoS) touche le hook libxmljs dans src/hooks/xml.js du module @inverz/shield. Elle concerne spécifiquement la vérification ENTITY lors du traitement de documents XML. L'envoi d'une charge contenant la chaîne « &amp;lt;!ENTITY » suivie de nombreux espaces provoque un retour sur trace cubique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @inverz/shield vers la version 0.4.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160125 — Déni de service par ReDoS dans la détection CRLF de @inverz/shield</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160125</link>
+<guid isPermaLink="false">CVE-2026-160125</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le module @inverz/shield contient une vulnérabilité d'expression régulière inefficace (ReDoS) dans la signature de détection d'injection d'en-têtes CRLF (src/detectors/payload.js). L'évaluation de corps de requêtes volumineux entraîne un retour sur trace quadratique. Cette saturation affecte toutes les routes protégées par shield.middleware().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @inverz/shield vers la version 0.4.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-160082 — Validation de certificat défaillante dans le pilote PostgreSQL jackc pgx</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160082</link>
+<guid isPermaLink="false">CVE-2026-160082</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote Go PostgreSQL jackc pgx présente un défaut de validation d'hôte de certificat TLS dans la fonction configTLS() du fichier pgconn/config.go. Cette vulnérabilité se manifeste lorsque l'option sslmode=verify-ca est configurée sans spécifier de certificat racine. Un attaquant sur le réseau peut ainsi exploiter ce défaut de validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant jackc pgx vers la version 5.14.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-160039 — Élévation de privilèges dans HexaCluster pg_dbms_job pour PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160039</link>
+<guid isPermaLink="false">CVE-2026-160039</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans l'extension HexaCluster pg_dbms_job pour PostgreSQL. Le composant exécute des tâches sous une identité non prévue en raison d'une mauvaise gestion des rôles. Par exemple, l'exécution d'un RESET ROLE au sein d'une tâche peut permettre l'exécution d'instructions SQL avec les privilèges superutilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'extension HexaCluster pg_dbms_job vers la version 2.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2022-51037 — Déni de service par exception non interceptée dans node-fetch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-51037</link>
+<guid isPermaLink="false">CVE-2022-51037</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée est présente dans node-fetch au niveau de l'écouteur de réponse de redirection dans fetch() (src/index.js). Un attaquant contrôlant un serveur ou la cible d'une redirection peut renvoyer une URL de redirection spécifique ou chaîner des redirections. Cette manipulation entraîne le plantage du processus d'exécution Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2023-54429 — Déni de service à distance via l'en-tête Trailer dans http-proxy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-54429</link>
+<guid isPermaLink="false">CVE-2023-54429</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'exception non interceptée a été identifiée dans la fonction setupOutgoing() de http-proxy (lib/http-proxy/common.js). Le composant copie l'en-tête Trailer dans des requêtes sortantes non fragmentées (non-chunked), générant l'erreur ERR_HTTP_TRAILER_INVALID. Cette anomalie provoque l'arrêt brutal du processus Node.js faisant office de mandataire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160024 — Défaut d'authentification sur l'API apphub de Websoft9</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160024</link>
+<guid isPermaLink="false">CVE-2026-160024</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'absence de vérification d'authentification affecte l'API du plan de contrôle apphub de Websoft9. Le contrôle des clés API est ignoré pour les routes /integrations/, /apps/, /settings/ et /host-access/terminal/ws. Cela autorise des appels vers des points d'accès critiques sans contrôle d'accès effectif.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Websoft9 vers la version 2.4.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-160022 — Défaut d'autorisation dans RolesGuard de Taskosaur</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160022</link>
+<guid isPermaLink="false">CVE-2026-160022</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'autorisation incorrecte réside dans le composant RolesGuard de Taskosaur. Elle permet à des utilisateurs authentifiés d'accéder aux intégrations Jira et Trello d'autres organisations en fournissant leur propre paramètre organizationId. L'isolation des accès entre tenants n'est pas correctement assurée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Taskosaur vers la version 0.1.4 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160021 — Contournement d'autorisation dans JiraSyncService de Taskosaur</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160021</link>
+<guid isPermaLink="false">CVE-2026-160021</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Taskosaur comporte une vulnérabilité de contournement d'autorisation dans le composant JiraSyncService. La faille provient d'une correspondance globale des identifiants jiraIssueId entre différents locataires (tenants). Un utilisateur authentifié peut ainsi lier un projet à une instance Jira sous son contrôle pour manipuler les données d'autres utilisateurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Taskosaur vers la version 0.1.4 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-157056 — Redirection non sécurisée et fuite de données dans JPKI pour Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157056</link>
+<guid isPermaLink="false">CVE-2026-157056</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application JPKI利用者ソフト pour Android développée par la J-LIS comporte une vulnérabilité liée à une liste d'entrées autorisées trop permissive. La fonctionnalité d'intégration au navigateur web peut ainsi être sollicitée par des sites non prévus. Cette défaillance permet de rediriger l'utilisateur à son insu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour appliquer la mise à jour appropriée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-159627 — Contournement de restriction permitlisten dans Dropbear</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159627</link>
+<guid isPermaLink="false">CVE-2026-159627</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une faille d'autorisation incorrecte a été identifiée dans la fonction svr_remotestreamlocalreq() de Dropbear. Elle permet à des utilisateurs authentifiés de contourner les restrictions permitlisten du fichier authorized_keys sur les requêtes streamlocal-forward@openssh.com. Le composant affecté gère le relais de flux vers des sockets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-159628 — Contournement de restriction permitopen dans Dropbear</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159628</link>
+<guid isPermaLink="false">CVE-2026-159628</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Dropbear présente une vulnérabilité de contrôle d'accès dans sa fonction newstreamlocal(). La restriction permitopen configurée dans authorized_keys n'est jamais appliquée aux canaux direct-streamlocal@openssh.com. Cela permet à des utilisateurs restreints de communiquer avec des sockets locaux non autorisés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dropbear vers la version 2026.95 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.6] CVE-2026-159686 — Défaut de réinitialisation du registre FPSCR dans GCC pour les architectures Armv8-M</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159686</link>
+<guid isPermaLink="false">CVE-2026-159686</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans la mise en œuvre des extensions de sécurité Cortex-M (CMSE) de GCC pour les architectures Armv8.0-M et Armv8.1-M. Lors des appels de fonctions non sécurisées (BLXNS) à travers la frontière TrustZone-M, le code généré ne sauvegarde, ne nettoie et ne restaure pas correctement le registre FPSCR. Ce registre étant partagé entre les états sécurisé et non sécurisé, son absence de nettoyage crée des risques de manipulation et de fuite de données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-159612 — Exposition d'identifiants en clair dans l'API d'administration de MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159612</link>
+<guid isPermaLink="false">CVE-2026-159612</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'exposition d'informations a été identifiée dans l'API publique d'administration des sauvegardes de MongoDB Ops Manager. Lors des réponses aux requêtes API, les identifiants de connexion aux bases de données de sauvegarde sont transmis en clair au lieu d'être masqués. Cela affecte spécifiquement les utilisateurs possédant un rôle de lecture globale (global read-only).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-159594 — Débordement de tampon sur le tas dans BlueZ via encode_pdu()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159594</link>
+<guid isPermaLink="false">CVE-2026-159594</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement d'entier a été identifiée dans le composant BlueZ au niveau de la fonction encode_pdu() du fichier src/shared/att.c. Lors du calcul de la taille de PDU du protocole ATT pour des écritures signées avec une charge utile volumineuse, l'accumulateur uint16_t boucle sur lui-même. Cela conduit à une allocation mémoire sous-dimensionnée suivie d'une copie de mémoire (memcpy()) non sécurisée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-159600 — Divulgation d'informations dans MongoDB Ops Manager Performance Advisor</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159600</link>
+<guid isPermaLink="false">CVE-2026-159600</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une vérification d'autorisation manquante existe dans le composant Performance Advisor de MongoDB Ops Manager. La faille ne s'applique que si le paramètre de retour (« feedback »), désactivé par défaut, a été activé manuellement par un administrateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-159555 — Déni de service par épuisement de ressources dans Argo Workflows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159555</link>
+<guid isPermaLink="false">CVE-2026-159555</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille d'épuisement de ressources affecte la fonction ReceiveEvent d'Argo Workflows. Pour chaque namespace demandé, le service instancie un diffuseur d'événements Kubernetes qui n'est jamais libéré, même si aucun WorkflowEventBindings n'est configuré. Cela génère une fuite permanente de goroutines et de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Argo Workflows vers la version 4.0.17, 4.1.8 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-159597 — Contrôle d'accès défaillant dans MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159597</link>
+<guid isPermaLink="false">CVE-2026-159597</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une absence de contrôle d'autorisation affecte le composant d'ingestion des données de surveillance des agents au sein de MongoDB Ops Manager. Cette faille permet de franchir le cloisonnement entre les différents projets et organisations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-159575 — Divulgation d'identifiants Dex en clair dans Argo CD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159575</link>
+<guid isPermaLink="false">CVE-2026-159575</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la gestion de la configuration Dex au sein d'Argo CD. Le système écrit la configuration générée avec l'ensemble des références de secrets résolues en texte clair dans /tmp/dex.yaml ainsi que dans la sortie de la commande argocd-dex gendexcfg -o. De plus, ces données sont créées avec des permissions 0644 lisibles par tous les utilisateurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Argo CD vers les versions 3.4.15, 3.5.9, 3.6.3 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-159579 — Divulgation des identifiants de cluster dans Argo CD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159579</link>
+<guid isPermaLink="false">CVE-2026-159579</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille de sécurité réside dans le générateur de clusters ApplicationSet d'Argo CD. Ce composant transmet l'annotation kubectl.kubernetes.io/last-applied-configuration des secrets de cluster en tant que paramètre aux modèles d'application. Cette transmission expose des informations sensibles relatives aux clusters enregistrés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Argo CD vers les versions 3.3.19, 3.4.13, 3.5.7 ou une version supérieure selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-159599 — Déni de service dans les alertes webhook de MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159599</link>
+<guid isPermaLink="false">CVE-2026-159599</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Le mécanisme de modèles d'alertes webhook d'Ops Manager ne restreint pas le temps CPU, le nombre d'itérations ou la taille des sorties générées lors du rendu d'un modèle fourni par l'utilisateur. Un utilisateur disposant de certains privilèges peut sauvegarder un modèle provoquant une boucle ou une surcharge serveur. Cela monopolise indéfiniment les threads de traitement.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-159561 — Divulgation d'informations dans Argo Workflows via des jetons contrefaits</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159561</link>
+<guid isPermaLink="false">CVE-2026-159561</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille de sécurité affecte Argo Workflows lors de l'utilisation du mode d'authentification client (--auth-mode=client). Les jetons fournis par les clients ne sont pas vérifiés sur certains points de terminaison du serveur qui répondent avant d'appeler l'API Kubernetes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Argo Workflows vers les versions 4.0.12, 4.1.4 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.8] CVE-2026-159595 — Écriture hors limites dans le sérialiseur SDP de BlueZ</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159595</link>
+<guid isPermaLink="false">CVE-2026-159595</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le sérialiseur d'enregistrements du protocole de découverte de services (SDP) de BlueZ (fonction sdp_gen_record_pdu()). Le mécanisme d'allocation sous-évalue la taille du tampon de destination sur le tas pour les enregistrements dont le premier attribut est un scalaire ou une chaîne.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2020-37295 — Injection de commandes du système d'exploitation dans node-git-lib</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2020-37295</link>
+<guid isPermaLink="false">CVE-2020-37295</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de commandes de l'OS affecte node-git-lib jusqu'à la version 1.6.0. La fonction add() du fichier git.js concatène directement l'argument files dans une commande « git add ». Cela permet à un attaquant maîtrisant cette entrée d'injecter des métacaractères shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-159035 — Dépassements de mémoire tampon et déni de service dans le pilote PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159035</link>
+<guid isPermaLink="false">CVE-2026-159035</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Plusieurs anomalies de traitement d'entrées inattendues ou très volumineuses affectent le pilote PostgreSQL. Le composant peut subir des dépassements de tampon sur le tas, des blocages de processeur ou des lectures et écritures hors limites. De plus, l'activation du journal de débogage peut conduire à la saturation complète du système de fichiers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-159032 — Altération ou suppression involontaire de données via SQLSetPos dans PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159032</link>
+<guid isPermaLink="false">CVE-2026-159032</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte les fonctions positionnées SQLSetPos et SQLBulkOperations dans les opérations de pilote PostgreSQL. Sous certaines conditions, telles que l'exécution de VACUUM ou un échec de lecture (fetch), ces fonctions peuvent cibler une mauvaise ligne en base. L'opération peut modifier ou supprimer une ligne appartenant à un autre utilisateur tout en renvoyant un statut de succès.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité fournies pour PostgreSQL et ses pilotes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-159037 — Dépassement de tampon lors de la liaison de colonnes dans le pilote ODBC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159037</link>
+<guid isPermaLink="false">CVE-2026-159037</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée au dimensionnement des tampons affecte le pilote ODBC lors de la liaison de colonnes avec SQL_C_DEFAULT. Le pilote lit ou écrit des types de données plus larges que la mémoire allouée en cas de changement de type ou lors d'appels de procédures. Ces opérations hors limites peuvent altérer la mémoire ou provoquer le crash de l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-158906 — Contournement d'autorisation dans le module imptcp de rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158906</link>
+<guid isPermaLink="false">CVE-2026-158906</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été identifiée dans le module imptcp du paquet rsyslog. Le module ignore la directive patrimoniale $AllowedSender, ce qui empêche le filtrage attendu des sources autorisées. Par conséquent, des hôtes non autorisés peuvent se connecter au serveur rsyslog et y faire traiter leurs journaux.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet rsyslog dès la publication des correctifs par le distributeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-159416 — Déni de service par récursion non contrôlée dans jsonpath</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159416</link>
+<guid isPermaLink="false">CVE-2026-159416</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le paquet jsonpath contient une vulnérabilité de récursion non contrôlée dans la fonction descend() de lib/handlers.js. L'absence de limite de profondeur sur les requêtes descendantes (..) provoque un épuisement de la pile d'appels lors de l'évaluation de structures JSON profondément imbriquées. Cela entraîne l'arrêt inopiné du processus applicatif.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159428 — Déni de service via la résolution de prototype dans JsSIP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159428</link>
+<guid isPermaLink="false">CVE-2026-159428</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;JsSIP contient une vulnérabilité de modification incorrectement contrôlée d'attributs de prototype dans UA._findDialog() et UA._findSession(). Le problème se produit lorsque les clés de recherche sont résolues vers des membres de Object.prototype. L'erreur génère une exception TypeError non gérée mettant fin à l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet JsSIP vers la version 3.14.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-159036 — Multiples failles dans pgxalib et la gestion des logs sous Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159036</link>
+<guid isPermaLink="false">CVE-2026-159036</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Sous Windows, des vulnérabilités affectent les transactions distribuées MSDTC via la bibliothèque pgxalib ainsi que les fichiers journaux du pilote. Des transactions peuvent être validées à tort en autocommit après une annulation, et la bibliothèque peut transmettre la mémoire de la pile du service MSDTC ou dépasser un tampon de pile. De plus, la gestion des permissions et verrous (oplocks) sur les journaux peut bloquer l'application ou divulguer des requêtes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-158907 — Déni de service par utilisation de mémoire après libération dans rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158907</link>
+<guid isPermaLink="false">CVE-2026-158907</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de type utilisation de mémoire après libération (use-after-free) est présente dans le code RainerScript de rsyslog. Lors du chargement de la configuration, rsyslog supprime les instructions inactives. Si une telle instruction figurait en première ligne d'un ensemble de règles, la réception ultérieure d'un message appelant cette règle provoque le plantage du service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-159039 — Multiples corruptions de mémoire dans le pilote PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159039</link>
+<guid isPermaLink="false">CVE-2026-159039</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote gère les lignes et clés de curseurs défilants ou modifiables dans des caches dédiés. Plusieurs scénarios mènent à des lectures/écritures hors limites, des doubles libérations ou des utilisations après libération de mémoire. L'application peut crasher, sa mémoire être altérée ou d'autres zones mémoires peuvent être retournées comme données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-158904 — Déni de service dans les modules d'entrée TCP de rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158904</link>
+<guid isPermaLink="false">CVE-2026-158904</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans les modules d'entrée TCP de rsyslog. La réception de trames malformées génère des messages d'erreur tout en conservant la session active. L'envoi continu de ces trames mobilise les threads de travail pour traiter les erreurs, empêchant la prise en compte des journaux provenant des autres émetteurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-159430 — Injection de commandes Redis dans phpRedisAdmin</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159430</link>
+<guid isPermaLink="false">CVE-2026-159430</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;phpRedisAdmin présente une vulnérabilité d'injection de commandes dans la fonction export_redis() de export.php. L'échappement des clés et des valeurs exportées repose uniquement sur addslashes(), ce qui conserve intacts les caractères de nouvelle ligne. Lors du réimport, des commandes Redis injectées peuvent être exécutées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-159034 — Confusion d'objets volumineux et fuite de données dans le pilote PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159034</link>
+<guid isPermaLink="false">CVE-2026-159034</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la gestion des objets volumineux (large objects) par le pilote de base de données PostgreSQL. Lors du traitement de requêtes préparées ou de certains paramètres et types, des lignes peuvent référencer ou renvoyer des objets appartenant à d'autres utilisateurs. Les appels rapportent pourtant un succès d'exécution, masquant la corruption ou le mélange des données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-159038 — Conditions de concurrence et libérations multiples dans le pilote ODBC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159038</link>
+<guid isPermaLink="false">CVE-2026-159038</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote ne verrouille pas les données partagées lorsqu'une même connexion est utilisée par plusieurs threads avec des descripteurs d'instructions distincts. Des lectures après libération ou des doubles libérations de mémoire peuvent survenir lors de la gestion des erreurs, des curseurs ou des transactions. Dans certains scénarios, des données sont perdues silencieusement alors que les opérations indiquent un succès.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-155129 — Déni de service par utilisation de mémoire après libération dans Cockpit-ws</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155129</link>
+<guid isPermaLink="false">CVE-2026-155129</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de type utilisation de mémoire après libération (use-after-free) a été découverte dans cockpit-ws, composant web de la console Cockpit. Lors d'une connexion vers un serveur SSH sous le contrôle d'un attaquant via la fonctionnalité de connexion distante, une séquence de messages de contrôle malformés peut être transmise. Cela entraîne le plantage du processus du service web.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159427 — Déni de service par exception non gérée dans rpc-websockets</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159427</link>
+<guid isPermaLink="false">CVE-2026-159427</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;rpc-websockets présente une vulnérabilité liée à une exception non interceptée dans la méthode Server._runMethod(). Un client WebSocket peut transmettre des paramètres non itérables pour provoquer une erreur de type non gérée. Cela entraîne l'arrêt brutal du processus Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet rpc-websockets vers la version 10.0.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-158905 — Déni de service et altération d'horodatage dans rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158905</link>
+<guid isPermaLink="false">CVE-2026-158905</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le paquet rsyslog lors de la gestion des fractions de seconde dans les horodatages. L'absence de limite sur ces valeurs entraîne un dépassement de compteur interne permettant l'insertion d'un caractère arbitraire dans l'horodatage formaté. De plus, lorsque le module ommongodb est chargé, un message forgé peut provoquer une division par zéro et entraîner le crash du processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet rsyslog dès la disponibilité des correctifs éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-159033 — Dégradation de sécurité TLS et fuite d'identifiants dans psqlODBC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159033</link>
+<guid isPermaLink="false">CVE-2026-159033</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote psqlODBC omet ou tronque certains paramètres de connexion sans émettre d'erreur, et peut inscrire des secrets en clair dans ses journaux de débogage. Des connexions devant imposer la vérification TLS peuvent ainsi être établies sans chiffrement, ou être redirigées vers un hôte arbitraire en cas de troncature de chaîne. Par ailleurs, des mots de passe sont exposés dans les journaux avec le mode Debug activé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version psqlODBC 18.00.0010.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-107876 — Exécution de code via injection d'options JVM dans Mirth Connect Administrator Launcher</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107876</link>
+<guid isPermaLink="false">CVE-2026-107876</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans NextGen Healthcare Mirth Connect Administrator Launcher sur macOS permet la manipulation des options de la Machine Virtuelle Java. Le titre d'un fichier JNLP fourni par un serveur est écrit dans un fichier d'options JVM sans neutralisation des sauts de ligne. Un serveur malveillant ou un attaquant en capacité de modifier la réponse JNLP peut y ajouter des options JVM arbitraires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour NextGen Healthcare Mirth Connect Administrator Launcher vers la version 1.6.1 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-149253 — Protection insuffisante des identifiants dans les applications ASTEMPO SMART plus</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149253</link>
+<guid isPermaLink="false">CVE-2026-149253</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans les applications ASTEMPO SMART plus ainsi que dans l'application ポニークリーニング pour Android et iOS basée sur celle-ci. Les identifiants stockés au sein de l'application bénéficient d'une protection insuffisante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-159268 — Déni de service dans Lookyloo via un balayage d'index Redis non limité</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159268</link>
+<guid isPermaLink="false">CVE-2026-159268</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Une vulnérabilité touche l'application web Lookyloo où les points de terminaison d'investigation sont accessibles sans authentification. Lorsqu'une requête contient un paramètre de recherche non vide, l'application exécute un balayage non limité d'index Redis (zscan_iter) et reconstruit de manière synchrone les arbres har2tree non ciblés en cache, bloquant le worker synchrone de gunicorn.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Lookyloo vers la version 1.43.3 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-154789 — Déni de service dans Open WebUI via la fonction SQLite LIKE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154789</link>
+<guid isPermaLink="false">CVE-2026-154789</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Open WebUI intègre une fonction SQLite personnalisée sensible aux caractères Unicode qui transforme les motifs de recherche en expression régulière sujette au retour arrière excessif (backtracking). Un utilisateur approuvé peut bloquer un travailleur de requête via la recherche par chat ou par fichier, rendant le déploiement SQLite par défaut non そんな (non-réactif).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Open WebUI vers la version 0.12.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-159161 — Consommation de ressources non contrôlée dans Luzifer OTS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159161</link>
+<guid isPermaLink="false">CVE-2026-159161</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Luzifer OTS contient une vulnérabilité de consommation de ressources non contrôlée permettant à des attaquants non authentifiés de saturer le processeur Redis en déclenchant des balayages complets de l'espace de clés. Des requêtes répétées vers POST /api/create génèrent des routines d'arrière-plan exécutant des milliers de commandes SCAN.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Luzifer OTS vers la version 1.24.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159141 — Contournement d'authentification dans FileGator Provider.fetch()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159141</link>
+<guid isPermaLink="false">CVE-2026-159141</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;FileGator contient une vulnérabilité de contournement d'authentification dans Provider.fetch() qui met en cache les recherches d'utilisateurs SQL sous des noms d'utilisateur en minuscules sans vérifier le nom demandé. Sur les bases de données sensibles à la casse comme PostgreSQL, des attaquants peuvent empoisonner le cache pour bloquer des comptes ou détourner des sessions via des connexions SSO liées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour FileGator vers la version 8.1.3 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-159196 — Divulgation d'informations dans Forgejo concernant des dépôts publics</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159196</link>
+<guid isPermaLink="false">CVE-2026-159196</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Dans Forgejo, l'implémentation de la recherche (pour bleve, elasticsearch et meilisearch) permet de révéler des informations sur un problème concernant un dépôt public avec un propriétaire privé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Forgejo vers la version 15.0.15, 17.0.5 ou supérieure selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-154788 — Divulgation d'informations de groupes dans Open WebUI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154788</link>
+<guid isPermaLink="false">CVE-2026-154788</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Open WebUI souffre d'une absence de vérification d'appartenance lors du filtrage des listes de groupes configurés avec le paramètre de partage 'No one'. Un utilisateur authentifié non membre peut lire les permissions, configurations, identifiants de propriétaire et compte de membres de ces groupes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Open WebUI vers la version 0.13.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159169 — Déni de service par épuisement mémoire dans Directus convertWildcards()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159169</link>
+<guid isPermaLink="false">CVE-2026-159169</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Directus contient une vulnérabilité de déni de service dans convertWildcards() permettant à des attaquants disposant d'un accès en lecture aux collections d'épuiser la mémoire en fournissant une clé d'alias avec caractère générique. L'envoi d'une requête combinant fields=* et alias[*] entraîne une réinsertion répétée de jokers, saturant le tas Node.js et plantant l'API.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Directus vers la version 12.8.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-50537 — Injection de script (XSS) dans le plugin Fields pour GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50537</link>
+<guid isPermaLink="false">CVE-2026-50537</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin Fields pour GLPI enregistre les libellés des blocs de champs personnalisés et les affiche sans neutralisation suffisante dans l'onglet Traduction. Un utilisateur authentifié autorisé à configurer ces champs peut injecter du code JavaScript malveillant. Ce code s'exécute lors de la consultation de la vue administrative de traduction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI Fields vers la version 1.24.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-159124 — Défaut d'autorisation dans la gestion des clés API de MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159124</link>
+<guid isPermaLink="false">CVE-2026-159124</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une absence de contrôle d'autorisation dans la fonctionnalité d'attribution de clés API de projet d'Ops Manager permet à un utilisateur authentifié disposant de droits d'administration de projet dans une organisation de rattacher une clé API appartenant à une autre organisation à son propre projet. Cela peut entraîner des modifications non autorisées sur l'enregistrement de la clé API de l'autre organisation ainsi que la divulgation de ses métadonnées et de ses attributions de rôles. Les secrets des clés ne sont toutefois pas divulgués.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-159017 — Divulgation d'informations dans MongoDB MCP Server HTTP transport</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159017</link>
+<guid isPermaLink="false">CVE-2026-159017</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une absence de vérification d'autorisation dans le transport HTTP du serveur MongoDB MCP permet à un utilisateur de lire les données exportées par un autre utilisateur sur une instance de serveur partagée. Tout utilisateur disposant d'un accès de base à un déploiement multi-utilisateur peut lister et lire le contenu des bases de données exportées par les autres utilisateurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159031 — Déni de service par consommation de mémoire dans MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159031</link>
+<guid isPermaLink="false">CVE-2026-159031</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Le mécanisme d'authentification HTTP Digest de MongoDB Ops Manager conserve en mémoire une métrique fournie par le client avant de procéder à la vérification des identifiants. Aucune limite n'étant appliquée au nombre de valeurs distinctes stockées, cela engendre une consommation incontrôlée des ressources.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-158641 — Exécution de code avec privilèges root dans insights-core</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158641</link>
+<guid isPermaLink="false">CVE-2026-158641</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille réside dans insights-core suite à une correction incomplète de CVE-2026-85041. La validation des chemins d'exécutables issus de processus actifs repose sur la propriété et les permissions de fichiers, manipulables via un système de fichiers FUSE contrôlé par l'utilisateur. Lors de la collecte de données sur les systèmes permettant l'accès à ces systèmes de fichiers par des processus privilégiés, un utilisateur local non privilégié peut exécuter du code en tant que root.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-128861 — Divulgation d'informations et déni de service dans spice via le chemin QXL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128861</link>
+<guid isPermaLink="false">CVE-2026-128861</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans spice où un invité malveillant utilisant le chemin d'affichage QXL peut soumettre un élément graphique (« drawable ») avec un paramètre self_bitmap=1 et une zone self_bitmap_area hors limites. Le canevas logiciel lit la mémoire du tas du processus hôte en dehors de la mémoire tampon, ce qui entraîne une divulgation d'informations de l'hôte vers l'invité ou un plantage du processus SPICE.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-50533 — Injection de script (XSS) dans le plugin TreeView pour GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50533</link>
+<guid isPermaLink="false">CVE-2026-50533</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin TreeView pour GLPI restitue les libellés de nœuds d'inventaire et de localisation sans échappement HTML. Un utilisateur authentifié disposant des privilèges d'édition sur ces noms peut enregistrer du code JavaScript arbitraire. Le script s'exécute dans le navigateur de tout utilisateur visualisant l'arborescence concernée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI TreeView vers la version 1.20.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.9] CVE-2026-52728 — Injection de code PHP dans le plugin GenericObject pour GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-52728</link>
+<guid isPermaLink="false">CVE-2026-52728</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte le plugin GenericObject pour GLPI, utilisé pour créer et gérer des types d'actifs personnalisés. Lors du renommage d'un type personnalisé, son nom est inséré dans le code PHP de localisation généré sans traitement approprié.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GenericObject vers la version 2.14.15.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-159088 — Déni de service par expression régulière inefficace dans Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159088</link>
+<guid isPermaLink="false">CVE-2026-159088</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Un problème de complexité d'expression régulière inefficace dans le composant d'ingestion de données de surveillance d'Ops Manager permet à un utilisateur authentifié avec des droits d'administration de surveillance d'enregistrer un motif. Ce motif force les threads de traitement partagés à s'exécuter indéfiniment.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-50535 — Injection de code indirecte (XSS stocké) dans le plugin GLPI Orders Management</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50535</link>
+<guid isPermaLink="false">CVE-2026-50535</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin Order pour GLPI permet la gestion des commandes au sein de la solution. Dans les versions 2.12.7 et antérieures, le champ du formulaire de livraison stocké est restitué sans échappement HTML. Cela permet l'enregistrement et l'exécution de code malveillant lors de la consultation des détails de livraison.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin Orders Management vers la version 2.12.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-77158 — Double libération de mémoire dans libvirt lors du traitement de qemu-guest-agent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77158</link>
+<guid isPermaLink="false">CVE-2026-77158</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans la gestion des réponses de qemu-guest-agent par libvirt. Lorsque la réponse de l'agent invité contient un élément de tableau omettant le champ obligatoire « partition », un double nettoyage de la mémoire intervient.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-156610 — Contournement d'autorisation et fuite de données dans SolDevelo Worklogs pour Jira</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156610</link>
+<guid isPermaLink="false">CVE-2026-156610</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;L'application SolDevelo Worklogs pour Jira Data Center présente un défaut de contrôle d'accès sur l'API de consultation des journaux de travail. Une requête POST envoyée à l'URL /rest/com.soldevelo.apps.worklogs/1.0/issue/worklogs ne vérifie pas l'autorisation « Browse Projects » associée au ticket demandé. L'application retourne alors les informations associées aux tickets ciblés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-48730 — Injection de code indirecte (XSS) dans le plugin GLPI Inventory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48730</link>
+<guid isPermaLink="false">CVE-2026-48730</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin GLPI Inventory gère la découverte réseau, l'inventaire, le déploiement logiciel et la collecte de données pour les agents GLPI. Dans les versions 1.6.7 et antérieures, le composant réémet sans échappement un paramètre reçu lors d'une requête AJAX. Une requête spécialement conçue provoque ainsi l'exécution de scripts arbitraires dans le navigateur du destinataire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI Inventory vers la version 1.6.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-159122 — Divulgation d'informations dans l'interface de surveillance de MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159122</link>
+<guid isPermaLink="false">CVE-2026-159122</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Un défaut d'autorisation dans l'interface de surveillance d'Ops Manager permet à un utilisateur authentifié possédant un rôle quelconque (y compris en lecture seule) dans un projet de lire des données de surveillance stockées appartenant à un autre projet sur la même installation. L'utilisateur doit fournir un identifiant de enregistrement valide, ce qui conduit à la divulgation non intentionnelle de détails de déploiement tels que les noms d'hôtes, l'état des serveurs et la topologie.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-46422 — Injection de code indirecte (XSS stocké) dans le plugin GLPI Formcreator</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-46422</link>
+<guid isPermaLink="false">CVE-2026-46422</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin GLPI Formcreator facilite la création de formulaires et de tickets personnalisés. Dans les versions 2.9.0 jusqu'à la version 2.13.11 exclue, les métadonnées de formulaire stockées sont transmises via le JSON de l'assistant de la page d'accueil sans échappement sécurisé. Un utilisateur habilité à modifier ces métadonnées peut y insérer du code JavaScript arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin Formcreator vers la version 2.13.11.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146782 — Injection CRLF dans Apache Beam Java SDK ElasticsearchIO</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146782</link>
+<guid isPermaLink="false">CVE-2026-146782</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de séquences CRLF affecte le connecteur Apache Beam Java SDK ElasticsearchIO (de la version 0.5.0 avant la version 2.79.0). Le composant interpole directement les éléments d'entrée dans les requêtes _bulk délimitées par des retours à la ligne de Elasticsearch et dans les enveloppes d'action JSON sans valider si chaque élément est un objet JSON unique ou sans neutraliser les sauts de ligne bruts.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour org.apache.beam:beam-sdks-java-io-elasticsearch vers la version 2.79.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-158119 — Exécution de code via l'analyseur de requêtes dans MongoDB Compass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158119</link>
+<guid isPermaLink="false">CVE-2026-158119</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une faiblesse d'injection de code au sein du parseur de requêtes de MongoDB Compass permet à une chaîne de requête spécialement forgée de contourner la validation des entrées. Dans certaines versions récentes affectées, l'impact est toutefois restreint par le confinement du code dans un composant isolé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-159120 — Divulgation de réinitialisation de mot de passe dans MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159120</link>
+<guid isPermaLink="false">CVE-2026-159120</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une faille dans la gestion de la réinitialisation des mots de passe du service de connexion de MongoDB Ops Manager permet d'exposer un identifiant de réinitialisation valide. Le problème concerne les comptes dépourvus de mot de passe local, ce qui survient notamment lors de la transition d'une authentification externe (LDAP, SAML, OIDC) vers une authentification locale.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-159121 — Élévation de privilèges via les journaux d'audit de MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159121</link>
+<guid isPermaLink="false">CVE-2026-159121</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une fuite d'informations sensibles est présente dans les journaux d'audit de MongoDB Ops Manager. Ces journaux consignent des données d'authentification sensibles liées aux procédures de réinitialisation de compte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-50531 — Élévation de privilèges dans le plugin Escalade pour GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50531</link>
+<guid isPermaLink="false">CVE-2026-50531</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin Escalade pour GLPI n'applique pas de contrôles de permissions suffisants dans son gestionnaire de clonage et de liaison de tickets. Cette absence d'autorisation affecte à la fois les relations entre tickets et l'assignation des acteurs. Un utilisateur connecté disposant d'un accès restreint peut ainsi effectuer ces actions sans détenir les privilèges nécessaires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI Escalade vers la version 2.9.20 ou la version 2.10.4 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-151656 — Élévation de privilèges vers root dans rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151656</link>
+<guid isPermaLink="false">CVE-2026-151656</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans rsyslog. En redirigeant le chemin de son terminal de session vers un fichier arbitraire, un utilisateur local peut forcer le service de journalisation exécuté avec les privilèges root à écraser ce fichier lors de l'émission de messages d'urgence. Cette modification non autorisée permet d'exécuter du code arbitraire avec les droits administrateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-61796 — Injection de code indirecte (XSS stocké) dans le plugin GLPI Oauthimap</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61796</link>
+<guid isPermaLink="false">CVE-2026-61796</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin GLPI Oauthimap restitue le champ d'adresse e-mail d'autorisation OAuth stocké sans appliquer d'échappement HTML adéquat dans les versions 1.5.0 à 1.5.2. Le champ vulnérable se situe sur le formulaire d'autorisation. Cette absence d'assainissement permet l'exécution de code malveillant côté client.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI Oauthimap vers la version 1.5.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-119151 — Déni de service par déréférencement de pointeur NULL dans libvirt SASL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119151</link>
+<guid isPermaLink="false">CVE-2026-119151</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans la gestion de l'authentification SASL de libvirt, où les appels RPC d'authentification SASL sont traités avant la fin de l'authentification du client et sans vérifier que l'étape initiale a été exécutée. En envoyant une séquence non ordonnée de requêtes RPC SASL, un client non authentifié peut provoquer un déréférencement de pointeur NULL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157697 — Manque de contrôle d'accès aux xattrs system.* dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157697</link>
+<guid isPermaLink="false">CVE-2026-157697</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un défaut de vérification des permissions lors de la modification des attributs étendus system.* a été résolu dans overlayfs du noyau Linux. Sans ce contrôle, une tâche pouvait copier des fichiers dont elle n'était pas propriétaire et modifier des attributs réservés. Le correctif exige désormais d'être propriétaire ou d'avoir la capacité CAP_FOWNER sur l'inode overlay.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers la version intégrant le correctif de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-158892 — Traversée de répertoire dans Presenton via l'alias Nginx /static</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158892</link>
+<guid isPermaLink="false">CVE-2026-158892</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Presenton présente une vulnérabilité de traversée de répertoire due à une mauvaise configuration de l'alias Nginx /static auquel il manque un slash final. Cela permet aux attaquants de sortir du dossier prévu en effectuant des requêtes comme /static../server.py.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Presenton vers la version 0.8.7-beta ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-141298 — Fuite d'informations sensibles dans Bimser eBA Mobil Uygulama</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141298</link>
+<guid isPermaLink="false">CVE-2026-141298</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'utilisation de méthodes GET avec des chaînes de requête sensibles affecte l'application mobile eBA. Cette faiblesse permet à des attaquants de collecter des données à partir d'emplacements de ressources communs. Les versions Android et iOS de l'application sont concernées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application eBA Mobil Uygulama vers la version 1.17.18 ou supérieure sur Android, et vers la version 1.17.16 ou supérieure sur iOS.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-158807 — Déni de service dans Outline avant la version 1.14.0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158807</link>
+<guid isPermaLink="false">CVE-2026-158807</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Outline contient une vulnérabilité liée à une complexité algorithmique inefficace dans le composant de recherche Postgres. Le système effectue des appels répétés à String.replace pour supprimer les URL avant de tronquer les requêtes, ce qui permet de bloquer la boucle d'événements Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Outline vers la version 1.14.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-12641 — Exécution de code à distance dans NLTK via MaltParser</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-12641</link>
+<guid isPermaLink="false">CVE-2026-12641</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache Log4j&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans NLTK version 3.10.0 permet l'exécution de code à distance en raison du traitement du chemin de recherche du répertoire de travail courant par le composant MaltParser. L'application collecte l'ensemble des fichiers JAR du répertoire de travail et les ajoute au classpath Java avant d'exécuter la classe principale de MaltParser.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-158778 — Déni de service par épuisement mémoire dans Cockpit web console</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158778</link>
+<guid isPermaLink="false">CVE-2026-158778</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'allocation mémoire illimitée a été identifiée dans le composant cockpit-ws de la console web Cockpit. La file d'attente des messages destinés à un client ne possède aucune limite de taille. Un utilisateur authentifié peut ainsi provoquer une consommation mémoire incontrôlée jusqu'à l'épuisement des ressources système.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-158823 — Vulnérabilité SSRF dans Teable via les requêtes PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158823</link>
+<guid isPermaLink="false">CVE-2026-158823</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type Server-Side Request Forgery (SSRF) existe dans la méthode validateNetwork() de Teable. La liste noire isPrivateIp() ne bloque que l'adresse littérale 127.0.0.1. Un attaquant authentifié peut soumettre des URL PostgreSQL ciblant d'autres adresses de bouclage pour interroger des bases de données locales.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Teable vers la version 2026-09-02T03-16-51Z.2899 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-155801 — Exécution de code arbitraire dans Emacs via le mode SES</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155801</link>
+<guid isPermaLink="false">CVE-2026-155801</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans Emacs lors de l'ouverture d'une feuille de calcul en mode Simple Emacs Spreadsheet (SES). Les noms de cellules non standard sont traités sans validation préalable suffisante des entrées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-158908 — Exécution de code Lisp dans GNU Emacs Gnus via X-Draft-From</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158908</link>
+<guid isPermaLink="false">CVE-2026-158908</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans GNU Emacs Gnus. L'en-tête X-Draft-From stocke le nom du groupe sans échappement. Lors de l'envoi du brouillon, cet en-tête est analysé et son contenu est évalué dans la session Emacs de l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138762 — Déni de service dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138762</link>
+<guid isPermaLink="false">CVE-2026-138762</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) présente une vulnérabilité de dépassement d'entier menant à un dépassement de tampon. La faille se situe au sein du service iSM lors du traitement des données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138759 — Dépassement de tampon dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138759</link>
+<guid isPermaLink="false">CVE-2026-138759</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité de débassement de tampon par dépassement d'entier. Le composant touché est le module iDRAC Service Module.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157695 — Défaut de gestion des feuilles PUD dans mremap du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157695</link>
+<guid isPermaLink="false">CVE-2026-157695</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans mm/mremap du noyau Linux liée aux feuilles PUD (PUD leaves) provoque une confusion dans get_old_pud(), entraînant le nettoyage d'entrées de tables de pages et des fuites de références de folio device-DAX, de mapcounts et de comptage RSS.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-120682 — XSS stocké dans l'extension AMP for WP de WordPress</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120682</link>
+<guid isPermaLink="false">CVE-2026-120682</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension AMP for WP – Accelerated Mobile Pages pour WordPress est vulnérable à un XSS stocké via le paramètre 'comment'. Cette faille provient d'un filtrage des entrées et d'un échappement des sorties insuffisants lors du rendu de la page.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour la mise à jour.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-151963 — Cross-Site Scripting stocké dans Event Booking Manager for WooCommerce</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151963</link>
+<guid isPermaLink="false">CVE-2026-151963</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension Event Booking Manager for WooCommerce pour WordPress est vulnérable à un Cross-Site Scripting stocké via le paramètre 'mep_event_location_cart' en raison d'un filtrage insuffisant des entrées et d'un échappement des sorties.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour la version corrective.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-147763 — Élévation de privilèges dans le plugin WordPress GiveWP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147763</link>
+<guid isPermaLink="false">CVE-2026-147763</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;Une vulnérabilité de prise de contrôle de compte administrateur affecte le plugin GiveWP pour WordPress. Le point de terminaison `give_action=preview_email` lit directement le paramètre `user_id` sans vérifier les autorisations de l'utilisateur demandeur. Cela permet de générer et d'afficher une URL de réinitialisation de mot de passe valide pour n'importe quel compte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GiveWP vers une version corrigée dès qu'elle est disponible.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-142514 — XSS stocké dans l'extension Swift Performance Lite de WordPress</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142514</link>
+<guid isPermaLink="false">CVE-2026-142514</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension Swift Performance Lite pour WordPress est vulnérable à un XSS stocké via le paramètre 'comment' via wp-comments-post.php. La faille est due à un assainissement insuffisant, permettant à une charge utile de contourner le mécanisme de sauvegarde grâce à un ré-analyseur DOM de l'extension.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour la mise à jour.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146241 — Défaut de vérification de limites dans le pilote Logitech HID++ du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146241</link>
+<guid isPermaLink="false">CVE-2026-146241</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le noyau Linux au sein du pilote HID logitech-hidpp lors de la suppression d'effets de retour de force (force-feedback). L'absence de vérification des limites peut entraîner l'écrasement de l'index -1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-147790 — Cross-Site Scripting stocké dans l'extension Essential Addons for Elementor</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147790</link>
+<guid isPermaLink="false">CVE-2026-147790</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension Essential Addons for Elementor pour WordPress est vulnérable à un Cross-Site Scripting stocké via le paramètre 'cart_item_data[i][name]' en raison d'un filtrage insuffisant des entrées et d'un échappement des sorties.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour la version corrective.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-156462 — Exécution de code à distance dans Apache APISIX Ingress Controller</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156462</link>
+<guid isPermaLink="false">CVE-2026-156462</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'absence d'authentification affecte le webhook d'admission d'Apache APISIX Ingress Controller. Tout composant réseau du cluster pouvant joindre le webhook peut exploiter cette faille. Elle concerne les déploiements avec le webhook d'admission activé et utilisant APISIX 3.15.0+ en mode autonome ou 3.17.0+ avec etcd.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Apache APISIX Ingress Controller vers la version 2.3.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-147719 — Injection de scripts intersites persistante dans Product Option Kit pour WordPress</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147719</link>
+<guid isPermaLink="false">CVE-2026-147719</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension Product Option Kit – Product Options &amp;amp; Addons for WooCommerce pour WordPress est vulnérable à une injection de scripts intersites (XSS) persistante via le paramètre 'pkset_field_data'. Cette faille découle d'un filtrage des entrées et d'un échappement des sorties insuffisants. La vulnérabilité concerne toutes les versions jusqu'à la version 1.6.0 incluse.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138761 — Dépassement de tampon dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138761</link>
+<guid isPermaLink="false">CVE-2026-138761</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité de débassement de tampon par dépassement d'entier. Le composant touché est le module iDRAC Service Module.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157694 — Problème de synchronisation PUD dans mremap du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157694</link>
+<guid isPermaLink="false">CVE-2026-157694</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le sous-système mémoire du noyau Linux (mm/mremap) concerne la revérification des PUD sous le verrou de table des pages. Un vidage (zap) survenant entre la recherche et le déplacement peut laisser des entrées vides ou invalides.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138758 — Dépassement de tampon par dépassement d'entier dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138758</link>
+<guid isPermaLink="false">CVE-2026-138758</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Le module Dell iDRAC Service Module (iSM) contient une vulnérabilité de type dépassement d'entier menant à un dépassement de tampon. Cette faille concerne les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138756 — Dépassement de tampon par dépassement d'entier dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138756</link>
+<guid isPermaLink="false">CVE-2026-138756</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Le module Dell iDRAC Service Module (iSM) contient une vulnérabilité de type dépassement d'entier menant à un dépassement de tampon. Cette faille concerne les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157696 — Risque de corruption mémoire dans la gestion des PUD du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157696</link>
+<guid isPermaLink="false">CVE-2026-157696</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans la gestion de la mémoire du noyau Linux lors du déplacement de PUD (Page Upper Directory) massifs peut entraîner une incohérence des compteurs de vérification des tables de pages. Le problème survient car l'opération de lecture et de nettoyage n'est pas atomique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif utilisant pudp_huge_get_and_clear() pour assurer l'atomicité de l'opération.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-82167 — Écriture hors limites dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82167</link>
+<guid isPermaLink="false">CVE-2026-82167</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité d'écriture hors limites. Le composant touché est le module iDRAC Service Module.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-138764 — Injection de commandes OS dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138764</link>
+<guid isPermaLink="false">CVE-2026-138764</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Le module Dell iDRAC Service Module (iSM) contient une vulnérabilité de neutralisation incorrecte d'éléments spéciaux utilisés dans une commande système (injection de commandes OS). Cette faille affecte les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138760 — Dépassement de tampon par dépassement d'entier dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138760</link>
+<guid isPermaLink="false">CVE-2026-138760</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Le module Dell iDRAC Service Module (iSM) contient une vulnérabilité de type dépassement d'entier menant à un dépassement de tampon. Cette faille concerne les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138763 — Déni de service dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138763</link>
+<guid isPermaLink="false">CVE-2026-138763</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité de dépassement d'entier entraînant un dépassement de tampon. Cette vulnérabilité réside dans le composant iSM.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138757 — Déni de service dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138757</link>
+<guid isPermaLink="false">CVE-2026-138757</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement d'entier menant à un dépassement de tampon est présente dans Dell iDRAC Service Module (iSM). Elle affecte le fonctionnement du module de service iDRAC.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-156665 — Défaut de neutralisation des entrées dans Kibana Agent Builder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156665</link>
+<guid isPermaLink="false">CVE-2026-156665</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité de mauvaise neutralisation des entrées a été découverte dans Kibana Agent Builder. Un attaquant capable de placer du contenu spécialement conçu dans des données ingérées par le déploiement peut amener l'agent d'IA à effectuer des actions non autorisées lorsqu'un utilisateur lui demande de traiter ces données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-156814 — Contournement de validation et élévation de privilèges dans Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156814</link>
+<guid isPermaLink="false">CVE-2026-156814</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Un problème a été découvert dans Kibana où un point de terminaison d'API du produit n'applique pas systématiquement les règles de validation lors de la mise à jour des politiques de paquets Fleet. Un attaquant disposant de permissions de gestion Fleet peut contourner les restrictions prévues en fournissant une charge utile spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-151015 — Validation incorrecte des entrées dans Kibana Fleet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151015</link>
+<guid isPermaLink="false">CVE-2026-151015</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Un problème de validation incorrecte des entrées a été découvert dans Kibana Fleet. Un attaquant disposant des privilèges de gestion des politiques d'agents Fleet peut fournir une configuration de politique contournant la validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-158281 — Neutralisation incorrecte des caractères génériques dans Paragonie EasyDB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158281</link>
+<guid isPermaLink="false">CVE-2026-158281</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Paragonie EasyDB avant la version 3.2.1 contient une vulnérabilité de neutralisation incorrecte des caractères génériques dans EasyDB::escapeLikeValue(). L'échappement échoue sur les connexions SQL Server lors de l'utilisation des préfixes DSN sqlsrv ou dblib.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Paragonie EasyDB vers la version 3.2.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-158314 — Déni de service par allocation excessive de mémoire dans Cube</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158314</link>
+<guid isPermaLink="false">CVE-2026-158314</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Cube est une couche sémantique pour la construction d'applications de données. Lorsque son API SQL compatible PostgreSQL est activée et accessible, Cube peut allouer une mémoire excessive lors du traitement des messages réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cube vers les versions 1.4.4, 1.6.70, 1.7.11 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-156666 — Déni de service par consommation de mémoire dans Kibana Agent Builder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156666</link>
+<guid isPermaLink="false">CVE-2026-156666</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Un problème a été identifié dans Kibana Agent Builder où aucune limite n'est imposée sur les ressources allouées lors du traitement des requêtes. Si un connecteur d'IA est configuré, un attaquant authentifié disposant de privilèges de lecteur peut émettre des requêtes spécialement conçues pour consommer une mémoire excessive.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-150776 — Absence d'autorisation dans Kibana pour la suppression de politiques Fleet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150776</link>
+<guid isPermaLink="false">CVE-2026-150776</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'absence d'autorisation a été identifiée dans Kibana. Un utilisateur authentifié disposant de certains privilèges non administratifs peut accéder à un point de terminaison d'API interne pour supprimer des politiques de paquets Fleet arbitraires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-151014 — Consommation excessive de ressources via ES|QL dans Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151014</link>
+<guid isPermaLink="false">CVE-2026-151014</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans Kibana où le traitement d'une charge utile spécialement conçue peut entraîner une consommation asymétrique des ressources. Un utilisateur authentifié peut soumettre une requête ES|QL malveillante provoquant une utilisation excessive du CPU.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-158285 — Déréférencement de pointeur NULL dans JsSIP (Node.js)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158285</link>
+<guid isPermaLink="false">CVE-2026-158285</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;JsSIP avant la version 3.14.1 contient une vulnérabilité de déréférencement de pointeur NULL dans RTCSession._receiveNotify(). Un pair distant peut envoyer une requête NOTIFY sans en-tête Event pour provoquer une erreur non interceptée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour JsSIP vers la version 3.14.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-158251 — Injection de commande OS dans Proxmox VE libpve-network-api-perl</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158251</link>
+<guid isPermaLink="false">CVE-2026-158251</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Proxmox VE&lt;/p&gt;&lt;p&gt;Proxmox VE libpve-network-api-perl contient une vulnérabilité d'injection de commande OS permettant aux administrateurs SDN d'exécuter des commandes root en abusant d'une analyse incohérente des identifiants de sous-réseau. Les attaquants disposant du rôle PVESDNAdmin peuvent créer un sous-réseau avec des métacaractères de shell interpolés dans les lignes ifupdown2 route ou SNAT.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour libpve-network-api-perl vers la version 1.6.16 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-151016 — Contournement d'autorisation dans la fonctionnalité Workflows de Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151016</link>
+<guid isPermaLink="false">CVE-2026-151016</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Un problème de contournement d'autorisation a été découvert dans la fonctionnalité Workflows de Kibana. Un utilisateur authentifié disposant des privilèges d'exécution de workflows dans un espace Kibana peut envoyer une requête spécialement conçue pour lancer un workflow activé dans un autre espace où il ne détient aucun privilège.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-151690 — Contournement d'autorisation pour l'accès à la télémétrie du Task Manager dans Kibana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151690</link>
+<guid isPermaLink="false">CVE-2026-151690</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana&lt;/p&gt;&lt;p&gt;Une vulnérabilité de manqué d'autorisation a été découverte dans Kibana. Un utilisateur authentifié sans privilèges de gestion du Task Manager ni de surveillance du cluster peut accéder à la télémétrie opérationnelle interne et aux métadonnées du Task Manager via des points de terminaison d'API. De plus, dans Kibana 8.10.0 et versions ultérieures, cet utilisateur peut réinitialiser les métriques du Task Manager.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-158338 — Traversée de chemin dans zip-a-folder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158338</link>
+<guid isPermaLink="false">CVE-2026-158338</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;zip-a-folder contient une vulnérabilité de traversée de chemin dans collectGlobEntries() qui permet aux attaquants contrôlant l'argument source de compresser des fichiers en dehors du répertoire de travail. Les attaquants peuvent fournir des motifs glob absolus ou '..' à zip(), tar() ou sevenZip().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour zip-a-folder vers la version 7.0.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-138767 — Déni de service par écriture hors limites dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138767</link>
+<guid isPermaLink="false">CVE-2026-138767</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité d'écriture hors limites (Out-of-bounds Write). Ce défaut mémoire se situe au sein du module iSM. Il peut être déclenché par un attaquant sur le réseau adjacent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-113626 — Condition de concurrence TOCTOU lors de la création de fichiers temporaires dans glib2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113626</link>
+<guid isPermaLink="false">CVE-2026-113626</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la bibliothèque glib2. Il s'agit d'une condition de concurrence de type Time-of-Check to Time-of-Use (TOCTOU) survenant lors de la création de fichiers temporaires lors du remplacement de fichiers. Les fichiers sont brièvement créés avec des permissions trop permissives avant leur restriction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour fournies par la distribution pour le paquet glib2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 10.0] CVE-2026-102738 — Divulgation d'informations dans NPMplus via un alias Nginx</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102738</link>
+<guid isPermaLink="false">CVE-2026-102738</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;NPMplus, un fork de Nginx Proxy Manager, comporte une anomalie de configuration liée à une incohérence de barres obliques finales dans l'alias Nginx du cache local d'avatars. Ce défaut permet d'effectuer une traversée de répertoires vers les dossiers parents du cache. Un attaquant peut ainsi accéder à des fichiers sensibles situés en dehors de ce répertoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour NPMplus vers la version 2026-07-23-r1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138771 — Déni de service par déréférencement de pointeur NULL dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138771</link>
+<guid isPermaLink="false">CVE-2026-138771</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une faille de déréférencement de pointeur NULL. Un attaquant peut déclencher cette condition de manière distante. Cela entraîne une interruption ou une indisponibilité du service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-111522 — Débordement de tampon dans le tas dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111522</link>
+<guid isPermaLink="false">CVE-2026-111522</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type débordement de tampon dans le tas (heap-based buffer overflow) affecte Dell iDRAC Service Module (iSM). Elle se situe dans les versions antérieures à la 6.2.0.0. Un attaquant local non authentifié peut exploiter ce défaut.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138768 — Injection de script dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138768</link>
+<guid isPermaLink="false">CVE-2026-138768</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une faille affecte Dell iDRAC Service Module (iSM). Elle est causée par une valeur de retour non vérifiée menant à un déréférencement de pointeur NULL. Cette anomalie peut être exploitée pour injecter des scripts dans l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-66240 — Défaut de restriction des tentatives d'authentification dans HCL Verse</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66240</link>
+<guid isPermaLink="false">CVE-2026-66240</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application HCL Verse pour Android présente une faiblesse dans la restriction des tentatives d'authentification. Dans certaines conditions, la politique de sécurité configurée pour l'application n'est pas appliquée comme prévu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour obtenir le correctif adéquat.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-77211 — Défaut d'autorisation et lecture de tables dans Flowable</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77211</link>
+<guid isPermaLink="false">CVE-2026-77211</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'absence d'autorisation touche le point de terminaison REST de gestion des données de tables dans Flowable. Le système vérifie uniquement l'existence de la table demandée dans la base de données sans s'assurer qu'elle appartient bien à l'application Flowable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-156288 — Contournement de la sandbox Twig et fuite d'informations</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156288</link>
+<guid isPermaLink="false">CVE-2026-156288</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Dans le moteur de templates Twig avec le bac à sable activé, la vérification de la méthode __toString() n'était pas appliquée aux résultats des opérateurs. Un modèle non fiable peut contourner la politique via l'opérateur d'union de tableaux pour contraindre la conversion d'objets interdits en chaînes de caractères.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Twig vers la version intégrant le contrôle systématique du résultat de chaque opérateur ne renvoyant pas un booléen ou une chaîne.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138770 — Déni de service par validation d'entrée incorrecte dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138770</link>
+<guid isPermaLink="false">CVE-2026-138770</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de validation incorrecte des entrées a été découverte dans Dell iDRAC Service Module (iSM). Le composant traite de manière inappropriée certaines données transmises à distance. Son exploitation permet de rendre le service indisponible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.2] CVE-2026-129257 — Déni de service local par épuisement de descripteurs de fichiers dans dbus</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129257</link>
+<guid isPermaLink="false">CVE-2026-129257</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le composant dbus. Le démon ne ferme pas certains messages de contrôle inattendus contenant des descripteurs de fichiers lors de l'échange initial d'identifiants sur le socket local. Des connexions répétées entraînent l'accumulation de descripteurs jusqu'à atteindre la limite autorisée par le processus, rendant le service indisponible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-45110 — Contournement de motif d'exclusion dans libarchive sous APFS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-45110</link>
+<guid isPermaLink="false">CVE-2026-45110</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans la logique de correspondance de motifs (archive_match) de libarchive, qui effectue une comparaison octet par octet sans normalisation Unicode. Sur des systèmes de fichiers insensibles à la normalisation comme APFS sur macOS, les formes NFC et NFD mènent au même inode. Cette divergence permet de contourner les règles d'exclusion configurées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif issu de la pull request 3359 de libarchive ou mettre à jour vers une version intégrant ce correctif dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-113623 — Déni de service par épuisement mémoire dans glib-networking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113623</link>
+<guid isPermaLink="false">CVE-2026-113623</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Un défaut dans glib-networking permet à un attaquant agissant en tant que pair TLS de maintenir une connexion en cours d'établissement (handshake) tout en envoyant continuellement des données applicatives. La mémoire tampon allouée pendant la négociation n'étant pas plafonnée, cela entraîne une consommation de mémoire illimitée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour installer la version corrective de glib-networking.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138772 — Déni de service par récursion non contrôlée dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138772</link>
+<guid isPermaLink="false">CVE-2026-138772</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de récursion non contrôlée a été identifiée dans Dell iDRAC Service Module (iSM). Un attaquant distant peut exploiter ce défaut pour provoquer un dysfonctionnement du service. La vulnérabilité est répertoriée sous l'identifiant CWE-674.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-81471 — Déni de service par décalage d'un entier dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81471</link>
+<guid isPermaLink="false">CVE-2026-81471</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) est affecté par une erreur de type décalage d'un entier (Off-by-one Error). Cette anomalie de traitement de données affecte le composant iSM. Son exploitation entraîne une rupture de disponibilité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-116450 — Traversée de répertoires dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116450</link>
+<guid isPermaLink="false">CVE-2026-116450</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de limitation incorrecte de chemin d'accès vers un répertoire restreint (traversée de répertoires) est présente dans Dell iDRAC Service Module (iSM). Cette faille réside dans les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.5] CVE-2026-155099 — Vulnérabilité de sécurité mémoire dans un runtime Java groupé avec Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155099</link>
+<guid isPermaLink="false">CVE-2026-155099</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une faiblesse de sécurité mémoire est présente dans un runtime Java tiers fourni avec Ops Manager, potentiellement accessible via le décodage Base64 d'entrées fournies par un tiers non authentifié sur le réseau, sur certains matériels CPU.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour les mises à jour du runtime ou d'Ops Manager.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-157858 — Fuite d'identifiants de compte de service dans le fournisseur LDAP de SSSD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157858</link>
+<guid isPermaLink="false">CVE-2026-157858</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille affecte le fournisseur LDAP de SSSD lors de l'utilisation de StartTLS avec un compte de service en authentification simple (simple-bind) et l'activation du suivi de références LDAP (referral chasing). Un attaquant en position d'intercepteur (on-path) modifiant la réponse StartTLS peut amener SSSD à rediriger les identifiants vers un serveur arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour appliquer les mises à jour de sécurité disponibles.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-155101 — Réinitialisation non autorisée de mot de passe dans MongoDB Ops Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155101</link>
+<guid isPermaLink="false">CVE-2026-155101</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une discordance dans la gestion de la casse Unicode affecte la fonctionnalité de réinitialisation de mot de passe de MongoDB Ops Manager. La faille concerne les déploiements où l'auto-enregistrement est actif, ce qui correspond au réglage par défaut. Elle offre la possibilité de modifier le mot de passe d'un compte local tiers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-111523 — Débordement de tampon de tas dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111523</link>
+<guid isPermaLink="false">CVE-2026-111523</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de tampon basé sur le tas (heap-based buffer overflow) a été identifiée dans Dell iDRAC Service Module (iSM). Le problème concerne les versions précédant la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-138766 — Déni de service via validation de certificat dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138766</link>
+<guid isPermaLink="false">CVE-2026-138766</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de validation incorrecte de certificat affecte Dell iDRAC Service Module (iSM). Le composant ne valide pas adéquatement les certificats présentés. Une exploitation permet de perturber le bon fonctionnement du service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138769 — Injection de script par lecture hors limites dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138769</link>
+<guid isPermaLink="false">CVE-2026-138769</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) présente une vulnérabilité de lecture hors limites. Le composant permet une exploitation à distance sans privilèges préalables. Cette faiblesse peut conduire à une injection de script.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-138765 — Injection de scripts via vérification de signature dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138765</link>
+<guid isPermaLink="false">CVE-2026-138765</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une vérification incorrecte de signature cryptographique est présente dans Dell iDRAC Service Module (iSM). Le contrôle insuffisant de l'intégrité permet l'insertion de code arbitraire. Cette vulnérabilité est exploitable via le réseau adjacent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2021-48031 — Pollution de prototype dans rfc6902-ordered</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-48031</link>
+<guid isPermaLink="false">CVE-2021-48031</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque rfc6902-ordered contient une vulnérabilité de pollution de prototype dans la fonction applyPatch(). Un attaquant peut modifier Object.prototype via des segments de chemin __proto__ lors d'opérations d'ajout.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 11.1.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2021-48010 — Injection de commandes OS dans le module find-process</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-48010</link>
+<guid isPermaLink="false">CVE-2021-48010</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de commandes du système d'exploitation existe dans le fichier lib/find_process.js du module find-process. L'absence de validation de la valeur du paramètre pid passé à find('pid', value) permet d'injecter des métacaractères shell dans la commande ps.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le module find-process vers la version 1.4.5 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2019-25787 — Traversée de répertoire et exécution de commandes dans require-node</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2019-25787</link>
+<guid isPermaLink="false">CVE-2019-25787</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoire affecte la fonction getModuleInstance() du composant require-node dans index.js. Elle permet l'injection de séquences de traversée dans le corps de requêtes HTTP POST.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour require-node vers les versions 1.3.4, 2.0.4 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2019-25789 — Injection de commandes système dans le paquet node-wifi pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2019-25789</link>
+<guid isPermaLink="false">CVE-2019-25789</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le paquet node-wifi pour Node.js contient une vulnérabilité d'injection de commandes système. Elle survient lors de l'utilisation des fonctions connect() ou deleteConnection() avec des valeurs de ssid ou de mot de passe manipulées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet node-wifi vers la version 2.0.12 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

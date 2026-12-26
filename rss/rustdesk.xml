@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — RustDesk</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/rustdesk.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant RustDesk</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.8] CVE-2026-131827 — RustDesk Client for Windows reg_recovery Missing Authorization Local Privilege Escalation Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131827</link>
+<guid isPermaLink="false">CVE-2026-131827</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; RustDesk&lt;/p&gt;&lt;p&gt;RustDesk Client for Windows reg_recovery Missing Authorization Local Privilege Escalation Vulnerability. This vulnerability allows local attackers to escalate privileges on affected installations of RustDesk Client for Windows. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the main IPC endpoint exposed by the RustDesk service. The issue results from the lack of authorization prior to allowing access to functionality. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of SYSTEM. Was ZDI-CAN-34805.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-111324 — rustdesk-api through 2.7 Authorization Bypass via POST /api/sysinfo</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111324</link>
+<guid isPermaLink="false">CVE-2026-111324</guid>
+<pubDate>Fri, 16 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; RustDesk&lt;/p&gt;&lt;p&gt;rustdesk-api through 2.7 contains an authorization bypass vulnerability that allows unauthenticated attackers to overwrite existing peer records by supplying only a target device ID to POST /api/sysinfo. Attackers can overwrite hostname, username, OS and uuid without uuid verification, then log in presenting that uuid to rebind the peer to their account.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-100388 — RustDesk before 1.5.0 Missing Authorization Check on Incoming File Clipboard Messages</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-100388</link>
+<guid isPermaLink="false">CVE-2026-100388</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, RustDesk&lt;/p&gt;&lt;p&gt;RustDesk versions before 1.5.0 fail to properly validate file transfer permissions on incoming file clipboard messages in the Cliprdr message handler on Linux and macOS. Authenticated remote peers with disabled file transfer permissions can place files onto the host clipboard and retrieve copied files and contents from the process-wide clipboard cache.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-100417 — RustDesk before 1.5.0 One-Way File Transfer Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-100417</link>
+<guid isPermaLink="false">CVE-2026-100417</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; RustDesk&lt;/p&gt;&lt;p&gt;RustDesk before 1.5.0 on Windows fails to enforce the one-way file transfer option against peer clipboard file requests, allowing authenticated peers to read files from the host clipboard. Attackers can send FormatDataRequest and FileContentsRequest messages to retrieve copied files by guessing the FileGroupDescriptorW format identifier.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-73108 — RustDesk &lt; 1.4.7 Uncontrolled Memory Allocation DoS via BytesCodec</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73108</link>
+<guid isPermaLink="false">CVE-2026-73108</guid>
+<pubDate>Wed, 26 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; RustDesk&lt;/p&gt;&lt;p&gt;RustDesk versions before 1.4.7 contain an uncontrolled speculative memory allocation vulnerability in BytesCodec. Before authentication, the decoder trusts the payload length encoded in a four-byte frame header and reserves that amount before receiving the payload. A crafted header can request up to 1,073,741,823 bytes of capacity, allowing unauthenticated attackers to use concurrent TCP connections to cause memory exhaustion and denial of service. The fix caps header-triggered speculative preallocation at 256 KiB.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-73102 — RustDesk Path Traversal via macOS Clipboard File-Paste</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73102</link>
+<guid isPermaLink="false">CVE-2026-73102</guid>
+<pubDate>Wed, 26 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, RustDesk&lt;/p&gt;&lt;p&gt;RustDesk versions 1.3.9 through 1.4.9 contain a path traversal vulnerability in the macOS clipboard file-paste code path. The application accepts peer-supplied file descriptor names and joins them to the selected target directory without requiring normalized relative paths. A remote peer in an active clipboard file-paste session can use parent-directory components or absolute paths to write files outside the intended target directory at locations writable by the RustDesk process. Commit 6f1eb16 fixes the issue by validating descriptor names and safely joining paths.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-76840 — RustDesk before 1.5.0 Heap Buffer Overflow via Unvalidated CLIPRDR FileContentsResponse Length</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76840</link>
+<guid isPermaLink="false">CVE-2026-76840</guid>
+<pubDate>Mon, 24 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; RustDesk&lt;/p&gt;&lt;p&gt;RustDesk's Windows clipboard redirection copies a peer-supplied length into a fixed-size caller buffer without an upper bound check. When an OLE paste consumer such as explorer.exe calls IStream::Read with a buffer of cb bytes, CliprdrStream_Read in libs/clipboard/src/windows/wf_cliprdr.c requests that many bytes of a remote file through cliprdr_send_request_filecontents and then executes CopyMemory(pv, clipboard-&amp;gt;req_fdata, clipboard-&amp;gt;req_fsize), where req_fsize is taken verbatim from the peer's CLIPRDR FileContentsResponse by wf_cliprdr_server_file_contents_response (req_fsize = fileContentsResponse-&amp;gt;cbRequested) and is never clamped to cb anywhere in the chain. The function's only length comparison, req_fsize &amp;lt; cb, handles the short-read case and is evaluated after the copy has already occurred. A malicious or compromised peer that answers a small file-contents read with an oversized response therefore writes attacker-chosen data past the end of the paste consumer's heap buffer when the local user pastes clipboard file contents offered by the remote side. The file is a fork of FreeRDP's client/Windows/wf_cliprdr.c, where the same defect is CVE-2026-68579, fixed in FreeRDP 3.30.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-57850 — RustDesk Missing Session Scope Enforcement Allows Out-of-Scope Control Message Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57850</link>
+<guid isPermaLink="false">CVE-2026-57850</guid>
+<pubDate>Fri, 10 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; RustDesk&lt;/p&gt;&lt;p&gt;RustDesk before 1.4.9 does not enforce a session's authorized connection scope on the server side, so a peer granted a limited session type (FileTransfer, PortForward, ViewCamera, or Terminal) can send control messages and login options reserved for a full Remote session. An authenticated remote peer can exploit this missing scope check to act outside its granted scope, injecting out-of-scope control messages to observe and control the host beyond the permissions it was given.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-58056 — RustDesk - FileTransfer Session Authorization Scope Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58056</link>
+<guid isPermaLink="false">CVE-2026-58056</guid>
+<pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; RustDesk&lt;/p&gt;&lt;p&gt;RustDesk gates incoming control messages on per-capability flags rather than on the session's authorized connection type, and a file-transfer session does not clear those flags. A peer holding only a valid FileTransfer authorization can inject keyboard and mouse input and reach the unguarded screenshot and display-capture handlers, acting outside its granted scope.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

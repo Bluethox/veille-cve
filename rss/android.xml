@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Android</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/android.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Android</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:23 +0000</lastBuildDate>
+<item>
+<title>[CVSS 6.5] CVE-2026-111431 — Déni de service dans KDE Connect sur Android via des paquets malformés</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111431</link>
+<guid isPermaLink="false">CVE-2026-111431</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité présente dans KDE Connect sur Android permet d'entraîner le plantage de l'application. Elle est causée par un défaut de traitement des paquets contenant un document JSON fortement imbriqué transmis sur le réseau local. L'attaque peut être répétée après chaque redémarrage de l'application par Android.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application KDE Connect pour Android vers la version 1.37.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-157056 — Redirection non sécurisée et fuite de données dans JPKI pour Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157056</link>
+<guid isPermaLink="false">CVE-2026-157056</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application JPKI利用者ソフト pour Android développée par la J-LIS comporte une vulnérabilité liée à une liste d'entrées autorisées trop permissive. La fonctionnalité d'intégration au navigateur web peut ainsi être sollicitée par des sites non prévus. Cette défaillance permet de rediriger l'utilisateur à son insu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour appliquer la mise à jour appropriée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-149253 — Protection insuffisante des identifiants dans les applications ASTEMPO SMART plus</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149253</link>
+<guid isPermaLink="false">CVE-2026-149253</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans les applications ASTEMPO SMART plus ainsi que dans l'application ポニークリーニング pour Android et iOS basée sur celle-ci. Les identifiants stockés au sein de l'application bénéficient d'une protection insuffisante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-141298 — Fuite d'informations sensibles dans Bimser eBA Mobil Uygulama</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141298</link>
+<guid isPermaLink="false">CVE-2026-141298</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'utilisation de méthodes GET avec des chaînes de requête sensibles affecte l'application mobile eBA. Cette faiblesse permet à des attaquants de collecter des données à partir d'emplacements de ressources communs. Les versions Android et iOS de l'application sont concernées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application eBA Mobil Uygulama vers la version 1.17.18 ou supérieure sur Android, et vers la version 1.17.16 ou supérieure sur iOS.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-66240 — Défaut de restriction des tentatives d'authentification dans HCL Verse</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66240</link>
+<guid isPermaLink="false">CVE-2026-66240</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application HCL Verse pour Android présente une faiblesse dans la restriction des tentatives d'authentification. Dans certaines conditions, la politique de sécurité configurée pour l'application n'est pas appliquée comme prévu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour obtenir le correctif adéquat.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157473 — Plantage du noyau dans le composant rust_binder du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157473</link>
+<guid isPermaLink="false">CVE-2026-157473</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le composant rust_binder du noyau Linux survient lorsqu'un élément de travail obsolète est exécuté sur un nœud Binder déjà supprimé. Si un nouveau nœud réutilise la même adresse mémoire, la suppression erronée de ce nouveau nœud provoque un dysfonctionnement du comptage de références et déclenche un kernel BUG.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif sur le module rust_binder pour tracer l'état de suppression des nœuds et ignorer les travaux obsolètes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.3] CVE-2026-156237 — Validation d'entrée permissive dans Shandong School App sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156237</link>
+<guid isPermaLink="false">CVE-2026-156237</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans l'application Hangzhou Shandong Information Service Shandong School jusqu'à la version 8.8.1 sur Android. La faille se situe dans le composant com.huachenjie.shandong_school au niveau de la manipulation de l'argument url. Cela entraîne l'acceptation d'une liste permissive d'entrées autorisées. L'exploitation à distance est possible mais présente une complexité élevée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-144640 — Contrôle d'accès incorrect dans EmergencySOS sous Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144640</link>
+<guid isPermaLink="false">CVE-2026-144640</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application EmergencySOS sous Android souffre d'un problème de contrôle d'accès incorrect. La faille concerne toutes les versions d'EmergencySOS antérieures à Android 17.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le système vers Android 17.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-21207 — Contrôle d'accès incorrect dans Reminder pour Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21207</link>
+<guid isPermaLink="false">CVE-2026-21207</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contrôle d'accès incorrect a été découverte dans l'application Reminder sous Android. Ce défaut permet d'outrepasser les restrictions d'accès aux données gérées par l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application Reminder vers la version 12.5.06.1 (Android 14), 12.6.03.1 (Android 15), 12.7.08.1 (Android 16) ou 12.8.01.2 (Android 17) selon la version du système d'exploitation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-21213 — Injection de script arbitraire dans Samsung Cloud</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21213</link>
+<guid isPermaLink="false">CVE-2026-21213</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'exportation incorrecte de composants d'application Android affecte Samsung Cloud. Un attaquant local peut exploiter cette faille pour injecter du script arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application Samsung Cloud vers la version 5.7.09.5 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2026-155383 — Redirection de requêtes webhook non sécurisée dans Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155383</link>
+<guid isPermaLink="false">CVE-2026-155383</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;La plateforme auto-hébergée Tapflow contient une vulnérabilité au niveau de son relais de webhooks, qui contrôle le nom d'hôte au lieu des adresses résolues et suit les redirections sans réappliquer le contrôle. Un utilisateur autorisé peut utiliser cela pour envoyer des requêtes webhook vers des services privés ou internes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.27.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-155384 — Déni de service dans Tapflow avant la version 0.27.1</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155384</link>
+<guid isPermaLink="false">CVE-2026-155384</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Tapflow est une plateforme auto-hébergée permettant de diffuser des simulateurs iOS et Android. Dans les versions antérieures à 0.27.1, le relai (relay) accepte des connexions WebSocket sans enregistrer de gestionnaire d'erreurs. Une erreur de protocole WebSocket provoque le plantage du relai avant l'authentification.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.27.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-21215 — Fuite d'informations sensibles dans Samsung Reminder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21215</link>
+<guid isPermaLink="false">CVE-2026-21215</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Reminder présente un problème d'exportation incorrecte de ses composants d'application Android sur différentes versions du système. Cela permet à un attaquant local d'accéder à des données confidentielles.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application Reminder vers la version 12.5.06.1 (Android 14), 12.6.03.1 (Android 15), 12.7.08.1 (Android 16) ou 12.8.01.2 (Android 17).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-144636 — Contrôle d'accès incorrect dans Samsung Search sous Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144636</link>
+<guid isPermaLink="false">CVE-2026-144636</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contrôle d'accès incorrect affecte l'application Samsung Search sur Android. La faille se situe dans la gestion des autorisations du composant avant certaines versions spécifiques selon la version d'Android.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Samsung Search vers la version chinoise 4.2.01.11 sous Android 14 et 15, 4.2.03.2 sous Android 16, ou 4.3.00.4 sous Android 17.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-144635 — Validation d'entrée incorrecte dans Samsung Reminder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144635</link>
+<guid isPermaLink="false">CVE-2026-144635</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Reminder sur Android présente une vulnérabilité de validation d'entrée incorrecte. Cette faille affecte plusieurs versions de l'application sur Android 14, 15, 16 et 17.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer la version de Reminder 12.5.06.1 (Android 14), 12.6.03.1 (Android 15), 12.7.08.1 (Android 16) ou 12.8.01.2 (Android 17).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-144630 — Divulgation d'informations sensibles dans Samsung Plus</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144630</link>
+<guid isPermaLink="false">CVE-2026-144630</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une faille due à l'exportation incorrecte de composants d'application Android est présente dans Samsung Plus. Elle permet à des attaquants locaux de récupérer des informations confidentielles.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application Samsung Plus vers la version 26.2.25 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-21179 — Export incorrect de composant dans SecXRControllerService</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21179</link>
+<guid isPermaLink="false">CVE-2026-21179</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'exportation incorrecte de composants d'application Android affecte le service SecXRControllerService. Le problème réside dans l'exposition non sécurisée de ce composant aux autres applications locales.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour de sécurité SMR Dec-2026 Release 1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-155382 — Traversée de répertoires et fuite d'informations dans Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155382</link>
+<guid isPermaLink="false">CVE-2026-155382</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoires affecte la plateforme Tapflow. Le gestionnaire serveStatic du relais concatène un chemin de requête non normalisé au répertoire du tableau de bord sans vérifier s'il reste dans les limites prévues. Cela permet la lecture arbitraire de fichiers système hébergés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.27.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-128977 — Élévation de privilèges dans le pilote GPU NXP Vivante/Galcore</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128977</link>
+<guid isPermaLink="false">CVE-2026-128977</guid>
+<pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation de mémoire après libération (Use-after-free) affecte le pont DRM/Galcore du pilote noyau GPU NXP Vivante/Galcore. Le code vulnérable est présent uniquement lorsque l'option gcdENABLE_DRM est activée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le pilote vers la version 6.4.11.p4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-154246 — Fuite de données de santé dans l'application Sinocare iCan CGM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154246</link>
+<guid isPermaLink="false">CVE-2026-154246</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android Sinocare iCan CGM expose des informations médicales et personnelles lors de son processus de synchronisation cloud. Même lorsqu'un utilisateur désactive la synchronisation cloud et retire son consentement, les mesures de glycémie continuent d'être téléversées automatiquement vers le cloud de l'éditeur. Les tentatives de contact avec l'éditeur sont restées infructueuses.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-154212 — Divulgation de données médicales dans l'application SIBIONICS GS3</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154212</link>
+<guid isPermaLink="false">CVE-2026-154212</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android SIBIONICS GS3 stocke des rapports médicaux sensibles et des journaux de diagnostic dans le stockage externe de l'application au lieu du stockage interne privé. Cette mauvaise configuration permet l'accès à ces éléments par des personnes non autorisées. La vulnérabilité est résolue dans la dernière version de l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application Android SIBIONICS GS3 vers la version 01.12.00.00.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-154210 — Clé cryptographique codée en dur dans l'application Android SIBIONICS GS3</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154210</link>
+<guid isPermaLink="false">CVE-2026-154210</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android SIBIONICS GS3 intègre une clé cryptographique codée en dur dans sa bibliothèque native libdata-handle-lib2.so. Il s'agit d'une clé RC4 statique et identique sur l'ensemble des appareils, employée pour chiffrer et déchiffrer les données de glycémie transmises en Bluetooth Low Energy (BLE). La vulnérabilité compromet la confidentialité des mesures médicales.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur (l'éditeur travaille activement sur un correctif).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-154245 — Clés AES statiques dans l'application Sinocare iCan CGM Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154245</link>
+<guid isPermaLink="false">CVE-2026-154245</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android Sinocare iCan CGM stocke des clés AES en dur utilisées pour chiffrer les communications Bluetooth LE (BLE). Ces clés sont statiques sur l'ensemble des appareils.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur (les tentatives de contact avec le fournisseur ont échoué).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-127225 — Intégration d'un secret HS256 statique dans l'application Android Govee Home</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127225</link>
+<guid isPermaLink="false">CVE-2026-127225</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;L'application Android Govee Home intègre en dur la clé secrète HS256 utilisée pour signer les jetons de session acceptés par l'API cloud app2.govee.com. Des attaquants non authentifiés peuvent extraire ce secret du paquet de l'application pour forger des jetons de session valides pour n'importe quel compte, entraînant une compromission globale des données des utilisateurs (inventaires d'appareils, adresses e-mail, coordonnées GPS).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Govee a déployé un correctif côté serveur le 5 novembre 2026 pour rejeter les jetons forgés. Mettre à jour l'application mobile depuis le store officiel.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-150240 — Injection de commandes OS dans l'agent Android de Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150240</link>
+<guid isPermaLink="false">CVE-2026-150240</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Les versions de Tapflow @tapflowio/android-agent antérieures à 0.35.0 contiennent une vulnérabilité d'injection de commandes OS dans le wrapper adb. Les valeurs reçues du relais sont validées de manière insuffisante et placées sans guillemets après adb shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow @tapflowio/android-agent vers la version 0.35.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153227 — Déréférencement de pointeur expiré dans Tint pour Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153227</link>
+<guid isPermaLink="false">CVE-2026-153227</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type déréférencement de pointeur expiré (expired pointer dereference) a été découverte dans Tint au sein de Google Chrome sur Android. Elle permet à un attaquant distant d'exécuter potentiellement du code arbitraire en dehors du bac à sable à l'aide d'une page HTML spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.107 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153149 — Fuite de données inter-origines dans Offline de Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153149</link>
+<guid isPermaLink="false">CVE-2026-153149</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une erreur de validation d'origine affecte le composant Offline de Google Chrome sur Android. La vulnérabilité permet d'accéder à des données inter-origines (cross-origin). Elle a été corrigée dans la version 159.0.8154.107.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-109866 — Récursion non contrôlée dans le traitement des messages LINE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109866</link>
+<guid isPermaLink="false">CVE-2026-109866</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de récursion non contrôlée existe dans le composant de traitement des messages chiffrés de bout en bout des applications LINE Android et iOS avant la version 26.18.0, ainsi que sur Windows et macOS avant la version 26.7.0. Le composant ne valide pas adéquatement la structure des messages déchiffrés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application LINE vers la version 26.18.0 (Android/iOS) ou 26.7.0 (Windows/macOS) ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153207 — Exécution de code à distance via Tint dans Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153207</link>
+<guid isPermaLink="false">CVE-2026-153207</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type « use after free » a été identifiée dans le composant Tint de Google Chrome sur Android. Elle permet à un attaquant distant d'exécuter du code arbitraire en dehors du bac à sable (sandbox). L'exploitation s'effectue au moyen d'une page HTML piégée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153221 — Exécution de code à distance via Translate dans Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153221</link>
+<guid isPermaLink="false">CVE-2026-153221</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type « use after free » touche le composant Translate de Google Chrome sur Android. Un attaquant distant peut l'exploiter via une page HTML conçue à cet effet pour tenter d'exécuter du code arbitraire en dehors de la sandbox.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.107 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-153106 — Divulgation d'informations sensibles dans Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153106</link>
+<guid isPermaLink="false">CVE-2026-153106</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type 'confused deputy' affecte le composant Mobile de Google Chrome sur le système Android. La vulnérabilité est présente dans les versions antérieures à 159.0.8154.107. Elle est exploitable localement par l'intermédiaire d'une autre application installée sur l'appareil.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153241 — Exécution de code via dépassement de tampon dans Tint pour Google Chrome</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153241</link>
+<guid isPermaLink="false">CVE-2026-153241</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type dépassement de tampon (buffer overflow) a été identifiée dans le composant Tint de Google Chrome sur Android. Elle permet à un attaquant distant d'exécuter du code arbitraire en dehors du bac à sable. L'exploitation nécessite l'ouverture d'une page HTML spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-153173 — Libération de mémoire après utilisation (Use-After-Free) dans CustomTabs de Google Chrome sur Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153173</link>
+<guid isPermaLink="false">CVE-2026-153173</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été identifiée dans CustomTabs au sein de Google Chrome sur Android avant la version 159.0.8154.107. Elle permet à un attaquant local d'exécuter du code arbitraire en dehors du bac à sable en combinant ingénierie sociale et application co-installée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome pour Android vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153134 — Exécution de code arbitraire hors du bac à sable dans Google Chrome pour Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153134</link>
+<guid isPermaLink="false">CVE-2026-153134</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'utilisation de mémoire après libération (Use after free) a été identifiée dans le composant Tint de Google Chrome sur Android. Cette faille permet à un attaquant distant d'exécuter potentiellement du code arbitraire en dehors du bac à sable (sandbox). L'exploitation repose sur l'incitation de la victime à consulter une page HTML spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome pour Android vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-126341 — Vulnérabilité de corruption de données dans l'application Lenovo Smart Paper</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126341</link>
+<guid isPermaLink="false">CVE-2026-126341</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité potentielle a été signalée dans l'application Android Lenovo Smart Paper. Elle pourrait permettre à une application tierce de corrompre des données applicatives ou de provoquer un déni de service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer aux avis et correctifs fournis par Lenovo.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153226 — Exécution de code hors bac à sable dans Dawn sur Google Chrome pour Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153226</link>
+<guid isPermaLink="false">CVE-2026-153226</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Google Chrome&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement de tampon (Buffer Overflow) réside dans le composant Dawn de Google Chrome sur Android. La faille peut être activée via une page web spécialement élaborée. Elle permet d'altérer la mémoire du navigateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Google Chrome sur Android vers la version 159.0.8154.107 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-151556 — Expiration insuffisante de session et stockage non sécurisé de jeton dans Frameo</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151556</link>
+<guid isPermaLink="false">CVE-2026-151556</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Frameo contient une vulnérabilité d'expiration de session insuffisante permettant de récupérer un jeton de rafraîchissement OAuth persistant en lisant en clair le champ CalendarMetaData.f20402A dans le fichier de base de données non chiffré calendar.realm. L'action de suppression du calendrier au sein de l'application ne parvient ni à effacer le jeton local ni à appeler le point de terminaison de révocation OAuth de Google.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Frameo vers la version v1.42.0 pour Android, v1.44.0 pour iOS, ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-102470 — Utilisation d'un générateur de nombres pseudo-aléatoires cryptographiquement faible dans Alpemix</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102470</link>
+<guid isPermaLink="false">CVE-2026-102470</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'utilisation d'un PRNG cryptographiquement faible dans Alpemix (développé par Teknopars Bilişim Teknolojileri San. Ve Tic. Ltd. Şti.) permet à un attaquant de réaliser de la cryptanalyse.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Alpemix vers la version V5.5 ou supérieure (Windows), V2.7 ou supérieure (macOS), V1.2/V1.3 ou supérieure (Linux), 2.8.0 ou supérieure (iOS), et 1.2.6 ou supérieure (Android).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-149154 — NetBird: Arbitrary Root File Read via Unauthenticated NetBird Daemon Socket</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149154</link>
+<guid isPermaLink="false">CVE-2026-149154</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;NetBird is a zero-trust networking platform that connects people, machines, and AI agents across any network. From 0.75.0 until 0.76.1, an unprivileged local user can cause the root-privileged desktop client daemon to read arbitrary files through the interaction of RegisterUILog and DebugBundle. The daemon control socket, exposed as /var/run/netbird.sock on Unix-like systems, accepts unauthenticated local requests; RegisterUILog accepts a caller-controlled path without restricting the path to a legitimate UI log, and DebugBundle later opens the file with the daemon's privileges and includes the contents in an archive. A caller-controlled upload endpoint allows the archive to be delivered to an attacker-controlled loopback service without external network access. No NetBird account, administrative privileges, or user interaction are required. The affected desktop clients are Linux, macOS, Windows, and FreeBSD; Android and iOS embed the engine directly and do not expose the required daemon control socket. Files readable by the daemon can include password hashes, private keys, credentials, authentication material, and other users' data, potentially enabling further compromise. This issue is fixed in version 0.76.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-130900 — A vulnerability was reported in Lenovo Emulator Application, distributed exclusively in the Chinese market, where an insecure configuration could allow an un…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130900</link>
+<guid isPermaLink="false">CVE-2026-130900</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;A vulnerability was reported in Lenovo Emulator Application, distributed exclusively in the Chinese market, where an insecure configuration could allow an unauthenticated attacker on the local network to connect to emulated Android devices via Android Debug Bridge (adb).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-147819 — Zerogic SMS Forwarder Unauthenticated PC Sync API SMS Read and Send</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147819</link>
+<guid isPermaLink="false">CVE-2026-147819</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Zerogic SMS Forwarder for Android prior to 10.09.24 contains a missing authentication vulnerability in the PC Sync feature that allows adjacent-network attackers and co-located Android applications to read and send SMS messages without authorization. When PC Sync is enabled, the app runs an HTTP server bound to all interfaces, typically on TCP port 8888, whose /getData endpoint dispatches caller-supplied commands without any authentication, allowing attackers to enumerate SMS conversations, retrieve message bodies including one-time passcodes, and send arbitrary SMS messages through the victim's SIM using the app's SMS permissions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-141603 — A potential vulnerability was reported in the Lenovo LeStore Android application, distributed exclusively in the Chinese market, that could allow a local app…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141603</link>
+<guid isPermaLink="false">CVE-2026-141603</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;A potential vulnerability was reported in the Lenovo LeStore Android application, distributed exclusively in the Chinese market, that could allow a local application to open a crafted webpage and disclose device-specific sensitive information.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-148139 — Kahf Browser for Android through 3.3.0 Address Bar Spoofing via Fullscreen API</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148139</link>
+<guid isPermaLink="false">CVE-2026-148139</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Kahf Browser for Android through 3.3.0 contains an address bar spoofing vulnerability that hides the real address bar in fullscreen mode without any persistent notification or trusted origin indicator. Attackers hosting a malicious page can trigger fullscreen after a single tap and draw a counterfeit address bar showing a trusted domain to phish user credentials.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-55080 — Element X Android: DoS via malformed OIDC intent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55080</link>
+<guid isPermaLink="false">CVE-2026-55080</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Element X Android is a Matrix Android Client provided by element.io. Prior to version 26.06.2, a malicious installed application can send a malformed OIDC redirect intent that causes Element X Android to crash and results in a denial of service. A website can also trigger the crash after user interaction. This issue is fixed in version 26.06.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-147392 — Missing state validation permits SAML and OIDC login CSRF in Psono App</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147392</link>
+<guid isPermaLink="false">CVE-2026-147392</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Psono App for Android versions 1.6.1 through 3.3.3 accepted SAML and OIDC callback URLs without binding the callback to the login flow that initiated it. The app extracted a token identifier using string replacement and did not validate a client-generated state value, the flow type, or the exact callback URI components. A malicious Android application with a valid, unconsumed SSO token for the attacker's account on the victim's configured Psono deployment could inject a crafted callback while a login was active, causing Psono App to establish a session for the attacker's account. If the victim subsequently stored secrets in that session, those secrets could become accessible to the attacker. Existing secrets in the victim's own account were not disclosed.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-146760 — Improper verification of app link source in the Flock Safety mobile app for Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146760</link>
+<guid isPermaLink="false">CVE-2026-146760</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Improper verification of the source of app links in the Flock Safety mobile app for Android, versions 1.26.0 through 1.74.0, allows another app on the same device, without special permissions, or a web link the user opens, to repeatedly force the app to close and restart, discarding unsaved in-app activity. It does not allow reading or changing data or gaining privileges. This issue is fixed in version 1.75.0; users should update the app from Google Play.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-146761 — Hard-coded Mapbox secret token in the Aerodome mobile app for Android and iOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146761</link>
+<guid isPermaLink="false">CVE-2026-146761</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Use of a hard-coded credential in the Aerodome mobile app for Android and iOS prior to 2.74.2 allowed an attacker who extracted the app package to obtain a Mapbox secret access token and make Mapbox API requests billed to Flock's Mapbox account. The token had no write access and did not grant access to customer data. This issue is fixed in version 2.74.2; users must update the app from Google Play or the App Store.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-147393 — Claimable Android URI scheme permits SSO callback interception in Psono App</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147393</link>
+<guid isPermaLink="false">CVE-2026-147393</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Psono App for Android versions 1.6.1 through 3.3.3 received SAML and OIDC callbacks through the custom com.psono.psono URI scheme. Android does not provide exclusive ownership of custom URI schemes, so another installed application could register the same scheme and receive a callback containing the victim's valid SSO token identifier. The login exchange accepted that identifier together with a caller-generated session public key. A malicious application that intercepted and redeemed the callback could therefore receive a Psono session for the victim's account encrypted to an attacker-controlled key. Exploitation required a malicious application on the device and the victim to complete an SSO authentication flow.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-147391 — Exported Android activity permits credential request injection in Psono App</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147391</link>
+<guid isPermaLink="false">CVE-2026-147391</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Psono App for Android versions 2.5.0 through 3.3.3 handled password and passkey provider requests in its exported MainActivity. The activity accepted ACTION_SEND intents containing caller-controlled routing and credential request data without requiring the request to originate from Android Credential Manager or the Autofill framework. Any installed application could therefore invoke the activity directly and impersonate a credential request. If the Psono vault was unlocked and the user selected a credential, the calling application could receive the resulting password credential or passkey assertion. A malicious application could also initiate an unintended passkey creation request. Exploitation required a malicious application on the device and user interaction with the Psono credential UI. The vulnerability did not disclose passkey private keys.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-147396 — Missing caller-origin binding permits passkey origin impersonation in Psono App for Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147396</link>
+<guid isPermaLink="false">CVE-2026-147396</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Psono App for Android versions 2.5.0 through 3.3.4 did not bind passkey response origins to the identity of the application requesting credentials. The Android credential-provider flow received callingAppInfo but did not use its signing information or an allowlist-verified browser origin. The Dart passkey handlers instead constructed clientDataJSON.origin as https://&amp;lt;rpId&amp;gt; from the requested relying-party identifier, including that fabricated origin in signed authentication assertions and registration responses. A malicious installed application could request another relying party's passkey through Android Credential Manager. If the user opened the Psono vault and selected a matching passkey, the attacker could receive an assertion for an attacker-supplied challenge carrying the fabricated HTTPS origin. Successful account compromise also required a valid relying-party challenge and server-side ceremony accepting that origin. The requester identity was not displayed in the Psono selection UI. This caller-origin issue remained reachable through legitimate Credential Manager delivery after commit 1286fa0 restricted direct intent injection into the credential activity. It did not require bypassing the non-exported activity restriction and did not disclose passkey private keys.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-101199 — A vulnerability has been identified in Building X Access for Android (All versions &lt; V2.3.2), Building X Access for iOS (All versions &lt; V2.3.2).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101199</link>
+<guid isPermaLink="false">CVE-2026-101199</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;A vulnerability has been identified in Building X Access for Android (All versions &amp;lt; V2.3.2), Building X Access for iOS (All versions &amp;lt; V2.3.2). The affected application writes OAuth access and identity tokens to system logging. An attacker with the ability to read the affected device's application logs could obtain authentication tokens and access resources authorized to those tokens.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101194 — A vulnerability has been identified in Building X Access for Android (All versions &lt; V2.3.2), Building X Access for iOS (All versions &lt; V2.3.2).</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101194</link>
+<guid isPermaLink="false">CVE-2026-101194</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;A vulnerability has been identified in Building X Access for Android (All versions &amp;lt; V2.3.2), Building X Access for iOS (All versions &amp;lt; V2.3.2). The affected application contains insufficiently unpredictable OAuth request state due to use of a fixed state value. An unauthenticated remote attacker who can cause a user to participate in a crafted authorization flow could bypass the intended request-to-callback binding and manipulate the OAuth flow.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-130243 — Microsoft Authenticator Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130243</link>
+<guid isPermaLink="false">CVE-2026-130243</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Authentication bypass by spoofing in Microsoft Authenticator allows an unauthorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-141577 — Microsoft Graphics Component Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141577</link>
+<guid isPermaLink="false">CVE-2026-141577</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141668 — Windows Imaging Component Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141668</link>
+<guid isPermaLink="false">CVE-2026-141668</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Use after free in Windows Imaging Component allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-105019 — Microsoft Windows Codecs Library Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105019</link>
+<guid isPermaLink="false">CVE-2026-105019</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Untrusted pointer dereference in Microsoft Windows Codecs Library allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141670 — Windows Imaging Component Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141670</link>
+<guid isPermaLink="false">CVE-2026-141670</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-141576 — Microsoft Graphics Component Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141576</link>
+<guid isPermaLink="false">CVE-2026-141576</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-141666 — Windows Imaging Component Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141666</link>
+<guid isPermaLink="false">CVE-2026-141666</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Imaging Component allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-141669 — Windows Imaging Component Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141669</link>
+<guid isPermaLink="false">CVE-2026-141669</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Numeric truncation error in Windows Imaging Component allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

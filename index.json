@@ -1,0 +1,158 @@
+{
+ "maj": "2026-12-26T21:06:25Z",
+ "total": 96699,
+ "mois": [
+  {
+   "m": "2026-12",
+   "n": 18797
+  },
+  {
+   "m": "2026-11",
+   "n": 18004
+  },
+  {
+   "m": "2026-10",
+   "n": 18378
+  },
+  {
+   "m": "2026-09",
+   "n": 15212
+  },
+  {
+   "m": "2026-08",
+   "n": 12490
+  },
+  {
+   "m": "2026-07",
+   "n": 12797
+  },
+  {
+   "m": "2026-06",
+   "n": 1021
+  }
+ ],
+ "produits": {
+  "debian-11": 925,
+  "mysql": 188,
+  "ubuntu-lts": 9222,
+  "linux-kernel": 12162,
+  "nodejs": 631,
+  "rhel": 1916,
+  "kubernetes": 390,
+  "python": 140,
+  "log4j": 14,
+  "postgresql": 383,
+  "debian-12": 5511,
+  "debian-13": 4486,
+  "macos": 1347,
+  "android": 1096,
+  "weblogic": 61,
+  "spring": 62,
+  "f5-bigip": 20,
+  "sql-server": 288,
+  "zyxel": 25,
+  "gitlab": 246,
+  "ios": 854,
+  "thunderbird": 916,
+  "php": 96,
+  "elasticsearch": 217,
+  "firefox": 922,
+  "cisco-ios": 13,
+  "juniper-junos": 176,
+  "openssl": 159,
+  "qnap": 40,
+  "redis": 124,
+  "chrome": 4392,
+  "docker": 85,
+  "microsoft-365": 950,
+  "edge": 108,
+  "apache-httpd": 45,
+  "sonicwall": 40,
+  "safari": 173,
+  "dotnet": 178,
+  "synology": 69,
+  "veeam": 63,
+  "pfsense": 30,
+  "openssh": 44,
+  "windows-server-2019": 3369,
+  "windows-10": 3456,
+  "windows-server-2016": 2905,
+  "nginx": 195,
+  "tomcat": 87,
+  "proxmox-ve": 14,
+  "windows-server-2022": 3553,
+  "windows-server-2025": 3822,
+  "windows-11-24h2": 3685,
+  "windows-11-25h2": 3685,
+  "windows-11-26h2": 2433,
+  "mongodb": 425,
+  "sharepoint": 217,
+  "jenkins": 135,
+  "citrix-netscaler": 61,
+  "hyper-v": 119,
+  "acrobat": 84,
+  "vmware-esxi": 34,
+  "wordpress": 124,
+  "jira": 52,
+  "glpi": 46,
+  "java": 103,
+  "wazuh": 76,
+  "openvpn": 56,
+  "exchange": 51,
+  "teamviewer": 28,
+  "rustdesk": 9,
+  "mariadb": 100,
+  "bitwarden": 12,
+  "oracle-database": 47,
+  "pan-os": 32,
+  "ivanti-connect-secure": 3,
+  "zoom": 8,
+  "winrar": 2,
+  "fortios": 30,
+  "7zip": 17,
+  "metabase": 11,
+  "mikrotik": 20,
+  "zabbix": 20,
+  "wapt": 3,
+  "vmware-vcenter": 13,
+  "checkpoint": 15,
+  "cisco-asa": 22,
+  "confluence": 8,
+  "anydesk": 3
+ },
+ "sources": {
+  "kev": {
+   "ok": "2026-12-26T20:54:50Z",
+   "n": 1867
+  },
+  "certfr": {
+   "ok": "2026-12-26T20:54:50Z",
+   "historique_fini": true
+  },
+  "nvd": {
+   "ok": "2026-12-26T20:55:27Z",
+   "historique_fini": true,
+   "cle": true
+  },
+  "cveorg": {
+   "ok": "2026-12-26T20:55:28Z",
+   "en_attente": 0
+  },
+  "gemini": {
+   "ok": "2026-12-26T21:06:19Z",
+   "modele": "gemini-3.1-flash-lite",
+   "jours": 0,
+   "en_attente": 30170
+  }
+ },
+ "historique": {
+  "certfr": true,
+  "nvd": true
+ },
+ "resumes": {
+  "actif": true,
+  "sans_resume": 30170
+ },
+ "erreurs": [],
+ "retention_jours": 183
+}

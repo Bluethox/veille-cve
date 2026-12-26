@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1669","vu_le":"2026-12-18T23:06:02Z","certfr":["CERTFR-2026-AVI-1669"],"produits_certfr":[],"sans_cve":true,"description":"De multiples vulnérabilités ont été découvertes dans Shibboleth Identity Provider. Elles permettent à un attaquant de provoquer une falsification de requêtes côté serveur (SSRF).","publie":"2026-12-04","produits":[],"date":"2026-12-04"}

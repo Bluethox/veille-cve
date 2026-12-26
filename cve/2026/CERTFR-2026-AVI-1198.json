@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1198","vu_le":"2026-12-18T23:02:46Z","certfr":["CERTFR-2026-AVI-1198"],"produits_certfr":[],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Nextcloud Server. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.","publie":"2026-09-17","produits":[],"date":"2026-09-17"}

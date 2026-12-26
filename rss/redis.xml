@@ -1,0 +1,545 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Redis</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/redis.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Redis</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.6] CVE-2026-159430 — Injection de commandes Redis dans phpRedisAdmin</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159430</link>
+<guid isPermaLink="false">CVE-2026-159430</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;phpRedisAdmin présente une vulnérabilité d'injection de commandes dans la fonction export_redis() de export.php. L'échappement des clés et des valeurs exportées repose uniquement sur addslashes(), ce qui conserve intacts les caractères de nouvelle ligne. Lors du réimport, des commandes Redis injectées peuvent être exécutées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-159268 — Déni de service dans Lookyloo via un balayage d'index Redis non limité</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159268</link>
+<guid isPermaLink="false">CVE-2026-159268</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Une vulnérabilité touche l'application web Lookyloo où les points de terminaison d'investigation sont accessibles sans authentification. Lorsqu'une requête contient un paramètre de recherche non vide, l'application exécute un balayage non limité d'index Redis (zscan_iter) et reconstruit de manière synchrone les arbres har2tree non ciblés en cache, bloquant le worker synchrone de gunicorn.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Lookyloo vers la version 1.43.3 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-159161 — Consommation de ressources non contrôlée dans Luzifer OTS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159161</link>
+<guid isPermaLink="false">CVE-2026-159161</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Luzifer OTS contient une vulnérabilité de consommation de ressources non contrôlée permettant à des attaquants non authentifiés de saturer le processeur Redis en déclenchant des balayages complets de l'espace de clés. Des requêtes répétées vers POST /api/create génèrent des routines d'arrière-plan exécutant des milliers de commandes SCAN.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Luzifer OTS vers la version 1.24.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-157031 — Défaut d'authentification dans Redis-commander</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157031</link>
+<guid isPermaLink="false">CVE-2026-157031</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une absence d'authentification a été identifiée dans la fonction createApp() de Redis-commander. Le problème survient lorsque seule l'authentification SSO JWT est configurée, sans identifiants HTTP Basic statiques. Le mécanisme d'authentification se retrouve alors désactivé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Redis-commander vers la version 1.0.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-156301 — Identifiants par défaut et exposition de PostgreSQL/Redis dans HeadlessX</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156301</link>
+<guid isPermaLink="false">CVE-2026-156301</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, Redis&lt;/p&gt;&lt;p&gt;HeadlessX présente une vulnérabilité liée à l'utilisation d'identifiants par défaut et de configurations non sécurisées. Sa pile Docker Compose expose les services PostgreSQL et Redis sur toutes les interfaces réseau sans authentification adéquate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour HeadlessX vers la version 2.2.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-156562 — Libération de mémoire après utilisation (UAF) dans la désérialisation RDB de Redis</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156562</link>
+<guid isPermaLink="false">CVE-2026-156562</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Redis contient une vulnérabilité de type use-after-free dans la désérialisation RDB des ensembles vectoriels qui accepte des ID de nœuds HNSW en double dans les charges utiles sérialisées. Un attaquant authentifié peut restaurer une charge utile forgée, supprimer un nœud avec VREM, puis déréférencer le lien périmé avec VLINKS.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour de sécurité fournie par Redis dès sa disponibilité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-156530 — Évasion de bac à sable et exécution de code dans OpenPanel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156530</link>
+<guid isPermaLink="false">CVE-2026-156530</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'évasion du bac à sable est présente dans le validateur de modèles JavaScript de webhook d'OpenPanel. Les attaquants peuvent masquer globalThis et Reflect via des paramètres de rappel et réassocier les fonctions internes sous des noms de méthodes autorisés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenPanel vers la version 3.38.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-149635 — Exposition de données en clair dans les composants Symfony liés à Redis</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149635</link>
+<guid isPermaLink="false">CVE-2026-149635</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Avec l'utilisation d'un DSN rediss: ou valkeys: et de Redis Sentinel, Symfony (via les pools de cache, RedisSessionHandler, ainsi que les stockages Lock et Semaphore) se connectait au sentinelle en TLS mais établissait une connexion en TCP non chiffré vers le maître (CWE-319). Cela entraînait la transmission de données et de mots de passe en clair.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif de l'éditeur pour forcer l'utilisation de TLS sur la connexion au maître retourné par le sentinelle.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-149653 — Exposition de données en clair dans le transport Redis de Messenger</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149653</link>
+<guid isPermaLink="false">CVE-2026-149653</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Lors de l'utilisation de DSN rediss: ou valkeys: avec Redis Sentinel, le transport Redis de Messenger se connectait initialement au sentinelle en TLS mais basculait vers du TCP en clair pour la connexion au maître retourné (CWE-319). Les mots de passe et messages transitaient ainsi en clair sur le réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour selon les recommandations de l'éditeur pour que la connexion au maître utilise également TLS et rejette les ports en clair.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-149654 — Transmission en clair des données dans Messenger avec Redis Cluster</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149654</link>
+<guid isPermaLink="false">CVE-2026-149654</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Lors de la configuration du transport Redis de Messenger avec un DSN rediss: ou valkeys: et un cluster Redis, la connexion aux nœuds d'amorçage s'effectue en TLS. Cependant, en l'absence d'options ssl[...] dans le DSN, le composant phpredis ne reçoit aucun contexte de flux et se connecte aux autres nœuds du cluster en TCP non chiffré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour corrigeant le composant Messenger pour forcer l'utilisation du TLS sur l'ensemble des nœuds du cluster Redis.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-149637 — Absence de chiffrement TLS avec Redis Cluster dans Symfony</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149637</link>
+<guid isPermaLink="false">CVE-2026-149637</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Lors du passage par le composant Cache de Symfony avec un DSN rediss: ou valkeys: vers un cluster Redis, les connexions secondaires vers les nœuds s'effectuent en TCP non chiffré si aucun contexte de flux n'est fourni. phpredis antérieures à 5.3.2 ne gère pas le TLS pour les nœuds de cluster, et Predis &amp;lt; 2.4 utilise le TCP non chiffré lors des redirections MOVED. La faille affecte les pools de cache, RedisSessionHandler ainsi que les stores Lock et Semaphore.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'extension phpredis vers la version 5.3.2 ou plus récente, ou utiliser Predis intégrant le correctif GHSA-85w3-pj39-qc55.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-149601 — Persistance indue de session après déconnexion dans les gestionnaires Symfony</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149601</link>
+<guid isPermaLink="false">CVE-2026-149601</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, Redis&lt;/p&gt;&lt;p&gt;Les gestionnaires de session RedisSessionHandler, MemcachedSessionHandler, MongoDbSessionHandler et PdoSessionHandler (en mode LOCK_NONE) ne verrouillent pas les sessions et les recréent en cas d'absence. Si une requête concurrente lit la session avant une déconnexion et s'enregistre après, la session est recréée avec le même identifiant. L'utilisateur déconnecté peut ainsi voir sa session réactivée à son insu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour modifiant les gestionnaires pour effectuer de simples mises à jour sans recréation automatique de session (SET ... XX sur Redis, replace() sur Memcached, désactivation de l'upsert sur MongoDB, UPDATE seul sur PDO). Versions non précisées dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-153070 — Contournement d'authentification dans Cyberwatch Vulnerability Manager et Compliance Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153070</link>
+<guid isPermaLink="false">CVE-2026-153070</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx, Redis&lt;/p&gt;&lt;p&gt;Un contournement d'authentification utilisant un chemin alternatif est présent dans la configuration nginx intégrée de Cyberwatch Vulnerability Manager et Compliance Manager. Un attaquant distant non authentifié peut afficher le tableau de bord de l'interface Sidekiq Web embarquée en effectuant une requête spécifique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cyberwatch Vulnerability Manager et Compliance Manager vers la version 15.7.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-150267 — Stockage des sessions en clair lors des mises à jour d'horodatage dans Symfony</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150267</link>
+<guid isPermaLink="false">CVE-2026-150267</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, Redis&lt;/p&gt;&lt;p&gt;En utilisant SodiumMarshaller pour chiffrer les sessions avec un gestionnaire natif, la mise à jour de l'horodatage (session.lazy_write) transférait les données non chiffrées au gestionnaire sous-jacent. Les données de session étaient alors stockées en clair sur le disque lors des requêtes ne modifiant pas le contenu de la session.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Symfony vers les versions 5.4.54, 6.4.45, 7.4.18, 8.1.6 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1740 — Compromission de l'environnement de développement Redis</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1740</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1740</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Un attaquant a compromis les comptes de deux développeurs Redis et a introduit des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. L'étendue des secrets exposés ou compromis n'est pas totalement déterminée, permettant potentiellement de pousser des versions validées mais piégées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs. Suspendre les mises à jour automatiques et inventorier les paquets installés depuis le 14 décembre 2026.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-151669 — Consommation de ressources non contrôlée dans le récepteur SMTP de Mailgoose</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151669</link>
+<guid isPermaLink="false">CVE-2026-151669</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Mailgoose est vulnérable à une consommation de ressources non contrôlée dans son récepteur SMTP entrant. Le récepteur accepte des adresses de destinataires arbitraires de clients SMTP distants non authentifiés et stocke les messages dans Redis sans limitation de débit ni plafond par pair, ce qui peut épuiser la mémoire de Redis.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Mailgoose vers la version 1.4.23&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-147686 — Luzifer OTS before 1.21.8 Race Condition in Redis Secret Retrieval</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147686</link>
+<guid isPermaLink="false">CVE-2026-147686</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Luzifer OTS before 1.21.8 contains a race condition vulnerability in the Redis storage backend that allows attackers to read a one-time secret multiple times by exploiting non-atomic GET and DEL operations. Attackers who know the secret ID can issue highly concurrent requests within the small window before deletion to retrieve the secret more than once, violating the one-time-read guarantee.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-147685 — Luzifer OTS before 1.21.8 Expiry Bypass via expire Query Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147685</link>
+<guid isPermaLink="false">CVE-2026-147685</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Luzifer OTS before 1.21.8 contains an expiry bypass vulnerability that allows unauthenticated remote attackers to create non-expiring secrets by sending expire=0 to the secret creation endpoint. Attackers can bypass the configured SECRET_EXPIRY maximum TTL in Redis and in-memory storage, causing unread secrets to remain stored indefinitely.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-77594 — Mage-OS: Installer copies env.php to a world-readable, non-PHP backup, exposing the crypt key and DB password</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77594</link>
+<guid isPermaLink="false">CVE-2026-77594</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Mage-OS is an independent open-source distribution of Magento Open Source. From 3.0.0 until 3.2.0, the interactive bin/magento install workflow reaches backupExistingConfig() in setup/src/MageOS/Installer/Model/Stage/MagentoInstallationStage.php when app/etc/env.php already exists and the operator accepts the default Backup existing env.php prompt. The installer copies the 0600 configuration file to env.php.backup.TIMESTAMP with permissions derived from the process umask, commonly 0644, and without a PHP extension. Other local users on shared hosts can read crypt/key, database, Redis, and AMQP credentials from the backup, and a legacy deployment that exposes the repository root as the web document root can serve the backup as plaintext. The remote path additionally requires the root-as-document-root misconfiguration. This issue is fixed in version 3.2.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-147585 — JaVers javers-persistence-redis 7.8.0 Insecure Deserialization via getHeadId()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147585</link>
+<guid isPermaLink="false">CVE-2026-147585</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;JaVers javers-persistence-redis 7.8.0 contains a deserialization of untrusted data vulnerability in JaversRedisRepository.getHeadId() that passes the raw jv_head_id Redis key value to SerializationUtils.deserialize() without a type allow-list. Attackers with write access to the Redis instance can store a serialized gadget chain under jv_head_id, triggering code execution in the application JVM when javers.commit() runs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-147478 — Redis password exposed in plaintext in audit log</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147478</link>
+<guid isPermaLink="false">CVE-2026-147478</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Mattermost versions 11.7.x &amp;lt;= 11.7.14, 12.0.x &amp;lt;= 12.0.1, 11.11.x &amp;lt;= 11.11.3, 11.10.x &amp;lt;= 11.10.4 fail to redact the Redis password from configuration change audit records which allows a party with access to the audit log to obtain the Redis authentication credential in plaintext via the audit event recorded when a system administrator updates CacheSettings.RedisPassword.. Mattermost Advisory ID: MMSA-2026-00737&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-120770 — Cache, Redis and JVM info endpoints available to non-administrators</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120770</link>
+<guid isPermaLink="false">CVE-2026-120770</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Missing authorization in the cache (/api/v1/caches), Redis (/api/v1/redis) and JVM information (/api/v1/jvm) REST endpoints in dotCMS through 26.10.29-01 allows an authenticated back-end user who has been given the Maintenance portlet but is not a CMS Administrator to dump the contents of any cache group, including cached user records with their password hashes and the cached Apps secrets keystore password, to read and write arbitrary Redis keys, to flush caches, and to read environment variables and system properties. The JVM information endpoint also masked secrets only by variable name, so credentials stored under other names (for example the cluster salt or the truststore password) were returned in clear text.
+
+Fixed in 26.11.02-01 and later. These endpoints, and the Threads and Logged Users tools of the Maintenance screen, now require the CMS Administrator role; cache and Redis responses mask secret values and omit user credentials and company keys; and the JVM information response masks additional credential names and credentials embedded in values.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-120765 — Unsafe deserialization in the Redis cache and pub/sub provider</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120765</link>
+<guid isPermaLink="false">CVE-2026-120765</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Deserialization of untrusted data in the Redis cache and pub/sub codecs in dotCMS versions before 26.11.02-01 allows an attacker who can reach and write to the Redis server used by dotCMS to have arbitrary Java objects deserialized by the dotCMS nodes, which can lead to remote code execution in the dotCMS JVM. Only deployments that enable Redis for caching or pub/sub are affected, and the attacker needs network access to that Redis server; when no Redis password is configured, no credential is required. No dotCMS account is needed. Fixed in 26.11.02-01 and later: values read from Redis are restricted to the classes the caches store.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-133005 — Apache Camel: Camel-Redis RedisAggregationRepository deserializes Redis values with Redisson's default Kryo5Codec without a class filter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133005</link>
+<guid isPermaLink="false">CVE-2026-133005</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Deserialization of Untrusted Data vulnerability in Apache Camel Redis component.
+
+
+
+This issue affects Apache Camel: from 4.0.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+camel-redis RedisAggregationRepository.doStart() built its Redisson client without setting a codec, so Redisson installed Kryo5Codec with registration not required and a JavaSerializer registered for Throwable, and every value the repository read back from Redis (at route start-up, from the aggregation interval task, and during recovery) was deserialized through unrestricted Kryo instantiation and an unfiltered ObjectInputStream, even with useRecovery=false. An attacker able to write to the Redis store used as the aggregation repository could place a crafted serialized value that leads to remote code execution when a usable gadget chain is present on the classpath. The fixed releases apply a class allow-list to the codec and an ObjectInputFilter on the Java-serialization path.
+
+
+
+Upgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-125301 — WPFront User Role Editor &lt;= 4.2.5 - Authenticated (Subscriber+) Privilege Escalation via Account Takeover to User Switching Cache Short-Circuit</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125301</link>
+<guid isPermaLink="false">CVE-2026-125301</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;The WPFront User Role Editor plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 4.2.5 The vulnerability exists because the User Switching feature writes the switch-back user stack to the object cache under a site-wide, user-agnostic key (`wpfront_ure_user_switching_stack_&amp;lt;COOKIEHASH&amp;gt;`) with no TTL, while `get_switched_users_stack()` short-circuits all validation on a cache hit — returning the cached administrator stack after only confirming that a cookie with the matching name is present, bypassing `Utils::decrypt()`, the COOKIEHASH comparison, and the 12-hour expiry check — and `admin_bar_menu_actions()` renders the switch-back UI node with no `current_user_can()` check, and the `current_user_can(self::CAP)` gate in `switch_user()` executes only after `wp_set_current_user($admin_id)` has already replaced the request context, causing it to evaluate against the administrator's capabilities rather than the attacker's. This makes it possible for authenticated attackers with Subscriber-level access and above to obtain a valid switch-back nonce bound to their own ID, trigger `wp_set_auth_cookie()` for an administrator account, and achieve complete site takeover — including the ability to manage options, install plugins, edit themes, and manipulate user accounts. Exploitation requires that a persistent object cache (e.g., Redis or Memcached) is active on the site and that an administrator has used the Switch To feature at least once while the attacker maintains an active authenticated session. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-142219 — mPDF through 8.3.2 SSRF via gopher:// and dict:// URLs in CurlHttpClient</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142219</link>
+<guid isPermaLink="false">CVE-2026-142219</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;mPDF through 8.3.2 contains a server-side request forgery vulnerability that allows attackers to reach internal services by supplying gopher:// or dict:// resource URLs in rendered HTML or CSS. CurlHttpClient::sendRequest passes these URLs to cURL without setting CURLOPT_PROTOCOLS, letting attackers send chosen bytes to arbitrary hosts and ports such as Redis or Memcached.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-59444 — Spring Integration Redis Queue Unsafe Java Deserialization</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59444</link>
+<guid isPermaLink="false">CVE-2026-59444</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Spring Integration Redis queue endpoints use unrestricted Java deserialization by default. RedisQueueMessageDrivenEndpoint and RedisQueueInboundGateway deserialize data read from Redis lists, while RedisQueueOutboundGateway deserializes replies, using JdkSerializationRedisSerializer unless an application configures another serializer.
+
+ An attacker who can write crafted serialized data to a Redis list consumed by one of these endpoints can trigger deserialization of arbitrary classes. If a suitable gadget chain is present on the application's classpath, this can lead to remote code execution in the application process.
+
+ Applications are affected when they use one of these Redis queue endpoints with its default serializer and allow an untrusted or compromised client to write to the relevant Redis list.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-59361 — RediSearch Query Injection and Tenant Isolation Bypass in RedisFilterExpressionConverter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59361</link>
+<guid isPermaLink="false">CVE-2026-59361</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;RedisVectorStore is vulnerable to RediSearch query injection when metadata filter expressions are built from untrusted values.
+
+ RedisFilterExpressionConverter translates Spring AI filter expressions into RediSearch query clauses, but escapes only a subset of the characters that RediSearch treats as query syntax.
+A value that reaches a filter expression from an untrusted source can therefore change the structure of the executed query instead of being matched as literal text.
+Compound filter expressions are additionally emitted without grouping, so RediSearch operator precedence can alter the effective meaning of a filter that combines several conditions.
+
+ In applications that rely on metadata filters to enforce authorization or tenant isolation, this can broaden a similarity search beyond its intended scope and return documents and embeddings belonging to other tenants.
+Any application that incorporates user-supplied values into Redis vector store filter expressions is impacted.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-59417 — Cross-User Information Disclosure and Cache Poisoning in Spring AI Redis Semantic Cache</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59417</link>
+<guid isPermaLink="false">CVE-2026-59417</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Applications using spring-ai-redis-semantic-cache with a SemanticCacheAdvisor shared by more than one end user are vulnerable to cross-user information disclosure and cache poisoning. Cached responses were isolated only by the hash of the system prompt, with no user, session, or tenant dimension, so all users shared a single cache pool.
+
+ A cached response that contains one user's data can be served to any other user who asks a similar question. An attacker can also prime a cache entry with attacker-controlled content, which is then served to later users. Cached entries do not expire when written through the advisor.
+
+ This issue is a residual isolation gap related to CVE-2026-59308, which addressed only isolation by system prompt.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2026-59373 — Jedis SSL auto-configuration does not enable TLS hostname verification</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59373</link>
+<guid isPermaLink="false">CVE-2026-59373</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Spring Boot's Redis auto-configuration does not perform hostname verification when
+establishing an SSL connection to Redis.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-119072 — W3 Total Cache &lt;= 2.11.0 - Unauthenticated Sensitive Information Exposure Through Cache via Page Cache of Password-Reset Screen</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119072</link>
+<guid isPermaLink="false">CVE-2026-119072</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;The W3 Total Cache plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 2.11.0 via the 'utm_source (and the wp-resetpass-&amp;lt;hash&amp;gt; cookie on the victim side)' parameter. This makes it possible for unauthenticated attackers to extract the live password-reset key (rp_key) embedded in the cached reset form, enabling full account takeover of the targeted administrator. Exploitation requires the page-cache engine to be configured as Disk: Basic, Memcached, Redis, or APC with the 'Cache URI with query string variables' option enabled, and the victim must visit an attacker-crafted URL containing utm_source=wp-locations.php while their wp-resetpass cookie remains active.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-135696 — rConfig Core 8.2.19 before 8.2.22 SSRF via DeviceIpIsValid Hostname Loopback Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135696</link>
+<guid isPermaLink="false">CVE-2026-135696</guid>
+<pubDate>Tue, 24 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;rConfig Core 8.2.19 before 8.2.22 contains a server-side request forgery vulnerability that allows authenticated users to bypass the DeviceIpIsValid loopback guard by supplying unresolved hostnames. Attackers can create a device with a hostname resolving to loopback and device_port_override 6379, causing configuration downloads to send Redis inline commands for remote code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-134325 — ArcadeDB before 26.11.1 Unauthenticated Redis Connection Hold Denial of Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134325</link>
+<guid isPermaLink="false">CVE-2026-134325</guid>
+<pubDate>Sat, 21 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;ArcadeDB before 26.11.1 contains a denial of service vulnerability in the Redis protocol handler, which neither replies to nor closes a pre-authentication connection when it receives an array whose first element is not a string. Unauthenticated attackers can resend such an array just within the 30-second socket idle timeout to hold connections open indefinitely and exhaust RedisNetworkExecutor threads.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-129987 — Dokploy: Authenticated RCE via Database Password Command Substitution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129987</link>
+<guid isPermaLink="false">CVE-2026-129987</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, MariaDB, MongoDB, Redis&lt;/p&gt;&lt;p&gt;Dokploy is a free, self-hostable Platform as a Service (PaaS). Prior to 0.31.1, the database password validation used by the MySQL, PostgreSQL, MariaDB, MongoDB, and Redis change-password procedures permits backticks, and the procedures interpolate attacker-controlled passwords into Bash command strings. An authenticated user who can update a database password can trigger command substitution before the database command runs, resulting in arbitrary operating-system command execution with the Dokploy process privileges, which are typically root. This issue is fixed in version 0.31.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-130351 — phpMyFAQ 4.2.0-alpha before 4.2.0-RC.2 Cross-Tenant Configuration Overwrite via Redis Store</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130351</link>
+<guid isPermaLink="false">CVE-2026-130351</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;phpMyFAQ from 4.2.0-alpha before 4.2.0-RC.2 contains an authorization bypass vulnerability in the multisite Redis configuration store that is not tenant-scoped. As a result, tenant administrators can read and overwrite the master instance's effective configuration. Attackers can save configuration through /admin/api/configuration, optionally resetting storage.redisPrefix, to redirect master SMTP, set a known API token, or alter authentication settings.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-129304 — Guard Core: Unvalidated X-Forwarded-For-derived string used as a Redis key component and interpolated into a KEYS glob pattern</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129304</link>
+<guid isPermaLink="false">CVE-2026-129304</guid>
+<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Guard Core is an API security core engine for the FastAPI-Guard, FlaskAPI Guard, and DjAPI Guard adapters. From 1.0.0 until 3.13.0, _extract_from_forwarded_header() in guard_core/utils.py returns the selected X-Forwarded-For entry without validating that it is an IP address. In deployments configured with trusted_proxies where the selected entry is attacker-controlled, the arbitrary client_ip string reaches BehaviorTracker in guard_core/handlers/behavior_handler.py and is interpolated into Redis key names and blocking KEYS glob patterns. Glob metacharacters can cause one request to count other clients' behavior events, embedded separators can disturb key parsing, and rotating identities can create unbounded keys while repeatedly scanning the shared Redis keyspace. A non-IP identity can also reach a ban action and cause an uncaught validation error. This issue is fixed in version 3.13.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-67449 — Portabase: Unauthenticated path traversal in TUS webhook overwrites AES-256-GCM master key</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-67449</link>
+<guid isPermaLink="false">CVE-2026-67449</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, MariaDB, MongoDB, Redis&lt;/p&gt;&lt;p&gt;Portabase is a database backup and restore tool for PostgreSQL, MySQL, MsSQL, MariaDB, Firebird SQL, SQLite, MongoDB, Redis, Files and Docker Volume. Prior to version 1.21.2, a path traversal in the TUS upload webhook handler (app/api/tus/hooks/route.ts) allowed an unauthenticated attacker to overwrite arbitrary files under the private data directory, including /data/private/keys/master_key.bin (the AES-256-GCM master key). This issue has been patched in version 1.21.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-126802 — NextScan 1.1.0 through 1.2.0 Hardcoded Credentials in ns-admin Agent and External APIs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126802</link>
+<guid isPermaLink="false">CVE-2026-126802</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;NextScan 1.1.0 through 1.2.0 contains hardcoded HTTP Basic Auth credentials in ns-admin's AuthAgent and AuthExternal routers that allow unauthenticated attackers to access protected APIs. Attackers can call /agent/config to obtain Redis passwords, etcd details and the server token, and impersonate scan nodes via registration, heartbeat and logging endpoints.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-124079 — rConfig Core 8.0.0 before 8.2.19 and rConfig Pro before 8.4.1 RCE via Unauthenticated Redis Queue Poisoning</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124079</link>
+<guid isPermaLink="false">CVE-2026-124079</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;rConfig Core 8.0.0 before 8.2.19 and rConfig Pro before 8.4.1 contain a deserialization of untrusted data vulnerability that allows unauthenticated network attackers to execute arbitrary code by pushing a crafted serialized job onto the Redis-backed Laravel Horizon queue, which runs without authentication in affected deployments. Laravel's CallQueuedHandler unserializes the job without class restrictions, allowing attackers to instantiate the existing App\\Jobs\\TaskDownloadRun class and invoke an attacker-controlled Artisan command. Attackers can leverage the bundled laravel/tinker package to execute arbitrary PHP and operating system commands as the queue worker's user, write a persistent web shell into the web-served storage/app/public directory, and read database credentials, stored device credentials, and API tokens. Where Redis is not directly reachable, authenticated attackers can deliver the payload through the application by configuring a device target that points at the rConfig server's loopback address.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-82436 — Apache Storm Client: Deserialization of Untrusted Data from the State Store</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82436</link>
+<guid isPermaLink="false">CVE-2026-82436</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Description
+
+`DefaultStateSerializer`, used to persist and restore stateful bolt checkpoints, configured Kryo with class
+registration disabled and an instantiation strategy that constructs objects without invoking their
+constructors, then deserialized whatever bytes the state store returned. A party able to write to the
+topology's keyspace in the state store, for example a co-tenant of a shared Redis instance or anyone with
+network access to it, could therefore place a serialized object graph that executes code inside the worker
+JVM when the state is restored.
+
+This requires the Redis-backed state provider, which is not the default. Write access to a state-store key
+is a data-plane privilege; code execution in the worker JVM is not, so the two are not equivalent.
+
+Mitigation
+
+Upgrade to 3.1.0, where the state serializer requires registered classes.
+
+Note that this is a behaviour change for existing state: checkpoints written by an affected version may fail
+to restore, and a migration step may be required. Users who cannot upgrade immediately should restrict
+network and credential access to the state store to the cluster itself.
+
+Credit
+
+The ASF -- found using Claude agents to study the security of open-source projects, validated and reported by Apache Storm.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-49951 — RAGFlow &lt; 0.27.0 SSRF via set_api_key base_url Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-49951</link>
+<guid isPermaLink="false">CVE-2026-49951</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Elasticsearch / Kibana, Redis&lt;/p&gt;&lt;p&gt;RAGFlow before 0.27.0 contains a server-side request forgery vulnerability that allows authenticated attackers to force the server to issue requests to arbitrary internal or external endpoints by supplying an unvalidated base_url to the POST /v1/llm/set_api_key endpoint handled by set_api_key() in api/apps/llm_app.py. Attackers can exploit this flaw to probe shared-network services such as MySQL, Elasticsearch, Redis, MinIO, the Infinity vector database, and cloud metadata endpoints, with raw upstream exception text returned in the response leaking internal service details, open ports, and configuration fingerprints.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-86005 — Chartbrew: Unauthenticated BullMQ Admin Dashboard Exposure in Chartbrew</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-86005</link>
+<guid isPermaLink="false">CVE-2026-86005</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Chartbrew is an open-source web application that can connect directly to databases and APIs and use the data to create charts. Prior to 5.2.3, the administrative BullMQ dashboard was mounted without an authentication check. The vulnerable surface is the Bull Board/BullMQ administration dashboard at /apps/queues. A remote unauthenticated attacker reaches /apps/queues on a Chartbrew instance where Redis and BullMQ are enabled and a reverse proxy does not independently block the route. The dashboard trusted network reachability as authorization and exposed its queue-management interface directly. Redis and BullMQ must be enabled and the route must be reachable. Available actions depend on the installed Bull Board version and queue state, while confidentiality depends on job payload and log contents. An unauthenticated user can inspect exposed job payloads and logs and, when enabled by the installed version and queue state, retry or delete jobs or otherwise alter queue processing, affecting confidentiality, integrity, or availability. This issue is fixed in version 5.2.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2026-50000 — SecureDrop: API session token reuse against the Journalist Interface web UI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50000</link>
+<guid isPermaLink="false">CVE-2026-50000</guid>
+<pubDate>Fri, 30 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;SecureDrop is an open-source whistleblower submission system that media organizations can use to securely accept documents from, and communicate with anonymous sources. From 2.5.0 until 2.16.0, the `Journalist Interface` can accept an `API session` token against the `web UI` because its `SessionInterface` keeps a mutable session key prefix that changes with each request and persists across requests. API and web sessions were separated in `Redis` starting in version 2.5.0, but prefix corruption confuses those session namespaces. An attacker who already has access to the secret `Journalist Interface` onion address, the required authentication access and a recent nonexpired `API session` token can reuse that token against the `web UI` until its natural expiry, at most eight hours. The corrupted prefix can also prevent logout from deleting the correct `Redis` session, although normal expiry still applies. A compromised journalist can access encrypted submissions and perform broad actions on source submissions, but this issue does not expose plaintext submissions or affect the running system's availability. This issue is fixed in version 2.16.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-119577 — ArcadeDB before 26.10.2 Improper Session Revocation in Wire-Protocol Connections</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119577</link>
+<guid isPermaLink="false">CVE-2026-119577</guid>
+<pubDate>Fri, 30 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB, Redis&lt;/p&gt;&lt;p&gt;ArcadeDB before 26.10.2 contains an improper authorization vulnerability that allows revoked users to retain access through already-open Postgres, Bolt, MongoDB, or Redis wire-protocol connections. Attackers holding an existing connection can keep reading and writing data after deletion, grant removal, or password rotation, because executors keep a stale ServerSecurityUser.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-42586 — Netty: CRLF Injection in Netty Redis Codec Encoder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42586</link>
+<guid isPermaLink="false">CVE-2026-42586</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Netty is an asynchronous, event-driven network application framework. Prior to 4.2.13.Final and 4.1.133.Final, the Netty Redis codec encoder (RedisEncoder) writes user-controlled string content directly to the network output buffer without validating or sanitizing CRLF (\r\n) characters. Since the Redis Serialization Protocol (RESP) uses CRLF as the command/response delimiter, an attacker who can control the content of a Redis message can inject arbitrary Redis commands or forge fake responses. This vulnerability is fixed in 4.2.13.Final and 4.1.133.Final.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-92209 — NoMachine Redis Improper Authentication Local Privilege Escalation Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92209</link>
+<guid isPermaLink="false">CVE-2026-92209</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;NoMachine Redis Improper Authentication Local Privilege Escalation Vulnerability. This vulnerability allows local attackers to escalate privileges on affected installations of NoMachine. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability.
+
+The specific flaw exists within the authentication mechanism controlling access to the Redis database. The issue results from using insufficient entropy in the generation of credentials. An attacker can leverage this vulnerability to escalate privileges and execute arbitrary code in the context of the service account. Was ZDI-CAN-30984.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-58064 — Apache bRPC: Denial of Service via Unbounded Redis Inline Command Allocation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58064</link>
+<guid isPermaLink="false">CVE-2026-58064</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;The Redis protocol implementation in Apache bRPC allowed inline command parsing to allocate and copy the full connection buffer before a complete CRLF-terminated command was available. A remote attacker with access to a Redis-protocol bRPC service could send long inline inputs without a terminating CRLF to increase memory usage and CPU copy overhead, potentially causing denial of service.
+
+
+Root Cause:
+The Redis inline command parser allocated memory based on the current input buffer size and copied the entire buffer before determining the current inline command boundary. The existing redis_max_allocation_size limit was applied to RESP bulk strings and arrays, but not effectively to the inline command path before allocation.
+
+
+Affected Scenarios:
+Use Apache bRPC server with Redis protocol enabled and reachable by untrusted clients.
+
+
+How to Fix:
+1. Upgrade Apache bRPC to version 1.18.0, which fixes this issue.
+2. Apply the patch from PR  https://github.com/apache/brpc/pull/3363 .
+
+
+Note:
+The fix applies redis_max_allocation_size to Redis inline command lines and scans for CRLF before allocating parser arena memory. Inline command lines exceeding this limit are rejected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-54426 — Apache bRPC: Stack Exhaustion via Unbounded Recursion in Redis Reply Parser</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-54426</link>
+<guid isPermaLink="false">CVE-2026-54426</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Uncontrolled recursion in the Redis reply parser in Apache bRPC &amp;lt; 1.18.0 allows a remote Redis server peer to crash a bRPC Redis client process by returning a deeply nested RESP array reply. The parser recursed once for each nested array level without enforcing a depth limit. The fix adds a configurable Redis reply depth limit with default value 128 and rejects replies exceeding that limit. 
+
+Affected Scenarios:
+Applications using bRPC as a Redis client with ChannelOptions.protocol="redis" and receiving replies from an untrusted or faulty Redis server peer.
+
+How to Fix:
+1. Upgrade Apache bRPC to 1.18.0.
+2. Apply the patch from PR  https://github.com/apache/brpc/pull/3344 .
+
+Note:
+After applying the fix, Redis replies with array nesting deeper than redis_max_reply_depth are rejected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-114087 — Trigger.dev before 4.5.6 Authentication Bypass via Hardcoded Default Secrets</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114087</link>
+<guid isPermaLink="false">CVE-2026-114087</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Trigger.dev before 4.5.6 self-hosted Docker Compose deployments using the default secrets from hosting/docker/.env.example allow authentication bypass because the hardcoded MAGIC_LINK_SECRET lets anyone forge valid magic link tokens. Unauthenticated attackers can log in as any email address, then reach Postgres, Redis, and ClickHouse with default credentials from runner containers on infrastructure networks, compromising all tenant data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-56388 — Apache bRPC: Out-of-Bounds Write in Redis Command Parser</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-56388</link>
+<guid isPermaLink="false">CVE-2026-56388</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;The Redis server command parser in Apache bRPC accepts an empty RESP array as a command header. A remote unauthenticated attacker who can reach a bRPC server with Redis service enabled can send an empty array header followed by a bulk string, causing an out-of-bounds write in the parser and crashing the process.
+
+Root Cause:
+RedisCommandParser::ConsumeImpl rejected negative RESP array counts but accepted zero. It resized the command argument vector to zero elements and continued parsing. When a following bulk string was parsed, the only index guard was a CHECK. In configurations where fatal logs do not abort immediately, execution could continue and write to _args[0] even though the vector was empty.
+
+Affected Scenarios:
+Deployments that enable ServerOptions.redis_service and accept Redis protocol traffic from untrusted clients. The issue is reached during parsing before command handling or authentication.
+
+How to Fix:
+1. Upgrade bRPC to version 1.18.0, which fixes this issue.
+2. Apply this patch:  https://github.com/apache/brpc/pull/3354 
+
+Note:
+The fix rejects empty RESP arrays as invalid Redis commands and replaces the internal index CHECK with an explicit parse error so malformed command streams cannot fall through to an indexed vector write.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-77934 — Coze Studio before 0.5.0 RCE via Unsandboxed Local Python Code Runner</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77934</link>
+<guid isPermaLink="false">CVE-2026-77934</guid>
+<pubDate>Tue, 20 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Coze Studio before 0.5.0 contains an insecure default configuration that allows any registered user to execute commands by running workflow code nodes in an unsandboxed python3 subprocess. Attackers can bypass the regex import filter with __import__('subprocess') to run commands, stealing environment variables, model API keys, and accessing MySQL, MinIO, Redis and etcd.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-112188 — MISP Server Settings Lookup Exposes Sensitive Configuration Data via Branch Name Resolution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112188</link>
+<guid isPermaLink="false">CVE-2026-112188</guid>
+<pubDate>Mon, 19 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;MISP contains a vulnerability in its server settings lookup mechanism that allows an authenticated user to retrieve sensitive configuration data that should have been redacted.
+
+The settings lookup function resolves a dotted setting name to a node in the configuration tree. When a branch name (such as Security, MISP, or Plugin) is supplied instead of a specific leaf setting, the function returns the entire sub-tree. Because a branch node does not carry a redaction flag, the redaction check in the settings retrieval endpoint is bypassed, and the full branch contents are returned to the caller. This exposes sensitive values including the security salt, Redis connection passwords, and plugin API keys.
+
+A second endpoint that edits server settings similarly reads the entire configuration store when a branch name is resolved, returning all settings to the caller.
+
+The impact is disclosure of sensitive server configuration secrets to any user who can access the server settings endpoints.
+
+Affected versions: &amp;lt;2.5.48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-112781 — Grav 2.0.0 before 2.2.2 Information Disclosure via Form config-*@ Directives</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112781</link>
+<guid isPermaLink="false">CVE-2026-112781</guid>
+<pubDate>Mon, 19 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Grav from 2.0.0 before 2.2.2 contains an information disclosure vulnerability that allows page editors to read protected configuration by adding config-*@ directives to page frontmatter forms. Attackers with page-edit permission can bypass the Twig sandbox config_denied_paths redaction to expose security.salt, plugin credentials, and Redis passwords to all visitors.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-78165 — Apache Camel: Camel-Spring-Redis Unfiltered Java Deserialization of Redis Payloads</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-78165</link>
+<guid isPermaLink="false">CVE-2026-78165</guid>
+<pubDate>Mon, 19 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Deserialization of Untrusted Data vulnerability in Apache Camel Spring Redis component.
+
+
+
+This issue affects Apache Camel: from 2.11.0 before 4.18.5, from 4.19.0 before 4.22.1.
+
+
+
+RedisConfiguration.getSerializer lazily built a bare JdkSerializationRedisSerializer whenever no serializer option was configured, and that instance was used for every read the component performs. Spring's implementation delegates through DeserializingConverter to DefaultDeserializer, which reads the bytes with a ConfigurableObjectInputStream and installs no java.io.ObjectInputFilter on the stream, so an arbitrary serialized class graph was materialised and its readObject method executed. RedisConsumer.setBody applied that serializer to the raw bytes of every message published to the subscribed channels, before the Exchange was constructed and therefore before any route logic could inspect the message, so an actor able to issue PUBLISH on a subscribed channel reached the deserialization sink directly. The same default serializer backed the RedisTemplate built by RedisConfiguration.createDefaultTemplate, so the producer read commands GET, HGET, HGETALL and HVALS deserialized whatever was stored in the Redis keyspace, and SpringRedisIdempotentRepository shared that template. Configuring a custom redisTemplate did not close the consumer path, because RedisConsumer.setBody reads getSerializer directly rather than the serializer attached to the template, so a deployment that had wired a String serializer into its own template remained exposed on the consumer side unless it also set the serializer option. The component never constructed a java.io.ObjectInputStream itself, which is why earlier passes over the Camel codebase for unfiltered Java deserialization did not reach it. The behaviour dates back to the introduction of the component, first released in 2.11.0, and was unchanged until this fix.
+
+
+
+Users are recommended to upgrade to version 4.23.0, which fixes the issue. If users are on the 4.22.x releases stream, then they are suggested to upgrade to 4.22.1. If users are on the 4.18.x releases stream, then they are suggested to upgrade to 4.18.5. The 4.14.x releases stream and earlier reached end of life before this issue was resolved and will not receive a fix, so deployments on those lines must move to a supported release. For deployments that cannot upgrade immediately, set the JVM-wide jdk.serialFilter system property, which the affected code path honours because it reads through a java.io.ObjectInputStream, for example -Djdk.serialFilter=!java.net.**;java.**;javax.**;org.apache.camel.**;!* ; or set the serializer endpoint option to a serializer that does not use Java serialization, such as StringRedisSerializer, noting that this must be set as the serializer option and not only on a custom redisTemplate. As defence in depth, require authentication on the Redis instance and restrict which clients may publish to the subscribed channels, and do not expose a Redis instance consumed by Camel to untrusted networks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-110115 — Digital-Infrastructure 9.6.5 through 9.6.11 Path Traversal via fileManager retrieveFileStream</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110115</link>
+<guid isPermaLink="false">CVE-2026-110115</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Risesoft Digital-Infrastructure 9.6.5 through 9.6.11 contains a path traversal vulnerability in the fileManager Y9FileController.retrieveFileStream handler that allows unauthenticated attackers to read arbitrary files by supplying parent-directory segments in the fullPath and fileName parameters. Attackers can request the unauthenticated /rest/retrieveFileStream endpoint to retrieve files like application.yml, exposing database, Redis and Nacos credentials.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-110215 — youlai-boot through 2.21.1 Missing Authorization in Role Menu Assignment Allows Privilege Escalation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110215</link>
+<guid isPermaLink="false">CVE-2026-110215</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;youlai-boot through 2.21.1 contains a missing authorization vulnerability that allows authenticated users to assign arbitrary menu and button permissions to roles via PUT /api/v1/roles/{roleId}/menus. Low-privileged users such as the GUEST test account can grant all permissions to their own role, refreshing the Redis permission cache to gain administrator-equivalent access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-108879 — JeecgBoot through 3.9.5 IDOR via /airag/api/getChatVariable Username Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108879</link>
+<guid isPermaLink="false">CVE-2026-108879</guid>
+<pubDate>Sun, 11 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;JeecgBoot through 3.9.5 contains an insecure direct object reference vulnerability in AiragBaseApiController that allows authenticated users to read other users' AI chat variables via the username parameter. Attackers can send POST requests to /airag/api/getChatVariable with a target appId, username, and variable name to retrieve stored chat memory values from Redis.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-108608 — JeecgBoot through 3.9.5 IDOR via deleteVoiceRecord userId Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108608</link>
+<guid isPermaLink="false">CVE-2026-108608</guid>
+<pubDate>Sun, 11 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;JeecgBoot through 3.9.5 contains an insecure direct object reference vulnerability that allows authenticated users to delete other users' AI voice records by supplying an arbitrary userId to DELETE /airag/voice/deleteVoiceRecord. Attackers can obtain record ids from the unchecked GET /airag/voice/listByUser endpoint and delete victims' text-to-speech history entries stored in Redis, one per request.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-108605 — JeecgBoot through 3.9.5 Missing Authorization via /airag/ocr/edit Endpoint</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108605</link>
+<guid isPermaLink="false">CVE-2026-108605</guid>
+<pubDate>Sun, 11 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;JeecgBoot through 3.9.5 contains a missing authorization vulnerability in the AiOcrController updateById handler that allows any authenticated user to modify global OCR templates. Low-privileged attackers can send PUT requests to /airag/ocr/edit to overwrite LLM prompts in the shared airag:ocr Redis key, corrupting OCR results for all users.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-108607 — JeecgBoot through 3.9.5 IDOR via deleteVideoRecord userId Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108607</link>
+<guid isPermaLink="false">CVE-2026-108607</guid>
+<pubDate>Sun, 11 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;JeecgBoot through 3.9.5 contains an insecure direct object reference vulnerability that allows authenticated users to delete other users' AI video generation records by supplying arbitrary userId values to DELETE /airag/video/deleteVideoRecord. Attackers can obtain record ids from the unchecked GET /airag/video/listByUser endpoint and delete victims' Redis-stored video history entries one record per request.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

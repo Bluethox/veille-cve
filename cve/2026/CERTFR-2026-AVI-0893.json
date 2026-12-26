@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-0893","vu_le":"2026-12-18T23:00:40Z","certfr":["CERTFR-2026-AVI-0893"],"produits_certfr":[],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.","publie":"2026-07-16","produits":[],"date":"2026-07-16"}

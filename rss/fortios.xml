@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — FortiOS (FortiGate)</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/fortios.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant FortiOS (FortiGate)</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:23 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.5] CVE-2026-149133 — A missing release of memory after effective lifetime vulnerability in Fortinet FortiOS 8.0.0 through 8.0.3 may allow an unauthenticated attacker to cause a d…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149133</link>
+<guid isPermaLink="false">CVE-2026-149133</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A missing release of memory after effective lifetime vulnerability in Fortinet FortiOS 8.0.0 through 8.0.3 may allow an unauthenticated attacker to cause a denial-of-service (DoS) via tcp requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-144390 — A out-of-bounds write vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.8, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow an u…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144390</link>
+<guid isPermaLink="false">CVE-2026-144390</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A out-of-bounds write vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.8, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow an unauthenticated attacker to crash the capwap daemon via crafted UDP packets.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-142392 — An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2 all versions may allow…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142392</link>
+<guid isPermaLink="false">CVE-2026-142392</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;An excessive iteration vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to cause a denial of service via a malicious FTP response. This requires the victim to visit a malicious attacker owned FTP server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-142391 — An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4 all versions, FortiOS…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142391</link>
+<guid isPermaLink="false">CVE-2026-142391</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;An improperly implemented security check for standard vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4 all versions, FortiOS 7.2 all versions may allow a remote unauthenticated attacker to gain improper access control via a Global Scope Override in the SSL VPN Portal JavaScript. This requires the victim to visit an attacker owned malicious server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-126254 — A numeric truncation error vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 th…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126254</link>
+<guid isPermaLink="false">CVE-2026-126254</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A numeric truncation error vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13 may allow a configured ibgp neighbor to send malicious/malformed attributes to all connected routers via a specially crafted request&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-126181 — A use of hard-coded credentials vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126181</link>
+<guid isPermaLink="false">CVE-2026-126181</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A use of hard-coded credentials vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow an adjacent-network authenticated attacker with user permission to join the FGFM configuration-sync mesh of the affected FortiGate deployment via the default pre-shared key.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-126259 — A missing authentication for critical function vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126259</link>
+<guid isPermaLink="false">CVE-2026-126259</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A missing authentication for critical function vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13, FortiOS 7.0 all versions may allow an unauthenticated attacker with HA FGSP + standalone-config-sync, or autoscale to execute command as super admin via crafted HA packets.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-126253 — A authentication bypass by primary weakness vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12,…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126253</link>
+<guid isPermaLink="false">CVE-2026-126253</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A authentication bypass by primary weakness vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13 may allow an unauthenticated attacker to broadcast LSA via specially crafted request&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-126256 — A out-of-bounds read vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126256</link>
+<guid isPermaLink="false">CVE-2026-126256</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A out-of-bounds read vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13 may allow an unauthenticated attacker to execute arbitrary code or command via crafted packets.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-121528 — A improper certificate validation vulnerability in Fortinet FortiOS 7.6.0 through 7.6.4, FortiOS 7.4.0 through 7.4.9, FortiOS 7.2.0 through 7.2.13, FortiOS 7…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121528</link>
+<guid isPermaLink="false">CVE-2026-121528</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A improper certificate validation vulnerability in Fortinet FortiOS 7.6.0 through 7.6.4, FortiOS 7.4.0 through 7.4.9, FortiOS 7.2.0 through 7.2.13, FortiOS 7.0 all versions, FortiOS 6.4 all versions may allow a remote and unauthenticated attacker to perform a Man-in-the-Middle attack on the communication channel between the SSLVPN web portal and the backend destination website.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-126258 — A stack-based buffer overflow vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.7 may allow an unauthenticated attacker with wad port access to crash prox…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126258</link>
+<guid isPermaLink="false">CVE-2026-126258</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A stack-based buffer overflow vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.7 may allow an unauthenticated attacker with wad port access to crash proxy or ZTNA sessions via crafted HTTP or HTTPS requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-126255 — A path traversal: '../filedir' vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126255</link>
+<guid isPermaLink="false">CVE-2026-126255</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A path traversal: '../filedir' vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13, FortiPAM 1.6 all versions, FortiPAM 1.5 all versions, FortiPAM 1.4 all versions, FortiPAM 1.3 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions may allow an unauthenticated attacker to bypass authentication via specially crafted credentials.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-121530 — A improper authentication vulnerability in Fortinet FortiOS 7.6.0 through 7.6.6 may allow a remote authenticated attacker to gain improper access control via…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121530</link>
+<guid isPermaLink="false">CVE-2026-121530</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A improper authentication vulnerability in Fortinet FortiOS 7.6.0 through 7.6.6 may allow a remote authenticated attacker to gain improper access control via an invalid token after entering a valid username and password&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 6.5] CVE-2025-61624 — Fortinet Multiple Products Path Traversal Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-61624</link>
+<guid isPermaLink="false">CVE-2025-61624</guid>
+<pubDate>Fri, 16 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] vulnerability in Fortinet FortiOS 7.6.0 through 7.6.4, FortiOS 7.4.0 through 7.4.9, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions, FortiPAM 1.7.0, FortiPAM 1.6 all versions, FortiPAM 1.5 all versions, FortiPAM 1.4 all versions, FortiPAM 1.3 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions, FortiProxy 7.6.0 through 7.6.4, FortiProxy 7.4.0 through 7.4.11, FortiProxy 7.2 all versions, FortiProxy 7.0 all versions, FortiSwitchManager 7.2.0 through 7.2.7, FortiSwitchManager 7.0.0 through 7.0.6 may allow an authenticated attacker with admin profile and at least read-write permissions to write or delete arbitrary files via specific CLI commands.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-106174 — A improper locking vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.4 through 7.6.6 may allow an unauthenticated attacker with network access to the devi…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106174</link>
+<guid isPermaLink="false">CVE-2026-106174</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A improper locking vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.4 through 7.6.6 may allow an unauthenticated attacker with network access to the device to cause a denial of service of the HTTPS management interface via crafted HTTP requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-106175 — A Double Free vulnerability [CWE-415] vulnerability in Fortinet FortiOS 7.6.0 through 7.6.9, FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiProxy 7…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106175</link>
+<guid isPermaLink="false">CVE-2026-106175</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A Double Free vulnerability [CWE-415] vulnerability in Fortinet FortiOS 7.6.0 through 7.6.9, FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiProxy 7.6.0 through 7.6.6, FortiProxy 7.4 all versions, FortiProxy 7.2 all versions, FortiSwitch 7.6.0 through 7.6.6, FortiSwitch 7.4 all versions may allow a local authenticated attacker to crash the newcli daemon via crafted CLI commands.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2025-25249 — Fortinet Multiple Products Heap-based Buffer Overflow Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-25249</link>
+<guid isPermaLink="false">CVE-2025-25249</guid>
+<pubDate>Wed, 09 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A heap-based buffer overflow vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2.0 through 7.2.11, FortiOS 7.0.0 through 7.0.17, FortiOS 6.4 all versions, FortiSwitchManager 7.2.0 through 7.2.6, FortiSwitchManager 7.0.0 through 7.0.5 allows attacker to execute unauthorized code or commands via specially crafted packets&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-84393 — A improper validation of certificate with host mismatch vulnerability in Fortinet FortiOS 7.6.1 through 7.6.6, FortiProxy 7.6.2 through 7.6.6 may allow attac…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84393</link>
+<guid isPermaLink="false">CVE-2026-84393</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A improper validation of certificate with host mismatch vulnerability in Fortinet FortiOS 7.6.1 through 7.6.6, FortiProxy 7.6.2 through 7.6.6 may allow attacker to information disclosure via &amp;lt;insert attack vector here&amp;gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.7] CVE-2026-84392 — A NULL Pointer Dereference vulnerability [CWE-476] vulnerability in Fortinet FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiOS 7.0 all versions, Fo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84392</link>
+<guid isPermaLink="false">CVE-2026-84392</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability [CWE-476] vulnerability in Fortinet FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions, FortiPAM 1.9.0, FortiPAM 1.8 all versions, FortiPAM 1.7 all versions, FortiPAM 1.6 all versions, FortiPAM 1.5 all versions, FortiPAM 1.4 all versions, FortiPAM 1.3 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions, FortiProxy 7.6.0 through 7.6.6, FortiProxy 7.4 all versions, FortiProxy 7.2 all versions may allow an authenticated attacker to crash the httpsd daemon via crafted HTTP requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-55841 — Graylog: Fortigate syslog message parser can be exploited to modify or delete fields from the original message</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55841</link>
+<guid isPermaLink="false">CVE-2026-55841</guid>
+<pubDate>Sat, 29 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;Graylog is a free and open log management platform. Prior to Graylog Server versions 6.3.12, 7.0.7, and 7.1.2 and Graylog Forwarder version 7.3, the FortiGate key-value syslog parser in graylog2-server/src/main/java/org/graylog2/inputs/codecs/GLFortiGateSyslogEvent.java and graylog2-server/src/main/java/org/graylog2/inputs/codecs/SyslogCodec.java mishandles field-like text inside quoted values. GLFortiGateSyslogEvent.getFields() uses KV_PATTERN and QUOTED_KV_PATTERN, while SyslogCodec.parse() invokes the FortiGateSyslogEvent parser; crafted values containing = or backslash-escaped quotes can cause embedded keys such as srcip, dstip, date, time, and tz to remove or overwrite original top-level fields or produce an invalid message that Graylog discards. An unauthenticated network sender who can submit syslog messages can therefore manipulate security-log fields or evade logging to obscure malicious activity. This issue is fixed in Graylog Server versions 6.3.12, 7.0.7, and 7.1.2 and Graylog Forwarder version 7.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-71407 — A Stack-based Buffer Overflow vulnerability [CWE-121] vulnerability in Fortinet FortiOS 7.6.1 through 7.6.6 may allow an unauthenticated attacker who can byp…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71407</link>
+<guid isPermaLink="false">CVE-2026-71407</guid>
+<pubDate>Wed, 12 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability [CWE-121] vulnerability in Fortinet FortiOS 7.6.1 through 7.6.6 may allow an unauthenticated attacker who can bypass stack protection and ASLR to execute arbitrary code or commands in the context of the WAD daemon via crafted sockets, only if the explicit proxy is configured with Kerberos authentication and SOCKS enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-71408 — A allocation of resources without limits or throttling vulnerability in Fortinet FortiOS 7.6.0 through 7.6.6, FortiOS 7.4 all versions, FortiOS 7.2 all versi…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71408</link>
+<guid isPermaLink="false">CVE-2026-71408</guid>
+<pubDate>Wed, 12 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A allocation of resources without limits or throttling vulnerability in Fortinet FortiOS 7.6.0 through 7.6.6, FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions may allow an unauthenticated attacker to perform a slow HTTP DoS attack on the web interface via crafted HTTP requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 5.9] CVE-2025-68686 — Fortinet FortiOS Exposure of Sensitive Information to an Unauthorized Actor Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-68686</link>
+<guid isPermaLink="false">CVE-2025-68686</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;An Exposure of Sensitive Information to an Unauthorized Actor vulnerability [CWE-200] vulnerability in Fortinet FortiOS 7.6.0 through 7.6.1, FortiOS 7.4.0 through 7.4.6, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions may allow a remote unauthenticated attacker to bypass the patch developed for the symbolic link persistency mechanism observed in some post-exploit cases, via crafted HTTP requests. An attacker would need first to have compromised the product via another vulnerability, at filesystem level.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-59839 — A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiOS 7.6.0 through 7.6.6, FortiOS 7.4.0 through…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59839</link>
+<guid isPermaLink="false">CVE-2026-59839</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiOS 7.6.0 through 7.6.6, FortiOS 7.4.0 through 7.4.9, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions, FortiPAM 1.8.0, FortiPAM 1.7.0 through 1.7.2, FortiPAM 1.6 all versions, FortiPAM 1.5 all versions, FortiPAM 1.4 all versions, FortiPAM 1.3 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions, FortiProxy 7.6.0 through 7.6.5, FortiProxy 7.4.0 through 7.4.13, FortiProxy 7.2 all versions, FortiProxy 7.0 all versions may allow attacker to execute unauthorized code or commands via  crafted CLI commands.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-59837 — A stack-based buffer overflow vulnerability in Fortinet FortiOS 7.4.0 through 7.4.1, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all vers…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59837</link>
+<guid isPermaLink="false">CVE-2026-59837</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A stack-based buffer overflow vulnerability in Fortinet FortiOS 7.4.0 through 7.4.1, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions, FortiPAM 1.8.0 through 1.8.2, FortiPAM 1.7 all versions, FortiPAM 1.6 all versions, FortiPAM 1.5 all versions, FortiPAM 1.4 all versions, FortiPAM 1.3 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions, FortiProxy 7.4.0 through 7.4.13, FortiProxy 7.2 all versions may allow a privileged authenticated attacker who can bypass stack protection and ASLR to execute arbitrary code or commands via crafted HTTP requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-23573 — An Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability [CWE-79] vulnerability in Fortinet FortiOS 7.6.0 throug…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-23573</link>
+<guid isPermaLink="false">CVE-2026-23573</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;An Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability [CWE-79] vulnerability in Fortinet FortiOS 7.6.0 through 7.6.6, FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiPAM 1.8.0, FortiPAM 1.7 all versions, FortiPAM 1.6 all versions, FortiPAM 1.5 all versions, FortiPAM 1.4 all versions, FortiPAM 1.3 all versions, FortiPAM 1.2 all versions, FortiPAM 1.1 all versions, FortiPAM 1.0 all versions, FortiProxy 7.4.0 through 7.4.3, FortiProxy 7.2.0 through 7.2.9 may allow an authenticated remote user to execute code or commands via crafted requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-59840 — A buffer over-read vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2 all versions, FortiOS 7.0 all versions, Fo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59840</link>
+<guid isPermaLink="false">CVE-2026-59840</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A buffer over-read vulnerability in Fortinet FortiOS 7.6.0 through 7.6.3, FortiOS 7.4.0 through 7.4.8, FortiOS 7.2 all versions, FortiOS 7.0 all versions, FortiOS 6.4 all versions, FortiProxy 7.6.0 through 7.6.5, FortiProxy 7.4.0 through 7.4.13, FortiProxy 7.2 all versions, FortiProxy 7.0 all versions may allow attacker to information disclosure via &amp;lt;insert attack vector here&amp;gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2025-62826 — An Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting') vulnerability [CWE-113] vulnerability in Fortinet FortiOS 7.6.0 thro…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-62826</link>
+<guid isPermaLink="false">CVE-2025-62826</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;An Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting') vulnerability [CWE-113] vulnerability in Fortinet FortiOS 7.6.0 through 7.6.4, FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiProxy 7.6.0 through 7.6.4, FortiProxy 7.4 all versions, FortiProxy 7.2 all versions may allow an attacker able to intercept and modify a user's captive portal authentication request to inject arbitrary headers via crafted HTTP requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2025-62675 — An Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting') vulnerability [CWE-113] vulnerability in Fortinet FortiOS 7.6.0 thro…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-62675</link>
+<guid isPermaLink="false">CVE-2025-62675</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;An Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting') vulnerability [CWE-113] vulnerability in Fortinet FortiOS 7.6.0 through 7.6.4, FortiOS 7.4 all versions, FortiOS 7.2 all versions, FortiProxy 7.6.0 through 7.6.4, FortiProxy 7.4 all versions, FortiProxy 7.2 all versions may allow an attacker in possession of a valid web filter override token to inject arbitrary headers via tricking a user into clicking on a crafted link.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2025-43892 — A buffer over-read vulnerability in Fortinet FortiOS 7.4.0 through 7.4.3, FortiOS 7.2 all versions, FortiOS 7.0 all versions may allow an authenticated remot…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-43892</link>
+<guid isPermaLink="false">CVE-2025-43892</guid>
+<pubDate>Tue, 14 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; FortiOS (FortiGate)&lt;/p&gt;&lt;p&gt;A buffer over-read vulnerability in Fortinet FortiOS 7.4.0 through 7.4.3, FortiOS 7.2 all versions, FortiOS 7.0 all versions may allow an authenticated remote attacker to return a portion of device memory in the redirect response via submitting a specially crafted request.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

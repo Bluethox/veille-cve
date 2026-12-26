@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Jenkins</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/jenkins.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Jenkins</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 4.3] CVE-2026-148497 — Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not check that watchers have Item/Workspace permission when attaching workspace files to…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148497</link>
+<guid isPermaLink="false">CVE-2026-148497</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not check that watchers have Item/Workspace permission when attaching workspace files to emails sent to them, allowing attackers with Item/Read permission, but lacking Item/Workspace permission, to receive, as email attachments, files from the workspace of a job they watch.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-148504 — A missing permission check in Jenkins MCP Server Plugin 0.196.vf1b_3e3eb_005a_ and earlier allows attackers with Overall/Read permission, but lacking Item/Re…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148504</link>
+<guid isPermaLink="false">CVE-2026-148504</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;A missing permission check in Jenkins MCP Server Plugin 0.196.vf1b_3e3eb_005a_ and earlier allows attackers with Overall/Read permission, but lacking Item/Read permission, to obtain details of queue items for jobs they do not have permission to view.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-148495 — Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier only checks whether the recipient address ends with the allowed domains configured in the glo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148495</link>
+<guid isPermaLink="false">CVE-2026-148495</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier only checks whether the recipient address ends with the allowed domains configured in the global configuration, allowing attackers with Item/Configure permission to have emails sent to recipients in domains that are not allowed.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-148502 — Jenkins Generic Webhook Trigger Plugin 2.4.3 and earlier does not limit the size of request bodies it reads into memory when processing webhook requests, all…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148502</link>
+<guid isPermaLink="false">CVE-2026-148502</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Generic Webhook Trigger Plugin 2.4.3 and earlier does not limit the size of request bodies it reads into memory when processing webhook requests, allowing unauthenticated attackers to cause a denial of service by sending requests with excessively large bodies, resulting in out of memory errors.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-148496 — Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not validate the email addresses configured in user profiles when resolving users as rec…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148496</link>
+<guid isPermaLink="false">CVE-2026-148496</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not validate the email addresses configured in user profiles when resolving users as recipients of email notifications, allowing attackers with Overall/Read permission to cause email notifications for builds that notify them to fail for all recipients, by configuring an email address containing line breaks or other characters not allowed in email addresses.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-148503 — Missing permission checks in Jenkins GitLab Branch Source Plugin 750.v73c84b_04428f and earlier allow attackers with Item/Read permission to connect to a con…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148503</link>
+<guid isPermaLink="false">CVE-2026-148503</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins, GitLab&lt;/p&gt;&lt;p&gt;Missing permission checks in Jenkins GitLab Branch Source Plugin 750.v73c84b_04428f and earlier allow attackers with Item/Read permission to connect to a configured GitLab server using attacker-specified credentials IDs obtained through another method, enumerating GitLab project paths.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-148498 — Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier documents that enabling the global configuration option "Require Administrator for Template T…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148498</link>
+<guid isPermaLink="false">CVE-2026-148498</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier documents that enabling the global configuration option "Require Administrator for Template Testing" restricts email template testing to administrators, but only requires Overall/Manage permission, allowing attackers with Overall/Manage permission to test email templates.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-148501 — Jenkins Config File Provider Plugin 1015.v4567853b_8df9 and earlier does not mask (i.e., replace with asterisks) credentials specified in configuration files…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148501</link>
+<guid isPermaLink="false">CVE-2026-148501</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Config File Provider Plugin 1015.v4567853b_8df9 and earlier does not mask (i.e., replace with asterisks) credentials specified in configuration files when they're written to the build log in some cases, allowing attackers with Item/Read permission to obtain these credentials from the build log.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-148494 — Jenkins Pipeline: Input Step Plugin 568.v0c9db_2652741 and earlier does not require Credentials/Use Item permission from users who submit a credentials param…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148494</link>
+<guid isPermaLink="false">CVE-2026-148494</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline: Input Step Plugin 568.v0c9db_2652741 and earlier does not require Credentials/Use Item permission from users who submit a credentials parameter of an input step with credentials other than the default value, allowing attackers with Build permission who are allowed to submit the input step and know the ID of credentials to have Pipelines use credentials they do not have permission to use.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-148491 — Jenkins Git client Plugin 6.7.1 and earlier provides the credentials configured for a Git repository to any server requesting them while pulling Git LFS obje…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148491</link>
+<guid isPermaLink="false">CVE-2026-148491</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Git client Plugin 6.7.1 and earlier provides the credentials configured for a Git repository to any server requesting them while pulling Git LFS objects, allowing attackers able to control the contents of a Git repository to capture the credentials configured for that repository.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-148507 — Jenkins ORAS Artifact Manager Plugin 15.vf6b_b_89da_9103 and earlier stores the artifacts and stashes of jobs whose names only differ in letter case or speci…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148507</link>
+<guid isPermaLink="false">CVE-2026-148507</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins ORAS Artifact Manager Plugin 15.vf6b_b_89da_9103 and earlier stores the artifacts and stashes of jobs whose names only differ in letter case or special characters in the same location of the OCI registry, allowing attackers with Item/Read permission on a job whose name collides with the name of another job to access the archived artifacts of the other job, and attackers with Item/Build permission on such a job to overwrite the stashes of the other job.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-148506 — Jenkins ORAS Parameters Plugin 50.v2e55a_84cdd0d and earlier does not set the appropriate context for credentials lookup, allowing attackers with Item/Config…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148506</link>
+<guid isPermaLink="false">CVE-2026-148506</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins ORAS Parameters Plugin 50.v2e55a_84cdd0d and earlier does not set the appropriate context for credentials lookup, allowing attackers with Item/Configure permission to access and capture credentials they are not entitled to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-148490 — Jenkins Git client Plugin 6.7.1 and earlier does not validate the remote URL and the refspec when pushing to a remote repository, allowing attackers able to…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148490</link>
+<guid isPermaLink="false">CVE-2026-148490</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Git client Plugin 6.7.1 and earlier does not validate the remote URL and the refspec when pushing to a remote repository, allowing attackers able to control the remote URL or the tag name of a push (e.g., through a build parameter) to execute arbitrary OS commands on the agent running the build, or on the Jenkins controller for builds running on the built-in node.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-148499 — Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not apply the restrictions on triggers configured by watchers to triggers submitted thro…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148499</link>
+<guid isPermaLink="false">CVE-2026-148499</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not apply the restrictions on triggers configured by watchers to triggers submitted through the user account configuration form, allowing attackers with Item/Read permission who watch a job to configure triggers that send emails with custom content to arbitrary recipients, as well as triggers that watchers are not allowed to use.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-148500 — Jenkins GitHub Branch Source Plugin 1988.v87ea_66346560 and earlier treats pull requests from forks owned by the same user or organization as the origin repo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148500</link>
+<guid isPermaLink="false">CVE-2026-148500</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins GitHub Branch Source Plugin 1988.v87ea_66346560 and earlier treats pull requests from forks owned by the same user or organization as the origin repository as trusted, allowing attackers able to submit pull requests from such forks to change the Jenkinsfile used for their builds.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-148493 — Jenkins Git Plugin 5.11.0 and earlier does not apply the restriction on checking out repositories from the Jenkins controller's file system to operations on…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148493</link>
+<guid isPermaLink="false">CVE-2026-148493</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Git Plugin 5.11.0 and earlier does not apply the restriction on checking out repositories from the Jenkins controller's file system to operations on Git SCM sources, such as listing branches and tags or reading files from repositories, allowing attackers with Item/Configure permission to access repositories stored on the Jenkins controller's file system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-148492 — Jenkins Git Plugin 5.11.0 and earlier restricts checking out repositories from the Jenkins controller's file system, but applies this restriction to the repo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148492</link>
+<guid isPermaLink="false">CVE-2026-148492</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Git Plugin 5.11.0 and earlier restricts checking out repositories from the Jenkins controller's file system, but applies this restriction to the repository URL before build parameters in it are expanded, allowing attackers with Item/Configure permission to check out repositories stored on the Jenkins controller's file system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-148505 — Missing permission checks in Jenkins OpenText Application Automation Tools Plugin 26.3 and earlier allow attackers with Overall/Read permission to enumerate…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148505</link>
+<guid isPermaLink="false">CVE-2026-148505</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Missing permission checks in Jenkins OpenText Application Automation Tools Plugin 26.3 and earlier allow attackers with Overall/Read permission to enumerate the Software Delivery Management servers configured in the global configuration, and to list the workspaces available on a configured server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136847 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraApiAction#doExport, allowing attackers…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136847</link>
+<guid isPermaLink="false">CVE-2026-136847</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraApiAction#doExport, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-136854 — Jenkins Rich Text Publisher Plugin 1.5 and earlier does not escape job names in error messages rendered by the Rich Text Portlet, resulting in a stored cross…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136854</link>
+<guid isPermaLink="false">CVE-2026-136854</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Rich Text Publisher Plugin 1.5 and earlier does not escape job names in error messages rendered by the Rich Text Portlet, resulting in a stored cross-site scripting (XSS) vulnerability exploitable by attackers with View/Configure permission.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-136840 — Jenkins Configuration as Code Plugin 2134.ve13a_2fc90835 through 2147.v8a_8d38668c72 (both inclusive), except 2140.2142.v3836c98f1b_30, resolves variables, i…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136840</link>
+<guid isPermaLink="false">CVE-2026-136840</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Configuration as Code Plugin 2134.ve13a_2fc90835 through 2147.v8a_8d38668c72 (both inclusive), except 2140.2142.v3836c98f1b_30, resolves variables, including references to files on the Jenkins controller file system, environment variables, system properties, and values from configured secret sources, in YAML documents submitted to its configuration validation endpoint, and returns resolved values in error responses, allowing attackers with Overall/SystemRead permission to read arbitrary files on the Jenkins controller file system, environment variables, system properties, and values from configured secret sources.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136844 — A missing permission check in Jenkins Spira Importer Plugin 4.0.0 and earlier allows attackers with Overall/Read permission to have Jenkins connect to an att…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136844</link>
+<guid isPermaLink="false">CVE-2026-136844</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;A missing permission check in Jenkins Spira Importer Plugin 4.0.0 and earlier allows attackers with Overall/Read permission to have Jenkins connect to an attacker-specified URL.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-136836 — Jenkins Gradle Plugin 2.21.1282.v024680ce00a_b_ and earlier does not configure its XML parser to prevent XML external entity (XXE) attacks when processing Ma…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136836</link>
+<guid isPermaLink="false">CVE-2026-136836</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Gradle Plugin 2.21.1282.v024680ce00a_b_ and earlier does not configure its XML parser to prevent XML external entity (XXE) attacks when processing Maven extension configuration files from build workspaces.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136850 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getMttr, allowing atta…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136850</link>
+<guid isPermaLink="false">CVE-2026-136850</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getMttr, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136845 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraApiAction#doOverview, allowing attacke…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136845</link>
+<guid isPermaLink="false">CVE-2026-136845</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraApiAction#doOverview, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136846 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraApiAction#doTrends, allowing attackers…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136846</link>
+<guid isPermaLink="false">CVE-2026-136846</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraApiAction#doTrends, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-136837 — Jenkins Warnings Plugin 13.10251.va_452d3553728 through 13.10365.v85cd7a_c8110b_ (both inclusive) allows defining inline Groovy parsers whose Groovy scripts…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136837</link>
+<guid isPermaLink="false">CVE-2026-136837</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Warnings Plugin 13.10251.va_452d3553728 through 13.10365.v85cd7a_c8110b_ (both inclusive) allows defining inline Groovy parsers whose Groovy scripts are compiled on the Jenkins controller without sandbox protection, allowing attackers able to define inline Groovy parsers to execute arbitrary code in the context of the Jenkins controller JVM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-136835 — Jenkins Script Security Plugin 1436.v1082791135e4 and earlier does not reject @Builder annotations whose builderStrategy member names an arbitrary class when…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136835</link>
+<guid isPermaLink="false">CVE-2026-136835</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Script Security Plugin 1436.v1082791135e4 and earlier does not reject @Builder annotations whose builderStrategy member names an arbitrary class when the annotation is referred to using a partially qualified class name, allowing attackers with permission to define and run sandboxed scripts, including Pipelines, to execute code outside the sandbox if a suitable class is present on the classpath of the component that evaluates the script.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-136842 — Jenkins Performance Plugin 1024.ve69e11844523 and earlier does not limit URL schemes for the external report links it creates based on Taurus XML format perf…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136842</link>
+<guid isPermaLink="false">CVE-2026-136842</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Performance Plugin 1024.ve69e11844523 and earlier does not limit URL schemes for the external report links it creates based on Taurus XML format performance reports, allowing the `javascript:` scheme, resulting in a stored cross-site scripting (XSS) vulnerability exploitable by attackers able to control these reports.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136843 — A cross-site request forgery (CSRF) vulnerability in Jenkins Spira Importer Plugin 4.0.0 and earlier allows attackers to have Jenkins connect to an attacker-…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136843</link>
+<guid isPermaLink="false">CVE-2026-136843</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;A cross-site request forgery (CSRF) vulnerability in Jenkins Spira Importer Plugin 4.0.0 and earlier allows attackers to have Jenkins connect to an attacker-specified URL.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136839 — Jenkins Subversion Plugin 1327.vc36e0019a_653 and earlier does not restrict URLs to HTTP or HTTPS schemes in the Sventon2 repository browser, allowing attack…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136839</link>
+<guid isPermaLink="false">CVE-2026-136839</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Subversion Plugin 1327.vc36e0019a_653 and earlier does not restrict URLs to HTTP or HTTPS schemes in the Sventon2 repository browser, allowing attackers with Item/Configure permission to determine the existence of paths on the Jenkins controller file system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136838 — Jenkins Subversion Plugin 1327.vc36e0019a_653 and earlier does not restrict URLs to HTTP or HTTPS schemes in the Sventon repository browser, allowing attacke…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136838</link>
+<guid isPermaLink="false">CVE-2026-136838</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Subversion Plugin 1327.vc36e0019a_653 and earlier does not restrict URLs to HTTP or HTTPS schemes in the Sventon repository browser, allowing attackers with Item/Configure permission to determine the existence of paths on the Jenkins controller file system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-136834 — Sandbox protection in Jenkins Pipeline: Groovy Plugin 4403.v471713a_cea_19 and earlier can be circumvented through interface field initializers, allowing att…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136834</link>
+<guid isPermaLink="false">CVE-2026-136834</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Sandbox protection in Jenkins Pipeline: Groovy Plugin 4403.v471713a_cea_19 and earlier can be circumvented through interface field initializers, allowing attackers with permission to define and run sandboxed Pipelines to bypass the sandbox protection and execute arbitrary code in the context of the Jenkins controller JVM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136848 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getDeploymentFrequency…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136848</link>
+<guid isPermaLink="false">CVE-2026-136848</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getDeploymentFrequency, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136852 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getSlowestStages, allo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136852</link>
+<guid isPermaLink="false">CVE-2026-136852</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getSlowestStages, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136853 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getMostFailingStages,…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136853</link>
+<guid isPermaLink="false">CVE-2026-136853</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getMostFailingStages, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136849 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getLeadTime, allowing…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136849</link>
+<guid isPermaLink="false">CVE-2026-136849</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getLeadTime, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136841 — A cross-site request forgery (CSRF) vulnerability in Jenkins Nested View Plugin 241.v178f0b_a_cd76a_ and earlier allows attackers to create views.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136841</link>
+<guid isPermaLink="false">CVE-2026-136841</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;A cross-site request forgery (CSRF) vulnerability in Jenkins Nested View Plugin 241.v178f0b_a_cd76a_ and earlier allows attackers to create views.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136851 — Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getChangeFailureRate,…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136851</link>
+<guid isPermaLink="false">CVE-2026-136851</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Pipeline DORA Metrics Plugin 40.vdfd2cb_f019d5 and earlier does not correctly perform permission checks in DoraDashboardAction#getChangeFailureRate, allowing attackers with Overall/Read permission to view information about jobs they do not have Item/Read permission to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 0.0] CVE-2026-84164 — Stored XSS in the static HTML report export, because json.dumps does not escape the markup character</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84164</link>
+<guid isPermaLink="false">CVE-2026-84164</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;The HTML report that plist-to-html, CodeChecker parse --export html and CodeChecker cmd diff --output html generate puts the report message, the checker name and the source file path into a script block through json.dumps. json.dumps does not escape the less-than character, so a closing script tag in any of those three fields ends the script element and what follows is parsed as HTML.
+
+
+
+
+The input author is whoever controls the analysed tree or a third-party result file that report-converter ingests, or who holds PRODUCT_STORE in the cmd diff flow. The viewer is somebody else: docs/jenkins_gerrit_integration.md documents writing the report into Jenkins userContent and posting its URL into a Gerrit review. One caveat worth stating up front is that Jenkins serves userContent under a restrictive CSP that would block an inline handler, so that destination is probably safe as configured. The generated report sets no CSP of its own, so the impact lands wherever it is published without one.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-117621 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier computes on the agent the URL of the link shown in the workspace browser for each file and directory, resu…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117621</link>
+<guid isPermaLink="false">CVE-2026-117621</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier computes on the agent the URL of the link shown in the workspace browser for each file and directory, resulting in a cross-site scripting (XSS) vulnerability exploitable by attackers in control of agent processes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-117620 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier allows attackers with Overall/Read permission to trigger warnings in the "Manage Old Data" feature that ca…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117620</link>
+<guid isPermaLink="false">CVE-2026-117620</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier allows attackers with Overall/Read permission to trigger warnings in the "Manage Old Data" feature that can be acted on by administrators to inject attacker-controlled data, overriding existing user account information, including login passwords.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-117624 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier does not consistently enforce the restriction on deserializing objects of types marked as storing their co…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117624</link>
+<guid isPermaLink="false">CVE-2026-117624</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier does not consistently enforce the restriction on deserializing objects of types marked as storing their configuration in independent top-level configuration files as nested values, allowing attackers to bypass the root element check and potentially inject nested objects.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-117623 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier does not escape the text shown in the tooltips of breadcrumb bar overflow menu entries, resulting in a sto…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117623</link>
+<guid isPermaLink="false">CVE-2026-117623</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier does not escape the text shown in the tooltips of breadcrumb bar overflow menu entries, resulting in a stored cross-site scripting (XSS) vulnerability exploitable by attackers with Overall/Read permission.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-117625 — A missing permission check in Jenkins 2.587 and earlier, LTS 2.580.1 and earlier allows attackers with Overall/Read permission to obtain the server, port, us…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117625</link>
+<guid isPermaLink="false">CVE-2026-117625</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;A missing permission check in Jenkins 2.587 and earlier, LTS 2.580.1 and earlier allows attackers with Overall/Read permission to obtain the server, port, user name, and no-proxy host list of the configured HTTP proxy.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-117619 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier allows requests authenticated using HTTP Basic authentication, including with an API token, to obtain a "r…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117619</link>
+<guid isPermaLink="false">CVE-2026-117619</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier allows requests authenticated using HTTP Basic authentication, including with an API token, to obtain a "remember me" cookie, allowing attackers who have obtained a user's API token to retain access to Jenkins using a "remember me" cookie after the API token is revoked or expires.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-117615 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier follows symbolic links when copying the directory of an item being renamed, allowing attackers with Item/C…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117615</link>
+<guid isPermaLink="false">CVE-2026-117615</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier follows symbolic links when copying the directory of an item being renamed, allowing attackers with Item/Create and Item/Configure permission to read arbitrary files on the Jenkins controller file system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-117612 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier does not apply its deserialization filter to classes referenced by the `resolves-to` attribute during XStr…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117612</link>
+<guid isPermaLink="false">CVE-2026-117612</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier does not apply its deserialization filter to classes referenced by the `resolves-to` attribute during XStream deserialization.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-117614 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier converts the launch commands in older agent configurations into launchers provided by the Command Agent La…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117614</link>
+<guid isPermaLink="false">CVE-2026-117614</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier converts the launch commands in older agent configurations into launchers provided by the Command Agent Launcher Plugin without checking whether they have been approved by an administrator, allowing attackers with Agent/Configure permission to execute arbitrary code in the context of the Jenkins controller JVM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-117622 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier allows agents to send exceptions implementing the Stapler HttpResponse interface to the controller, result…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117622</link>
+<guid isPermaLink="false">CVE-2026-117622</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier allows agents to send exceptions implementing the Stapler HttpResponse interface to the controller, resulting in a cross-site scripting (XSS) vulnerability exploitable by attackers in control of agent processes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-117616 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier provides an HTTP endpoint that loads agents by name without validating the name, allowing attackers with O…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117616</link>
+<guid isPermaLink="false">CVE-2026-117616</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier provides an HTTP endpoint that loads agents by name without validating the name, allowing attackers with Overall/Read permission to load any config.xml file on the controller file system as an agent configuration, and to overwrite an arbitrary config.xml file when that agent is saved, potentially resulting in arbitrary code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-117617 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier checks for symbolic links in the path of an extracted file only before creating its parent directories, no…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117617</link>
+<guid isPermaLink="false">CVE-2026-117617</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier checks for symbolic links in the path of an extracted file only before creating its parent directories, not immediately before writing it, and allows symbolic links in artifacts to replace existing files or empty directories, allowing attackers with Item/Configure permission to write files to arbitrary locations on the Jenkins controller file system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-117613 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier does not restrict item types in collections after deserialization, allowing attackers with access to POST…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117613</link>
+<guid isPermaLink="false">CVE-2026-117613</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier does not restrict item types in collections after deserialization, allowing attackers with access to POST config.xml API endpoints to submit crafted `config.xml` files that can lead to, e.g., stored cross-site scripting (XSS) vulnerabilities.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-117626 — Jenkins 2.587 and earlier, LTS 2.580.1 and earlier improperly identifies file paths attempting path traversal in the file browser for workspaces and $JENKINS…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117626</link>
+<guid isPermaLink="false">CVE-2026-117626</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins 2.587 and earlier, LTS 2.580.1 and earlier improperly identifies file paths attempting path traversal in the file browser for workspaces and $JENKINS_HOME/userContent/, allowing attackers with Overall/Read permission to obtain the names, sizes, and last modification times of files in the $JENKINS_HOME, and attackers with Item/Workspace permission to obtain the names of jobs that have a workspace on the same agent.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-117618 — In Jenkins 2.587 and earlier, LTS 2.580.1 and earlier, the HTTP endpoint for creating the first user account does not check whether the setup wizard has been…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-117618</link>
+<guid isPermaLink="false">CVE-2026-117618</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;In Jenkins 2.587 and earlier, LTS 2.580.1 and earlier, the HTTP endpoint for creating the first user account does not check whether the setup wizard has been completed, resulting in a race condition that allows unauthenticated attackers to create an administrator account while the initial user account is being replaced.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-99201 — netlink: avoid hashing the network namespace pointer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-99201</link>
+<guid isPermaLink="false">CVE-2026-99201</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Noyau Linux, Jenkins&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+netlink: avoid hashing the network namespace pointer
+
+The netlink rhashtable key includes a raw struct net pointer and a
+user-controlled port ID. Both /proc/net/netlink and socket diagnostics
+expose the table's bucket order. By binding and rebinding chosen
+NETLINK_USERSOCK port IDs, an unprivileged reader can distinguish equal
+buckets and recover the low bits of the Jenkins hash. Its 32-bit seed
+and the limited set of kernel-image slides can then be searched offline
+to recover the address of init_net.
+
+Use the namespace's unique, non-address net_cookie in the comparison
+key instead. It is assigned before the per-net initializers run and
+remains unchanged for the namespace's lifetime. The lookup key and
+object hash are still built by netlink_compare_arg_init(), keeping
+lookup, insertion, removal and rehashing consistent while preserving
+namespace separation. Neither public table walker needs to change.
+
+Reading the socket's namespace cookie in netlink_compare() is safe
+under RCU, including during namespace teardown. netlink_release()
+removes the socket from the hash table and defers its final put with
+call_rcu(). cleanup_net() runs the per-net exit methods and waits for
+outstanding RCU callbacks with rcu_barrier() before freeing namespace
+storage.
+
+Unlike ns.ns_id, net_cookie is also available and initialized during
+setup_net() in older stable kernels, making the change straightforward
+to backport to v5.15 and later.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-99077 — ipv4: udp: Create exceptions before socket matching</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-99077</link>
+<guid isPermaLink="false">CVE-2026-99077</guid>
+<pubDate>Fri, 23 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Noyau Linux, Jenkins&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ipv4: udp: Create exceptions before socket matching
+
+Currently, when ICMP Fragmentation Needed and Redirect Message packets
+are locally delivered and quote a UDP packet, a FIB nexthop exception
+(FNHE) is only created if the kernel can match the UDP packet to an
+existing socket.
+
+This behavior allows off-path attackers to conduct a side-channel attack
+on the FNHE cache in order to discover the ephemeral port used by a
+connected UDP socket.
+
+Commit 6457378fe796 ("ipv4: use siphash instead of Jenkins in
+fnhe_hashfun()") and commit 67d6d681e15b ("ipv4: make exception cache
+less predictible") tried to mitigate such attacks by making it harder
+for attackers to discover hash collisions in the FNHE cache and by
+randomizing the number of exceptions a hash bucket can hold,
+respectively. Unfortunately, both of the mitigations can be bypassed.
+
+Instead, mitigate such attacks by always creating a FNHE, even before
+trying to find a matching socket. Do that by calling ipv4_update_pmtu()
+and ipv4_redirect(), the helpers used when the quoted packet did not
+originate from a socket.
+
+This means that guesses (right or wrong) from an off-path attacker will
+always result in a FNHE being created or updated in the cache that the
+attacker can observe.
+
+Pass an oif of 0, in a similar fashion to icmp_err(). This is also the
+oif used by the socket path for sockets that are not bound to a device.
+
+Note that this does not allow attackers to create FNHEs that they could
+not create before, as both helpers can already be reached with little to
+no validation. For example, by sending an ICMP error that quotes an ICMP
+Echo Reply or one that quotes a UDP source port that matches a wildcard
+socket.
+
+Also note that in the good case (matched socket) the above scheme comes
+at the cost of an extra route lookup, as the no socket helpers perform
+their own lookup before the one performed by ipv4_sk_update_pmtu() /
+ipv4_sk_redirect(). When the two resolve to different nexthops, it also
+results in two exceptions being created for the same destination IP. One
+in the FNHE cache of the nexthop resolved by the no socket helpers and
+another in the FNHE cache of the nexthop used by the socket.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-107597 — jwks_uri from the OIDC discovery document is fetched without checking its origin or scheme</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107597</link>
+<guid isPermaLink="false">CVE-2026-107597</guid>
+<pubDate>Tue, 20 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;PIA's token verification (`verify_token` in `pia/oidc.py`) fetches the OIDC discovery document of an allowlisted issuer and then follows the `jwks_uri` contained in that response without parsing it as a URL, comparing it against the approved issuer's origin, or requiring HTTPS — the only check is that the field is non-empty (`pia/oidc.py:42-52`). An approved identity provider — and every registered per-project Jenkins instance under `https://ci.eclipse.org/&amp;lt;project&amp;gt;/oidc` is a separate such party (`pia/models.py`) — can therefore direct PIA to issue a GET request to an arbitrary host and port, including over plaintext `http`, from PIA's own network position. The fetch happens before any signature is verified, as a side effect of an unauthenticated `POST /v1/upload/sbom` request that is ultimately rejected with 401.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-92124 — Jenkins Script Security Plugin 1415.v9a_f9b_3a_c253d and earlier checks the operations Groovy will perform with the elements it reads from a collection that…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92124</link>
+<guid isPermaLink="false">CVE-2026-92124</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Script Security Plugin 1415.v9a_f9b_3a_c253d and earlier checks the operations Groovy will perform with the elements it reads from a collection that a sandboxed script casts to another type but performs the cast on the collection itself, allowing attackers with permission to define and run sandboxed scripts, including Pipelines, to bypass the sandbox protection and execute arbitrary code in the context of the Jenkins controller JVM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-92122 — Jenkins Script Security Plugin 1415.v9a_f9b_3a_c253d and earlier does not check the method called through the proxy created when a sandboxed script coerces a…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92122</link>
+<guid isPermaLink="false">CVE-2026-92122</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins&lt;/p&gt;&lt;p&gt;Jenkins Script Security Plugin 1415.v9a_f9b_3a_c253d and earlier does not check the method called through the proxy created when a sandboxed script coerces a value to an interface, if the value inherits a method of the same name as an interface method, allowing attackers with permission to define and run sandboxed scripts, including Pipelines, to bypass the sandbox protection and execute arbitrary code in the context of the Jenkins controller JVM.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

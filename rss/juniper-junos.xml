@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Junos OS</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/juniper-junos.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Junos OS</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.7] CVE-2026-33795 — Junos OS and Junos OS Evolved: An attacker causes a routing-daemon crash when BGP Prefix-SID routes are re-advertised</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33795</link>
+<guid isPermaLink="false">CVE-2026-33795</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Numeric Truncation Error vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated network-based attacker to cause a denial of service via a BGP Prefix-SID route advertisement that is subsequently re-advertised.
+
+This issue does not affect versions of Junos OS prior to 20.4R1.
+This issue does not affect versions of Junos OS Evolved prior to 20.4R1-EVO&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-102177 — Junos OS and Junos OS Evolved: An out-of-bounds write causes an rpd crash when IS-IS backup selection is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102177</link>
+<guid isPermaLink="false">CVE-2026-102177</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Out-of-bounds Write vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent unauthenticated attacker to cause a denial of service when IS-IS link protection and backup-selection are configured.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101949 — Junos OS and Junos OS Evolved: In a scenario with VPN-flowspec and BMP monitoring a specific BGP update causes an rpd crash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101949</link>
+<guid isPermaLink="false">CVE-2026-101949</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated remote BGP neighbor to cause a denial of service via a VPN-flowspec BGP update if it is readvertised and BMP post-policy RIB-out monitoring is configured.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101960 — Junos OS Evolved: QFX Series: A BGP peer causes an rpd crash when global load balancing is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101960</link>
+<guid isPermaLink="false">CVE-2026-101960</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Out-of-bounds Write vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS Evolved on QFX5240, QFX5241 and QFX5250 configured for BGP global-load-balancing and more than 128 ecmp next-hops allows an attacker to cause an rpd crash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-102070 — Junos OS: A remote TWAMP peer causes rmopd service disruption when TWAMP-Control is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102070</link>
+<guid isPermaLink="false">CVE-2026-102070</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Reachable Assertion vulnerability in the Two-Way Active Measurement Protocol (TWAMP) client of Juniper Networks Junos OS allows an unauthenticated network-based attacker to cause rmopd service disruption via a specific TCP packet.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102024 — Junos OS and Junos OS Evolved: An attacker causes a routing daemon crash when BGP extended-nexthop-tunnel is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102024</link>
+<guid isPermaLink="false">CVE-2026-102024</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Integer Overflow or Wraparound vulnerability in the routing daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an authenticated BGP peer to cause a denial of service via BGP route updates when extended-nexthop-tunnel is enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-102083 — Junos OS: SRX Series: With WebFiltering enabled prolonged HTTP session load can cause a crash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102083</link>
+<guid isPermaLink="false">CVE-2026-102083</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Resource Locking vulnerability in the UTM processing of Juniper Networks Junos OS on SRX Series allows an unauthenticated, network-based attacker to cause a Denial-of-Service (DoS).
+
+
+
+When UTM WebFiltering is configured and the WebFiltering cloud server is unreachable, sustained HTTP traffic load may cause the UTM subsystem to crash and restart, which will lead to a complete service outage until the system has recovered.
+When category lookup requests cannot be completed, they accumulate internally. Under high load and specific timing conditions, an invalid internal state can occur during cleanup of pending WebFiltering lookups, resulting in a crash of the UTM process.
+This issue applies to both NextGeneration WebFiltering (NGWF) and Enhanced WebFiltering (EWF).
+
+This issue affects Junos OS on SRX Series:
+
+
+  *  23.2 versions from 23.2R2 before 23.2R2-S7.7;
+  *  23.4 versions from 23.4R2 before 23.4R2-S8.13;
+  *  24.2 versions before 24.2R2-S5.5;
+  *  24.4 versions before 24.4R2-S4;
+  *  25.2 versions before 25.2R2-S1;
+  *  25.4 versions before 25.4R1-S3, 25.4R2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101938 — Junos OS and Junos OS Evolved: SRX Series: An attacker causes a forwarding-plane outage when SVR vector routing is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101938</link>
+<guid isPermaLink="false">CVE-2026-101938</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Integer Underflow (Wrap or Wraparound) vulnerability in the srxpfe of Juniper Networks Junos OS and Junos OS Evolved on the SRX Series allows an adjacent unauthenticated attacker to cause a forwarding-plane denial of service via an ICMP message associated with an SVR carrier session.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102087 — Junos OS and Junos OS Evolved: If in a traffic engineering scenario a specific valid BGP-LS attribute is received rpd crashes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102087</link>
+<guid isPermaLink="false">CVE-2026-102087</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Incomplete List of Disallowed Inputs vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated, adjacent attacker to cause a Denial-of-Service (DoS).
+
+When in a BGP traffic engineering scenario a specific, valid, optional, non-transitive BGP update is received over an established BGP session, RPD crashes and automatically restarts, which leads to traffic impact until routing has reconverged.
+
+This issue affects:
+Junos OS:
+
+
+  *  All versions before 23.2R2-S6;
+  *  23.4 versions before 23.4R2-S7;
+  *  24.2 versions before 24.2R2-S4;
+  *  24.4 versions before 24.4R2-S4;
+  *  25.2 versions before 25.2R1-S2, 25.2R2;
+
+
+
+Junos OS Evolved:
+  *  All versions before 23.2R2-S6-EVO;
+  *  23.4 versions before 23.4R2-S8.11-EVO;
+  *  24.2 versions before 24.2R2-S4-EVO;
+  *  24.4 versions before 24.4R2-S5-EVO;
+  *  25.2 versions before 25.2R1-S2-EVO, 25.2R2-EVO;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102014 — Junos OS: An attacker causes authd to crash when subscriber RADIUS authentication is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102014</link>
+<guid isPermaLink="false">CVE-2026-102014</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the authd process of Juniper Networks Junos OS allows an attacker able to influence a configured RADIUS server to cause authd to crash or execute code with root privileges via a malicious RADIUS response.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-102054 — Junos OS and Junos OS Evolved: Insufficient validation of VXLAN overlay ping causes information disclosure when EVPN-VXLAN is configured</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102054</link>
+<guid isPermaLink="false">CVE-2026-102054</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Handling of Length Parameter Inconsistency vulnerability in L2ALM of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated, adjacent attacker to obtain stale PFE packet memory via VXLAN overlay-ping traffic sent to a local VTEP.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102016 — Junos OS and Junos OS Evolved: An attacker causes a routing outage when BGP MVPN signaling is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102016</link>
+<guid isPermaLink="false">CVE-2026-102016</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Validation of Specified Quantity in Input vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows a configured BGP MVPN peer to cause a denial of service via a BGP MVPN signaling update.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102046 — Junos OS: MX Series: An attacker causes a Routing Engine denial of service when SCTP service is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102046</link>
+<guid isPermaLink="false">CVE-2026-102046</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Loop with Unreachable Exit Condition ('Infinite Loop') vulnerability in netsctp.ko of Juniper Networks Junos OS on MX Series allows an unauthenticated network attacker to cause a denial of service via crafted SCTP network traffic.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102185 — Junos OS and Junos OS Evolved: An attacker causes an rpd denial of service when EVPN multihoming preference-based DF election is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102185</link>
+<guid isPermaLink="false">CVE-2026-102185</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Loop with Unreachable Exit Condition ('Infinite Loop') vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows a remote network attacker to cause a denial of service via EVPN multihoming with preference-based designated-forwarder election.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101987 — Junos OS and Junos OS Evolved: A specific IS-IS SRv6 packet causes an rpd crash when flexible algorithm is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101987</link>
+<guid isPermaLink="false">CVE-2026-101987</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Validation of Specified Quantity in Input vulnerability in the routing daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent attacker to cause a denial of service by sending a specific IS-IS SRv6 packet when SRv6 and Flexible Algorithm are enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-102085 — Junos OS Evolved: A port which has been inadvertently exposed can be reached by an attacker</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102085</link>
+<guid isPermaLink="false">CVE-2026-102085</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Restriction of Communication Channel to Intended Endpoints vulnerability in Juniper Networks Junos OS Evolved allows an unauthenticated, network-based attacker to cause a limited information disclosure and availability impact to the device.
+
+Due to a wrong initialization, a process which should only be able to communicate internally within the device can be reached over the network via an open port. This leads to a device being inadvertently exposed and increased CPU cycles spent processing ingress packets.
+This issue affects Junos OS Evolved:
+
+
+  *  All versions before 23.2R2-S7.7-EVO;
+  *  23.4 versions before 23.4R2-S8.11-EVO;
+  *  24.2 versions before 24.2R2-S5.6-EVO;
+  *  24.4 versions before 24.4R2-S4-EVO;
+  *  25.2 version before 25.2R2-S1-EVO;
+  *  25.4 versions before 25.4R1-S1-EVO.
+
+
+
+
+
+Please note that this issue is similar to but not identical CVE-2026-33803.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102066 — Junos OS and Junos OS Evolved: Malformed RSVP packet causes a rpd crash when RSVP is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102066</link>
+<guid isPermaLink="false">CVE-2026-102066</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Improper Validation of Specified Quantity in Input vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent unauthenticated attacker to cause a denial of service via a malformed RSVP packet when RSVP is enabled on the receiving interface.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-101995 — Junos OS and Junos OS Evolved: Malformed ICCP packets cause l2ald memory disclosure and disruption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101995</link>
+<guid isPermaLink="false">CVE-2026-101995</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Validation of Specified Quantity in Input vulnerability in the 
+
+l2ald 
+
+of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent attacker with access to an ICCP peer session to cause memory disclosure and disruption of the l2ald daemon via malformed ICCP packets.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101942 — Junos OS and Junos OS Evolved: An attacker causes rpd denial of service when EVPN route signaling is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101942</link>
+<guid isPermaLink="false">CVE-2026-101942</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Handling of Length Parameter Inconsistency vulnerability in the routing protocol daemon (rpd) process of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated network-based attacker to cause a denial of service via a malformed EVPN Type-3 or Type-4 route received from a configured EVPN peer and processed during re-advertisement.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102020 — Junos OS and Junos OS Evolved: An attacker causes an rpd denial of service when BGP-LS TED export is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102020</link>
+<guid isPermaLink="false">CVE-2026-102020</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Reachable Assertion vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows an authenticated network-based attacker to cause a denial of service via BGP-LS routing updates.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-102080 — Junos OS: MX Series: Malformed SyncE or PTP clock input causes continuous RE switchover</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102080</link>
+<guid isPermaLink="false">CVE-2026-102080</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Resource Locking vulnerability in the clock synchronization daemon (clksyncd) of Juniper Networks Junos OS on MX Series allows a unauthenticated, logically adjacent attacker to cause a Denial-of-Service (DoS).
+
+
+
+If a SyncE or PTP upstream node sends a malformed message to an MX device equipped with SCBE3, a false 19.44MHz alarm is generated on the master RE. This leads to persistent RE switchovers and a clksyncd process crash. This issue is outside the attacker's direct control as it's a race condition.
+
+This issue affects Junos OS on MX Series:
+
+
+  *  All versions before 23.2R2-S7.7;
+  *  23.4 versions before 23.4R2-S8.13;
+  *  24.2 versions before 24.2R2-S5.5;
+  *  24.4 versions before 24.4R2-S4;
+  *  25.2 versions before 25.2R2-S1;
+  *  25.4 versions before 25.4R1-S2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-101997 — Junos OS: SRX Series: A network-based attacker causes Remote Code Execution when Security Intelligence is used without a tls-profile authentication</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101997</link>
+<guid isPermaLink="false">CVE-2026-101997</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in ipfd of Juniper Networks Junos OS on SRX Series allows an unauthenticated network-based attacker to execute code with root privileges via a configured Security Intelligence feed connection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102029 — Junos OS and Junos OS Evolved: An attacker causes routing-daemon denial of service when an MSDP or PIM policy uses AS-path expansion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102029</link>
+<guid isPermaLink="false">CVE-2026-102029</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated configured MSDP peer or adjacent PIM sender to cause a denial of service via an MSDP or PIM policy that uses AS-path expansion.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102058 — Junos OS and Junos OS Evolved: An attacker causes a bfdd denial of service when BFD is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102058</link>
+<guid isPermaLink="false">CVE-2026-102058</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Reachable Assertion vulnerability in the bfdd daemon of Juniper Networks Junos OS and Junos OS Evolved platforms allows an unauthenticated adjacent attacker to cause a denial of service by restarting the daemon via crafted BFD session traffic.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101948 — Junos OS and Junos OS Evolved: A specific BGP FlowSpec update causes an rpd crash when BGP FlowSpec import policy is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101948</link>
+<guid isPermaLink="false">CVE-2026-101948</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows a remote unauthenticated BGP peer to cause a denial of service via a specific BGP FlowSpec update received by an affected BGP session.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101976 — Junos OS and Junos OS Evolved: In a non-4byte-AS scenario a specific BGP update causes an rpd crash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101976</link>
+<guid isPermaLink="false">CVE-2026-101976</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Out-of-bounds Write vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an eBGP peer which has not negotiated four-octet-AS capability sending a specifically malformed BGP update to cause a Denial-of-Service (DoS).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-101954 — Junos OS and Junos OS Evolved: Unauthenticated network access causes full device takeover when J-Web is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101954</link>
+<guid isPermaLink="false">CVE-2026-101954</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Authentication vulnerability in the J-Web management interface and its NETCONF session handling of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated network attacker to obtain root-level device configuration access and take over the device via a reachable J-Web HTTP or HTTPS service when web management is enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101979 — Junos OS and Junos OS Evolved: A network attacker causes root-level code execution or denial of service when SNMP and AAA are enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101979</link>
+<guid isPermaLink="false">CVE-2026-101979</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the authd Juniper Networks Junos OS and Junos OS Evolved allows a network attacker with SNMP read access to execute code with root privileges or cause a denial of service via a specific SNMP packet, when SNMP and AAA are enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-101982 — Junos OS and Junos OS Evolved: A EVPN peer causes an rpd crash or root-level compromise when EVPN-VPWS is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101982</link>
+<guid isPermaLink="false">CVE-2026-101982</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the routing protocol daemon (rpd)  of Juniper Networks Junos OS and Junos OS Evolved allows a configured BGP/EVPN peer to cause root code execution on Junos OS or an rpd crash on Junos OS Evolved via protocol-valid route advertisements for an EVPN-VPWS service.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101944 — Junos OS and Junos OS Evolved: An attacker causes a routing protocol daemon denial of service when EVPN is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101944</link>
+<guid isPermaLink="false">CVE-2026-101944</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Integer Overflow or Wraparound vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an attacker to cause a denial of service via specially crafted EVPN route updates from an accepted EVPN BGP peer.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-102082 — Junos OS: SRX Series: If TLS session resumption is configured and a specific TLS message is received a PFE crash occurs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102082</link>
+<guid isPermaLink="false">CVE-2026-102082</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Handling of Missing Special Element vulnerability in the SSL plugin of Juniper Networks Junos OS on SRX Series allows a network-based, unauthenticated attacker to cause a Denial-of-Service (DoS).
+
+
+
+This issue is will occur when 'ssl-proxy' is configured on SRX platforms and during a TLS session-resumption attempt a specifically malformed TLS message is received. This results in an invalid pointer access and PFE crash which causes a temporary loss of traffic forwarding until the PFE automatically recovers. The exact internal timing to trigger this issue is outside the attacker's direct control.This issue affects Junos OS on SRX Series:
+
+
+  *  All versions before 23.2R2-S5;
+  *  23.4 versions before 23.4R2-S5;
+  *  24.2 versions before 24.2R2-S2;
+  *  24.4 versions before 24.4R2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101945 — Junos OS and Junos OS Evolved: An attacker causes routing daemon denial of service when EVPN BGP is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101945</link>
+<guid isPermaLink="false">CVE-2026-101945</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Integer Overflow or Wraparound vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows a remote attacker with an established EVPN BGP peering relationship to cause a denial of service via EVPN BGP route processing. The issue affects EVPN-enabled routing instances and can disrupt control-plane adjacencies.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102015 — Junos OS and Junos OS Evolved: An attacker causes root code execution when 802.1X authentication is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102015</link>
+<guid isPermaLink="false">CVE-2026-102015</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Heap-based Buffer Overflow vulnerability in the secure-dot1xd process of Juniper Networks on Junos OS and Junos OS Evolved allows an unauthenticated adjacent network attacker to execute code as root or cause a denial of service via an EAPOL frame sent to an 802.1X-authenticated interface.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-103993 — Junos OS and Junos OS Evolved: If a specific set of BGP communities is present and graceful-shutdown sender is added while attempting to advertise rpd crashes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-103993</link>
+<guid isPermaLink="false">CVE-2026-103993</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Out-of-bounds Write vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent attacker which sends a specific set of BGP communities to cause a Denial-of-Service (DoS) as rpd crashes when graceful-shutdown sender community is added when attempting to advertise.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101973 — Junos OS: Malformed packet causes pkid denial of service when certificate re-enrollment is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101973</link>
+<guid isPermaLink="false">CVE-2026-101973</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability in the pkid component of Juniper Networks Junos OS allows an unauthenticated remote attacker to cause a denial of service via a malformed packet received during CMP enrollment or automatic certificate re-enrollment.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101951 — Junos OS and Junos OS Evolved: A BGP peer causes an rpd crash if a malformed MCAST-TREE NLRI is received and readvertised</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101951</link>
+<guid isPermaLink="false">CVE-2026-101951</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Validation of Consistency within Input vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows a network-adjacent configured BGP peer to cause a denial of service by sending a specifically malformed BGP MCAST-TREE update and this NLRI is then attempted to be readvertised.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102018 — Junos OS and Junos OS Evolved: Malformed PIM Bidir DF-Election messages cause routing service disruption when bidirectional PIM is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102018</link>
+<guid isPermaLink="false">CVE-2026-102018</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated adjacent attacker to cause a denial-of-service condition via a malformed PIM Bidir message.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101984 — Junos OS and Junos OS Evolved: A BGP peer causes an rpd crash when labeled-unicast aggregate-label is configured</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101984</link>
+<guid isPermaLink="false">CVE-2026-101984</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Reachable Assertion vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows a network-adjacent BGP peer to cause a denial of service when labeled-unicast aggregate-label is configured.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102051 — Junos OS and Junos OS Evolved: An attacker causes l2cpd memory exhaustion when LLDP fast receive processing is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102051</link>
+<guid isPermaLink="false">CVE-2026-102051</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Release of Memory Before Removing Last Reference vulnerability in the l2cpd process of Juniper Networks Junos OS and Junos OS Evolved platforms allows an adjacent unauthenticated attacker to cause l2cpd memory exhaustion and Layer 2 control-plane disruption via LLDP traffic when fast receive processing is enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-101983 — Junos OS and Junos OS Evolved: An attacker causes remote code execution when J-Web virtual-domain is configured</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101983</link>
+<guid isPermaLink="false">CVE-2026-101983</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the httpd process of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated network attacker to cause remote code execution and denial of service via a J-Web virtual-domain configured.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102180 — Junos OS and Junos OS Evolved: An attacker causes an rpd crash when BGP RIB streaming telemetry is in use</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102180</link>
+<guid isPermaLink="false">CVE-2026-102180</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an attacker with access to a configured BGP peering session to cause a denial of service by sending a crafted BGP route attribute, which is processed while a BGP RIB streaming telemetry subscription is active.
+
+This issue does not affect Junos OS versions prior to 22.1R1.
+This issue does not affect Junos OS Evolved versions prior to 22.1R1-EVO.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102041 — Junos OS and Junos OS Evolved: An attacker causes a routing daemon crash when RSVP is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102041</link>
+<guid isPermaLink="false">CVE-2026-102041</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Reachable Assertion vulnerability in the rpd routing daemon of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent unauthenticated network attacker to cause a denial of service via malformed RSVP signaling when RSVP is enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102183 — Junos OS and Junos OS Evolved: If in a BGP EVPN scenario a malformed NLRI is received rpd crashes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102183</link>
+<guid isPermaLink="false">CVE-2026-102183</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Validation of Specified Quantity in Input vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows a configured BGP EVPN peer to cause an rpd crash via a specifically malformed NLRI.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101974 — Junos OS and Junos OS Evolved: Malformed OSPF packets cause rpd memory disclosure or service disruption when link-local TE processing is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101974</link>
+<guid isPermaLink="false">CVE-2026-101974</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Validation of Specified Quantity in Input vulnerability in rpd of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent OSPF peer to disclose rpd memory or cause a rpd crash via a malformed OSPF packets.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102049 — Junos OS and Junos OS Evolved: An attacker causes l2cpd crash or root code execution when Unified Access Policy is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102049</link>
+<guid isPermaLink="false">CVE-2026-102049</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the l2cpd process of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent unauthenticated attacker to cause a denial of service or execute arbitrary code with root privileges via LLDP traffic received on an interface with Unified Access Policy enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102044 — Junos OS and Junos OS Evolved: An attacker causes a routing control-plane denial of service when BGP-LS traffic engineering is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102044</link>
+<guid isPermaLink="false">CVE-2026-102044</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Reachable Assertion vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows a configured BGP-LS peer to cause a denial of service via a BGP-LS update.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102022 — Junos OS and Junos OS Evolved: An attacker causes a routing-process crash when BGP-LS traffic-engineering is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102022</link>
+<guid isPermaLink="false">CVE-2026-102022</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Reachable Assertion vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows an attacker with access to a configured BGP-LS peer to cause an rpd crash via a crafted BGP-LS Link NLRI advertisements.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101996 — Junos OS and Junos OS Evolved: An inconsistent ICCP peer message causes an l2ald crash when MC-LAG is configured</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101996</link>
+<guid isPermaLink="false">CVE-2026-101996</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Reachable Assertion vulnerability in the 
+
+l2ald 
+
+daemon of Juniper Networks Junos OS and Junos OS Evolved devices configured for MC-LAG/ICCP allows an adjacent attacker to cause a denial of service via an inconsistent ICCP peer message.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102017 — Junos OS and Junos OS Evolved: An attacker causes routing-plane denial of service when Auto-RP mapping is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102017</link>
+<guid isPermaLink="false">CVE-2026-102017</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Out-of-bounds Write vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated attacker to cause a routing-plane denial of service via Auto-RP mapping announcements received when Auto-RP mapping is enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102039 — Junos OS and Junos OS Evolved: An attacker causes routing-process denial of service when GMPLS EVPL dynamic transport is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102039</link>
+<guid isPermaLink="false">CVE-2026-102039</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent attacker to cause a denial of service via a malformed RSVP Path message received on an EVPL LMP control channel.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-101990 — Junos OS and Junos OS Evolved: A BGP peer causes an rpd crash when flow-spec routes are re-advertised</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101990</link>
+<guid isPermaLink="false">CVE-2026-101990</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows a remote configured BGP peer to cause an rpd crash, or on Junos OS remote code-execution, via sending a flow-spec update which is selected for re-advertisement.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-102178 — Junos OS and Junos OS Evolved: When BGP update-threading is enabled a specifically malformed flowspec NLRI causes routing-engine compromise</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102178</link>
+<guid isPermaLink="false">CVE-2026-102178</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the BGP routing daemon of Juniper Networks Junos OS and Junos OS Evolved allows a configured BGP flowspec peer to cause routing-engine compromise or a routing-daemon denial of service via flowspec route re-advertisement when BGP update-threading is enabled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-33796 — Junos OS and Junos OS Evolved: An attacker causes remote root command execution when BMP route monitoring is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-33796</link>
+<guid isPermaLink="false">CVE-2026-33796</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A Stack-based Buffer Overflow vulnerability in the routing protocol daemon (rpd) of Juniper Networks Junos OS and Junos OS Evolved allows a configured external BGP neighbor to execute arbitrary commands with root privileges via BMP route monitoring.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102033 — Junos OS and Junos OS Evolved: An attacker causes denial of service when MC-LAG MAC synchronization is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102033</link>
+<guid isPermaLink="false">CVE-2026-102033</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Validation of Specified Quantity in Input vulnerability in l2ald of Juniper Networks Junos OS and Junos OS Evolved allows an adjacent attacker to cause a denial of service via an ICCP MC-LAG message.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101994 — Junos OS and Junos OS Evolved: Malformed MC-LAG ICCP message causes l2ald heap disclosure or crash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101994</link>
+<guid isPermaLink="false">CVE-2026-101994</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Handling of Length Parameter Inconsistency vulnerability in the 
+
+l2ald 
+
+daemon of Juniper Networks Junos OS and Junos OS Evolved allows an attacker who can control or impersonate a configured MC-LAG ICCP peer to disclose process heap memory or cause a denial of service via a malformed ICCP message.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-101939 — Junos OS and Junos OS Evolved: A routing-policy table reference causes routing-daemon denial of service when source-based forwarding is used</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101939</link>
+<guid isPermaLink="false">CVE-2026-101939</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability in the routing protocol daemon (RPD) of Juniper Networks Junos OS and Junos OS Evolved allows a configured peer sending a BGP UPDATE to cause a denial of service when an import policy with `then source-based-forwarding next-hop next-table &amp;lt;X&amp;gt;` is configured to reference a routing table that does not exist.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-101969 — Junos OS and Junos OS Evolved: An unauthenticated attacker causes rpd denial of service when IPv6 PIM is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-101969</link>
+<guid isPermaLink="false">CVE-2026-101969</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Input Validation vulnerability in the rpd process of Juniper Networks Junos OS and Junos OS Evolved allows an unauthenticated adjacent attacker to cause a denial of service via a malformed PIM Hello message received on an IPv6-enabled PIM interface.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-102077 — Junos OS: MX Series with SPC3: In a source NAT scenario malformed packets will lead to resource leaks and eventually traffic stops</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102077</link>
+<guid isPermaLink="false">CVE-2026-102077</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Improper Check for Unusual or Exceptional Conditions vulnerability in the Packet Forwarding Engine (PFE) of Juniper Networks Junos OS on MX Series with SPC3 allows an unauthenticated, network-based attacker to cause a Denial-of-Service (DoS).
+
+
+
+On MX Series with SPC3 line-card and source NAT configuration, when a specific malformed IPv6 packet is received, it is not dropped but instead a session is created and NAT resources are allocated. Continued receipt of such packets will eventually lead to session or resource exhaustion, which will impact all traffic through the device. To recover the device needs to be rebooted.
+To monitor session usage, use the following:
+
+show services sessions summary
+
+To monitor source NAT resource usage, use the following: 
+
+show services nat pool
+
+This issue affects Junos OS on MX Series with SPC3:
+
+  *  All versions before 23.2R2-S4;
+  *  23.4 versions before 23.4R2-S5;
+  *  24.2 versions before 24.2R2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-102086 — Junos OS: SRX Series: Multiple DNS queries processed by SecIntel and DGA in the same session cause a flowd crash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102086</link>
+<guid isPermaLink="false">CVE-2026-102086</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;A NULL Pointer Dereference vulnerability in the DNS plugin of Juniper Networks Junos OS on SRX Series allows an unauthenticated, network-based attacker to cause a complete Denial-of-Service (DoS).
+
+
+
+When multiple DNS queries are received in a single flow session, where one query matches a Security Intelligence (SecIntel) feed and another query is sent for DNS Domain Generation Algorithm (DGA) analysis, an error in processing logging of these asynchronous tasks can lead to an FPC crash. The exact timing conditions are outside an attacker's direct control.
+
+This issue affects Junos OS on SRX Series:
+
+
+  *  All versions before 23.2R2-S7.7;
+  *  from 23.4 before 23.4R2-S8.13;
+  *  from 24.2 before 24.2R2-S5.5;
+  *  from 24.4 before 24.4R2-S4;
+  *  from 25.2 before 25.2R2-S1;
+  *  from 25.4 before 25.4R1-S2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-102045 — Junos OS Evolved: An crafted LACP frame causes lacpd to crash when LACP is enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102045</link>
+<guid isPermaLink="false">CVE-2026-102045</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Junos OS&lt;/p&gt;&lt;p&gt;An Out-of-bounds Write Out-of-bounds Write vulnerability in lacpd of Juniper Networks Junos OS Evolved allows a Layer-2-adjacent attacker to cause a denial of service via a crafted frame received on an LACP-enabled aggregated-Ethernet member port.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

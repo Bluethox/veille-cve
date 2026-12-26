@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Zoom</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/zoom.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Zoom</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.1] CVE-2026-108187 — Origin Validation Error in Zoom Workplace for Windows may allow an unauthenticated user to conduct an escalation of privilege via network access.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108187</link>
+<guid isPermaLink="false">CVE-2026-108187</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;Origin Validation Error in Zoom Workplace for Windows may allow an unauthenticated user to conduct an escalation of privilege via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-108186 — Improper Input Validation in Zoom Workplace for Windows may allow an unauthenticated user to conduct an escalation of privilege via network access.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108186</link>
+<guid isPermaLink="false">CVE-2026-108186</guid>
+<pubDate>Tue, 10 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;Improper Input Validation in Zoom Workplace for Windows may allow an unauthenticated user to conduct an escalation of privilege via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-53418 — Improper Authorization in Handler for Custom URL Scheme in Zoom Workplace for Android before version 7.2.1 may allow an unauthenticated user to conduct an es…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53418</link>
+<guid isPermaLink="false">CVE-2026-53418</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Zoom&lt;/p&gt;&lt;p&gt;Improper Authorization in Handler for Custom URL Scheme in Zoom Workplace for Android before version 7.2.1 may allow an unauthenticated user to conduct an escalation of privilege via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-53420 — Buffer overflow in a Zoom Phone feature of Zoom Workplace Clients may allow an unauthenticated user to conduct a escalation of privilege via network access.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53420</link>
+<guid isPermaLink="false">CVE-2026-53420</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;Buffer overflow in a Zoom Phone feature of Zoom Workplace Clients may allow an unauthenticated user to conduct a escalation of privilege via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-53412 — Zoom Workplace VDI Plugin for Windows - Improper Input Validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53412</link>
+<guid isPermaLink="false">CVE-2026-53412</guid>
+<pubDate>Fri, 17 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;Improper Input Validation in Zoom Desktop Client for Windows, Zoom VDI Client for Windows, and Zoom Meeting SDK for Windows may allow an unauthenticated user to conduct an account takeover via network access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-53411 — Zoom Workplace VDI Plugin for Windows - Improper Input Validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53411</link>
+<guid isPermaLink="false">CVE-2026-53411</guid>
+<pubDate>Fri, 17 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;A time-of-check to time-of-use (TOCTOU) race condition in the installation and uninstallation process of certain Zoom Clients for Windows could allow an authenticated local user to escalate privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-53410 — Zoom Clients for Windows - Race Condition</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53410</link>
+<guid isPermaLink="false">CVE-2026-53410</guid>
+<pubDate>Thu, 16 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;A time-of-check to time-of-use (TOCTOU) race condition in the installation and uninstallation process of certain Zoom Clients for Windows could allow an authenticated local user to escalate privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-53409 — Improper Privilege Management in Zoom Rooms for Windows before version 7.1.0 may allow an authenticated user to conduct an escalation of privilege via local…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53409</link>
+<guid isPermaLink="false">CVE-2026-53409</guid>
+<pubDate>Thu, 16 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Zoom&lt;/p&gt;&lt;p&gt;Improper Privilege Management in Zoom Rooms for Windows before version 7.1.0 may allow an authenticated user to conduct an escalation of privilege via local access.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

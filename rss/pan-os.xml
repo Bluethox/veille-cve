@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — PAN-OS</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/pan-os.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant PAN-OS</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:23 +0000</lastBuildDate>
+<item>
+<title>[CVSS 6.1] CVE-2026-0343 — PAN-OS: Authenticated Remote Code Execution (RCE)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0343</link>
+<guid isPermaLink="false">CVE-2026-0343</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A remote code execution (RCE) vulnerability in the Palo Alto Networks PAN-OS® software enables an authenticated administrator with network access to execute arbitrary code with root privileges.
+
+The security risk posed by this issue is minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1 .
+
+
+
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+
+
+Cloud NGFW and Prisma® Access are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.3] CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0342</link>
+<guid isPermaLink="false">CVE-2026-0342</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.
+
+
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+
+
+The security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.
+
+
+
+Cloud NGFW is not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.7] CVE-2026-0326 — PAN-OS: Buffer Overflow Vulnerability in Protocol and Service Processing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0326</link>
+<guid isPermaLink="false">CVE-2026-0326</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A buffer overflow vulnerability in Palo Alto Networks PAN-OS software enables an unauthenticated attacker to disrupt service processing by causing a service process crash or memory corruption.
+
+
+
+Panorama and Prisma® Access are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.7] CVE-2026-0328 — PAN-OS: User Impersonation through GlobalProtect Portal</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0328</link>
+<guid isPermaLink="false">CVE-2026-0328</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;Authentication bypass vulnerabilities in the GlobalProtect™ portal and gateway of Palo Alto Networks PAN-OS® software enables an unauthenticated user to bypass security restrictions and establish an unauthorized VPN connection. 
+
+
+
+Panorama, Cloud NGFW, and Prisma® Access are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.3] CVE-2026-0325 — PAN-OS: GlobalProtect Authorization Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0325</link>
+<guid isPermaLink="false">CVE-2026-0325</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An authorization bypass vulnerability in the GlobalProtect gateway of Palo Alto Networks PAN-OS® software enables an authenticated attacker with valid GlobalProtect credentials to bypass IP address restrictions and circumvent network access controls that rely on source IP filtering.
+
+Cloud NGFW is not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-0331 — PAN-OS: Sensitive Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0331</link>
+<guid isPermaLink="false">CVE-2026-0331</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An information disclosure vulnerability in Palo Alto Networks PAN-OS® software enables an unauthenticated remote attacker with network access  to obtain sensitive firewall and session information by sending traffic to or through a dataplane interface.
+
+
+
+Panorama is not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-0327 — PAN-OS: Privilege Escalation Vulnerability in GlobalProtect</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0327</link>
+<guid isPermaLink="false">CVE-2026-0327</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A privilege escalation vulnerability in the GlobalProtect gateway of Palo Alto Networks PAN-OS® software enables an authenticated, lower-privileged user to obtain the privileges and configuration of a higher-privileged user.
+
+
+
+Cloud NGFW and Panorama are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-0330 — PAN-OS: Authenticated Remote Code Execution (RCE) in Panorama</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0330</link>
+<guid isPermaLink="false">CVE-2026-0330</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A remote code execution (RCE) vulnerability in Palo Alto Networks PAN-OS® software on Panorama enables an authenticated administrator with network access to execute arbitrary code with root privileges.
+
+
+
+The security risk posed by this issue is significantly minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 .
+
+
+
+Cloud NGFW, Prisma® Access, and standalone PAN-OS firewalls are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2026-0329 — PAN-OS: Buffer Overflow Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0329</link>
+<guid isPermaLink="false">CVE-2026-0329</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A buffer overflow vulnerability in Palo Alto Networks PAN-OS® software enables an unauthenticated attacker with network access to cause a denial of service (DoS) condition by sending specially crafted network traffic to or through a dataplane interface.
+
+
+
+Cloud NGFW and Panorama are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.2] CVE-2026-109618 — PHP Memory Corruption Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109618</link>
+<guid isPermaLink="false">CVE-2026-109618</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS, Check Point (Quantum, Gaia), PHP&lt;/p&gt;&lt;p&gt;PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.2] CVE-2026-109619 — PHP Stale Internal Request-State Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109619</link>
+<guid isPermaLink="false">CVE-2026-109619</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS, Check Point (Quantum, Gaia), PHP&lt;/p&gt;&lt;p&gt;PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it has been freed. Subsequent requests may read or branch on this stale state before it is fully initialized. Multiple strategies can trigger this condition and produce remote code execution (RCE).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-0319 — PAN-OS: Improper Input Handling Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0319</link>
+<guid isPermaLink="false">CVE-2026-0319</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An improper input handling vulnerability in the GlobalProtect™ gateway of Palo Alto Networks PAN-OS software enables an authenticated user to establish a GlobalProtect session using the identity of another user. 
+
+Cloud NGFW and Panorama are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2026-0318 — PAN-OS: Denial of Service (DoS) on Panorama</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0318</link>
+<guid isPermaLink="false">CVE-2026-0318</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A stack-based buffer overflow vulnerability in the log processing functionality of Palo Alto Networks PAN-OS® software on Panorama enables an attacker to cause a denial of service (DoS) condition. Repeated attempts to trigger this condition result in the Panorama entering maintenance mode.
+
+Cloud NGFW, Prisma® Access, and standalone PAN-OS firewalls are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-0321 — PAN-OS: Denial of Service (DoS) Vulnerabilities in Network Services</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0321</link>
+<guid isPermaLink="false">CVE-2026-0321</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;Denial of service vulnerabilities in Palo Alto Networks PAN-OS® software allow an unauthenticated attacker with network access to cause a denial of service (DoS) condition by sending specially crafted network traffic to or through a dataplane interface. Repeated attempts to trigger this condition result in the firewall entering maintenance mode.
+
+
+
+Cloud NGFW and Panorama are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.2] CVE-2026-0317 — PAN-OS: Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0317</link>
+<guid isPermaLink="false">CVE-2026-0317</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A denial of service vulnerability in Palo Alto Networks PAN-OS software enables an authenticated user with a read-only administrator role to cause a denial of service (DoS) condition by sending a specially crafted API request.
+
+The security risk posed by this issue is significantly minimized by restricting access to the management web interface to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 .
+
+Cloud NGFW, Panorama, and Prisma® Access are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-0320 — PAN-OS: Authenticated Admin Command Injection Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0320</link>
+<guid isPermaLink="false">CVE-2026-0320</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A command injection vulnerability in Palo Alto Networks PAN-OS® software enables an authenticated administrator to bypass system restrictions and run arbitrary commands as a root user. To be able to exploit this issue, the user must have access to the PAN-OS management interface.
+
+
+
+
+The security risk posed by this issue is significantly minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 .
+
+
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+
+
+Cloud NGFW and Prisma® Access are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.1] CVE-2026-0316 — PAN-OS: Stored Cross-Site Scripting (XSS) Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0316</link>
+<guid isPermaLink="false">CVE-2026-0316</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A stored cross-site scripting (XSS) vulnerability in Palo Alto Networks PAN-OS® software enables a malicious authenticated administrator to store or execute a JavaScript payload using the web interface.
+
+
+
+The security risk posed by this issue is minimized when the management interface is restricted to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 . 
+
+
+
+
+This issue is applicable to PAN-OS® software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+
+
+Cloud NGFW and Prisma® Access are not affected by these vulnerabilities.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.6] CVE-2026-0322 — Palo Alto Networks PAN-OS Code Injection Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0322</link>
+<guid isPermaLink="false">CVE-2026-0322</guid>
+<pubDate>Wed, 14 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A remote code execution (RCE) vulnerability in the management interface of Palo Alto Networks PAN-OS® software enables an authenticated attacker with network access to execute arbitrary code with root privileges on the firewall.
+
+
+
+The security risk posed by this issue is minimized by restricting access to the management interface to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 .
+
+
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+
+
+Cloud NGFW and Prisma® Access are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-0310 — PAN-OS: Buffer Overflow Vulnerability via XML Processing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0310</link>
+<guid isPermaLink="false">CVE-2026-0310</guid>
+<pubDate>Thu, 10 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A buffer overflow vulnerability in the XML processing functionality of Palo Alto Networks PAN-OS® software enables an unauthenticated attacker with network access to the management web or dataplane interface to cause a denial of service (DoS) condition on VM-Series firewalls or execute arbitrary code with root privileges on the PA-Series firewalls.
+
+The security risk posed by this issue is minimized when the management interface is restricted to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 . 
+
+Panorama is impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.1] CVE-2026-0308 — PAN-OS: Stored Cross-Site Scripting (XSS) Vulnerability in the Web Interface</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0308</link>
+<guid isPermaLink="false">CVE-2026-0308</guid>
+<pubDate>Thu, 10 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A stored cross-site scripting (XSS) vulnerability in Palo Alto Networks PAN-OS® software enables a malicious authenticated administrator to store or execute a JavaScript payload using the web interface. 
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). 
+
+Cloud NGFW and Prisma® Access are not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.0] CVE-2026-0309 — PAN-OS: Authenticated Command Injection in CLI with Luna HSM Configuration</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0309</link>
+<guid isPermaLink="false">CVE-2026-0309</guid>
+<pubDate>Thu, 10 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A command injection vulnerability in Palo Alto Networks PAN-OS® software enables an authenticated administrator to bypass system restrictions and run arbitrary commands as a root user. To be able to exploit this issue, the user must have access to the PAN-OS CLI and the device must be configured with a Luna Hardware Security Module (HSM). 
+
+The security risk posed by this issue is significantly minimized when CLI access is restricted to a limited group of administrators.
+
+Panorama, Cloud NGFW, and Prisma® Access are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.7] CVE-2026-0301 — PAN-OS: Information Disclosure Vulnerability in URL Filtering</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0301</link>
+<guid isPermaLink="false">CVE-2026-0301</guid>
+<pubDate>Thu, 13 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An information disclosure vulnerability in the URL Filtering feature of Palo Alto Networks PAN-OS® software enables an unauthenticated user with network access to obtain sensitive information.
+
+Panorama is not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-0286 — PAN-OS: Authenticated Command Injection in CLI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0286</link>
+<guid isPermaLink="false">CVE-2026-0286</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A command injection vulnerability in the management plane of Palo Alto Networks PAN-OS® software enables an authenticated administrator to execute arbitrary OS commands as root.
+
+
+
+The security risk posed by this issue is significantly minimized when CLI access is restricted to a limited group of administrators.
+
+
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+
+
+Cloud NGFW and Prisma Access®  are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-0285 — PAN-OS: Server-Side Request Forgery Vulnerability in Management Web Interface</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0285</link>
+<guid isPermaLink="false">CVE-2026-0285</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A server-side request forgery (SSRF) vulnerability in Palo Alto Networks PAN-OS software enables an authenticated administrator with network access to the management web interface to make unauthorized requests from the firewall to internal services.
+
+
+
+The security risk posed by this issue is minimized when the management interface is restricted to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 . 
+
+Panorama, Cloud NGFW, and Prisma® Access are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.3] CVE-2026-0279 — PAN-OS: Multiple Cross-Site Scripting (XSS) Vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0279</link>
+<guid isPermaLink="false">CVE-2026-0279</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;Multiple cross site scripting vulnerabilities in the User-ID™ Authentication Portal (aka Captive Portal) service, GlobalProtect™ gateway/portal features and Clientless VPN of Palo Alto Networks PAN-OS® software enables a malicious unauthenticated user to store or execute malicious JavaScript payload.
+
+
+The security risk posed by this issue is minimized when the management interface and access to the User-ID™ Authentication Portal is restricted to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 .
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+Cloud NGFW is not affected by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-0281 — PAN-OS: Information Disclosure Vulnerability in Management Web Interface</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0281</link>
+<guid isPermaLink="false">CVE-2026-0281</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An information disclosure vulnerability in Palo Alto Networks PAN-OS® software enables an unauthenticated attacker with network access to the management web interface to obtain web session tokens. This requires a legitimate user to first click on a malicious link provided by the attacker.
+
+The security risk posed by this issue is minimized by restricting access to the management web interface to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 .
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+Cloud NGFW and Prisma® Access are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.7] CVE-2026-0280 — PAN-OS: IPv6 Firewall Policy Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0280</link>
+<guid isPermaLink="false">CVE-2026-0280</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An IPv6 packet processing vulnerability in the dataplane of Palo Alto Networks PAN-OS® software enables an unauthenticated attacker to bypass firewall security policy enforcement, allowing network traffic that should be blocked to reach protected services.
+
+Cloud NGFW and Panorama are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-0284 — PAN-OS: XML Injection Vulnerability in Large Scale VPN (LSVPN)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0284</link>
+<guid isPermaLink="false">CVE-2026-0284</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An XML injection vulnerability in the Large Scale VPN (LSVPN) functionality of Palo Alto Networks PAN-OS® software enables an unauthenticated attacker with network access to inject malicious XML content, potentially leading to information disclosure or corruption of internal LSVPN satellite data.
+
+Panorama, Cloud NGFW, and Prisma® Access are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.5] CVE-2026-0283 — PAN-OS: Authentication Bypass Vulnerability in Large Scale VPN (LSVPN)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0283</link>
+<guid isPermaLink="false">CVE-2026-0283</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;An authentication bypass vulnerability in Large Scale VPN ( LSVPN) functionality of Palo Alto Networks PAN-OS software allows an attacker with network access to bypass security restrictions and establish an unauthorized site-to-site VPN connection.
+
+Panorama, Cloud NGFW, and Prisma® Access are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-0287 — PAN-OS: Denial of Service Vulnerabilities in Network Traffic Processing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0287</link>
+<guid isPermaLink="false">CVE-2026-0287</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;Multiple denial of service vulnerabilities in Palo Alto Networks PAN-OS® software allow an unauthenticated attacker with network access to cause a denial of service (DoS) condition by sending specially crafted network traffic to or through a dataplane interface. Repeated attempts to trigger this condition result in the firewall entering maintenance mode.
+
+Panorama is not impacted by these vulnerabilities.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.7] CVE-2026-0282 — PAN-OS: File Deletion Vulnerability in Management Web Interface</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0282</link>
+<guid isPermaLink="false">CVE-2026-0282</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;A file deletion vulnerability in Palo Alto Networks PAN-OS® software enables an unauthenticated attacker with network access to the management web interface to delete files from a temporary directory.
+
+The security risk posed by this issue is minimized by restricting access to the management web interface to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://live.paloaltonetworks.com/t5/community-blogs/tips-amp-tricks-how-to-secure-the-management-access-of-your-palo/ba-p/464431 .
+
+This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).
+
+Cloud NGFW and Prisma® Access are not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-0288 — PAN-OS: Buffer Overflow Vulnerabilities in User-ID Terminal Server Agent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-0288</link>
+<guid isPermaLink="false">CVE-2026-0288</guid>
+<pubDate>Wed, 08 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS&lt;/p&gt;&lt;p&gt;Multiple buffer overflow vulnerabilities in the User-ID Terminal Server Agent (TSA) component of Palo Alto Networks PAN-OS software allow an unauthenticated attacker with network access to cause a denial of service (DoS) condition or potentially execute arbitrary code by sending specially crafted network traffic.
+
+The security risk posed by this issue is minimized when the User-ID Terminal Server Agent connectivity is restricted to only trusted internal IP addresses according to our recommended  best practice deployment guidelines https://docs.paloaltonetworks.com/ngfw/help/10-2/user-identification/device-user-identification-terminal-services-agents#:~:text=To%20minimize%20security%20risk%2C%20restrict%20TS%20Agent%20connectivity%20to%20trusted%20internal%20IP%20addresses%20only. .
+
+Panorama is not impacted by this vulnerability.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

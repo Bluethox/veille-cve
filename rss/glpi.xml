@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — GLPI</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/glpi.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant GLPI</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.3] CVE-2026-50537 — Injection de script (XSS) dans le plugin Fields pour GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50537</link>
+<guid isPermaLink="false">CVE-2026-50537</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin Fields pour GLPI enregistre les libellés des blocs de champs personnalisés et les affiche sans neutralisation suffisante dans l'onglet Traduction. Un utilisateur authentifié autorisé à configurer ces champs peut injecter du code JavaScript malveillant. Ce code s'exécute lors de la consultation de la vue administrative de traduction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI Fields vers la version 1.24.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-50533 — Injection de script (XSS) dans le plugin TreeView pour GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50533</link>
+<guid isPermaLink="false">CVE-2026-50533</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin TreeView pour GLPI restitue les libellés de nœuds d'inventaire et de localisation sans échappement HTML. Un utilisateur authentifié disposant des privilèges d'édition sur ces noms peut enregistrer du code JavaScript arbitraire. Le script s'exécute dans le navigateur de tout utilisateur visualisant l'arborescence concernée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI TreeView vers la version 1.20.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.9] CVE-2026-52728 — Injection de code PHP dans le plugin GenericObject pour GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-52728</link>
+<guid isPermaLink="false">CVE-2026-52728</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte le plugin GenericObject pour GLPI, utilisé pour créer et gérer des types d'actifs personnalisés. Lors du renommage d'un type personnalisé, son nom est inséré dans le code PHP de localisation généré sans traitement approprié.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GenericObject vers la version 2.14.15.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-50535 — Injection de code indirecte (XSS stocké) dans le plugin GLPI Orders Management</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50535</link>
+<guid isPermaLink="false">CVE-2026-50535</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin Order pour GLPI permet la gestion des commandes au sein de la solution. Dans les versions 2.12.7 et antérieures, le champ du formulaire de livraison stocké est restitué sans échappement HTML. Cela permet l'enregistrement et l'exécution de code malveillant lors de la consultation des détails de livraison.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin Orders Management vers la version 2.12.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-48730 — Injection de code indirecte (XSS) dans le plugin GLPI Inventory</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48730</link>
+<guid isPermaLink="false">CVE-2026-48730</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin GLPI Inventory gère la découverte réseau, l'inventaire, le déploiement logiciel et la collecte de données pour les agents GLPI. Dans les versions 1.6.7 et antérieures, le composant réémet sans échappement un paramètre reçu lors d'une requête AJAX. Une requête spécialement conçue provoque ainsi l'exécution de scripts arbitraires dans le navigateur du destinataire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI Inventory vers la version 1.6.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-46422 — Injection de code indirecte (XSS stocké) dans le plugin GLPI Formcreator</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-46422</link>
+<guid isPermaLink="false">CVE-2026-46422</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin GLPI Formcreator facilite la création de formulaires et de tickets personnalisés. Dans les versions 2.9.0 jusqu'à la version 2.13.11 exclue, les métadonnées de formulaire stockées sont transmises via le JSON de l'assistant de la page d'accueil sans échappement sécurisé. Un utilisateur habilité à modifier ces métadonnées peut y insérer du code JavaScript arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin Formcreator vers la version 2.13.11.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-50531 — Élévation de privilèges dans le plugin Escalade pour GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50531</link>
+<guid isPermaLink="false">CVE-2026-50531</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin Escalade pour GLPI n'applique pas de contrôles de permissions suffisants dans son gestionnaire de clonage et de liaison de tickets. Cette absence d'autorisation affecte à la fois les relations entre tickets et l'assignation des acteurs. Un utilisateur connecté disposant d'un accès restreint peut ainsi effectuer ces actions sans détenir les privilèges nécessaires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI Escalade vers la version 2.9.20 ou la version 2.10.4 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-61796 — Injection de code indirecte (XSS stocké) dans le plugin GLPI Oauthimap</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61796</link>
+<guid isPermaLink="false">CVE-2026-61796</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin GLPI Oauthimap restitue le champ d'adresse e-mail d'autorisation OAuth stocké sans appliquer d'échappement HTML adéquat dans les versions 1.5.0 à 1.5.2. Le champ vulnérable se situe sur le formulaire d'autorisation. Cette absence d'assainissement permet l'exécution de code malveillant côté client.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le plugin GLPI Oauthimap vers la version 1.5.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-157264 — Défaut d'autorisation dans le plugin GLPI DataInjection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157264</link>
+<guid isPermaLink="false">CVE-2026-157264</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Le plugin DataInjection pour GLPI présente une absence de contrôle d'autorisation dans front/clientinjection.form.php. Le système ignore la vérification des droits lors de l'utilisation de certains paramètres POST.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-152619 — Réinitialisation non autorisée des règles et CSRF dans GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152619</link>
+<guid isPermaLink="false">CVE-2026-152619</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contrôle d'accès et d'absence de protection CSRF affecte le fichier front/rule.common.php de GLPI. L'action de réinitialisation ne vérifie que les droits de lecture sur une collection de règles et accepte des requêtes HTTP GET sans jeton anti-CSRF. Cela entraîne la suppression de toutes les règles personnalisées de la collection et la restauration des règles par défaut.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GLPI vers la version 11.0.15 ou consulter l'avis de l'éditeur pour les versions plus récentes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-133468 — Contournement d'authentification par variable serveur dans GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133468</link>
+<guid isPermaLink="false">CVE-2026-133468</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Lorsque GLPI est configuré pour authentifier les utilisateurs directement à l'aide de variables fournies par le serveur Web, l'application peut s'appuyer sur une variable de serveur non sécurisée. Un attaquant peut exploiter cela en envoyant une requête manuellement forgée pour contourner le système d'authentification.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GLPI vers la version 11.0.12 ou 12.0.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-150131 — GLPI 11.0.0 through 11.0.14 and 12.0.0 through 12.0.3 Missing Authorization via delegation_users_id</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150131</link>
+<guid isPermaLink="false">CVE-2026-150131</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI 11.0.0 through 11.0.14 and 12.0.0 through 12.0.3 contains a missing authorization vulnerability in the form destination 'Supervisor of the user who filled the form' actor strategy. Authenticated Self-Service users can post an arbitrary delegation_users_id to SubmitAnswerController to make another user's supervisor the ticket requester or observer, triggering notifications, SLAs and approvals.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-144483 — GLPI 10.0.0 before 11.0.12 Cross-Entity Ticket Modification via Ticket Form Update</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144483</link>
+<guid isPermaLink="false">CVE-2026-144483</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI 10.0.0 before 11.0.12 contains an authorization bypass vulnerability in the update branch of front/ticket.form.php, which checks only the global Ticket::canUpdate() right before updating the ticket whose id is supplied in the POST data, without checking that the current user can access that ticket. Authenticated users whose profile grants the ticket update right, such as a technician limited to one entity, can submit an update request with the id of a ticket in another entity, or of a ticket they are not allowed to see, to modify its fields.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-66023 — GLPI 11.0.0 through 12.0.2 Entity Isolation Bypass via Form Entity Answers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66023</link>
+<guid isPermaLink="false">CVE-2026-66023</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI 11.0.0 through 12.0.2 contains an authorization bypass vulnerability in form destination entity resolution that allows authenticated users with access to a form to create tickets in entities outside their scope. When a form's ticket destination takes its entity from an answer, EntityFieldStrategy returns the entity ID supplied in the Entity item answer and EntityField only checks that the entity exists, without verifying that the submitter has access to it, before the ticket is created under Session::callAsSystem(). Attackers can submit the form with an arbitrary entity ID to place tickets in any entity, triggering that entity's notifications, SLAs and automation rules.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-139990 — GLPI 11.0.0 before 11.0.9 Unauthenticated SQL Injection via planning.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139990</link>
+<guid isPermaLink="false">CVE-2026-139990</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI 11.0.0 before 11.0.9 contains an unauthenticated sql injection vulnerability in the planning availability check via the begin and end parameters. Attackers can send genical and checkavailability parameters to front/planning.php, bypassing authentication, and inject time-based blind SQL to extract database contents.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1646 — De multiples vulnérabilités ont été découvertes dans GLPI.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1646</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1646</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-48728 — GLPI Inventory Plugin : Job enumeration and status manipulation on Deploy, Collect, and ESX agent API endpoints</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48728</link>
+<guid isPermaLink="false">CVE-2026-48728</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;The GLPI Inventory Plugin handles network discovery, inventory, software deployment, and data collection for GLPI agents. Prior to 1.6.8, the /b/deploy, /b/collect, and /b/esx agent API endpoints do not authenticate requests before processing Deploy, Collect, and ESX task operations. An unauthenticated remote attacker can enumerate jobs and manipulate their status through these endpoints, disclosing job information and interfering with task processing. This issue is fixed in version 1.6.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1548 — Une vulnérabilité a été découverte dans GLPI.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1548</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1548</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans GLPI. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-57151 — GLPI: 2FA deactivation of users with higher privileges</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57151</link>
+<guid isPermaLink="false">CVE-2026-57151</guid>
+<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 11.0.0 until 11.0.10 and 12.0.1, an authenticated technician can modify the two-factor authentication security of a user with higher privileges because the affected operations do not enforce all required authorization checks for the target user. This allows the technician to disable or take control of the higher-privileged user's two-factor authentication protection. This issue is fixed in versions 11.0.10 and 12.0.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-57150 — GLPI: Authenticated Massive Action Authorization Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57150</link>
+<guid isPermaLink="false">CVE-2026-57150</guid>
+<pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. Prior to 10.0.28, 11.0.10, and 12.0.1, authenticated users can craft a URL that invokes massive actions without all required object- and action-specific authorization checks. The bypass permits operations outside the user's granted rights, including unauthorized plugin activation, deactivation, and uninstallation for plugins already present on the filesystem and other state-changing maintenance actions. This issue is fixed in versions 10.0.28, 11.0.10, and 12.0.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-128078 — GLPI: Unexpected access to followups/tasks/solutions generated from templates</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128078</link>
+<guid isPermaLink="false">CVE-2026-128078</guid>
+<pubDate>Fri, 13 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 9.5.0 until 10.0.27 and 11.0.9, authenticated users could access ITIL followups, tasks, or solutions generated from templates without a read-permission check on the parent ticket, problem, or change. Depending on the template configuration, this could reveal information from parent items the user could not otherwise read. This issue is fixed in versions 10.0.27 and 11.0.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-53631 — GLPI: Unauthorized visibility expansion of knowbase items, reminders and RSS feeds</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53631</link>
+<guid isPermaLink="false">CVE-2026-53631</guid>
+<pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 0.83 until 10.0.27 and from 11.0.0 until 11.0.9, any authenticated user could submit a crafted request to change the visibility of knowledge base items, reminders, or RSS feeds and then access content that should remain restricted. This issue is fixed in versions 10.0.27 and 11.0.9.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-121559 — GLPI 10.0.0 before 10.0.28 and 11.0.0 before 11.0.10 Privilege Escalation via User Cloning</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121559</link>
+<guid isPermaLink="false">CVE-2026-121559</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI 10.0.0 before 10.0.28 and 11.0.0 before 11.0.10 contains a privilege escalation vulnerability that allows authenticated users to obtain elevated profiles by cloning accounts. A user with the Technician profile can clone a Super-Admin account with a new login and password, since User::getCloneRelations() copies every Profile_User and Group_User assignment without permission checks, yielding an attacker-controlled Super-Admin account.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1444 — De multiples vulnérabilités ont été découvertes dans GLPI.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1444</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1444</guid>
+<pubDate>Tue, 03 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1389 — De multiples vulnérabilités ont été découvertes dans GLPI.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1389</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1389</guid>
+<pubDate>Tue, 27 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans GLPI. Certaines d'entre elles permettent à un attaquant de provoquer une atteinte à l'intégrité des données, une injection SQL (SQLi) et une injection de code indirecte à distance (XSS).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-108726 — GLPI through 12.0.0 Missing Authorization via ajax/map.php</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108726</link>
+<guid isPermaLink="false">CVE-2026-108726</guid>
+<pubDate>Sun, 11 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI through 12.0.0 contains a missing authorization vulnerability in ajax/map.php that allows authenticated low-privileged users to search itemtypes they cannot view by omitting the canView() check. Attackers can submit crafted itemtype and search criteria for types like Contact, Supplier, Contract and Budget to obtain match counts, titles and coordinates within their entities.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1269 — De multiples vulnérabilités ont été découvertes dans GLPI.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1269</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1269</guid>
+<pubDate>Wed, 07 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans GLPI. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données, une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-48482 — GLPI: RCE via Form import</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48482</link>
+<guid isPermaLink="false">CVE-2026-48482</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 11.0.0 until 11.0.8, a form administrator can use Form import with a crafted illustration or scene identifier that traverses outside the intended custom-asset directory. The imported file can be written to an executable server location, allowing a malicious script to be invoked remotely. This issue is fixed in version 11.0.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-53626 — GLPI: Arbitrary Document Read via Form Context Authorization Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53626</link>
+<guid isPermaLink="false">CVE-2026-53626</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 11.0.5 until 11.0.8, under certain conditions, permission logic can grant access to a document without confirming that the document is linked to the targeted item. A user can use an unrelated item that the user is permitted to view to read a document linked to an inaccessible item. This issue is fixed in version 11.0.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2026-49469 — GLPI: LDAP filter injection in user import feature</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-49469</link>
+<guid isPermaLink="false">CVE-2026-49469</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 0.70 until 10.0.26 and 11.0.8, an authenticated hotliner or technician can submit crafted criteria through the user import feature to bypass the configured default LDAP filter. This allows access to LDAP objects that the default filter was intended to exclude. This issue is fixed in versions 11.0.8 and 10.0.26.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-49470 — GLPI: Missing Rate Limiting on Login and TOTP Verification — Account Takeover via Brute Force</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-49470</link>
+<guid isPermaLink="false">CVE-2026-49470</guid>
+<pubDate>Fri, 25 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 11.0.0 until 11.0.8, the time-based one-time password verification endpoint does not limit failed submissions per user. An attacker who has obtained a user's primary authentication credentials can repeatedly submit TOTP values against the MFA verification flow, making brute-force compromise of the second factor and subsequent account takeover possible. This issue is fixed in version 11.0.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-53610 — GLPI: Reflected XSS in dashboards</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53610</link>
+<guid isPermaLink="false">CVE-2026-53610</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 11.0.0 until 11.0.8, an attacker can craft a URL for a dashboard that reflects attacker-controlled markup without sufficient output encoding. A user who opens the crafted URL triggers reflected cross-site scripting in the dashboard. This issue is fixed in version 11.0.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-57152 — GLPI: Unallowed notifications sending</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57152</link>
+<guid isPermaLink="false">CVE-2026-57152</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 0.85 until 10.0.26 and from 11.0.0 until 11.0.8, under certain conditions, GLPI permission logic could grant a user access to a document without confirming that the document was linked to the targeted item. This could expose the file to a user who should not be able to view it. This issue is fixed in versions 10.0.26 and 11.0.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-52848 — GLPI: MFA bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-52848</link>
+<guid isPermaLink="false">CVE-2026-52848</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 11.0.0 until 11.0.8, during the login phase, an unauthenticated user could use a crafted URL to skip one-time-password verification, defeating two-factor authentication. This issue is fixed in version 11.0.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-55214 — GLPI: Stored XSS in suppliers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55214</link>
+<guid isPermaLink="false">CVE-2026-55214</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 11.0.6 until 11.0.8, an authenticated technician can store active markup in supplier website fields. Any user who opens the affected item's suppliers list triggers the stored cross-site scripting payload. This issue is fixed in version 11.0.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-53625 — GLPI: Privilege Escalation via authtype API manipulation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53625</link>
+<guid isPermaLink="false">CVE-2026-53625</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 0.70 until 10.0.26 and 11.0.8, a technician can manipulate the authtype value through the API to change another user's authentication method. Under configurations using the legacy API REST interface or SSO logins, this can change a super-administrator's authentication method and enable account takeover. This issue is fixed in versions 11.0.8 and 10.0.26.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-47678 — GLPI: Blind Time based SQLI in dropdowns</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47678</link>
+<guid isPermaLink="false">CVE-2026-47678</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 9.4.0 until 10.0.26 and 11.0.8, any authenticated user can submit crafted values to the dropdown values fetching endpoint that are incorporated into a database query. This permits SQL injection through the dropdown endpoint. This issue is fixed in versions 11.0.8 and 10.0.26.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-53629 — GLPI: SQL injection in history tab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53629</link>
+<guid isPermaLink="false">CVE-2026-53629</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 9.4.0 until 10.0.26 and 11.0.8, an attacker with the READ right on logs can craft a URL for the history tab that injects attacker-controlled values into a database query. This permits SQL injection through the history tab endpoint. This issue is fixed in versions 11.0.8 and 10.0.26.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-47679 — GLPI: arbitrary file deletion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47679</link>
+<guid isPermaLink="false">CVE-2026-47679</guid>
+<pubDate>Mon, 27 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 10.0.0 until 10.0.26 and 11.0.8, any logged-in GLPI user can exploit insufficient path validation in the profile-picture update flow to request deletion of an attacker-selected file hosted by the server. This issue is fixed in versions 11.0.8 and 10.0.26.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-55217 — GLPI: Unallowed modfication of knowbase items comments and translations</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-55217</link>
+<guid isPermaLink="false">CVE-2026-55217</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 0.85 until 10.0.26 and 11.0.8, a low-privileged authenticated user can create, update, or delete knowledge base comments and translations without the required authorization for the affected content. This issue is fixed in versions 11.0.8 and 10.0.26.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-53627 — GLPI: Unexpected access to update operations through the API</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53627</link>
+<guid isPermaLink="false">CVE-2026-53627</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 11.0.0 until 11.0.8, a low-privileged authenticated user can use the new API (v2) to perform update operations that the same user is normally forbidden to perform through the user interface. The API update flow does not consistently enforce the applicable authorization checks. This issue is fixed in version 11.0.8.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-53628 — GLPI: Unallowed authentication method update by administrator</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53628</link>
+<guid isPermaLink="false">CVE-2026-53628</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 0.84 until 10.0.26 and 11.0.8, an administrator holding the Update auth and sync or Update auth, sync and 2FA right can change the authentication method and disable two-factor authentication for user accounts outside the administrator's entity scope. The affected user-account administration flow did not consistently enforce the target user's entity-scoped update permission. This issue is fixed in versions 11.0.8 and 10.0.26.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-45801 — GLPI: Unauthorized Debug Mode Activation via Profile Update (Privilege Escalation)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-45801</link>
+<guid isPermaLink="false">CVE-2026-45801</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;GLPI is a free asset and IT management software package. From 0.72 until 10.0.26 and 11.0.8, an authenticated user without the required permission can enable debug mode. The affected user-setting update does not enforce the privilege boundary intended to restrict debug-mode activation. This issue is fixed in versions 11.0.8 and 10.0.26.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-11321 — GLPI DataInjection Plugin Authenticated SQL Injection via CSV Import</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-11321</link>
+<guid isPermaLink="false">CVE-2026-11321</guid>
+<pubDate>Fri, 10 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;The DataInjection plugin for GLPI 2.15.6 (GLPI 11 builds) concatenates user-supplied CSV field values directly into SQL queries during CSV import, without parameterization or escaping, resulting in authenticated SQL injection. An authenticated user with access to the Data injection feature can embed SQL expressions such as SLEEP() in a mapped field (for example Serial Number) to manipulate the generated query and extract database information via time-based blind injection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-53987 — Tag Plugin for GLPI 11 before 2.14.4 Stored Cross-Site Scripting in Kanban Badge Rendering</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53987</link>
+<guid isPermaLink="false">CVE-2026-53987</guid>
+<pubDate>Thu, 09 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;The Tag plugin for GLPI 11 before 2.14.4 stores the tag name without HTML sanitization and renders it into the Kanban badge markup via PluginTagTag::preKanbanContent() without output escaping, resulting in stored cross-site scripting. An authenticated user with TAG MANAGEMENT create or update rights can set a tag name containing HTML, which then executes in the browser of any user who opens the Kanban view of a ticket, problem, change, or project the tag is attached to.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-13490 — glpi-project glpi Document document.send.php canViewFile authorization</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13490</link>
+<guid isPermaLink="false">CVE-2026-13490</guid>
+<pubDate>Sun, 28 Jun 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;A security vulnerability has been detected in glpi-project glpi 11.0.5/11.0.6/11.0.7. This affects the function Document::canViewFile of the file front/document.send.php of the component Document Handler. Such manipulation of the argument docid leads to authorization bypass. The attack can be executed remotely. This attack is characterized by high complexity. It is indicated that the exploitability is difficult. The vendor was contacted early about this disclosure.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

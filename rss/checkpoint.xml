@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Check Point (Quantum, Gaia)</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/checkpoint.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Check Point (Quantum, Gaia)</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.7] CVE-2026-146477 — Contournement d'authentification dans Check Point Security Management Servers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146477</link>
+<guid isPermaLink="false">CVE-2026-146477</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'authentification a été découverte dans les serveurs Security Management Servers et Multi-Domain Servers de Check Point. Cette faille peut exposer les passerelles d'accès distant (Remote Access Gateways) à des accès non autorisés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-132856 — local privilege escalation in ZoneAlarm Client for Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132856</link>
+<guid isPermaLink="false">CVE-2026-132856</guid>
+<pubDate>Mon, 23 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;A vulnerability was discovered in the ZoneAlarm client for Windows that allows a low-privileged local user to run code with SYSTEM privileges. An attacker must first be able to run code on the target system as a local user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.8] CVE-2026-120490 — Administrator with policy and NAT permissions can bypass Sync network protection on Scalable Platforms</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120490</link>
+<guid isPermaLink="false">CVE-2026-120490</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;On Scalable Platforms, an administrator with permissions to edit and install the Access Control Policy and NAT rules can create a NAT rule that redirects traffic to the Gateway's Sync interface, bypassing the built-in Sync protection. This could allow the administrator to execute operating system commands and write files on the Gateway with superuser privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-107484 — Input Validation Vulnerability in Gaia Portal backend handlers allows privilege escalation by an authenticated user</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107484</link>
+<guid isPermaLink="false">CVE-2026-107484</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;An input and authorization validation vulnerability in Gaia Portal backend handlers could allow an authenticated, non-administrative user to perform privileged operations that should be restricted to administrators.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 7.8] CVE-2026-123039 — Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123039</link>
+<guid isPermaLink="false">CVE-2026-123039</guid>
+<pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.2] CVE-2026-109618 — PHP Memory Corruption Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109618</link>
+<guid isPermaLink="false">CVE-2026-109618</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS, Check Point (Quantum, Gaia), PHP&lt;/p&gt;&lt;p&gt;PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling of the request. Some contexts may not properly account for this scenario and leave request memory in an uninitialized state before performing an allocation. The subsequent request cleanup procedure may read or branch on this memory. Multiple OOM strategies can consistently trigger this condition and lead to remote code execution (RCE).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.2] CVE-2026-109619 — PHP Stale Internal Request-State Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109619</link>
+<guid isPermaLink="false">CVE-2026-109619</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PAN-OS, Check Point (Quantum, Gaia), PHP&lt;/p&gt;&lt;p&gt;PHP has various global state that temporarily points into request memory. In some scenarios, global state may not be correctly reset, or may be repopulated after being reset. The global state may then refer to request memory even after it has been freed. Subsequent requests may read or branch on this stale state before it is fully initialized. Multiple strategies can trigger this condition and produce remote code execution (RCE).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2026-93616 — Check Point Multiple Products Path Traversal Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93616</link>
+<guid isPermaLink="false">CVE-2026-93616</guid>
+<pubDate>Tue, 22 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;A directory traversal and file upload vulnerability allows an unauthenticated attacker to upload and execute arbitrary scripts on Check Point Management Server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-91843 — Stack overflow in login process to the Security Management and Log Servers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91843</link>
+<guid isPermaLink="false">CVE-2026-91843</guid>
+<pubDate>Wed, 16 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;A stack overflow during the unauthenticated login process may allow an attacker to run arbitrary code remotely with root privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-85103 — Heap-based Buffer Overflow in VPN Certificate ASN.1 Decoding</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85103</link>
+<guid isPermaLink="false">CVE-2026-85103</guid>
+<pubDate>Wed, 09 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;A heap-based buffer overflow in VPN certificate ASN.1 decoding may allow an unauthenticated remote attacker to execute arbitrary code on Check Point Quantum Security Management and Quantum Security Gateway systems.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2026-85102 — Check Point Multiple Products Improper Certificate Validation Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85102</link>
+<guid isPermaLink="false">CVE-2026-85102</guid>
+<pubDate>Wed, 09 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;Improper certificate trust validation during VPN negotiation in Check Point Quantum Security Gateway may allow an unauthenticated remote attacker to execute arbitrary code on the Gateway.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-18574 — Authentication Bypass in Check Point Security Management Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18574</link>
+<guid isPermaLink="false">CVE-2026-18574</guid>
+<pubDate>Mon, 03 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;An authentication bypass vulnerability in Check Point Security Management Server and Multi-Domain Security Management Server (MDS) could allow an unauthenticated remote attacker with network access to Management services to execute arbitrary commands on the Security Management Server. Successful exploitation could result in full compromise of the Security Management system. Check Point discovered this issue internally and has no indication of active exploitation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-62145 — Local Privilege Escalation in Gaia Portal</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62145</link>
+<guid isPermaLink="false">CVE-2026-62145</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;A vulnerability in Check Point Gaia Portal allows an authenticated attacker with read-only Gaia Portal privileges to execute commands with root privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-62144 — Management Authentication Bypass and Privilege Escalation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62144</link>
+<guid isPermaLink="false">CVE-2026-62144</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;An authentication bypass vulnerability in Check Point Security Management and Multi-Domain Security Management allows an unauthenticated remote attacker to execute administrative commands on the Management Server. Successful exploitation may also allow command execution on managed Security Gateways. Exploitation requires network access to the Management Server without firewall protection or a configuration that does not restrict Trusted Clients.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.3] CVE-2026-16232 — Check Point SmartConsole Improper Authentication Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16232</link>
+<guid isPermaLink="false">CVE-2026-16232</guid>
+<pubDate>Wed, 22 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Check Point (Quantum, Gaia)&lt;/p&gt;&lt;p&gt;An authentication bypass vulnerability in the Check Point SmartConsole login process allows an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges. Successful exploitation allows the attacker to modify security policies and security configurations. Remote exploitation requires internet access to the Management Server IP address and a configuration that does not restrict Trusted Clients. Check Point is aware that this vulnerability is being exploited and has affected a very small number of customers.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

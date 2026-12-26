@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — VMware vCenter Server</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/vmware-vcenter.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant VMware vCenter Server</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.2] CVE-2026-149567 — Falsification de requête côté serveur (SSRF) dans l'API Gateway de vCenter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149567</link>
+<guid isPermaLink="false">CVE-2026-149567</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contient une vulnérabilité de type Server-Side Request Forgery (SSRF) au niveau de l'API Gateway. Un acteur malveillant disposant d'un accès réseau à vCenter peut atteindre certains services internes sans authentification.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par l'éditeur (passer en version 9.1.2.0100 pour la branche 9.1, ou 8.0 U3n pour la branche 8.0 ; consulter l'avis pour les autres produits affectés).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-149565 — Injection de commande dans VMware vCenter Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149565</link>
+<guid isPermaLink="false">CVE-2026-149565</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contient une vulnérabilité d'injection de commande au niveau du flux de travail SMB. Un acteur malveillant disposant d'un accès en écriture au référentiel de sauvegarde basé sur des fichiers peut altérer les données de sauvegarde pour exécuter des commandes arbitraires sur vCenter.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour en installant la version corrigée (9.1.2.0100 ou 8.0 U3n selon la branche) ou consulter l'avis de l'éditeur pour les autres produits affectés.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-149566 — Injection de commande dans le flux sendmail de VMware vCenter Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149566</link>
+<guid isPermaLink="false">CVE-2026-149566</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contient une vulnérabilité d'injection de commande authentifiée dans le flux de travail sendmail. Un acteur malveillant disposant d'un accès réseau à vCenter et de privilèges administratifs peut exécuter des commandes arbitraires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par l'éditeur (passer en version 9.1.2.0100 pour la branche 9.1, ou 8.0 U3n pour la branche 8.0 ; consulter l'avis pour les autres produits affectés).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-123906 — vCenter vmdir multiple denial-of-service vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123906</link>
+<guid isPermaLink="false">CVE-2026-123906</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains multiple denial-of-service vulnerabilities in the VMware Directory Service. Broadcom has evaluated the severity of these issues to be in the Important severity range with a maximum CVSSv3 base score of 7.5.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Platform 4.x: fixed in KB463501
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Telco Cloud Platform 5.2: fixed in KB463501
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-123904 — vCenter arbitrary file write vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123904</link>
+<guid isPermaLink="false">CVE-2026-123904</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains an arbitrary file write vulnerability while processing certain archives. Broadcom has evaluated the severity of this issue to be in the Important severity range with a maximum CVSSv3 base score of 7.5.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Platform 4.x: fixed in KB463501
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Telco Cloud Platform 5.2: fixed in KB463501
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-123908 — vCenter local privilege-escalation vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123908</link>
+<guid isPermaLink="false">CVE-2026-123908</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains a local privilege escalation vulnerability due to a flaw in a vpxd service script. Broadcom has evaluated the severity of this issue to be in the Important severity range with a maximum CVSSv3 base score of 6.7.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Platform 4.x: fixed in KB463501
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Telco Cloud Platform 5.2: fixed in KB463501
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-123907 — vCenter vmdir multiple denial-of-service vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123907</link>
+<guid isPermaLink="false">CVE-2026-123907</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains multiple denial-of-service vulnerabilities in the VMware Directory Service. Broadcom has evaluated the severity of these issues to be in the Important severity range with a maximum CVSSv3 base score of 7.5.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Platform 4.x: fixed in KB463501
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Telco Cloud Platform 5.2: fixed in KB463501
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.2] CVE-2026-123909 — vCenter vDS security policy enforecement failure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123909</link>
+<guid isPermaLink="false">CVE-2026-123909</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains a vulnerability due to a policy enforcement failure in vDS (vSphere Distributed Switch). Broadcom has evaluated the severity of this issue to be in the Moderate severity range with a maximum CVSSv3 base score of 5.2.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Platform 4.x: fixed in KB463501
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Telco Cloud Platform 5.2: fixed in KB463501
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-123905 — vCenter vmdir multiple denial-of-service vulnerabilities</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123905</link>
+<guid isPermaLink="false">CVE-2026-123905</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains multiple denial-of-service vulnerabilities in the VMware Directory Service. Broadcom has evaluated the severity of these issues to be in the Important severity range with a maximum CVSSv3 base score of 7.5.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Platform 4.x: fixed in KB463501
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Telco Cloud Platform 5.2: fixed in KB463501
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2026-123903 — Broadcom VMware vCenter Server Improper Authentication Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123903</link>
+<guid isPermaLink="false">CVE-2026-123903</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.
+Affected versions:
+VMware vCenter Server 9.1.x.x: fixed in 9.1.2
+VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300
+VMware vCenter Server 8.0: fixed in 8.0 U3m
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 3.0: fixed in KB463501
+VMware Telco Cloud Platform 4.x: fixed in KB463501
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Telco Cloud Platform 5.2: fixed in KB463501
+VMware Telco Cloud Infrastructure 3.0: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2026-123890 — VMWare vCenter Authentication Bypass Using an Alternate Path or Channel Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123890</link>
+<guid isPermaLink="false">CVE-2026-123890</guid>
+<pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.
+Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).
+Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-59309 — vCenter authentication-bypass vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59309</link>
+<guid isPermaLink="false">CVE-2026-59309</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. A malicious actor with network access to vCenter may exploit this issue to bypass authentication and gain unauthorized access to the system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2026-59310 — Broadcom VMware vCenter Path Traversal Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59310</link>
+<guid isPermaLink="false">CVE-2026-59310</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware vCenter Server&lt;/p&gt;&lt;p&gt;VMware vCenter contains a directory traversal vulnerability in the Syslog server. A malicious actor with network access to vCenter may exploit this issue to execute arbitrary code.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

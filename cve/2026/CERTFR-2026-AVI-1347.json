@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1347","vu_le":"2026-12-18T23:03:48Z","certfr":["CERTFR-2026-AVI-1347"],"produits_certfr":["mongodb","php"],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans MongoDB PHP Driver. Elle permet à un attaquant de provoquer un déni de service à distance.","publie":"2026-10-21","produits":["mongodb","php"],"date":"2026-10-21"}

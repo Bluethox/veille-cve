@@ -1,0 +1,446 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — F5 BIG-IP</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/f5-bigip.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant F5 BIG-IP</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[EXPLOITÉE · CVSS 8.6] CVE-2026-41225 — Exécution de commandes arbitraires via iControl REST dans F5 BIG-IP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41225</link>
+<guid isPermaLink="false">CVE-2026-41225</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;Une vulnérabilité existe dans iControl REST de F5 BIG-IP permettant à un attaquant disposant de privilèges élevés et authentifié avec au moins le rôle Manager de créer des objets de configuration autorisant l'exécution de commandes arbitraires. Cette vulnérabilité fait l'objet d'une exploitation active.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par l'éditeur conformément aux instructions de l'avis K000160916.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.3] CVE-2026-145717 — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145717</link>
+<guid isPermaLink="false">CVE-2026-145717</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). 
+
+Impact:
+An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-120722 — BIG-IP iRule Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120722</link>
+<guid isPermaLink="false">CVE-2026-120722</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP, Kubernetes&lt;/p&gt;&lt;p&gt;Description:
+
+When an iRule that processes client traffic using the DNS::scrape command is configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE). 
+
+
+
+
+
+Impact:
+
+
+
+Traffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system. In addition, the attacker may be able to perform RCE. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-125274 — BIG-IP and BIG-IQ iControl SOAP vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125274</link>
+<guid isPermaLink="false">CVE-2026-125274</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;An authenticated iControl SOAP user with at least Guest access can inject an unauthorized management request.
+
+
+
+
+
+Impact:
+
+This vulnerability may allow an authenticated attacker with network access and at least Guest role privileges to the iControl SOAP utility to execute arbitrary system commands, create or delete files, or disable services. There is no data plane exposure; this is a control plane issue only.
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-120292 — BIG-IP iRule vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120292</link>
+<guid isPermaLink="false">CVE-2026-120292</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP, Kubernetes&lt;/p&gt;&lt;p&gt;Description:
+
+
+When an HTTP profile and an iRule using the 
+
+MR::message 
+
+route command are configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE)
+
+
+Impact:
+
+
+
+
+
+
+
+
+
+
+Traffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may allow the attacker to perform RCE. There is no control plane exposure; this is a data plane issue only.
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-120285 — BIG-IP iRule Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120285</link>
+<guid isPermaLink="false">CVE-2026-120285</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP, Kubernetes&lt;/p&gt;&lt;p&gt;Description
+When an HTTP profile and an iRule containing the PSC::ip_address command are configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE).
+
+Impact
+Traffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may allow the attacker to perform RCE. There is no control plane exposure; this is a data plane issue only.
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-123637 — BIG-IP APM Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123637</link>
+<guid isPermaLink="false">CVE-2026-123637</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;When BIG-IP APM is provisioned and a per-request policy that includes the Client Information agent and Endpoint Security agents is applied to a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE).
+
+Impact:
+
+Traffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may allow the attacker to perform RCE. There is no control plane exposure; this is a data plane issue only.
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-126336 — BIG-IP APM Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126336</link>
+<guid isPermaLink="false">CVE-2026-126336</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;Description:
+
+
+When BIG-IP APM is provisioned and a virtual server is configured with an APM Access profile and a SAML Service Provider (SP) agent with encrypted assertions enabled, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate.
+
+
+
+
+
+
+Impact:
+
+
+Traffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-120718 — BIG-IP iControl REST Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-120718</link>
+<guid isPermaLink="false">CVE-2026-120718</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;Description: 
+BIG-IP iControl REST tokens may not expire as expected in all scenarios.   
+
+Impact: 
+An attacker who has obtained a token may be able to extend its expiry lifetime unless the token owner deletes it. There is no data plane exposure; this is a control plane issue only.
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-116953 — BIG-IP iRule Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116953</link>
+<guid isPermaLink="false">CVE-2026-116953</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP, Kubernetes&lt;/p&gt;&lt;p&gt;Description:
+
+When an iRule that processes client traffic using the GENERICMESSAGE::route command is configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE). 
+
+
+
+
+
+Impact:
+
+
+
+Traffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may allow the attacker to perform RCE. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-126822 — BIG-IP APM SAML Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126822</link>
+<guid isPermaLink="false">CVE-2026-126822</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;Description:
+
+
+
+
+
+When BIG-IP APM is provisioned, an Access Profile is configured as a SAML SP (Service Provider) and is applied to a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate.
+
+Impact:
+
+
+
+
+
+Traffic
+is disrupted while the TMM process restarts. This vulnerability allows a remote unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system.
+
+
+
+
+
+
+
+
+
+There
+is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-121805 — BIG-IP iRule Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121805</link>
+<guid isPermaLink="false">CVE-2026-121805</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP, Kubernetes&lt;/p&gt;&lt;p&gt;Description:
+
+When an iRule that processes client traffic using the PEM::subscriber command is configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE). 
+
+
+
+
+
+Impact:
+
+
+
+Traffic is disrupted while the TMM process restarts. This vulnerability allows a remote unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may perform RCE. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-121812 — BIG-IP APM and BIG-IP SSL Orchestrator vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121812</link>
+<guid isPermaLink="false">CVE-2026-121812</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;Description:
+
+
+When BIG-IP APM is provisioned, and a virtual server is configured with an APM access profile and a per-request policy, and the tmm.access.policytrace database key is enabled, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate. The key is disabled by default.
+
+
+
+
+
+
+
+
+
+
+
+
+Impact:
+
+
+
+Traffic is disrupted
+while the TMM process restarts. This vulnerability allows a remote unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system . There
+is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-125272 — BIG-IP APM Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125272</link>
+<guid isPermaLink="false">CVE-2026-125272</guid>
+<pubDate>Wed, 18 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;Description:
+
+
+
+
+
+
+When BIG-IP APM is licensed and provisioned, and a virtual server with the APM access profile is configured with a per-request policy containing a form-based Logon Page, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate.
+
+
+
+
+
+
+
+
+
+Impact:
+
+
+Traffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2019-10744 — Versions of lodash lower than 4.17.12 are vulnerable to Prototype Pollution.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2019-10744</link>
+<guid isPermaLink="false">CVE-2019-10744</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;Versions of lodash lower than 4.17.12 are vulnerable to Prototype Pollution. The function defaultsDeep could be tricked into adding or modifying properties of Object.prototype using a constructor payload.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 7.5] CVE-2023-44487 — HTTP/2 Rapid Reset Attack Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-44487</link>
+<guid isPermaLink="false">CVE-2023-44487</guid>
+<pubDate>Mon, 26 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows 10, Windows Server 2016, F5 BIG-IP, .NET Framework / .NET, Nginx, Apache Tomcat&lt;/p&gt;&lt;p&gt;The HTTP/2 protocol allows a denial of service (server resource consumption) because request cancellation can reset many streams quickly, as exploited in the wild in August through October 2023.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.3] CVE-2026-94127 — F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-94127</link>
+<guid isPermaLink="false">CVE-2026-94127</guid>
+<pubDate>Tue, 22 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious traffic can lead to remote code execution (RCE). This vulnerability is only present when BIG-IP APM is configured as an OAuth Authorization Server. Deployments using APM strictly as an OAuth Client / Resource Server (without OAuth authorization server profiles configured) are not affected by this vulnerability.
+
+Impact:
+This vulnerability allows an unauthenticated attacker to perform remote code execution. The BIG-IP system in Appliance mode is also vulnerable. This is a data plane issue; there is no control plane exposure.
+
+ 
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-66842 — BIG-IP and BIG-IQ Configuration utility vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-66842</link>
+<guid isPermaLink="false">CVE-2026-66842</guid>
+<pubDate>Wed, 02 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;BIG-IP has a vulnerability where an authenticated user of any role may be able to create administrative user accounts through an undisclosed request to Traffic Management User Interface (TMUI).
+
+
+
+
+Impact:
+
+This vulnerability may allow an authenticated attacker with network access to the BIG-IP management interface to escalate privileges by creating administrative accounts on the BIG-IP system. There is no data plane exposure; this is a control plane issue only.
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-63020 — BIG-IP Configuration utility vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63020</link>
+<guid isPermaLink="false">CVE-2026-63020</guid>
+<pubDate>Wed, 02 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP&lt;/p&gt;&lt;p&gt;A vulnerability exists in an undisclosed BIG-IP Configuration utility page that may allow an attacker to spoof error messages 
+
+
+
+
+
+Impact:
+
+
+An attacker may trick authenticated BIG-IP users 
+into accessing malicious links and reflect a spoofed error message in 
+the victim's BIG-IP Configuration utility web browser session. This is a
+ control plane issue; there is no data plane exposure.
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-59762 — BIG-IP HTTP/2 vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59762</link>
+<guid isPermaLink="false">CVE-2026-59762</guid>
+<pubDate>Wed, 15 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; F5 BIG-IP, Kubernetes&lt;/p&gt;&lt;p&gt;When an HTTP/2 profile is configured on a virtual server, undisclosed requests can cause an increase in memory resource utilization.  
+
+
+
+
+
+
+
+
+
+Impact:
+System performance can degrade until the TMM process is either forced to restart or is manually restarted. This vulnerability allows a remote, unauthenticated attacker to cause a degradation of service that can lead to a denial-of-service (DoS) on the BIG-IP system. There is no control plane exposure; this is a data plane issue only.
+
+
+
+
+
+Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

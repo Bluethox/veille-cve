@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-0878","vu_le":"2026-12-18T23:00:34Z","certfr":["CERTFR-2026-AVI-0878"],"produits_certfr":["veeam"],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Veeam Backup & Replication. Elle permet à un attaquant de provoquer une élévation de privilèges.","publie":"2026-07-15","produits":["veeam"],"date":"2026-07-15"}

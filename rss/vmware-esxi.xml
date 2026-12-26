@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — VMware ESXi</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/vmware-esxi.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant VMware ESXi</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.5] CVE-2026-138762 — Déni de service dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138762</link>
+<guid isPermaLink="false">CVE-2026-138762</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) présente une vulnérabilité de dépassement d'entier menant à un dépassement de tampon. La faille se situe au sein du service iSM lors du traitement des données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138759 — Dépassement de tampon dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138759</link>
+<guid isPermaLink="false">CVE-2026-138759</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité de débassement de tampon par dépassement d'entier. Le composant touché est le module iDRAC Service Module.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138761 — Dépassement de tampon dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138761</link>
+<guid isPermaLink="false">CVE-2026-138761</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité de débassement de tampon par dépassement d'entier. Le composant touché est le module iDRAC Service Module.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138758 — Dépassement de tampon par dépassement d'entier dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138758</link>
+<guid isPermaLink="false">CVE-2026-138758</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Le module Dell iDRAC Service Module (iSM) contient une vulnérabilité de type dépassement d'entier menant à un dépassement de tampon. Cette faille concerne les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138756 — Dépassement de tampon par dépassement d'entier dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138756</link>
+<guid isPermaLink="false">CVE-2026-138756</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Le module Dell iDRAC Service Module (iSM) contient une vulnérabilité de type dépassement d'entier menant à un dépassement de tampon. Cette faille concerne les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-82167 — Écriture hors limites dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82167</link>
+<guid isPermaLink="false">CVE-2026-82167</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité d'écriture hors limites. Le composant touché est le module iDRAC Service Module.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-138764 — Injection de commandes OS dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138764</link>
+<guid isPermaLink="false">CVE-2026-138764</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Le module Dell iDRAC Service Module (iSM) contient une vulnérabilité de neutralisation incorrecte d'éléments spéciaux utilisés dans une commande système (injection de commandes OS). Cette faille affecte les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138760 — Dépassement de tampon par dépassement d'entier dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138760</link>
+<guid isPermaLink="false">CVE-2026-138760</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Le module Dell iDRAC Service Module (iSM) contient une vulnérabilité de type dépassement d'entier menant à un dépassement de tampon. Cette faille concerne les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138763 — Déni de service dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138763</link>
+<guid isPermaLink="false">CVE-2026-138763</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité de dépassement d'entier entraînant un dépassement de tampon. Cette vulnérabilité réside dans le composant iSM.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138757 — Déni de service dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138757</link>
+<guid isPermaLink="false">CVE-2026-138757</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement d'entier menant à un dépassement de tampon est présente dans Dell iDRAC Service Module (iSM). Elle affecte le fonctionnement du module de service iDRAC.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-138767 — Déni de service par écriture hors limites dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138767</link>
+<guid isPermaLink="false">CVE-2026-138767</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une vulnérabilité d'écriture hors limites (Out-of-bounds Write). Ce défaut mémoire se situe au sein du module iSM. Il peut être déclenché par un attaquant sur le réseau adjacent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138771 — Déni de service par déréférencement de pointeur NULL dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138771</link>
+<guid isPermaLink="false">CVE-2026-138771</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) contient une faille de déréférencement de pointeur NULL. Un attaquant peut déclencher cette condition de manière distante. Cela entraîne une interruption ou une indisponibilité du service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-111522 — Débordement de tampon dans le tas dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111522</link>
+<guid isPermaLink="false">CVE-2026-111522</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type débordement de tampon dans le tas (heap-based buffer overflow) affecte Dell iDRAC Service Module (iSM). Elle se situe dans les versions antérieures à la 6.2.0.0. Un attaquant local non authentifié peut exploiter ce défaut.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138768 — Injection de script dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138768</link>
+<guid isPermaLink="false">CVE-2026-138768</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une faille affecte Dell iDRAC Service Module (iSM). Elle est causée par une valeur de retour non vérifiée menant à un déréférencement de pointeur NULL. Cette anomalie peut être exploitée pour injecter des scripts dans l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138770 — Déni de service par validation d'entrée incorrecte dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138770</link>
+<guid isPermaLink="false">CVE-2026-138770</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de validation incorrecte des entrées a été découverte dans Dell iDRAC Service Module (iSM). Le composant traite de manière inappropriée certaines données transmises à distance. Son exploitation permet de rendre le service indisponible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138772 — Déni de service par récursion non contrôlée dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138772</link>
+<guid isPermaLink="false">CVE-2026-138772</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de récursion non contrôlée a été identifiée dans Dell iDRAC Service Module (iSM). Un attaquant distant peut exploiter ce défaut pour provoquer un dysfonctionnement du service. La vulnérabilité est répertoriée sous l'identifiant CWE-674.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-81471 — Déni de service par décalage d'un entier dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81471</link>
+<guid isPermaLink="false">CVE-2026-81471</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) est affecté par une erreur de type décalage d'un entier (Off-by-one Error). Cette anomalie de traitement de données affecte le composant iSM. Son exploitation entraîne une rupture de disponibilité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-116450 — Traversée de répertoires dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116450</link>
+<guid isPermaLink="false">CVE-2026-116450</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de limitation incorrecte de chemin d'accès vers un répertoire restreint (traversée de répertoires) est présente dans Dell iDRAC Service Module (iSM). Cette faille réside dans les versions antérieures à la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-111523 — Débordement de tampon de tas dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111523</link>
+<guid isPermaLink="false">CVE-2026-111523</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de tampon basé sur le tas (heap-based buffer overflow) a été identifiée dans Dell iDRAC Service Module (iSM). Le problème concerne les versions précédant la version 6.2.0.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-138766 — Déni de service via validation de certificat dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138766</link>
+<guid isPermaLink="false">CVE-2026-138766</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité de validation incorrecte de certificat affecte Dell iDRAC Service Module (iSM). Le composant ne valide pas adéquatement les certificats présentés. Une exploitation permet de perturber le bon fonctionnement du service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138769 — Injection de script par lecture hors limites dans Dell iDRAC Service Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138769</link>
+<guid isPermaLink="false">CVE-2026-138769</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) présente une vulnérabilité de lecture hors limites. Le composant permet une exploitation à distance sans privilèges préalables. Cette faiblesse peut conduire à une injection de script.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-138765 — Injection de scripts via vérification de signature dans Dell iSM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138765</link>
+<guid isPermaLink="false">CVE-2026-138765</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une vérification incorrecte de signature cryptographique est présente dans Dell iDRAC Service Module (iSM). Le contrôle insuffisant de l'intégrité permet l'insertion de code arbitraire. Cette vulnérabilité est exploitable via le réseau adjacent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dell iDRAC Service Module (iSM) vers la version 6.2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-149556 — Accès mémoire hors limites dans le périphérique SVGA de VMware</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149556</link>
+<guid isPermaLink="false">CVE-2026-149556</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'accès mémoire hors limites de type heap dans le périphérique SVGA affecte VMware ESX, Workstation et Fusion. Un acteur malveillant disposant de privilèges administratifs sur une machine virtuelle dotée de l'accélération 3D activée peut exploiter cette faille pour exécuter du code sur l'hôte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par VMware selon les versions indiquées dans l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-139814 — Fuite d'identifiants ESXi dans Migration Toolkit for Virtualization</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139814</link>
+<guid isPermaLink="false">CVE-2026-139814</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le composant forklift-api de Migration Toolkit for Virtualization (MTV). Le serveur webhook d'admission ne vérifie pas l'identité des appelants et son service ClusterIP est accessible depuis n'importe quel pod du cluster. Un attaquant distant contrôlant un pod sans attribution de rôle peut soumettre une requête AdmissionReview forgée au point de terminaison /secret-mutate ciblant un fournisseur ESXi situé dans un autre namespace.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-123911 — ESX use-after-free vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123911</link>
+<guid isPermaLink="false">CVE-2026-123911</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;ESX contains a use-after-free vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.
+Affected versions:
+VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735
+VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133
+VMware ESX 8.0: fixed in ESXi80U3m-25926933
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-123913 — ESX VMkernel stack-based buffer-overflow vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123913</link>
+<guid isPermaLink="false">CVE-2026-123913</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;VMware ESX contains a stack-based buffer-overflow vulnerability in the VMkernel. Broadcom has evaluated the severity of this issue to be in the Important severity range with a maximum CVSSv3 base score of 8.2.
+Affected versions:
+VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735
+VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133
+VMware ESX 8.0: fixed in ESXi80U3m-25926933
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-123914 — ESX security bypass vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123914</link>
+<guid isPermaLink="false">CVE-2026-123914</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;VMware ESX contains a security bypass vulnerability due to improper protection of the host configuration store. Broadcom has evaluated the severity of this issue to be in the Moderate severity range with a maximum CVSSv3 base score of 6.7.
+Affected versions:
+VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735
+VMware ESX 9.0.x.x: patch pending
+VMware ESX 8.0: fixed in ESXi80U3m-25926933
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-123916 — Guest RPC denial-of-service vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123916</link>
+<guid isPermaLink="false">CVE-2026-123916</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;VMware ESX, Workstation, and Fusion contains a denial-of-service vulnerability in guest RPC. Broadcom has evaluated the severity of this issue to be in the Moderate severity range with a maximum CVSSv3 base score of 5.5.
+Affected versions:
+VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735
+VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133
+VMware ESX 8.0: fixed in ESXi80U3m-25926933
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Workstation 25H2: fixed in 26H1u1
+VMware Fusion 25H2: fixed in 26H1u1&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-123910 — ESX heap out-of-bounds write vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123910</link>
+<guid isPermaLink="false">CVE-2026-123910</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;ESX contains a heap out-of-bounds write vulnerability in the I/O filter service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.
+Affected versions:
+VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735
+VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133
+VMware ESX 8.0: fixed in ESXi80U3m-25926933
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-123915 — ESX signature verification bypass vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123915</link>
+<guid isPermaLink="false">CVE-2026-123915</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;VMware ESX contains a signature verification bypass vulnerability allowing persistence of malicious files across reboots. Broadcom has evaluated the severity of this issue to be in the Moderate severity range with a maximum CVSSv3 base score of 6.3.
+Affected versions:
+VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735
+VMware ESX 9.0.x.x: patch pending
+VMware ESX 8.0: fixed in ESXi80U3m-25926933
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-123912 — Out-of-bounds write vulnerability in XHCI USB controller</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123912</link>
+<guid isPermaLink="false">CVE-2026-123912</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;VMware ESXi, Workstation, and Fusion contain an out-of-bounds write vulnerability in the XHCI USB controller. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.3.
+Affected versions:
+VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735
+VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133
+VMware ESX 8.0: fixed in ESXi80U3m-25926933
+VMware Cloud Foundation 5.x: fixed in 5.2.5
+VMware Telco Cloud Platform 5.0.x: fixed in KB463501
+VMware Telco Cloud Platform 5.1.x: fixed in KB463501
+VMware Workstation 25H2: fixed in 26H1u1
+VMware Fusion 25H2: fixed in 26H1u1&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-81472 — Dell iDRAC Service Module (iSM) for Windows, Dell iDRAC Service Module (iSM) for Linux, and Dell iDRAC Service Module (iSM) for ESXi, versions prior to 6.1.1…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81472</link>
+<guid isPermaLink="false">CVE-2026-81472</guid>
+<pubDate>Wed, 28 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Dell iDRAC Service Module (iSM) for Windows, Dell iDRAC Service Module (iSM) for Linux, and Dell iDRAC Service Module (iSM) for ESXi, versions prior to 6.1.1.0, contains an Improper Control of Generation of Code ('Code Injection') vulnerability. A high privileged attacker with local access could potentially exploit this vulnerability, leading to Elevation of privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-110111 — Xen Orchestra before 6.9.0 Privilege Escalation via Prototype Pollution in vm.importFromEsxi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110111</link>
+<guid isPermaLink="false">CVE-2026-110111</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;Xen Orchestra before 6.9.0 contains an improper access control vulnerability that allows any authenticated user to become global administrator by abusing the unprotected vm.importFromEsxi and vm.importMultipleFromEsxi methods. Attackers can point xo-server at a malicious ESXi host serving a crafted .vmx file with __proto__.permission set, polluting Object.prototype so permission-less accounts inherit admin rights and enabling remote code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 2.7] CVE-2026-41709 — Broadcom VMWare ESX Insufficient Logging Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41709</link>
+<guid isPermaLink="false">CVE-2026-41709</guid>
+<pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; VMware ESXi&lt;/p&gt;&lt;p&gt;VMware ESX contains an insufficient logging vulnerability. A malicious administrator could exploit this issue to perform certain operations without them being logged.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

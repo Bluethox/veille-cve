@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/linux-kernel.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Noyau Linux</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:23 +0000</lastBuildDate>
+<item>
+<title>CVE-2026-157697 — Manque de contrôle d'accès aux xattrs system.* dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157697</link>
+<guid isPermaLink="false">CVE-2026-157697</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un défaut de vérification des permissions lors de la modification des attributs étendus system.* a été résolu dans overlayfs du noyau Linux. Sans ce contrôle, une tâche pouvait copier des fichiers dont elle n'était pas propriétaire et modifier des attributs réservés. Le correctif exige désormais d'être propriétaire ou d'avoir la capacité CAP_FOWNER sur l'inode overlay.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers la version intégrant le correctif de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157695 — Défaut de gestion des feuilles PUD dans mremap du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157695</link>
+<guid isPermaLink="false">CVE-2026-157695</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans mm/mremap du noyau Linux liée aux feuilles PUD (PUD leaves) provoque une confusion dans get_old_pud(), entraînant le nettoyage d'entrées de tables de pages et des fuites de références de folio device-DAX, de mapcounts et de comptage RSS.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146241 — Défaut de vérification de limites dans le pilote Logitech HID++ du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146241</link>
+<guid isPermaLink="false">CVE-2026-146241</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le noyau Linux au sein du pilote HID logitech-hidpp lors de la suppression d'effets de retour de force (force-feedback). L'absence de vérification des limites peut entraîner l'écrasement de l'index -1.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157694 — Problème de synchronisation PUD dans mremap du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157694</link>
+<guid isPermaLink="false">CVE-2026-157694</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le sous-système mémoire du noyau Linux (mm/mremap) concerne la revérification des PUD sous le verrou de table des pages. Un vidage (zap) survenant entre la recherche et le déplacement peut laisser des entrées vides ou invalides.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157696 — Risque de corruption mémoire dans la gestion des PUD du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157696</link>
+<guid isPermaLink="false">CVE-2026-157696</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans la gestion de la mémoire du noyau Linux lors du déplacement de PUD (Page Upper Directory) massifs peut entraîner une incohérence des compteurs de vérification des tables de pages. Le problème survient car l'opération de lecture et de nettoyage n'est pas atomique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif utilisant pudp_huge_get_and_clear() pour assurer l'atomicité de l'opération.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146292 — Utilisation après libération et double libération dans le sous-système pmdomain de Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146292</link>
+<guid isPermaLink="false">CVE-2026-146292</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une faille a été résolue dans le composant pmdomain du noyau Linux. La fonction genpd_free_data() libère les états d'alimentation via le rappel -&amp;gt;free_states() tout en laissant les pointeurs genpd-&amp;gt;states et genpd-&amp;gt;state_count pointer vers la mémoire libérée. Lorsqu'un pilote échoue après la prise en charge par genpd, il tente à nouveau de libérer ces états.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le commit réinitialisant genpd-&amp;gt;states et genpd-&amp;gt;state_count après libération.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157648 — Lecture hors limites et boucle infinie dans s390/sclp du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157648</link>
+<guid isPermaLink="false">CVE-2026-157648</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans le pilote sclp pour l'architecture s390 du noyau Linux. La fonction sclp_find_gds_{sub}vector() gère incorrectement les tampons d'événements malformés constitués de {sous-}vecteurs GDS. Le correctif interrompt le traitement avec NULL si les limites sont dépassées ou si la longueur dans l'en-tête GDS est invalide.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers une version intégrant le correctif sur sclp_find_gds_{sub}vector().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157592 — Perte de données dans bpf sockmap lors de la fermeture d'une socket dans Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157592</link>
+<guid isPermaLink="false">CVE-2026-157592</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un problème a été corrigé dans les sous-systèmes BPF et sockmap du noyau Linux. Dans sk_psock_backlog(), si une socket se ferme pendant la boucle de traitement, le drapeau SK_PSOCK_TX_ENABLED est effacé mais l'état de l'envoi incomplet reste conservé. Cet état persistant est alors appliqué par erreur aux paquets suivants.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif réinitialisant systématiquement l'état lorsque le paquet en tête de ingress_skb est terminé.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157576 — Utilisation après libération dans le composant xarray du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157576</link>
+<guid isPermaLink="false">CVE-2026-157576</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation après libération (slab-use-after-free) affecte le composant xarray du noyau Linux. Dans la fonction xas_shrink(), le pointeur parent de la nouvelle tête est effacé après la libération de l'ancienne tête au lieu d'avant. Un parcours de la structure sans verrou peut ainsi accéder à l'ancienne tête après sa libération.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le patch du noyau Linux effaçant le pointeur parent avant la libération de l'ancienne tête dans xas_shrink().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146260 — Déréférencement de pointeur NULL dans smbdirect du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146260</link>
+<guid isPermaLink="false">CVE-2026-146260</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le sous-système smbdirect du noyau Linux permet un déréférencement de pointeur NULL lors de la fermeture d'une connexion. Le problème survient en raison d'une vérification insuffisante de l'état de la connexion avant l'envoi de données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs du noyau Linux fournis par le mainteneur ou la distribution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157444 — Risque de blocage du sous-système RTNL via les sockets CAN_BCM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157444</link>
+<guid isPermaLink="false">CVE-2026-157444</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la gestion des sockets CAN_BCM au sein du noyau Linux. La fonction bcm_notify() verrouillait chaque socket via lock_sock() tout en maintenant le verrou RTNL, ce qui pouvait bloquer RTNL en cas d'accès à l'espace utilisateur depuis les options de socket. Le verrou lock_sock() a été remplacé par un mutex privé conf_lock.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux pour intégrer le correctif remplaçant lock_sock() par le mutex privé conf_lock.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157374 — Fuite de mémoire dans le pilote drm/i915/gem du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157374</link>
+<guid isPermaLink="false">CVE-2026-157374</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type fuite de mémoire est présente dans le composant drm/i915/gem du noyau Linux. En cas d'échec d'acquisition du second folio, la table sg n'était pas libérée si la première entrée avait été renseignée. La mémoire allouée aux folios restait alors non libérée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif libérant la table sg en cas d'échec d'acquisition de folio.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157464 — Divulgation de paquets chiffrés en clair via les redirections IPv6 NDISC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157464</link>
+<guid isPermaLink="false">CVE-2026-157464</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Lors du transfert IPv6 vers la même interface de provenance, ip6_forward() transmet une redirection NDISC incluant une partie du paquet d'origine. Si le paquet a été déchiffré par le périphérique (ex. via PSP ou déchargement kTLS RX), la redirection renvoie une partie du contenu en clair sur le réseau local.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux empêchant l'envoi de redirections ICMPv6/NDISC pour les paquets déchiffrés (skb-&amp;gt;decrypted).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157391 — Utilisation après libération dans le pilote GPU amdgpu du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157391</link>
+<guid isPermaLink="false">CVE-2026-157391</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le pilote amdgpu accepte les structures userptr à l'adresse 0 via amdgpu_gem_userptr_ioctl() et y enregistre un notificateur MMU, mais traite l'adresse 0 comme l'absence de userptr dans le reste du pilote. La fonction amdgpu_vm_bo_del() libère alors la structure sans utiliser notifier_lock, provoquant un dysfonctionnement mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif du noyau Linux afin de rejeter les objets BO userptr configurés à l'adresse 0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146388 — Lecture arbitraire de la mémoire du noyau via TUN dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146388</link>
+<guid isPermaLink="false">CVE-2026-146388</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de réutilisation de mémoire après libération (Use-After-Free) affecte le composant TUN du noyau Linux. Lors de la fermeture du descripteur de fichier, le pointeur de fichier dans le socket associé n'est pas réinitialisé, permettant à des sous-systèmes comme Netfilter de lire de la mémoire libérée. Le problème concerne les versions antérieures à v7.1 où la réinitialisation doit se faire sous sk_callback_lock.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux afin d'intégrer la réinitialisation du pointeur dans tun_chr_close().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157401 — Déréférencement de pointeur nul dans le pilote GPIO MPSSE du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157401</link>
+<guid isPermaLink="false">CVE-2026-157401</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le pilote GPIO MPSSE du noyau Linux présente un défaut de gestion de la déconnexion USB. La fonction gpio_mpsse_disconnect() réinitialise les données d'interface, mais les fonctions de rappel GPIO continuent de les déréférencer. Une requête émise au moment du débranchement du périphérique provoque un déréférencement invalide dans mpsse_bulk_xfer().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux vérifiant la présence de l'interface et protégeant les opérations d'E/S avec io_mutex.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157614 — Erreur d'écriture mémoire dans le système de fichiers Btrfs du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157614</link>
+<guid isPermaLink="false">CVE-2026-157614</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le système de fichiers Btrfs du noyau Linux calcule de manière erronée la plage d'effacement en fin de bloc lors des opérations de reflink. Ce problème survient lorsque la taille de bloc est inférieure à la taille de page ou lors de l'utilisation de folios volumineux. Le décalage au sein du folio n'étant pas pris en compte, la mémoire est modifiée hors de la plage attendue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif calculant le décalage de folio adéquat dans Btrfs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157490 — Défaut de propagation d'erreur dans la récupération ext4 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157490</link>
+<guid isPermaLink="false">CVE-2026-157490</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Dans le système de fichiers ext4 du noyau Linux, les erreurs survenues lors de la reconstruction des bitmaps de blocs pendant le rejeu Fast-Commit étaient ignorées. La fonction ext4_fc_set_bitmaps_and_counters() renvoyait un succès malgré l'échec d'ext4_map_blocks() ou d'ext4_find_extent(). Le système de fichiers était alors monté malgré une récupération incomplète du journal.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif du noyau Linux pour propager les erreurs de reconstruction des bitmaps et avorter le montage en cas d'échec.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146252 — Accès mémoire invalide dans hci_serdev lors de la fermeture du port</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146252</link>
+<guid isPermaLink="false">CVE-2026-146252</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une faille dans le sous-système Bluetooth du noyau Linux permet une condition de concurrence dans hci_serdev. Le travail d'écriture peut être réactivé et tenter d'écrire sur un port TTY déjà libéré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif modifiant __hci_uart_flush pour désactiver correctement le travail d'écriture avant la fermeture du port.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-156743 — Use-After-Free lors du retrait du gadget USB pch_udc du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156743</link>
+<guid isPermaLink="false">CVE-2026-156743</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le pilote USB Gadget pch_udc du noyau Linux ne purge pas les travaux différés IRQ (irq_work_fall et irq_work_rise) lors du retrait du sous-système. Les fonctions de rappel peuvent ainsi accéder aux structures du contrôleur ou du périphérique après leur libération.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux désactivant et purgeant les travaux VBUS avant la désinscription du gadget USB.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157564 — Défaut de validation BO dans les IOCTL du pilote accel/qaic</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157564</link>
+<guid isPermaLink="false">CVE-2026-157564</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le composant accel/qaic du noyau Linux. Les IOCTL DRM_QAIC_EXECUTE_BO, DRM_QAIC_PARTIAL_EXECUTE_BO et qaic_wait_bo_ioctl() ne vérifient pas si les objets BO transmis par l'utilisateur sont attachés au DBC fourni. Cela permet à un utilisateur de découper et d'attacher des BO à un DBC, puis de les exécuter sur un autre DBC.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux pour intégrer le correctif renforçant les vérifications dans les IOCTL d'exécution et d'attente du pilote accel/qaic.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146386 — Use-after-free lors de la suppression d'une instance tracefs dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146386</link>
+<guid isPermaLink="false">CVE-2026-146386</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation après libération (use-after-free) affecte le sous-système de traçage du noyau Linux. La fonction __remove_instance() ne synchronise pas tr-&amp;gt;fsnotify_irqwork et n'annule pas tr-&amp;gt;fsnotify_work avant d'appeler tracefs_remove() et kfree(tr). Si une instance est supprimée rapidement après une mise à jour de latence ou un snapshot, kfree(tr) libère une structure de travail active, provoquant un plantage lors de l'exécution ultérieure de latency_fsnotify_workfn().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui ajoute trace_destroy_maxlat_file() afin de synchroniser et d'annuler les travaux fsnotify avant la suppression de l'instance.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157661 — Fuite de messages d'erreur ICMP hors VRF dans tcp_v4_err</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157661</link>
+<guid isPermaLink="false">CVE-2026-157661</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la gestion des erreurs TCP IPv4 du noyau Linux. La fonction tcp_v4_err() transmettait une valeur sdif égale à 0 à __inet_lookup_established(). En conséquence, des messages d'erreur ICMP provenant d'un domaine VRF pouvaient ficher ou impacter une socket non liée au périphérique concerné.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux afin d'appliquer le correctif qui transmet inet_sdif() à __inet_lookup_established() dans la fonction tcp_v4_err().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157432 — Contournement des réservations SCSI iSCSI target dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157432</link>
+<guid isPermaLink="false">CVE-2026-157432</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le sous-système SCSI target du noyau Linux provient de l'utilisation des quatre premiers octets seulement pour comparer les identifiants ISID au lieu des six octets requis. En conséquence, les sessions open-iscsi se voient attribuer le même ISID binaire, amenant le noyau à traiter n'importe quelle session d'un même initiateur comme le détenteur d'une réservation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le patch qui convertit l'intégralité des six octets de l'ISID et utilise core_scsi3_locate_pr_reg() pour valider les enregistrements propres à chaque session.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157422 — Plantage noyau ou corruption mémoire lors du livepatching arm64</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157422</link>
+<guid isPermaLink="false">CVE-2026-157422</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le noyau Linux sur architecture arm64 survient lors de l'émission tardive d'entrées PLT/veneer (par exemple lors de l'application d'un livepatch). Les fonctions écrivaient directement dans la section .plt déjà configurée en lecture seule et exécutable (ROX), provoquant une Data Abort et un panic noyau. De plus, en cas d'épuisement des emplacements PLT, la mémoire au-delà de .plt pouvait être écrasée silencieusement.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui achemine les écritures PLT/veneer via l'API text-poke (module_write_place) et ajoute un contrôle de limites avant chaque écriture.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157494 — Lecture hors limites dans le système de fichiers ext4 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157494</link>
+<guid isPermaLink="false">CVE-2026-157494</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans la fonction ext4_read_inline_data() du noyau Linux permet une lecture hors limites des attributs étendus (xattr). L'absence de vérification des limites de e_value_offs par rapport à la zone xattr de l'inode est à l'origine du problème.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif ajoutant la vérification des limites avant l'opération memcpy.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157627 — Appel dormant en contexte atomique dans le pilote gpio-mvebu du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157627</link>
+<guid isPermaLink="false">CVE-2026-157627</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le pilote GPIO mvebu pour les SOC Armada 7K/8K sous PREEMPT_RT. Le composant utilise le regmap syscon du parent doté d'un spinlock ordinaire qui peut s'endormir, alors que le masquage et le démasquage des interruptions s'exécutent en contexte atomique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers une version incluant la réallocation du regmap dédié avec des verrous raw-spinlocks (mvebu_gpio_regmap_config).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157361 — Gestion incorrecte de l'espace d'adressage dans le pilote DRM Xe du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157361</link>
+<guid isPermaLink="false">CVE-2026-157361</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le pilote DRM Xe (composant OA) utilise anon_inode_getfd() dont l'espace d'adressage f_mapping est partagé par l'ensemble des inodes anonymes du système. Lors de l'invalidation des mappages utilisateur du tampon OA, le noyau risquait d'impacter d'autres mappages non liés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le patch du noyau Linux (commit 87566a32564ac4f7547039d796ac90c28fbf0dc0) qui associe f_mapping à l'espace d'adressage du périphérique DRM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157647 — Traitement d'entrées GDS invalides dans le pilote sclp_tty (s390) du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157647</link>
+<guid isPermaLink="false">CVE-2026-157647</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été décelée dans le pilote sclp_tty du noyau Linux sur l'architecture s390. L'itération manuelle sur les sous-vecteurs GDS était sujette aux erreurs lors de la présence d'entrées invalides.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux afin d'utiliser la fonction sécurisée sclp_gds_for_each().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157468 — Contournement des autorisations flowlabel UDPv6 dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157468</link>
+<guid isPermaLink="false">CVE-2026-157468</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;La fonction udpv6_sendmsg() vérifie l'étiquette de flux (flowlabel) avant de traiter les données annexes. Un message IPV6_FLOWINFO cmsg peut remplacer l'étiquette sans réévaluer les droits d'accès si une référence est déjà présente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif libérant l'ancienne référence et vérifiant l'étiquette finale avant transmission.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-156754 — Déréférencement après libération dans le pilote tegra-xudc du Noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156754</link>
+<guid isPermaLink="false">CVE-2026-156754</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée et corrigée dans le pilote USB gadget tegra-xudc du noyau Linux. Le notificateur VBUS enregistré via usb_register_notifier() n'était pas désenregistré par devres. Un événement PHY ultérieur pouvait ainsi appeler le notificateur vbus_nb alors que la structure xudc avait déjà été libérée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux qui désenregistre le notificateur VBUS avant l'appel à cancel_work_sync().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157615 — Lecture après libération mémoire dans event_function_call du Noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157615</link>
+<guid isPermaLink="false">CVE-2026-157615</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type lecture après libération (use-after-free) affecte le composant perf du noyau Linux au sein de la fonction event_function_call(). Le pointeur ctx-&amp;gt;task était chargé sans prise de référence, ce qui permettait à la structure task_struct d'être libérée pendant que la fonction continuait d'utiliser ce pointeur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui prend une référence sous ctx-&amp;gt;lock lors des chargements initial et ultérieurs de ctx-&amp;gt;task, puis la libère après task_function_call().&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-146304 — Dépassement de tampon hors limites dans le pilote nxpwifi du Noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146304</link>
+<guid isPermaLink="false">CVE-2026-146304</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été décelée dans le composant Wi-Fi nxpwifi du noyau Linux. Les fonctions de réordonnancement RX utilisaient l'identifiant tid provenant de trames reçues ou d'événements firmware sans validation préalable, provoquant des accès hors limites aux tableaux répertoriés. De plus, la valeur pkt_index pouvait dépasser la taille du tableau flex rx_reorder_ptr[].&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux afin d'intégrer la validation de tid dans nxpwifi_11n_get_rx_reorder_tbl() et nxpwifi_11n_create_rx_reorder_tbl(), ainsi que le bornage de pkt_index par win_size.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157430 — Lecture hors limites lors du CPU hotplug dans le pilote mpt3sas du Noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157430</link>
+<guid isPermaLink="false">CVE-2026-157430</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le pilote SCSI mpt3sas du noyau Linux survient lors de l'ajout à chaud (hotplug) de processeurs. Le tableau cpu_msix_table étant alloué en fonction des processeurs en ligne au moment de l'initialisation (probe), l'arrivée ultérieure d'un CPU avec un identifiant plus élevé provoque une lecture hors limites lors de la soumission d'E/S.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers la version corrigée qui alloue le tableau en fonction de nr_cpu_ids et mappe chaque CPU dans le masque d'affinité des files d'attente.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157574 — Utilisation après libération dans la gestion Bluetooth HCI du Noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157574</link>
+<guid isPermaLink="false">CVE-2026-157574</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation après libération (use-after-free) affecte le sous-système Bluetooth du noyau Linux. La fonction __hci_conn_add() publiait la connexion dans conn_hash avant d'appeler device_initialize(). Une tâche distante sous RCU pouvait obtenir une référence prématurée qui était annulée par la suite, causant une double libération ou un accès à une structure kobject libérée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux pour appliquer le correctif initialisant le périphérique avant l'insertion dans la table de hachage via hci_conn_hash_add().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157659 — Utilisation de mémoire après libération (Use-After-Free) dans le pilote net/mlx5 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157659</link>
+<guid isPermaLink="false">CVE-2026-157659</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été résolue dans le noyau Linux au sein du pilote net/mlx5 concernant la gestion du routage RoCE lors d'un changement de mode eswitch. La fonction mlx5_rdma_disable_roce_steering() libère la table, le groupe et la règle sans effacer les pointeurs, ce qui peut conduire à une double libération d'objets obsolètes lors d'une transition ultérieure.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif du noyau Linux consistant à effacer les pointeurs après la libération des objets pour que mlx5_rdma_disable_roce() puisse retourner prématurément.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157530 — Conditions de競合 (Race condition) dans le sous-système AMT du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157530</link>
+<guid isPermaLink="false">CVE-2026-157530</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le noyau Linux concernant le sous-système amt où l'arrêt de l'appareil (amt_dev_stop()) ne stoppait pas la réception avant de nettoyer son état. Cela pouvait permettre à amt_rcv() de traiter des paquets et de mettre en file d'attente du travail ou de lier de nouveaux tunnels après la libération de l'appareil.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif du noyau Linux qui efface sk_user_data avant la période de grâce afin que synchronize_net() attende tous les lecteurs amt_rcv() potentiels.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157515 — Problème de cache d'état d'extent dans ext4 lors de la troncature de données en ligne</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157515</link>
+<guid isPermaLink="false">CVE-2026-157515</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans le noyau Linux au sein du système de fichiers ext4. Lors de la troncature de données en ligne (inline data), la plage de suppression du cache d'état d'extent était trop large et supprimait également des blocs conservés, entraînant des incohérences lors du réenregistrement des données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif du noyau Linux en restreignant la plage aux blocs réellement tronqués.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157483 — Perte de fichier synchronisé après liaison et suppression dans le noyau Linux (btrfs)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157483</link>
+<guid isPermaLink="false">CVE-2026-157483</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le système de fichiers btrfs du noyau Linux pouvait entraîner la perte d'un fichier après une coupure de courant. Le problème survenait lorsqu'un fichier était lié à un nouveau répertoire, que son ancien nom était supprimé, puis que le fichier était synchronisé (fsync) via un descripteur ouvert avant la suppression.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui désactive le chemin rapide (fast path) lorsque l'inode a subi un lien, une suppression ou un renommage dans la transaction en cours.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-156719 — Race condition dans le tampon circulaire (ring-buffer) du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156719</link>
+<guid isPermaLink="false">CVE-2026-156719</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type course (race condition) a été corrigée dans le tampon circulaire du noyau Linux. Lorsqu'un rédacteur modifiait la page de tête (head page), des conditions de concurrence avec une lecture simultanée pouvaient corrompre l'état du tampon (état PAGE_MOVED fatal).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif introduisant les liens HEAD_UPDATE pour faire patienter le lecteur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157587 — Réinitialisation de la position de copie dans bpf / sockmap lors du bouchonnage (corking)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157587</link>
+<guid isPermaLink="false">CVE-2026-157587</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans le sous-système bpf / sockmap du noyau Linux. Lors du bouchonnage de messages, la position de copie n'était pas correctement réinitialisée, ce qui pouvait exposer des données non écrites à un pair.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif déplaçant et appelant sk_msg_reset_curr() pour réinitialiser la position de copie.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-156736 — Utilisation de mémoire après libération (Use-After-Free) dans usb: gadget: f_printer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156736</link>
+<guid isPermaLink="false">CVE-2026-156736</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été corrigée dans le pilote gadget USB f_printer du noyau Linux. Il était possible de modifier la chaîne d'identification IEEE-1284 via configfs pendant que la fonction était liée et énumérée, provoquant une course lors d'une requête GET_DEVICE_ID de l'hôte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui refuse de modifier pnp_string tant que la fonction est instanciée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146277 — Valeur non initialisée dans selinux_socket_connect_helper() du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146277</link>
+<guid isPermaLink="false">CVE-2026-146277</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans la gestion des sockets UDP et RAW par SELinux dans le noyau Linux. La fonction selinux_socket_connect_helper() ne valide pas correctement la taille de l'adresse (addrlen) pour ces types de sockets, ce qui permet à un appel connect(2) court de provoquer la lecture de données non initialisées depuis la pile du noyau via netlbl_conn_setattr().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux contenant le correctif qui ajoute la validation de la taille de l'adresse pour AF_INET et AF_INET6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157359 — Blocage (stall) de file d'attente de travail dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157359</link>
+<guid isPermaLink="false">CVE-2026-157359</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le sous-système workqueue du noyau Linux concerne le traitement des files d'attente pendant les cycles de suspension et de reprise (suspend/resume). Sous certaines conditions, un travail en attente peut ne pas obtenir correctement le nombre d'éléments actifs, provoquant un blocage persistant de la file d'attente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux modifiant pwq_tryinc_nr_active() pour ignorer le test en attente lorsque la file n'a pas d'éléments inactifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-156712 — Problème de verrouillage d'alinéa dans fuse_direct_IO() du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156712</link>
+<guid isPermaLink="false">CVE-2026-156712</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le système de fichiers FUSE du noyau Linux lors d'écritures directes échouées. La fonction fuse_direct_IO() tentait d'annuler une extension de taille de fichier (i_size) sous un verrou d'alinéa partagé, alors que cette opération nécessite un verrou exclusif et que la taille peut varier.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui restreint l'annulation (rollback) aux cas où le verrou d'alinéa est détenu exclusivement.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157548 — Utilisation d'un verrou de sommeil dans un contexte d'interruption (pinctrl ocelot)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157548</link>
+<guid isPermaLink="false">CVE-2026-157548</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une anomalie de type « Invalid wait context » a été découverte dans le pilote pinctrl pour ocelot du noyau Linux. Les rappels irq_chip accédaient au regmap du GPIO via un spinlock standard (susceptible de se mettre en veille sur les noyaux PREEMPT_RT) au lieu d'un spinlock brut requis par genirq.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux modifiant le regmap du GPIO pour utiliser un spinlock brut.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-156726 — Corruption de mémoire par passage incorrect de taille dans intel_hfi_online()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156726</link>
+<guid isPermaLink="false">CVE-2026-156726</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le pilote thermique Intel HFI du noyau Linux se produit lorsque intel_hfi_online() transmet un nombre de pages au lieu d'une taille en octets aux fonctions alloc_pages_exact() et free_pages_exact(). Lorsque plusieurs pages de table HFI sont énumérées, une seule page est allouée, ce qui permet à du matériel d'écrire dans la mémoire physique adjacente et au code de lire hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif convertissant le nombre de pages en octets (via hfi_features.nr_table_pages &amp;lt;&amp;lt; PAGE_SHIFT).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157454 — Interdiction de la réallocation ou libération de tampon ALSA PCM durant mmap</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157454</link>
+<guid isPermaLink="false">CVE-2026-157454</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le noyau Linux au sein du sous-système ALSA PCM. Il n'est pas correct de (ré-)allouer ou de libérer le tampon PCM pendant qu'il est encore en cours de mappage. Des vérifications de cohérence ont été ajoutées dans les fonctions d'assistance snd_pcm_lib_malloc_pages() et *_free_pages() pour plus de sécurité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux contenant le correctif pour ALSA PCM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-156757 — Correction de plantage sur STREAMON prématuré dans le pilote USB gadget UVC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156757</link>
+<guid isPermaLink="false">CVE-2026-156757</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans le noyau Linux concernant le pilote USB gadget UVC lors d'un appel STREAMON prématuré. Un pointeur nul pouvait être déréférencé si une application allouait des tampons et appelait STREAMON sans attendre l'événement UVC_EVENT_STREAMON, entraînant un plantage (oops). Le code renvoie désormais -ENODEV pour les fonctions non liées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif du pilote USB gadget UVC.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146382 — Correction d'une utilisation après libération (use-after-free) sur les noms de fournisseurs dans power supply</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146382</link>
+<guid isPermaLink="false">CVE-2026-146382</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été résolue dans le cœur de l'alimentation (power supply) du noyau Linux. Le tableau supplied_from[] d'un consommateur conservait un pointeur vers le nom du fournisseur après que celui-ci ait été désenregistré, ce qui entraînait une corruption ou une lecture invalide lors de l'appel ultérieur à strcmp(). Le correctif duplique désormais le nom du fournisseur avec devm_kstrdup_const() sur le dispositif consommateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif du sous-système power supply.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157668 — Utilisation d'un événement global nonstall sur le FIFO hérité dans drm/nouveau</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157668</link>
+<guid isPermaLink="false">CVE-2026-157668</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une correction a été apposée dans le pilote DRM Nouveau du noyau Linux concernant la gestion des interruptions nonstall sur le FIFO hérité. Les implémentations de FIFO héritées n'ayant pas de constructeur nonstall et utilisant un événement global unique, l'enregistrement des événements par ID de file d'attente (runlist) bloquait l'attente de fin de clôture. Le code utilise désormais à nouveau l'indice d'événement 0 pour les implémentations de FIFO héritées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif drm/nouveau/fifo.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157435 — Exigence d'un accès en écriture pour les commandes de dépeuplement dans scsi_ioctl</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157435</link>
+<guid isPermaLink="false">CVE-2026-157435</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans scsi_ioctl du noyau Linux, où scsi_cmd_allowed() permettait à n'importe quel utilisateur disposant d'un accès en lecture seule d'exécuter des commandes SBC-4 modifiant la capacité ou détruisant les données du disque (telles que REMOVE ELEMENT AND TRUNCATE). Ces actions sont désormais traitées de la même manière que FORMAT UNIT ou ERASE et exigent un accès en écriture.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif scsi_ioctl.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146368 — Accès hors limites dans le noyau Linux via __dev_direct_xmit()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146368</link>
+<guid isPermaLink="false">CVE-2026-146368</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le noyau Linux au niveau de la fonction __dev_direct_xmit() qui peut laisser un en-tête MAC (mac_header) non initialisé pour certains paquets skb, notamment sur le chemin AF_XDP. Cela peut conduire à des accès mémoire hors limites similaires au problème résolu précédemment pour AF_PACKET.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux contenant le correctif pour __dev_direct_xmit() en réinitialisant l'en-tête MAC.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-156728 — Problème de verrouillage xhci-sideband dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156728</link>
+<guid isPermaLink="false">CVE-2026-156728</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le pilote xhci du noyau Linux concerne la gestion des verrous lors de l'arrêt des points de terminaison via l'API sideband. L'absence de protection adéquate lors de certaines opérations sur les appareils virtuels (vdev) peut exposer le système à des conditions de concurrence.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux intégrant le verrouillage xhci-&amp;gt;lock et l'utilisation de sb-&amp;gt;mutex pour les appels sideband concernés.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157536 — Déni de service dans le sous-système TUN/MCTP du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157536</link>
+<guid isPermaLink="false">CVE-2026-157536</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le pilote TUN du noyau Linux permet à un processus utilisateur de configurer un type de lien invalide (ARPHRD_MCTP) via ioctl(TUNSETLINK). Cela provoque le déclenchement d'un avertissement (WARN_ON) lors de la réception de paquets, ce qui peut mener à un panic du noyau si panic_on_warn est activé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui rejette explicitement l'utilisation de ARPHRD_MCTP sur les interfaces TUN en retournant -EINVAL.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157678 — Déréférencement de pointeur NULL dans xhci_check_args() du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157678</link>
+<guid isPermaLink="false">CVE-2026-157678</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le pilote xhci du noyau Linux se produit lorsque xhci_check_args() accède à des appareils virtuels avant de vérifier si l'hôte est à l'état arrêté (halted). Durant la reprise en-runtime, une soumission d'URB peut coïncider avec la libération des appareils virtuels, provoquant un déréférencement de pointeur NULL ou une utilisation de mémoire après libération (use-after-free).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux pour vérifier l'état de l'hôte (XHCI_STATE_HALTED) en premier dans xhci_check_args() sous le verrou xhci-&amp;gt;lock.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157606 — Dépassement de tampon par un dépassement d'indice dans RDMA/mthca</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157606</link>
+<guid isPermaLink="false">CVE-2026-157606</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type dépassement d'un élément (off-by-one) a été résolue dans la fonction mthca_map_user_db() du sous-système RDMA mthca du noyau Linux. La vérification des indices de la table des sonnettes (doorbell) utilisait un opérateur '&amp;gt; au lieu de '&amp;gt;='.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif remplaçant '&amp;gt;' par '&amp;gt;=' dans la vérification des limites de mthca_map_user_db().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157628 — Fuite de kobjects de file d'attente RX dans le noyau Linux lors de la désinscription</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157628</link>
+<guid isPermaLink="false">CVE-2026-157628</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un défaut dans le noyau Linux survient lors de la désinscription d'un dispositif réseau (comme virtio_net) lorsque le pilote réduit real_num_rx_queues. Le système saute la mise à jour des kobjects des files d'attente RX tout en abaissant le compteur, ce qui entraîne une fuite de kobjects et de références netdev, bloquant la désinscription du périphérique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif approprié fourni par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-146307 — Défaut de validation de taille de réponse dans le pilote wifi nxpwifi du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146307</link>
+<guid isPermaLink="false">CVE-2026-146307</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le pilote nxpwifi lit le champ resp-&amp;gt;size fourni par le micrologiciel et le transmet aux gestionnaires de commandes sans valider sa taille par rapport à la longueur réelle du tampon de réponse. Une réponse manipulée du micrologiciel peut amener les gestionnaires à lire au-delà des limites du tampon.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif intégrant la validation de la taille de réponse dans nxpwifi.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-146258 — Réactivation incorrecte de tâches dans smbdirect</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146258</link>
+<guid isPermaLink="false">CVE-2026-146258</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Dans smbdirect, les fonctions INIT_WORK et INIT_DELAYED_WORK réinitialisent le compteur de désactivation, permettant à des tâches d'être réactivées après le début de la procédure de nettoyage. Cela peut entraîner l'exécution de code sur des structures de données déjà libérées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif introduisant sc-&amp;gt;cleanup_lock pour sécuriser l'activation et la désactivation des tâches.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

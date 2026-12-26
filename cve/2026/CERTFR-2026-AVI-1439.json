@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1439","vu_le":"2026-12-18T23:04:27Z","certfr":["CERTFR-2026-AVI-1439"],"produits_certfr":[],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Traefik. Elle permet à un attaquant de provoquer un déni de service à distance.","publie":"2026-11-02","produits":[],"date":"2026-11-02"}

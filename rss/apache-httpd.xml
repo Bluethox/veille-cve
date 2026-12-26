@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Apache HTTP Server</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/apache-httpd.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Apache HTTP Server</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[EXPLOITÉE · CVSS 9.8] CVE-2024-38474 — Problème d'encodage de substitution dans mod_rewrite d'Apache HTTP Server</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-38474</link>
+<guid isPermaLink="false">CVE-2024-38474</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Un problème d'encodage de substitution dans mod_rewrite d'Apache HTTP Server permet à un attaquant d'exécuter des scripts dans des répertoires autorisés par la configuration mais non directement accessibles par une URL, ou de divulguer la source de scripts destinés à être exécutés uniquement en tant que CGI.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau vers la version 2.4.60. Utiliser éventuellement le drapeau de réécriture "UnsafeAllow3F" pour certaines RewriteRules.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-136280 — Apache HTTP Server: event MPM defer_linger_chain UAF</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136280</link>
+<guid isPermaLink="false">CVE-2026-136280</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Race condition in the event MPM of Apache Software Foundation Apache HTTP Server 2.4.28 through 2.4.71 allows an unauthenticated remote client to trigger a use after free and crash a child process via sustained keep-alive connections that are closed while all worker threads are busy.
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-140065 — Apache HTTP Server: mod_ssl per-directory SSLVerifyDepth bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140065</link>
+<guid isPermaLink="false">CVE-2026-140065</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Improper certificate validation in mod_ssl in Apache HTTP Server 2.4.20 through 2.4.71 allows a client holding a certificate issued by a trusted CA to access a location restricted by a lower per-directory SSLVerifyDepth via a certificate chain longer than that depth allows.
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-137884 — Apache HTTP Server: mod_http2 mmap() use-after-free</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137884</link>
+<guid isPermaLink="false">CVE-2026-137884</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Use after free (race condition on shared apr_mmap_t state) in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 on all platforms allows an unauthenticated client to cause a denial of service (child process crash) via crafted HTTP/2 requests for content produced by an output filter such as mod_include, when EnableMMAP is on and H2CopyFiles is off.
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-121991 — Apache HTTP Server: mod_ssl: use after free affecting ssl_callback_SSLVerify with per-directory SSLVerifyClient</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121991</link>
+<guid isPermaLink="false">CVE-2026-121991</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Use after free in mod_ssl in Apache HTTP Server 2.4.26 through 2.4.71 allows a remote unauthenticated attacker to crash a child process, or to have an unverified client certificate accepted for the connection and so bypass access control based on the certificate's identity, via a client certificate sent after the HTTP/1.1 request that triggered a TLS 1.2 renegotiation or TLS 1.3 post-handshake authentication for a per-directory SSLVerifyClient has completed.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-128881 — Apache HTTP Server: mod_authn_socache race conditions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128881</link>
+<guid isPermaLink="false">CVE-2026-128881</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;A race condition in the socache retrieval path of mod_authn_socache in Apache HTTP Server 2.4.x through 2.4.71 on all platforms allows an unauthenticated client to crash worker processes, and probabilistically bypass Basic/Digest authentication to protected resources, via concurrent requests that are not serialised against cache stores to the non-thread-safe shmcb or dbm socache providers.
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-106165 — Apache HTTP Server: mod_ssl HTTP/2 per-location authentication bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106165</link>
+<guid isPermaLink="false">CVE-2026-106165</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Race condition in mod_ssl in Apache HTTP Server 2.4.23 through 2.4.71 allows an unauthenticated client to bypass a per-directory or per-location SSLVerifyClient require setting, or cause a denial of service, via concurrent HTTP/2 requests on a single TLS 1.2 connection.
+
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-138785 — Apache HTTP Server: mod_http2 race condition in allocator</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138785</link>
+<guid isPermaLink="false">CVE-2026-138785</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Race condition in the mod_http2 worker pool in Apache HTTP Server 2.4.55 through 2.4.71 allows a remote client to cause a denial of service (memory corruption and child process crash) via HTTP/2 request bursts timed to coincide with idle worker thread exit. GitHub releases of mod_http2 from v2.0.5 through v2.0.42 are affected.
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-141404 — Apache HTTP Server: mod_http2 assertion in stream setup</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141404</link>
+<guid isPermaLink="false">CVE-2026-141404</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process abort, dropping concurrent connections) via a crafted HTTP/2 connection that sends DATA for a stream reset after the client's own GOAWAY. GitHub releases of mod_http2 from v2.0.8 through v2.0.42 are vulnerable to this issue.
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-137827 — Apache HTTP Server: mod_http2 RCE via host name lookups</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137827</link>
+<guid isPermaLink="false">CVE-2026-137827</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as "Require host" or "HostnameLookups On") are affected. All releases of mod_http2 from GitHub are affected by this issue.
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-135118 — Apache HTTP Server: mod_authnz_ldap incorrect authorization with "AuthLDAPCompareDNOnServer  ON" and "Require ldap-dn"</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135118</link>
+<guid isPermaLink="false">CVE-2026-135118</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Incorrect authorization vulnerability in Apache HTTP Server's mod_authnz_ldap with both of "AuthLDAPCompareDNOnServer  ON" and "Require ldap-dn" configured.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.71.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-130807 — Apache HTTP Server: mod_ssl UAF in connection shutdown with HTTP/2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130807</link>
+<guid isPermaLink="false">CVE-2026-130807</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-138782 — Apache HTTP Server: mod_http2 method pseudo-header NULL pointer dereference</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138782</link>
+<guid isPermaLink="false">CVE-2026-138782</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to cause a denial of service (child process crash) via an HTTP/2 request whose :method pseudo-header field exceeds LimitRequestLine and is not the first field of the header block. GitHub releases of mod_http2 from v1.15.17 through v2.0.42 are vulnerable to this issue.
+
+
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.5] CVE-2026-130902 — Apache HTTP Server: htcacheclean escalation of privileges</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130902</link>
+<guid isPermaLink="false">CVE-2026-130902</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Race condition enabling link following in htcacheclean in Apache HTTP Server 2.4.71 and earlier on Unix platforms allows a local user with write access to the cache directory to delete files outside the cache directory if the htcacheclean process is run as root.
+
+
+Users are recommended to upgrade to version 2.4.72, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-58577 — Apache HTTP Server: mod_http2 Use-After-Free in nghttp2 user_data</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58577</link>
+<guid isPermaLink="false">CVE-2026-58577</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Incomplete cleanup in mod_http2 in Apache HTTP Server 2.4.58 through 2.4.71 leaves a stale reference to an HTTP/2 stream reset by the client before request processing starts.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.58 through 2.4.71. GitHub releases of mod_http2 from  v2.0.25 through v2.0.42 are affected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-106023 — Apache HTTP Server: mod_md NULL pointer dereference leads to child process crash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-106023</link>
+<guid isPermaLink="false">CVE-2026-106023</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;NULL pointer dereference vulnerability in Apache HTTP Server's mod_md during HTTP request processing.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.30 through 2.4.69.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-119618 — Apache HTTP Server: mod_http2: heap corruption and RCE in assign_headers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119618</link>
+<guid isPermaLink="false">CVE-2026-119618</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Concurrent Execution using Shared Resource with Improper Synchronization vulnerability in Apache HTTP Server's mod_http2 in assign_headers() can lead to RCE.
+
+This issue affects Apache HTTP Server: from 2.4.55 through 2.4.70.
+Affected releases of mod_h2 from GitHub: from 2.0.8 through 2.0.42.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-109163 — Apache HTTP Server: mod_vhost_alias 1 byte stack buffer overwrite (after CVE-2026-63292)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109163</link>
+<guid isPermaLink="false">CVE-2026-109163</guid>
+<pubDate>Wed, 11 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow vulnerability in Apache HTTP Server's mod_vhost_alias (after CVE-2026-63292)
+
+
+
+This issue affects Apache HTTP Server: 2.4.69.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CERTFR-2026-AVI-1484 — De multiples vulnérabilités ont été découvertes dans Apache HTTP Server.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CERTFR-2026-AVI-1484</link>
+<guid isPermaLink="false">CERTFR-2026-AVI-1484</guid>
+<pubDate>Mon, 09 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2023-43622 — Apache HTTP Server: DoS in HTTP/2 with initial windows size 0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-43622</link>
+<guid isPermaLink="false">CVE-2023-43622</guid>
+<pubDate>Wed, 21 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;An attacker, opening a HTTP/2 connection with an initial window size of 0, was able to block handling of that connection indefinitely in Apache HTTP Server. This could be used to exhaust worker resources in the server, similar to the well known "slow loris" attack pattern.
+This has been fixed in version 2.4.58, so that such connection are terminated properly after the configured connection timeout.
+
+This issue affects Apache HTTP Server: from 2.4.55 through 2.4.57.
+
+Users are recommended to upgrade to version 2.4.58, which fixes the issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-105299 — Pingora forwards client-nominated Connection headers to HTTP/1 upstreams, allowing ACL bypass in specific chained deployments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105299</link>
+<guid isPermaLink="false">CVE-2026-105299</guid>
+<pubDate>Tue, 20 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Summary
+
+
+
+Before version 0.9.0, the HTTP/1 upstream path in pingora-proxy passed the downstream request through upstream_request_filter and wrote it to the upstream without removing the client's Connection header, other hop-by-hop headers, or the headers Connection nominated, although RFC 9110 Section 7.6.1 requires intermediaries to remove them. The HTTP/2 upstream path already removed Connection and related HTTP/1-specific headers. A client could therefore nominate a header that the application adds in upstream_request_filter (for example, Connection: keep-alive, X-Forwarded-For). A downstream HTTP/1 intermediary that honors Connection would then strip the Pingora-added header before it reached the origin.
+
+
+
+
+Impact
+
+
+
+Specifically affects chained deployments where an HTTP/1 intermediary between Pingora and the origin processes Connection nominations (for example, Go's net/http/httputil.ReverseProxy) and the origin trusts headers added by that intermediary (for example, X-Forwarded-For for IP-based authorization). A remote, unauthenticated attacker can have those headers removed, potentially bypassing authorization. The reporter demonstrated access to an IP-restricted endpoint using X-Forwarded-For for IP validation on the origin. This is the same class of issue as CVE-2022-31813 in Apache HTTP Server.
+
+
+
+
+Note that Cloudflare CDN customers were unaffected, as no such chained deployment as described above exists with internal Pingora services, and Connection headers are sanitized before arriving at Pingora gateways.
+
+
+
+Mitigation:
+
+  *  
+
+Upgrade to pingora 0.9.0 or later. By default, Pingora now removes hop-by-hop and Connection-nominated headers from upstream requests, and rejects requests whose Connection header nominates Host, X-Forwarded-For, X-Forwarded-Host, X-Forwarded-Proto, or a pseudo-header. This is controlled by PeerOptions::http_upstream_request_policy (HttpUpstreamRequestPolicy). Fix commits:  https://github.com/cloudflare/pingora/commit/28c18e6b6b04dd0bd937234e5950049e6d74cded ,  https://github.com/cloudflare/pingora/commit/ca23f1668eca8e78be7ba62ef0edbd458b40eeee 
+
+
+  *  
+
+Do not use HttpUpstreamRequestPolicy::preserve() if the origin relies on headers added by Pingora; it restores the old passthrough behavior.
+
+
+  *  
+
+If you cannot upgrade: in upstream_request_filter, remove the Connection header and every header it nominates before adding trusted headers.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-58415 — Apache HTTP Server: mod_dav_fs property database read access</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-58415</link>
+<guid isPermaLink="false">CVE-2026-58415</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Internal state files accessible to external parties in mod_dav_fs in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows a remote client to read WebDAV dead properties of resources it cannot author via a GET request for the .DAV state directory
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-42356 — Apache HTTP Server: limited RCE for some internal redirects to non-CGI files in CGI directories</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42356</link>
+<guid isPermaLink="false">CVE-2026-42356</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Deployment of wrong handler vulnerability in Apache HTTP Server allows the target of some internal redirects from CGI programs to also be treated as CGI and executed. The target must already be in a directory enabled for CGI and have no other extension understood by mod_mime.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.60 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-79768 — Apache HTTP Server: mod_userdir information disclosure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-79768</link>
+<guid isPermaLink="false">CVE-2026-79768</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Path equivalence: '/./' (single dot directory) vulnerability in Apache HTTP Server's mod_userdir module when configured with absolute non-wildcard UserDir directive (the 2nd form in https://httpd.apache.org/docs/2.4/mod/mod_userdir.html#userdir)
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-73636 — Apache HTTP Server: mod_auth_digest one-time-nonce replay attack</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73636</link>
+<guid isPermaLink="false">CVE-2026-73636</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Authentication bypass by capture-replay in mod_auth_digest in Apache Software Foundation Apache HTTP Server 2.4.x on all platforms allows a man-in-the-middle (MITM) attacker to replay captured digest authentication credentials via crafted requests that trigger garbage collection of the client's shared memory entry when AuthDigestNonceLifetime is set to 0.
+
+Users are recommended to upgrade to version 2.4.69, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-63292 — Apache HTTP Server: mod_vhost_alias stack overflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63292</link>
+<guid isPermaLink="false">CVE-2026-63292</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in mod_vhost_alias in Apache Software Foundation Apache HTTP Server through 2.4.68 on all platforms allows a remote client to cause a denial of service or potentially execute arbitrary code via an HTTP request with a Host header exceeding 8192 bytes when VirtualDocumentRoot uses a hostname format specifier and LimitRequestFieldSize is raised above the default.
+
+Users are recommended to upgrade to version 2.4.69, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-56449 — Apache HTTP Server: mod_proxy_html: crash in dump_content</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-56449</link>
+<guid isPermaLink="false">CVE-2026-56449</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Out-of-bounds Write vulnerability in Apache HTTP Server's mod_proxy_html with crafted HTTP response bodies.
+
+
+
+This issue affects Apache HTTP Server version 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-59797 — Apache HTTP Server: mod_ssl SSLRequire allows .htaccess ap_expr file-function</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59797</link>
+<guid isPermaLink="false">CVE-2026-59797</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Improper Privilege Management vulnerability in Apache HTTP Server's mod_ssl via SSLRequire and file-related expressions.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-63045 — Apache HTTP Server: mod_proxy_ftp PASV address handling</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63045</link>
+<guid isPermaLink="false">CVE-2026-63045</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Improper validation of FTP PASV reply address in mod_proxy_ftp in Apache Software Foundation Apache HTTP Server through 2.4.68 on all platforms allows, in forward proxy configurations, an untrusted FTP server to cause the proxy to open a data connection to an arbitrary third-party host via a crafted PASV response.
+
+Users are recommended to upgrade to version 2.4.69, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-63686 — Apache HTTP Server: mod_xml2enc crash on charset conversion failure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63686</link>
+<guid isPermaLink="false">CVE-2026-63686</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;A NULL pointer dereference in mod_xml2enc in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows an untrusted backend server to cause a denial of service via a proxied response with a charset whose conversion partially succeeds then fails.
+
+Users are recommended to upgrade to version 2.4.69, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-63718 — Apache HTTP Server: mod_proxy_uwsgi Transfer-Encoding response smuggling</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-63718</link>
+<guid isPermaLink="false">CVE-2026-63718</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling') response smuggling vulnerability in Apache HTTP Server via mod_proxy_uwsgi and a crafted uwsgi response with Transfer-Encoding.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.30 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-56153 — Apache HTTP Server: mod_charset_lite: Heap overflow in finish_partial_char</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-56153</link>
+<guid isPermaLink="false">CVE-2026-56153</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Out-of-bounds Write vulnerability in Apache HTTP Server's mod_charset_lite.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-59685 — Apache HTTP Server: Out-of-Bounds Write in ap_directory_walk() Canonical-Name Rewrite on CASE_BLIND_FILESYSTEM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-59685</link>
+<guid isPermaLink="false">CVE-2026-59685</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Out-of-bounds Write vulnerability in Apache HTTP Server on Windows while processing paths with 8.3 names that may grow when expanded.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-73637 — Apache HTTP Server: mod_auth_digest DoS attack</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73637</link>
+<guid isPermaLink="false">CVE-2026-73637</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Use after free in mod_auth_digest in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows an unauthenticated remote client to cause authentication state corruption via concurrent Digest authentication requests when AuthDigestNcCheck is enabled or AuthDigestNonceLifetime is set to 0.
+
+Users are recommended to upgrade to version 2.4.69, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-56154 — Apache HTTP Server: mod_rewrite use-after-free via %{LA-U:HTTP:...}</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-56154</link>
+<guid isPermaLink="false">CVE-2026-56154</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Use After Free vulnerability in Apache HTTP Server's mod_rewrite when using lookahead (%{LA-U:HTTP:...})
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-47360 — Apache HTTP Server: mod_session: Session cookie not removed during internal redirect</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47360</link>
+<guid isPermaLink="false">CVE-2026-47360</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Exposure of Sensitive Information to an Unauthorized Actor vulnerability in Apache HTTP Server's mod_session_cookie module.
+
+
+
+   
+When SessionCookieRemove changes across internal redirects, the session cookie may still be passed to a backend server.
+
+
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-42528 — Apache HTTP Server: mod_dav shared lock overflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-42528</link>
+<guid isPermaLink="false">CVE-2026-42528</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;A memory calculation bug in mod_dav in Apache httpd 2.4.67 and earlier allows an attacker with permission to create WebDAV locks to crash server child processes.
+
+Users are recommended to upgrade to version 2.4.69, which fixes this issue&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-57941 — Apache HTTP Server: mod_http2 use-after-free / wild write via shared session-&gt;bbtmp re-entrancy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-57941</link>
+<guid isPermaLink="false">CVE-2026-57941</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Use After Free vulnerability in Apache HTTP Server's mod_http2 via shared session-&amp;gt;bbtmp re-entrancy
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-46729 — Apache HTTP Server: mod_heartmonitor denial of service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-46729</link>
+<guid isPermaLink="false">CVE-2026-46729</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;NULL Pointer Dereference vulnerability in Apache HTTP Servers mod_heartmonitor over unicast listener.
+
+
+
+This issue affects Apache HTTP Server: from 2.4.0 through 2.4.68.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-48005 — Apache HTTP Server: mod_auth_digest reauthentication attack</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48005</link>
+<guid isPermaLink="false">CVE-2026-48005</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Missing authentication checks in mod_auth_digest in Apache Software Foundation Apache HTTP Server before 2.4.69 on all platforms allows an unauthenticated remote client to cause a denial of service (forced re-authentication) via forged Authorization headers when Digest authentication is enabled with AuthDigestNcCheck .
+
+Users are recommended to upgrade to version 2.4.69, which fixes this issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-93546 — Apache HTTP Server: mod_dav_fs namespace overflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93546</link>
+<guid isPermaLink="false">CVE-2026-93546</guid>
+<pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Apache HTTP Server&lt;/p&gt;&lt;p&gt;Integer overflow in mod_dav_fs in Apache HTTP Server through 2.4.68 allows an authenticated WebDAV client with write access to crash worker processes and persistently corrupt a directory's property database via PROPPATCH requests declaring many XML namespaces.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-89282 — CVE-2026-89282</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-89282</link>
+<guid isPermaLink="false">CVE-2026-89282</guid>
+<pubDate>Tue, 22 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;The Apache Lounge Windows distribution of Apache HTTP Server build contains an insecure installation directory permissions vulnerability through its default install directory on C:\, which inherits write access for Authenticated Users.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-89281 — CVE-2026-89281</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-89281</link>
+<guid isPermaLink="false">CVE-2026-89281</guid>
+<pubDate>Tue, 22 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server, OpenSSL&lt;/p&gt;&lt;p&gt;The Apache Lounge Windows distribution of Apache HTTP Server build contains a hardcoded configuration path vulnerability within openssl.cnf path that can allow local code execution.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-49975 — Apache HTTP Server: mod_http2 denial of service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-49975</link>
+<guid isPermaLink="false">CVE-2026-49975</guid>
+<pubDate>Thu, 13 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Apache HTTP Server&lt;/p&gt;&lt;p&gt;Memory Allocation with Excessive Size Value vulnerability in Apache HTTP Server's mod_http leads to denial of service via malicious HTTP requests.
+
+This issue affects Apache HTTP Server: from 2.4.17 through 2.4.67.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-23918 — Apache HTTP Server: http2: double free and possible RCE on early reset</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-23918</link>
+<guid isPermaLink="false">CVE-2026-23918</guid>
+<pubDate>Tue, 28 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Apache HTTP Server&lt;/p&gt;&lt;p&gt;Double Free and possible RCE vulnerability in Apache HTTP Server with the HTTP/2 protocol.
+
+This issue affects Apache HTTP Server: 2.4.66.
+
+Users are recommended to upgrade to version 2.4.67, which fixes the issue.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

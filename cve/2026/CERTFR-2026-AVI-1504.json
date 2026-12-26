@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1504","vu_le":"2026-12-18T23:04:54Z","certfr":["CERTFR-2026-AVI-1504"],"produits_certfr":[],"sans_cve":true,"description":"De multiples vulnérabilités ont été découvertes dans Laravel. Elles permettent à un attaquant de provoquer un contournement de la politique de sécurité.","publie":"2026-11-12","produits":[],"date":"2026-11-12"}

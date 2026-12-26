@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1181","vu_le":"2026-12-18T23:02:39Z","certfr":["CERTFR-2026-AVI-1181"],"produits_certfr":["pfsense"],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Netgate pfSense. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.","publie":"2026-09-16","produits":["pfsense"],"date":"2026-09-16"}

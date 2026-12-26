@@ -1,0 +1,1797 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Debian 13 (trixie)</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/debian-13.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Debian 13 (trixie)</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:23 +0000</lastBuildDate>
+<item>
+<title>[CVSS 5.5] CVE-2025-71117 — block: Remove queue freezing from several sysfs store callbacks</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-71117</link>
+<guid isPermaLink="false">CVE-2025-71117</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+block: Remove queue freezing from several sysfs store callbacks
+
+Freezing the request queue from inside sysfs store callbacks may cause a
+deadlock in combination with the dm-multipath driver and the
+queue_if_no_path option. Additionally, freezing the request queue slows
+down system boot on systems where sysfs attributes are set synchronously.
+
+Fix this by removing the blk_mq_freeze_queue() / blk_mq_unfreeze_queue()
+calls from the store callbacks that do not strictly need these callbacks.
+Add the __data_racy annotation to request_queue.rq_timeout to suppress
+KCSAN data race reports about the rq_timeout reads.
+
+This patch may cause a small delay in applying the new settings.
+
+For all the attributes affected by this patch, I/O will complete
+correctly whether the old or the new value of the attribute is used.
+
+This patch affects the following sysfs attributes:
+* io_poll_delay
+* io_timeout
+* nomerges
+* read_ahead_kb
+* rq_affinity
+
+Here is an example of a deadlock triggered by running test srp/002
+if this patch is not applied:
+
+task:multipathd
+Call Trace:
+ &amp;lt;TASK&amp;gt;
+ __schedule+0x8c1/0x1bf0
+ schedule+0xdd/0x270
+ schedule_preempt_disabled+0x1c/0x30
+ __mutex_lock+0xb89/0x1650
+ mutex_lock_nested+0x1f/0x30
+ dm_table_set_restrictions+0x823/0xdf0
+ __bind+0x166/0x590
+ dm_swap_table+0x2a7/0x490
+ do_resume+0x1b1/0x610
+ dev_suspend+0x55/0x1a0
+ ctl_ioctl+0x3a5/0x7e0
+ dm_ctl_ioctl+0x12/0x20
+ __x64_sys_ioctl+0x127/0x1a0
+ x64_sys_call+0xe2b/0x17d0
+ do_syscall_64+0x96/0x3a0
+ entry_SYSCALL_64_after_hwframe+0x4b/0x53
+ &amp;lt;/TASK&amp;gt;
+task:(udev-worker)
+Call Trace:
+ &amp;lt;TASK&amp;gt;
+ __schedule+0x8c1/0x1bf0
+ schedule+0xdd/0x270
+ blk_mq_freeze_queue_wait+0xf2/0x140
+ blk_mq_freeze_queue_nomemsave+0x23/0x30
+ queue_ra_store+0x14e/0x290
+ queue_attr_store+0x23e/0x2c0
+ sysfs_kf_write+0xde/0x140
+ kernfs_fop_write_iter+0x3b2/0x630
+ vfs_write+0x4fd/0x1390
+ ksys_write+0xfd/0x230
+ __x64_sys_write+0x76/0xc0
+ x64_sys_call+0x276/0x17d0
+ do_syscall_64+0x96/0x3a0
+ entry_SYSCALL_64_after_hwframe+0x4b/0x53
+ &amp;lt;/TASK&amp;gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143750 — usb: gadget: f_hid: fix report_list entries leak</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143750</link>
+<guid isPermaLink="false">CVE-2026-143750</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+usb: gadget: f_hid: fix report_list entries leak
+
+Each GADGET_HID_WRITE_GET_REPORT ioctl for a report ID that is not
+yet in hidg-&amp;gt;report_list allocates a report_entry and adds it to
+the list.  hidg_release() frees report_desc and set_report_buf, but
+never walks report_list, so every accumulated entry leaks on
+function destroy (e.g. when the HID gadget is unbound and the
+device is removed).
+
+Free the entries in hidg_release().  This is safe without extra
+locking: at release time the function is unbound (the workqueue is
+already destroyed and userspace has no way to reach the ioctl).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143496 — tracing: Drop the synthetic event ref when clearing hist triggers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143496</link>
+<guid isPermaLink="false">CVE-2026-143496</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tracing: Drop the synthetic event ref when clearing hist triggers
+
+clear_event_triggers() frees a hist trigger on a synthetic event without
+dropping the se-&amp;gt;ref taken by event_hist_trigger_parse(). Removing an
+instance with such a trigger leaves the synthetic event busy forever.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143519 — net: usb: smsc75xx: reject frames without a full header and FCS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143519</link>
+<guid isPermaLink="false">CVE-2026-143519</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: usb: smsc75xx: reject frames without a full header and FCS
+
+smsc75xx_rx_fixup() takes the frame length from the RX command word
+supplied by the device and strips the FCS by using "size - 4" for the
+allocation, skb_put() and memcpy() of each frame that is not the last
+one in the URB.  The length is only checked against an upper bound and
+against skb-&amp;gt;len, so a device can report a length field of 2..5, which
+gives a size of 0..3 after RXW_PADDING is subtracted.
+
+size is a u32, so "size - 4" then wraps to 0xfffffffc..0xffffffff.
+__netdev_alloc_skb() adds NET_SKB_PAD to the unsigned length, which
+wraps back to a small value and the allocation succeeds.  skb_put()
+adds the length to the 32-bit skb-&amp;gt;tail and skb-&amp;gt;len, which also wrap,
+so the skb_over_panic() check does not fire.  The following memcpy()
+then tries to copy almost 4 GiB from the URB buffer into that small
+allocation and writes far beyond it.
+
+A malicious or malfunctioning USB device can use this to corrupt
+kernel memory or crash the machine.
+
+A frame that holds an FCS but less than an Ethernet header is not
+valid either.  usbnet drops it when it is the last frame in the URB,
+but the other frames go straight to usbnet_skb_return(), where
+eth_type_trans() reads an Ethernet header that was never copied into
+the new skb.
+
+Reject frames that are too short to hold an Ethernet header and an
+FCS, which covers both cases with one check.
+
+The driver does not set FLAG_RX_ASSEMBLE, so usbnet already counts
+rx_errors when smsc75xx_rx_fixup() returns 0.  Also count
+rx_length_errors for these frames, as usbnet does for the short frames
+it drops itself.
+
+Found by LLM-assisted source review.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143744 — net/mlx5e: Release FIB event work flows before dropping RTNL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143744</link>
+<guid isPermaLink="false">CVE-2026-143744</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net/mlx5e: Release FIB event work flows before dropping RTNL
+
+The FIB event work, neigh update work and the neigh stats work all use
+flow-&amp;gt;tmp_list to hold the encap flows they work on, while RTNL is what
+keeps them from using it at the same time.
+
+mlx5e_tc_fib_event_work() drops RTNL before it is done with its list.
+A neigh work can then take the same flows while the FIB work is still
+walking them, and the two overwrite each other's list.
+
+Release the flow list before dropping RTNL.
+
+The issue was hit once in our regression testing (OVS connection
+tracking with the VXLAN endpoint on a VF, KASAN build):
+  BUG: KASAN: stack-out-of-bounds in mlx5e_flow_put+0x23/0x80 [mlx5_core]
+  Write of size 4 at addr ffff8881226d7b20 by task kworker/u40:1/20171
+  Workqueue: mlx5e mlx5e_tc_fib_event_work [mlx5_core]
+  Call Trace:
+   mlx5e_flow_put+0x23/0x80 [mlx5_core]
+   mlx5e_put_flow_list+0x82/0xe0 [mlx5_core]
+   mlx5e_tc_fib_event_work+0x704/0x1fb0 [mlx5_core]
+   process_one_work+0x8df/0x1660
+
+The race was also reproduced with an msleep() inserted between
+rtnl_unlock() and mlx5e_put_flow_list() to widen the window, a VXLAN
+encap rule whose endpoint IP is on a VF, and route churn on the endpoint
+address.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143675 — tg3: Fix heap overflow in unbuffered NVRAM write path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143675</link>
+<guid isPermaLink="false">CVE-2026-143675</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tg3: Fix heap overflow in unbuffered NVRAM write path
+
+tg3_nvram_write_block_unbuffered() reads a whole NVRAM page into a
+buffer of pagesize bytes, copies the caller's data into it at page_off,
+and writes the page back.  The copy size was clamped to pagesize rather
+than to the room left in the page, pagesize - page_off, so a write at an
+offset that is not page aligned, as ETHTOOL_SEEPROM allows, copies past
+the end of the buffer and corrupts the kernel heap.
+
+Clamp size to pagesize - page_off.  Also advance buf by size on each
+iteration.  Without this, a write that spans more than one page
+programmed every page after the first with the data of the first page,
+and a write that did not start on a page boundary lost the tail of the
+data without reporting an error.
+
+Reject an nvram_pagesize that is smaller than 4 or not a power of two.
+The page mask is pagesize - 1, which is only a valid mask for a power
+of two.  A page size of 0, which tg3_get_nvram_info() leaves unset for
+an unhandled flash vendor, also made the loop issue erase commands at
+address 0 forever with the rtnl and NVRAM locks held.  ethtool -E now
+fails with -EINVAL in these cases.
+
+This was found by an AI code review scan.  It has not been observed on
+hardware, but it can be reached with ethtool -E on devices with
+unbuffered flash.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143732 — s390/cert_store: Only allow the kernel to create cert_store_key keys</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143732</link>
+<guid isPermaLink="false">CVE-2026-143732</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+s390/cert_store: Only allow the kernel to create cert_store_key keys
+
+Keys of type cert_store_key can be created by any user with add_key() in
+any keyring, as the key type has no vet_description() callback. The type
+is registered whenever CONFIG_CERT_STORE is enabled, even if the machine
+has no DIAG 320 support.
+
+cert_store_key_describe() expects a description in the format created by
+get_key_description(), i.e. a 64 byte key name followed by the VCE index
+and the certificate store token. If a key with a shorter description is
+created, seq_puts() may read beyond the end of the description
+allocation. Reading /proc/keys may then disclose adjacent kernel heap
+memory to the user space. Also, a consumer which trusts keys by type can
+be fooled by keys that were not created from the certificate store.
+
+Add a vet_description() callback which only accepts the task currently
+executing refresh_store(), which creates all valid keys of this type.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143758 — cxgb4: allocate the full ethtool filter location array</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143758</link>
+<guid isPermaLink="false">CVE-2026-143758</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+cxgb4: allocate the full ethtool filter location array
+
+The ethtool filter location array stores nentries u32 values, but
+cxgb4_init_ethtool_filters() passes nentries to kvzalloc() as a byte
+count. The insertion and lookup paths allow indices below nentries,
+which can address memory beyond the requested allocation.
+
+Allocate nentries elements with kvcalloc() and the element size.
+The array remains compatible with the existing kvfree() calls.
+
+The size mismatch was found by reviewing the allocation, the array
+declaration and the indexed accesses in the filter handlers.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143523 — net: openvswitch: use skb_set_transport_header_careful() in parse_ipv6hdr()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143523</link>
+<guid isPermaLink="false">CVE-2026-143523</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: openvswitch: use skb_set_transport_header_careful() in parse_ipv6hdr()
+
+skb-&amp;gt;transport_header is a 16-bit offset from skb-&amp;gt;head, and U16_MAX is
+reserved as the "not set" value. skb_set_transport_header() silently
+truncates an offset that does not fit.
+
+parse_ipv6hdr() stores the payload offset found by ipv6_find_hdr(),
+which depends on the extension headers found in the packet. Should the
+value be truncated, key_extract_l3l4() would parse the L4 header at the
+wrong place.
+
+Since commit 3744b0964d52 ("ipv6: Implement limits on extension header
+parsing") a single chain is bounded to IP6_MAX_EXT_HDRS_CNT headers
+(24576 bytes), so this needs a large skb-&amp;gt;data - skb-&amp;gt;head on top of it,
+for instance after several nested decapsulations, each of them possibly
+pulling its own extension header chain. No reproducer was written,
+this is hardening.
+
+Use skb_set_transport_header_careful() and return -EPROTO if the offset
+can not be stored. As for other ipv6_find_hdr() failures, the caller
+then sets the transport header to the network header and does not
+parse L4. While at it, use payload_ofs directly, since
+nh_ofs + nh_len == payload_ofs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143473 — gpiolib: free the label of lines released after their chip was removed</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143473</link>
+<guid isPermaLink="false">CVE-2026-143473</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+gpiolib: free the label of lines released after their chip was removed
+
+gpiod_free_commit() drops the consumer label only while the chip is
+still there. A line that user space keeps requested across
+gpiochip_remove() is released when gdev-&amp;gt;chip is already NULL, and its
+label leaks:
+
+  unreferenced object (size 32):
+    comm "gpio-hold"
+    backtrace (crc 7ff222d9):
+      desc_set_label
+      gpiod_request_commit
+      gpiod_request
+      linereq_create
+      gpio_ioctl
+
+Clear the label before the chip check. The -&amp;gt;free() callback, the flags
+update and the line state notification need the chip and stay under it.
+
+Reproduced with gpio-sim: request a line, set the chip's "live"
+attribute to 0, then close the request. kmemleak reports up to 30 such
+objects after 30 cycles; with this change, none after 100.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143737 — net: qrtr: ns: keep notifying local servers after a failed send</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143737</link>
+<guid isPermaLink="false">CVE-2026-143737</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: qrtr: ns: keep notifying local servers after a failed send
+
+ctrl_cmd_bye() and ctrl_cmd_del_client() forward the event to every
+local server, but stop at the first failed send. Each send goes to a
+different socket, so a single server with a full receive queue
+(-ENOSPC) hides the event from all servers after it.
+
+Log the failure and carry on. Likewise, keep notifying local lookups
+when the NEW_SERVER broadcast fails, which can only happen on -ENOMEM.
+
+Tested on the Arduino UNO Q (QRB2210).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143602 — fuse: skip dcache instantiation for readdirplus names with embedded NUL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143602</link>
+<guid isPermaLink="false">CVE-2026-143602</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+fuse: skip dcache instantiation for readdirplus names with embedded NUL
+
+FUSE READDIRPLUS can pass a length-bearing qstr with an embedded NUL to
+d_splice_alias().  Unlike verify_dirent_name() in fs/readdir.c, this
+path can create a dentry whose d_name.len extends past the NUL.
+
+For such a name, strscpy() in inotify_handle_inode_event() and the
+fanotify name-copy helpers stop early.  The kmalloc() and kvmalloc()
+event-name buffers retain uninitialized bytes within the recorded name
+length, which copy_event_to_user() and copy_fid_info_to_user() can expose.
+
+Some FUSE servers include a terminating NUL in namelen.  Follow
+nfs_prime_dcache() in commit 78d04af4995a1 ("NFS: nfs_prime_dcache must
+validate the filename") by skipping dcache instantiation without
+failing getdents().  Return -EIO from fuse_direntplus_link() so
+parse_dirplusfile() sends FUSE_FORGET for the unused lookup reference
+and continues readdir.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143466 — ipv6: Remove IPV6_ADDRFORM.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143466</link>
+<guid isPermaLink="false">CVE-2026-143466</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ipv6: Remove IPV6_ADDRFORM.
+
+Recently, IPV6_ADDRFORM has received many AI-driven bug reports.
+Fixing them properly would needlessly churn the fast paths in TCP
+and UDP.
+
+IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997,
+but only two years later, it was removed from RFC 2553 in 1999.
+
+In 2026, modern applications natively support dual-stack sockets;
+notably, systemd's socket activation does not use IPV6_ADDRFORM.
+
+Also, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN.
+
+Let's remove IPV6_ADDRFORM.
+
+Later, we can remove sk-&amp;gt;sk_prot_creator and revert commit
+c26c192c3d48 ("udp: properly deal with xfrm encap and ADDRFORM").&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143549 — powerpc32/modules: Reserve a PLT entry for ftrace_regs_caller</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143549</link>
+<guid isPermaLink="false">CVE-2026-143549</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+powerpc32/modules: Reserve a PLT entry for ftrace_regs_caller
+
+Commit 7dfbfb87c243 ("powerpc/ftrace: Activate
+HAVE_DYNAMIC_FTRACE_WITH_REGS on PPC32") made count_relocs()
+undercount the PLT entries the loader
+consumes: module_finalize_ftrace() now creates two trampolines
+(mod-&amp;gt;arch.tramp for ftrace_caller() and mod-&amp;gt;arch.tramp_regs for
+ftrace_regs_caller()), while count_relocs() reserves only one entry
+for ftrace.
+
+So the core .plt ends up one ppc_plt_entry (16 bytes) short. The
+walk in do_plt_call() scans for a free slot with
+"while (entry-&amp;gt;jump[0])" and has no bound check, so once the last
+reserved slot is used up, the walk steps past the end of the section
+and patch_instruction() writes the 4-instruction trampoline into
+whatever module memory follows the .plt.
+
+Count the second entry, mirroring what module_64.c does for the same
+pair of stubs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143537 — ocfs2: advance locking_state through the live cursor</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143537</link>
+<guid isPermaLink="false">CVE-2026-143537</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ocfs2: advance locking_state through the live cursor
+
+locking_state copies each lock resource under ocfs2_dlm_tracking_lock so
+its containing inode or quota object can be freed during the dump.  The
+copied l_debug_list pointers do not have that lifetime protection.  Yet
+ocfs2_dlm_seq_next() follows them to find the next record.
+
+Remounting read-only can free a quota-info object while a debugfs read is
+between the snapshot and the next iterator callback:
+
+  locking_state reader                Quota suspension
+  --------------------                ----------------
+  snapshot current lock resource
+    copy l_debug_list.next
+                                      remove next resource from live list
+                                      free quota-info object
+  seq_next(): follow copied link
+    read freed lock resource
+
+Advance through the live dummy cursor instead.  List removal updates its
+links under the tracking lock.  Position it after the resource being
+copied before releasing the lock, and never walk the snapshot's links. 
+Reuse the per-open snapshot for a nonzero seq_start() position, including
+read continuation and buffer retries.  Rewind the live cursor only when
+seq_file starts at index zero; seq_lseek() traverses from there through
+seq_next().  Clear the snapshot's l_ops marker at end of list so later
+reads remain at EOF.  This avoids replaying the list prefix under the
+tracking lock on each read, without adding a new cursor or position field.
+
+KASAN report as below:
+
+    BUG: KASAN: slab-use-after-free in ocfs2_dlm_next_res.isra.0+0x1b1/0x1d0
+    Read of size 8 at addr ffff888117ea9838 by task python3/489
+    
+    CPU: 3 UID: 0 PID: 489 Comm: python3 Not tainted 7.3.0-rc4-next-20260921-pmb-bt-functional-v1+ #1 PREEMPT(lazy) 
+    Hardware name: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+    Call Trace:
+     &amp;lt;TASK&amp;gt;
+     dump_stack_lvl+0x93/0xd0
+     print_report+0xce/0x630
+     ? ocfs2_dlm_next_res.isra.0+0x1b1/0x1d0
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? __virt_addr_valid+0x20e/0x420
+     ? ocfs2_dlm_next_res.isra.0+0x1b1/0x1d0
+     kasan_report+0xe0/0x110
+     ? ocfs2_dlm_next_res.isra.0+0x1b1/0x1d0
+     ocfs2_dlm_next_res.isra.0+0x1b1/0x1d0
+     ? __pfx_ocfs2_dlm_next_res.isra.0+0x10/0x10
+     ? __pfx_do_raw_spin_lock+0x10/0x10
+     ocfs2_dlm_seq_next+0xb8/0x4c0
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     seq_read_iter+0x92f/0x1110
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     seq_read+0x362/0x5a0
+     ? __pfx_seq_read+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? selinux_file_permission+0x11d/0x540
+     full_proxy_read+0x11f/0x180
+     ? __pfx_full_proxy_read+0x10/0x10
+     vfs_read+0x1a0/0xc20
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? kmem_cache_free+0x242/0x580
+     ? __pfx_vfs_read+0x10/0x10
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? putname+0x93/0xe0
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? do_sys_openat2+0x12a/0x1b0
+     ? __pfx_do_sys_openat2+0x10/0x10
+     ksys_read+0x111/0x200
+     ? __pfx_ksys_read+0x10/0x10
+     ? irqentry_exit+0xbe/0x820
+     ? srso_alias_return_thunk+0x5/0xfbef5
+     ? trace_hardirqs_on_prepare+0x11d/0x150
+     do_syscall_64+0x114/0x620
+     entry_SYSCALL_64_after_hwframe+0x77/0x7f
+    RIP: 0033:0x7f0266dbb687
+    Code: 48 89 fa 4c 89 df e8 58 b3 00 00 8b 93 08 03 00 00 59 5e 48 83 f8 fc 74 1a 5b c3 0f 1f 84 00 00 00 00 00 48 8b 44 24 10 0f 05 &amp;lt;5b&amp;gt; c3 0f 1f 80 00 00 00 00 83 e2 39 83 fa 08 75 de e8 23 ff ff ff
+    RSP: 002b:00007ffccf76fc40 EFLAGS: 00000202 ORIG_RAX: 0000000000000000
+    RAX: ffffffffffffffda RBX: 00007f0266d27780 RCX: 00007f0266dbb687
+    RDX: 0000000000000001 RSI: 00007f0266a53200 RDI: 0000000000000004
+    RBP: 00007f0266d27700 R08: 0000000000000000 R09: 0000000000000000
+    R10: 0000000000000000 R11: 0000000000000202 R12: 00000000
+---truncated---&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143604 — fuse: fix possible UAF in fuse_direntplus_link()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143604</link>
+<guid isPermaLink="false">CVE-2026-143604</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+fuse: fix possible UAF in fuse_direntplus_link()
+
+In fuse_direntplus_link() a use-after-free occurs on struct fuse_inode when
+linking a newly allocated in-lookup dentry during FUSE_READDIRPLUS
+processing fails inside d_splice_alias().
+
+When d_in_lookup(dentry) is true, fuse_iget() returns an inode with an
+incremented reference count and fi-&amp;gt;nlookup, which is then passed to
+d_splice_alias(). Inside d_splice_alias_ops(), if the directory inode has
+an existing alias and splicing fails with -ELOOP in d_ancestor() or -ESTALE
+in __d_unalias(), the function drops the alias reference via dput(new) and
+unconditionally consumes the caller's inode reference via iput(inode)
+before returning the error pointer.
+
+If the existing alias is concurrently unhashed and dropped, iput(inode)
+drops the final inode reference and evicts the inode immediately via
+fuse_evict_inode(), sending a FUSE_FORGET request for fi-&amp;gt;nlookup and
+freeing struct fuse_inode via RCU. Because fuse_direntplus_link()
+subsequently checks !IS_ERR(inode) outside an RCU read-side critical
+section, it dereferences the freed inode to acquire fi-&amp;gt;lock and decrement
+fi-&amp;gt;nlookup, and its caller parse_dirplusfile() then invokes
+fuse_force_forget() on the error return, issuing a duplicate FUSE_FORGET
+request to the server.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143578 — ipvs: ftp: skip conntrack templates in ip_vs_ftp_out</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143578</link>
+<guid isPermaLink="false">CVE-2026-143578</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ipvs: ftp: skip conntrack templates in ip_vs_ftp_out
+
+A CT target hooked after conntrack attaches its template to a packet
+that conntrack left without an entry. On an IPVS FTP PASV/EPSV reply,
+ip_vs_ftp_out() then mangles with the template and creates an
+expectation with the template as master. Deleting the CT rule frees
+the template and leaves the expectation, so a later expectation flush
+reads freed memory:
+
+  BUG: KASAN: slab-use-after-free in nf_ct_unlink_expect_report
+
+Reachable with CAP_NET_ADMIN in a user namespace.
+
+Skip templates, as nft_ct and nfnetlink_queue do.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143635 — drm/vmwgfx: log MOB limits outside the manager spinlock</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143635</link>
+<guid isPermaLink="false">CVE-2026-143635</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/vmwgfx: log MOB limits outside the manager spinlock
+
+vmw_gmrid_man_get_node reports MOB limit expansion and allocation
+failures through vmw_host_printf while holding gman-&amp;gt;lock. The helper
+formats its messages with GFP_KERNEL allocations, which may sleep.
+
+KDE startup and desktop mode changes can reach this path, producing
+"BUG: sleeping function called from invalid context" from kvasprintf()
+while the manager spinlock is held. That's likely a separate bug
+because KDE shouldn't be using that much memory but to debug
+that properly stop filling kernel logs with warnings.
+
+Defer both host messages until after dropping the spinlock. Capture the
+failed allocation's page limit and roll back its accounting while locked,
+then report the error and free the resource after unlocking. Use
+drm_warn for the guest messages so they identify the device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143774 — s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143774</link>
+<guid isPermaLink="false">CVE-2026-143774</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+s390/cert_store: Fix potential use-after-free caused by find_cs_keyring()
+
+find_cs_keyring() drops the refcount of cs_keyring before returning it.
+Which means that callers operate on potentially already freed memory.
+
+Let find_cs_keyring() return cs_keyring with a reference. Since
+cleanup_cs_keys() now performs a balanced put via find_cs_keyring(),
+remove the separate cleanup_cs_keyring error label in fill_cs_keyring()
+and drop the reference unconditionally instead.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145920 — gve: Block invalid ring sizes when device options are 0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145920</link>
+<guid isPermaLink="false">CVE-2026-145920</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+gve: Block invalid ring sizes when device options are 0
+
+On older device versions, minimum ring sizes in the device option are
+reported as 0. The driver imports these 0 values, allowing userspace
+(`ethtool -G`) to request invalidly small ring sizes.
+
+This issue was discovered and actually triggered by the
+drivers/net/ring_reconfig.py selftest (ringparam test case). Halving the
+ring size down to 1 triggered a kernel NULL pointer dereference in
+gve_tx_alloc_rings_dqo():
+
+  BUG: kernel NULL pointer dereference, address: 0000000000000002
+  RIP: 0010:gve_tx_alloc_rings_dqo+0x1c4/0x510 [gve]
+  Call Trace:
+   &amp;lt;TASK&amp;gt;
+   gve_queues_mem_alloc+0x29/0xa0 [gve]
+   gve_adjust_config+0x1b/0x140 [gve]
+   gve_set_ringparam+0x1f4/0x250 [gve]
+   ethnl_set_rings+0x260/0x440
+   ...
+
+Fix this by falling back to the driver's default minimum ring sizes
+(GVE_DEFAULT_MIN_RX_RING_SIZE and GVE_DEFAULT_MIN_TX_RING_SIZE) whenever
+the device option reports minimum ring sizes as 0.
+The device reports either both minimum ring sizes or neither, so a
+single fallback for both is sufficient.
+
+This change was tested using the DQO RDA queue format.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143573 — KVM: PPC: Book3S HV: Disable preemption around host-side HPT lock users</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143573</link>
+<guid isPermaLink="false">CVE-2026-143573</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KVM: PPC: Book3S HV: Disable preemption around host-side HPT lock users
+
+A previous change ("KVM: PPC: Book3S HV: Add preempt_disable() around
+virtual-mode HPTE bit-lock users") at [1] added preempt_disable() around
+guest vCPU HPT hcalls and page fault handlers executed in virtual mode.
+This ensures vCPU threads cannot be preempted while holding
+HPTE_V_HVLOCK or the reverse-map lock.
+
+However, several host-side virtual-mode paths in book3s_64_mmu_hv.c also
+acquire HPTE_V_HVLOCK and lock_rmap() in process context with preemption
+enabled.  Specifically, kvm_unmap_rmapp() and kvm_age_rmapp() take both
+locks during MMU notifier callbacks and memslot flushes, while
+resize_hpt_rehash_hpte() acquires HPTE_V_HVLOCK during HPT resizing.  If
+a host thread is preempted while holding either bit-lock, any guest vCPU
+thread scheduled on the same CPU spinning for the same lock with
+preemption disabled will never yield, resulting in a permanent CPU hang.
+
+Fix this by disabling preemption across these host-side critical
+sections.
+
+For kvm_unmap_rmapp() and kvm_age_rmapp(), place preempt_disable()
+before lock_rmap() so that both the rmap chain lock and the subsequent
+HPTE_V_HVLOCK bit-lock are held under a single non-preemptible window.
+To preserve the ABBA lock ordering between the two locks, re-enable
+preemption after dropping the rmap lock on any retry or early-exit path
+before spinning on cpu_relax(), allowing the lock holder to be
+scheduled.
+
+For kvm_htab_write(), the HPT migration restore path, replace the direct
+calls to kvmppc_do_h_remove() with kvmppc_virtmode_do_h_remove(), a thin
+wrapper that brackets kvmppc_do_h_remove() with preempt_disable() and
+preempt_enable(), mirroring the existing kvmppc_virtmode_do_h_enter()
+helper.
+
+For resize_hpt_rehash_hpte(), place preempt_disable() before the
+try_lock_hpte() spin loop and preempt_enable() after unlock_hpte() at
+the function exit.
+
+[1] https://git.kernel.org/powerpc/c/abbbe5ff83e7c9ed3a4d61b73011f1df7bf87907&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-143718 — bpf: Let the bpf_fastcall boundary cover the longest pattern</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143718</link>
+<guid isPermaLink="false">CVE-2026-143718</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Let the bpf_fastcall boundary cover the longest pattern
+
+A subprog can have bpf_fastcall patterns of different length:
+
+  *(u64 *)(r10 - 8) = r2
+  *(u64 *)(r10 - 16) = r1
+  call bpf_get_smp_processor_id
+  r1 = *(u64 *)(r10 - 16)
+  r2 = *(u64 *)(r10 - 8)
+  *(u64 *)(r10 - 16) = r1
+  call bpf_get_smp_processor_id
+  r1 = *(u64 *)(r10 - 16)
+  r0 = *(u64 *)(r10 - 8)
+
+For each pattern, take the offset just above its highest spill slot: 0 for
+the first pattern here, -8 for the second. Currently
+mark_fastcall_pattern_for_call() keeps the lowest of these offsets in
+fastcall_stack_off, the bpf_fastcall boundary of the subprog, which is -8
+here. check_fastcall_stack_contract() looks only at accesses below the
+boundary, so the last load, at -8, does not switch the rewrite off.
+bpf_remove_fastcall_spills_fills() then removes all three pairs of a spill
+and a fill, and the load reads a slot that nothing wrote, while the
+verifier took it for a slot with the type of R2.
+
+Keep the highest of these offsets instead: every slot of every pattern is
+below it. Start from S16_MIN, the value that says that nothing is
+rewritten. Stop at 0, as min() did, because a pattern in code that never
+runs may end above the frame pointer.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143509 — scsi: target: Fix NULL pointer dereference in core_alua_do_port_transition()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143509</link>
+<guid isPermaLink="false">CVE-2026-143509</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+scsi: target: Fix NULL pointer dereference in core_alua_do_port_transition()
+
+core_alua_do_port_transition() assumes that the device has an ALUA LU group
+member and that the member is associated with an LU group. Neither is
+guaranteed: internal-use HBAs never allocate dev_alua_lu_gp_mem, and the
+association with an LU group is dropped when "NULL" is written to the
+device's alua_lu_gp attribute.
+
+The configfs path can reach the second case. After clearing the LU group
+association, writing the implicit ALUA access state of a target port group
+calls core_alua_do_port_transition(), which dereferences the NULL lu_gp in
+atomic_inc(&amp;amp;lu_gp-&amp;gt;lu_gp_ref_cnt).
+
+Return -ENODEV when the device has no LU group association instead.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143583 — ip6mr: prevent info-leak in ip6mr_cache_report()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143583</link>
+<guid isPermaLink="false">CVE-2026-143583</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ip6mr: prevent info-leak in ip6mr_cache_report()
+
+The non-WHOLEPKT branch copies the IPv6 header at offset 0 and then
+appends 40 bytes with skb_put(), but the mrt6msg is written at offset 0
+after skb_reset_transport_header(), so the appended 40 bytes are never
+initialized.  They hold stale heap contents.
+
+The report is queued to the mroute6 socket and copied into the
+IP6MRA_CREPORT_PKT netlink attribute, disclosing the stale bytes to
+user space.  The stale bytes can contain kernel heap and image
+pointers, and the report is reachable from an unprivileged user
+namespace (MRT6_INIT in a new netns, plus the non-root
+RTNLGRP_IPV6_MROUTE_R group).
+
+Use skb_put_zero() instead, as the IPv4 code does since
+commit 4f34002e2e376 ("ipmr: prevent info-leak in pmr_cache_report()").
+
+This issue was discovered by Tencent CodeBuddy Security.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143780 — Bluetooth: hci_core: Take req_sync lock in hci_power_on()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143780</link>
+<guid isPermaLink="false">CVE-2026-143780</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: hci_core: Take req_sync lock in hci_power_on()
+
+hci_powered_update_sync() issues synchronous HCI commands but was called
+without hci_req_sync_lock(), racing with other request users.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143760 — HID: sensor-hub: Synchronize callback removal with raw events</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143760</link>
+<guid isPermaLink="false">CVE-2026-143760</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+HID: sensor-hub: Synchronize callback removal with raw events
+
+Raw-event processing holds pdata-&amp;gt;lock across callback lookup and
+invocation, and takes dyn_callback_lock during lookup. Removal must
+prevent both active callbacks and future lookups before client state can
+be released.
+
+Take pdata-&amp;gt;lock before dyn_callback_lock, matching raw-event order,
+and unlink the callback while holding both locks. This ensures active
+raw-event callbacks have finished and prevents future lookups.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143582 — mac802154: llsec: reject secured frames with security level 0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143582</link>
+<guid isPermaLink="false">CVE-2026-143582</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mac802154: llsec: reject secured frames with security level 0
+
+mac802154_llsec_decrypt() handles every received frame that has the
+Security Enabled bit set.  The security level is taken from the
+auxiliary security header of the frame and is not required to be
+non-zero.  The only check that looks at level 0 rejects the frame only
+if level 0 is not allowed by the matching seclevel entry, the entry has
+device_override set and the device is not seclevel_exempt:
+
+	if (!(seclevel.sec_levels &amp;amp; BIT(hdr.sec.level)) &amp;amp;&amp;amp;
+	    (hdr.sec.level == 0 &amp;amp;&amp;amp; seclevel.device_override &amp;amp;&amp;amp;
+	     !dev-&amp;gt;dev.seclevel_exempt)) {
+
+Otherwise the frame reaches llsec_do_decrypt(), which sends every level
+other than IEEE802154_SCF_SECLEVEL_ENC to llsec_do_decrypt_auth().
+There ieee802154_sechdr_authtag_len() returns 0 for level 0 and
+
+	req = aead_request_alloc(llsec_tfm_by_len(key, authlen), GFP_ATOMIC);
+
+looks for a transform with an authentication tag size of 0.  The key
+only has transforms for tag sizes 4, 8 and 16, so llsec_tfm_by_len()
+runs into its BUG().
+
+The frame is not authenticated at that point.  A station in radio range
+can crash a node that has llsec enabled if it sends a frame that matches
+a configured key entry and a device table entry (source address, key id
+mode and key id are sent in the clear and can be observed), uses a frame
+type that has a seclevel entry and carries a frame counter that is not
+lower than the stored one.  No key material is needed.  The frame
+counter of that device is also updated before the BUG() is reached.
+
+A frame with the Security Enabled bit set and security level 0 carries
+no protection and cannot be processed by the incoming security
+procedure.  Reject it before any key or device state is looked up.  The
+transmit side already leaves such frames alone in
+mac802154_llsec_encrypt().
+
+Found by LLM-assisted source review.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143585 — Input: goodix - reject a bak_ref length that cannot hold the checksum</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143585</link>
+<guid isPermaLink="false">CVE-2026-143585</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Input: goodix - reject a bak_ref length that cannot hold the checksum
+
+driver_num and sensor_num are taken from the touchscreen config.  A
+config with driver_num 1 and sensor_num 0 yields a bak_ref length of
+0, for which devm_kzalloc() returns ZERO_SIZE_PTR.  That pointer
+passes the !ts-&amp;gt;bak_ref check and the subsequent
+ts-&amp;gt;bak_ref[ts-&amp;gt;bak_ref_len - 1] = 1 writes before the allocation.
+
+Reject a length that leaves no room for the trailing checksum before
+allocating, and skip saving a bak_ref that was never allocated.
+Without the second check a rejected length leaves bak_ref NULL while
+bak_ref_len still holds the bogus value, and goodix_save_bak_ref()
+then writes through the same index on suspend.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143747 — HID: sensor: custom: Serialize misc device reads</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143747</link>
+<guid isPermaLink="false">CVE-2026-143747</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+HID: sensor: custom: Serialize misc device reads
+
+The misc device permits only one open file, but threads sharing that
+file can still read concurrently. Serialize readers to preserve the
+single-reader assumption of the FIFO while keeping removal independent
+of a stalled user copy.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143779 — Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143779</link>
+<guid isPermaLink="false">CVE-2026-143779</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: hci_sync: Lock the lookup in hci_disable_ext_adv_instance_sync()
+
+hci_disable_ext_adv_instance_sync() calls hci_find_adv_instance() and
+dereferences the instance without hdev-&amp;gt;lock, racing with the removal of
+the instance. Look the instance up under the lock and only use the values
+copied while it is held.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143776 — Bluetooth: SMP: Don't create the BR/EDR channel while unregistered</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143776</link>
+<guid isPermaLink="false">CVE-2026-143776</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: SMP: Don't create the BR/EDR channel while unregistered
+
+smp_force_bredr() created a BR/EDR SMP channel even when the controller
+was powered off or not LE capable, leaving a stale channel that
+smp_register() later warns about and leaks. Only create it when SMP is
+registered and guard the removal; smp_register() creates it on power on
+if the flag is set. Since smp_unregister() runs with hdev-&amp;gt;lock take it
+around smp_register() as well so they can't race with each other nor with
+smp_force_bredr().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143498 — tracing/filters: Check for missing operand after operator in parse_pred()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143498</link>
+<guid isPermaLink="false">CVE-2026-143498</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tracing/filters: Check for missing operand after operator in parse_pred()
+
+In parse_pred(), after matching the operator and skipping whitespace,
+the filter string may terminate (str[i] == '\0') if the operand is
+missing (e.g. "ip ==" or "common_pid ==").
+
+For function events, the loop 'for (i++; str[i]; i++)' unconditionally
+increments 'i' past the NUL terminator, causing an out-of-bounds read.
+For other event types, allocating a predicate only to fail later during
+value parsing is wasteful.
+
+Check if 'str[i]' is NUL immediately after skipping whitespace after
+the operator, and report FILT_ERR_INVALID_FILTER.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143524 — net: gianfar: clear the pending Rx skb when freeing the Rx ring</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143524</link>
+<guid isPermaLink="false">CVE-2026-143524</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: gianfar: clear the pending Rx skb when freeing the Rx ring
+
+gfar_clean_rx_ring() keeps a frame that spans several Rx buffers in
+rx_queue-&amp;gt;skb between NAPI polls. When the interface is stopped (close,
+MTU change, reset), free_skb_rx_queue() frees that skb but leaves the
+pointer set, and nothing clears it when the rings are set up again.
+
+After the restart, gfar_clean_rx_ring() picks up the stale pointer. The
+first buffer it sees has RXBD_FIRST set, so the overrun handling frees
+the skb a second time. By then the skb has usually been reallocated, so
+the second free releases another owner's skb and data while they are
+still in use.
+
+Clear rx_queue-&amp;gt;skb after freeing it.
+
+Hit during development, as intermittent kernel panics in our automated
+regression on an NXP LS1021A board (eTSEC), in an L2 Ethernet traffic
+test that shuts and re-enables ports. It was seen on 6.6, 6.12 and
+6.18 based kernels, crashing in unrelated places such as
+kmem_cache_alloc() called from build_skb() in gfar_poll_rx_sq().
+With the fix, the same test ran 90 bounces with no warnings or crashes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143581 — maple_tree: fix rcu reader NULL dereference after the tree is emptied</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143581</link>
+<guid isPermaLink="false">CVE-2026-143581</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+maple_tree: fix rcu reader NULL dereference after the tree is emptied
+
+Patch series "maple_tree fixes for 7.3", v2.
+
+Two bugs found by an LLM review, and one problem Lorenzo Stoakes
+reported off list.
+
+An RCU reader that restarts after its node dies can dereference NULL if
+the tree was emptied, or holds a single entry in the root pointer.
+Patch 1 fixes it and patch 2 adds a test.
+
+With CONFIG_DEBUG_MAPLE_TREE, MT_WARN_ON() and the other WARN macros
+print the tree and call dump_stack() rather than WARN(), so syzbot never
+sees them.  Patch 3 makes them WARN once per call site, after the dump,
+and makes the BUG macros BUG() after theirs.  The userspace tests make
+WARN() fatal to keep failing as they did on dump_stack().
+
+
+This patch (of 3):
+
+RCU readers may hit a NULL dereference if the tree is emptied while the
+walker is restarted from a dead node.  Avoid the NULL dereference by
+checking for an emptied/pointer tree (0-&amp;gt;ptr, 1-ULONG_MAX -&amp;gt; NULL) and
+set the maple state limits correctly.
+
+A reader of /proc/&amp;lt;pid&amp;gt;/maps racing with an munmap() of the whole
+address space can hit this.  The first implementation has the same
+problem in both directions.
+
+Initial fix was generated by LLM and sent by Chris Mason in private.
+
+[akpm@linux-foundation.org: fix reverse iterator state when the root disappears]&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143511 — nvmet: use overflow-safe range checks in the file backend</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143511</link>
+<guid isPermaLink="false">CVE-2026-143511</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+nvmet: use overflow-safe range checks in the file backend
+
+The file backend shifts a host-supplied SLBA to form a byte offset
+before checking it against the namespace size. The shift can discard
+high bits: with a 4 KiB block size, SLBA 2^52 + 1 becomes offset 4096.
+The range check then accepts a command aimed outside the namespace and
+the backend accesses data at the wrapped offset.
+
+Reject overflowing LBA-to-byte conversions and check the transfer
+length against the remaining namespace size without adding it to the
+offset. Apply the checks to reads, writes, discard and write zeroes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143477 — ext4: fix OOB memmove in ext4_xattr_set_entry</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143477</link>
+<guid isPermaLink="false">CVE-2026-143477</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ext4: fix OOB memmove in ext4_xattr_set_entry
+
+A corrupted filesystem can leave an inode marked as having inline data
+while the system.data xattr is missing. ext4_destroy_inline_data_nolock()
+then asks ext4_xattr_set_entry() to remove an entry even though
+ext4_xattr_ibody_find() left the search state at the insertion position.
+
+In the syzkaller reproducer, the old xattr value offset is smaller than
+min_offs. ext4_xattr_set_entry() then computes val - first_val for
+memmove(), the length wraps to a huge size_t, and memmove() can run out of
+the xattr buffer. This results in an out-of-bounds memmove and a kernel
+page fault.
+
+A crafted corrupted ext4 image can trigger this while inline data is being
+converted out of the inode. Treat the inconsistent inline/xattr state as
+filesystem corruption before updating the xattr entry.
+
+The issue was found by syzkaller and reproduced with the generated C
+reproducer. The crash signature is:
+
+  BUG: unable to handle page fault for address: ffff8880074cf000
+  RIP: 0010:memmove+0x28/0x1b0
+  Call Trace:
+   ext4_xattr_set_entry+0xe2f/0x1e90 fs/ext4/xattr.c:1761
+   ext4_xattr_ibody_set+0x3d6/0x5d0 fs/ext4/xattr.c:2268
+   ext4_destroy_inline_data_nolock+0x288/0x5b0 fs/ext4/inline.c:467
+   ext4_convert_inline_data_nolock+0x178/0xe80 fs/ext4/inline.c:1222
+   ext4_convert_inline_data+0x52a/0x610 fs/ext4/inline.c:2083
+   ext4_fallocate+0x1a0/0x3ba0 fs/ext4/extents.c:4752
+
+Reject the missing system.data xattr before destroying inline data, and
+validate the old value offset before ext4_xattr_set_entry() reaches the
+memmove().
+
+The crash was reproduced on unpatched 7.3.0-rc3 and 6.6.122 kernels. With
+this fix applied to both versions, the same syzkaller C reproducer ran for
+120 seconds without triggering KASAN, Oops, a memmove fault, or panic.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-143639 — drm/vmwgfx: do not hand the embedded sg_table to the PRIME core</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143639</link>
+<guid isPermaLink="false">CVE-2026-143639</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/vmwgfx: do not hand the embedded sg_table to the PRIME core
+
+vmw_gem_object_get_sg_table() returns vmw_tt-&amp;gt;vsgt.sgt when the buffer
+object has already been DMA mapped.  vmw_ttm_map_dma() sets that field
+to &amp;amp;vmw_tt-&amp;gt;sgt, which is a member embedded inside the struct
+vmw_ttm_tt allocation and not a table of its own.
+
+The core owns whatever .get_sg_table returns.  drm_gem_map_dma_buf()
+takes the table and drm_gem_unmap_dma_buf() destroys it in full:
+
+	dma_unmap_sgtable(attach-&amp;gt;dev, sgt, dir, DMA_ATTR_SKIP_CPU_SYNC);
+	sg_free_table(sgt);
+	kfree(sgt);
+
+Both are ops of drm_gem_prime_dmabuf_ops, so the core ends up calling
+kfree() on &amp;amp;vmw_tt-&amp;gt;sgt, which is not the start of an allocation.  The
+preceding sg_free_table() also destroys a scatterlist that vmwgfx still
+considers its own and frees again from vmw_ttm_unmap_dma().
+
+drm_gem_unmap_dma_buf() runs from dma_buf_detach(), including the
+importer's error path, so a failed import is enough to reach it:
+exporting a bound buffer with DRM_IOCTL_PRIME_HANDLE_TO_FD and
+importing it on a second DRM device with DRM_IOCTL_PRIME_FD_TO_HANDLE
+is sufficient.  Both ioctls are DRM_RENDER_ALLOW.
+
+Observed on 6.12.101 with KASAN, as uid 65534:
+
+  BUG: KASAN: invalid-free in drm_gem_unmap_dma_buf+0xb3/0xf0
+  Free of addr ffff888008290450 by task poc_mm04_sgtabl/321
+  CPU: 1 UID: 65534 PID: 321 Comm: poc_mm04_sgtabl Not tainted 6.12.101 #4
+   kasan_report_invalid_free+0x94/0xc0
+   check_slab_allocation+0x116/0x120
+   kfree+0x103/0x360
+   drm_gem_unmap_dma_buf+0xb3/0xf0
+   dma_buf_detach+0x165/0x510
+   drm_gem_prime_import_dev+0x33e/0x430
+  which belongs to the cache kmalloc-192 of size 192
+  The buggy address is located 80 bytes inside of
+   144-byte region [ffff888008290400, ffff888008290490)
+
+80 is offsetof(struct vmw_ttm_tt, sgt) and 144 is sizeof(struct
+vmw_ttm_tt), which identifies the freed pointer as the embedded member.
+
+Always return a table the core can own, as the other drivers do.
+Reusing the cached representation would require copying it into a
+freshly allocated sg_table, never returning the alias.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143480 — KEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143480</link>
+<guid isPermaLink="false">CVE-2026-143480</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KEYS: Fix userspace buffer overflow in keyctl_pkey_e_d_s()
+
+Commit cb481e59ea6c ("KEYS: fix overflow in keyctl_pkey_params_get_2()")
+changed keyctl_pkey_params_get_2() to set params-&amp;gt;out_len to the maximum
+output size of the operation instead of uparams.out_len, so that the
+kernel buffer allocated in keyctl_pkey_e_d_s() is large enough.
+
+Because uparams.out_len is no longer kept, keyctl_pkey_e_d_s() copies
+ret bytes to _out without checking whether the result fits in the
+caller's buffer. If a smaller out_len was passed, copy_to_user() writes
+past the end of _out instead of failing with -EOVERFLOW.
+
+uparams.out_len cannot simply be required to be at least the maximum
+output size in keyctl_pkey_params_get_2(), since KEYCTL_PKEY_DECRYPT
+with enc=pkcs1 can return a plaintext shorter than max_dec_size into a
+matching smaller buffer.
+
+Pass uparams.out_len back to keyctl_pkey_e_d_s() and return -EOVERFLOW
+before copy_to_user() if ret exceeds it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143725 — ASoC: fsl_easrc: fix context ownership on repeated hw_params</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143725</link>
+<guid isPermaLink="false">CVE-2026-143725</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ASoC: fsl_easrc: fix context ownership on repeated hw_params
+
+hw_params() can be called again without hw_free() in between.
+fsl_easrc_hw_params() then requests a second context while the stream
+still owns the first one, which is never released. After close, that
+easrc-&amp;gt;pair[] entry points to freed memory and is dereferenced by
+fsl_easrc_runtime_resume() on the next open.
+
+The EASRC slots depend on the number of channels, so release the owned
+context before requesting a new one, and make
+fsl_easrc_release_context() ignore a context it does not own.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143785 — scsi: ch: Remove the minor from ch_index_idr after device_destroy()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143785</link>
+<guid isPermaLink="false">CVE-2026-143785</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+scsi: ch: Remove the minor from ch_index_idr after device_destroy()
+
+ch_remove() removes the minor from ch_index_idr before device_destroy()
+removes the "sch&amp;lt;N&amp;gt;" device. A changer probed in between can get the same
+minor, and its device_create() fails:
+
+  sysfs: cannot create duplicate filename '/class/scsi_changer/sch0'
+  ...
+  ch 1:0:0:0: ch0: device_create failed
+
+The new changer is then not attached.
+
+Replace the IDR entry with NULL instead, so that ch_open() still fails with
+-ENXIO for the changer being removed, and remove the minor after
+device_destroy().&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143532 — tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143532</link>
+<guid isPermaLink="false">CVE-2026-143532</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket
+
+When the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port()
+skips the bind conflict check if sk_reuseport_match() finds the new
+socket's address covered by the socket cached in tb-&amp;gt;fast_*.
+
+This is only safe if both sockets match on everything
+inet_bind_conflict() reads. The cache misses some of it:
+
+- It does not record sk_bound_dev_if or sk_reuse.
+- It records the family and IPV6_V6ONLY but never compares them with
+  the new socket, so a cached v6only [::] (or 0.0.0.0) socket covers
+  a dual-stack [::] socket.
+
+As a result, an unprivileged user can bind and listen on a port that
+another user is listening on, for example a dual-stack [::] socket on
+top of a 0.0.0.0 listener:
+
+  victim:   bind(0.0.0.0:P), listen()
+  attacker: SO_REUSEPORT + IPV6_V6ONLY, bind([::]:P)   /* fills cache */
+  attacker: SO_REUSEPORT, bind([::]:P), listen()       /* should fail */
+
+Only take the fast path when the new socket matches the cached one in
+family, IPV6_V6ONLY, bound device and SO_REUSEADDR. Identical
+SO_REUSEPORT listeners, the workload this cache was added for, still
+skip the scan (binding 16384 of them: 9.80 ms before, 9.86 ms after,
+5874 ms with the full check every time).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143726 — ASoC: fsl_asrc: fix pair ownership on repeated or failed hw_params</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143726</link>
+<guid isPermaLink="false">CVE-2026-143726</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ASoC: fsl_asrc: fix pair ownership on repeated or failed hw_params
+
+hw_params() can be called again without hw_free() in between, and
+hw_free() is also called after a failed hw_params().
+
+fsl_asrc_request_pair() always takes a new pair, so a second hw_params()
+leaves the stream in two asrc-&amp;gt;pair[] entries. Only one is released, and
+after close the other points to freed memory, which is dereferenced by
+fsl_asrc_isr() and fsl_asrc_m2m_suspend(). After a failed hw_params(),
+fsl_asrc_release_pair() releases a stale index that may belong to
+another running stream.
+
+Keep the owned pair and only update its channels when it is requested
+again, and ignore a pair the stream does not own on release.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143769 — Bluetooth: mgmt: Fix mesh transmission locking and lifetime</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143769</link>
+<guid isPermaLink="false">CVE-2026-143769</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: mgmt: Fix mesh transmission locking and lifetime
+
+The mesh_pending list is modified under hdev-&amp;gt;lock by Mesh Send, but the
+cmd_sync callbacks and Mesh Send Cancel add/remove entries and touch
+hdev-&amp;gt;adv_instances without it, which corrupts the list and the advertising
+instances. In addition the queued mesh_send_sync entry holds a raw pointer
+to the mesh_tx which a cancel of the transmission can free while the entry
+is running, leading to use-after-free.
+
+Fix this by:
+ - taking hdev-&amp;gt;lock around every mesh_pending/adv_instances access in the
+   cmd_sync callbacks and Mesh Send Cancel, but never across HCI commands;
+ - queueing the cmd_sync entries with the transmission handle and looking
+   it up under the lock instead of passing the pointer;
+ - always sending the first transmission, tracked by HCI_MESH_SENDING which
+   is only cleared together with the removal of the transmission so Mesh
+   Send can't start another one in between, and making sure none is left
+   stranded if queueing fails;
+ - cancelling a transmission by dequeuing its entry, and the done entry if
+   it is the one in progress, stopping the done timer, which is queued
+   with hdev-&amp;gt;lock held so a cancel can't miss it;
+ - not taking hdev-&amp;gt;lock from callbacks invoked with -ECANCELED since
+   those run with the cmd_sync lock held, the transmission is removed by
+   whoever cancelled the entry;
+ - flushing the transmissions left, dequeuing the entries still queued for
+   them and clearing HCI_MESH_SENDING, when the controller is closed (also
+   when auto powered off) or the index is removed, as nothing is going to
+   send them and the stale entries would act on the ones started after
+   the controller is powered on again, and not accepting Mesh Send while
+   the controller is not powered so none can be left behind;
+ - not reporting the completion of a transmission that failed to be queued
+   by Mesh Send itself since userspace wasn't told about its handle;
+ - not reusing the handle of a transmission still pending when the handle
+   counter wraps around, now that it is what identifies a transmission.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143756 — net: bcm4908_enet: release the TX ring on stop</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143756</link>
+<guid isPermaLink="false">CVE-2026-143756</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: bcm4908_enet: release the TX ring on stop
+
+bcm4908_enet_stop() disables the TX DMA but leaves the ring as it is:
+the skbs that poll_tx() has not freed yet stay mapped and are never
+freed, and the descriptors the DMA has not sent yet keep
+DMA_CTL_STATUS_OWN. The skbs, the socket memory they hold and their
+mappings leak. The next open starts the indexes from 0 again over
+those descriptors, so the DMA may send stale frames from before the
+stop, and if the first descriptor still has OWN, start_xmit() stops
+the queue before it enables the DMA, with nothing left to wake it.
+
+Wait for the TX DMA channel to stop, as is already done for RX, then
+unmap and free the skbs between read_idx and write_idx and leave the
+ring empty, so that nothing can free them a second time. If the
+channel does not stop in time, leave the skbs alone rather than free
+them while the DMA may still read them. Clear the TX descriptors when
+the ring is initialised. A descriptor that start_xmit() is about to
+use then never carries OWN, so drop the check that stopped the queue
+on one. The RX helper's timeout warning said TX; make it say RX.
+
+Found by reading the code; I have not seen these on the hardware.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-143522 — net: prevent receive header offset overflow during decapsulation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143522</link>
+<guid isPermaLink="false">CVE-2026-143522</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: prevent receive header offset overflow during decapsulation
+
+Repeated decapsulation can leave skb-&amp;gt;data far from skb-&amp;gt;head while
+the remaining packet data is still valid. Since the skb header positions
+are 16-bit offsets, a later header update can truncate and make header
+access use unrelated bytes and eventually crash.
+
+Limit receive headroom to 32 KiB. This is well beyond the headroom of
+normal packets while allowing the networking stack to pull enough
+headers in a single pass without overflowing 16-bit header offsets.
+
+Tunnel decapsulation re-enters __netif_receive_skb_core(), so its check
+protects nested IPIP and GRE. FOU and GUE bypass receive core, so check
+their IPv4 and IPv6 resubmission paths too. Together, these checks
+prevent 16-bit header-offset truncation in cases of repeated
+decapsulation.
+
+Report these rejections with the SKB_RX_HEADROOM drop reason.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143623 — ASoC: qcom: q6dsp-lpass-clocks: Set driver data before registering clocks</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143623</link>
+<guid isPermaLink="false">CVE-2026-143623</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ASoC: qcom: q6dsp-lpass-clocks: Set driver data before registering clocks
+
+The clk ops of the q6dsp clock controller look up struct q6dsp_cc with
+dev_get_drvdata(), but q6dsp_clock_dev_probe() sets the driver data only
+after it has registered the clocks and added the OF clock provider. A
+consumer that gets and prepares one of the clocks in between
+dereferences a NULL pointer.
+
+fw_devlink does not keep consumers out of that window. The q6prm and
+q6afe clock controllers are described below the ADSP remoteproc node,
+and their devices are only created once the ADSP has booted and its
+GPR/APR services have come up, long after the remoteproc device has
+bound. fw_devlink therefore makes the remoteproc device the supplier of
+their consumers. A consumer such as the LPASS LPI pinctrl then just
+defers until of_clk_get() succeeds, and its retry from the deferred
+probe worker can run while the clock controller is still in its probe.
+
+That happened once on a Xiaomi Pad 8 Pro (SM8750). While the LPI pinctrl
+probe registered its GPIO chip, gpiolib read a GPIO direction, which
+runtime resumed the device and prepared its q6prm vote clocks through
+pm_clk. The prepare op then faulted with a NULL pointer dereference at
+virtual address 0x350 (trimmed):
+
+  pc : clk_vote_q6dsp_block+0x24/0x58 [snd_q6dsp_common]
+  lr : clk_core_prepare+0x7c/0x298
+  Call trace:
+   clk_vote_q6dsp_block+0x24/0x58 [snd_q6dsp_common] (P)
+   clk_core_prepare+0x7c/0x298
+   clk_prepare+0x28/0x44
+   pm_clk_resume+0x10c/0x188
+   pm_generic_runtime_resume+0x2c/0x44
+   ...
+   __pm_runtime_resume+0x50/0x94
+   ...
+   lpi_gpio_get_direction+0x4c/0x8c [pinctrl_lpass_lpi]
+   gpiochip_add_data_with_key+0x7b0/0x10dc
+   devm_gpiochip_add_data_with_key+0x38/0x8c
+   lpi_pinctrl_probe+0x2b8/0x320 [pinctrl_lpass_lpi]
+   ...
+   deferred_probe_work_func+0x88/0xc0
+
+0x350 is the offset of desc in struct q6dsp_cc; the driver data pointer
+it was loaded from was NULL. The oops left the clk prepare_lock held,
+which blocks every later clk_prepare(), and the system did not finish
+booting.
+
+On mainline the window is short, but it includes a wait for prepare_lock
+in clk_core_reparent_orphans(), which of_clk_add_hw_provider() calls
+right after listing the provider. The kernel that hit this had
+out-of-tree changes to drivers/clk/clk.c that do more work at that
+point, which makes the window wider.
+
+Both q6afe-clocks and q6prm-clocks use q6dsp_clock_dev_probe(). Set the
+driver data before the first clock is registered.
+
+The oops was analysed and the fix written with the help of an AI coding
+assistant.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143761 — HID: magicmouse: disable the multitouch work on removal</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143761</link>
+<guid isPermaLink="false">CVE-2026-143761</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+HID: magicmouse: disable the multitouch work on removal
+
+During USB runtime reset-resume, usbhid can call magicmouse_reset_resume()
+without serialization against HID driver unbind. The USB interface
+remains bound to usbhid, so this callback can queue msc-&amp;gt;work after
+magicmouse_remove() cancels it. The delayed work can then run after
+devres frees msc.
+
+Use disable_delayed_work_sync() to drain the work and reject later
+queueing. Probe initializes fresh work on rebind.
+
+Found by a static analysis tool under development.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143550 — powerpc/eeh: NUL-terminate force recovery input</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143550</link>
+<guid isPermaLink="false">CVE-2026-143550</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+powerpc/eeh: NUL-terminate force recovery input
+
+eeh_force_recover_write() can fill its entire stack buffer from userspace
+and then pass the unterminated data to strncmp() and sscanf(). This can
+make the string helpers read beyond the buffer.
+
+Reserve the last byte and initialize the buffer so every accepted input is
+NUL-terminated. Propagate copy errors before parsing as well.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143489 — i915/vma: use kfree_rcu to make sure vma are freed after a rcu grace period</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143489</link>
+<guid isPermaLink="false">CVE-2026-143489</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+i915/vma: use kfree_rcu to make sure vma are freed after a rcu grace period
+
+There is a race in the vma lookup and the vma freeing that can race
+object close against object execbuffer vma lookups.
+
+execbuffer2 and close on two threads can be raced, so the radix tree
+lookup and tryget in eb_lookup_vma can be raced against a freed vma.
+
+The rcu protection in the eb lookup doesn't help because we don't
+use rcu around the free path.
+
+This patch adds rcu protection around the vma destruction path.
+
+We could also probably use SLAB_TYPESAFE_BY_RCU but there may be
+other submarined vma races in other code that this might not fix,
+so let's just force the rcu on free.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145908 — w1: w1_therm: lock the list of slaves for the bulk read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145908</link>
+<guid isPermaLink="false">CVE-2026-145908</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+w1: w1_therm: lock the list of slaves for the bulk read
+
+The callbacks of the file therm_bulk_read walk the list of the slaves of
+the master, trigger_bulk_read() three times and therm_bulk_read_show()
+once, without the list_mutex which protects it.  In the meantime the
+thread of the master may find out that a sensor has gone:
+
+  write to therm_bulk_read              w1_process()
+  trigger_bulk_read()                     w1_slave_detach()
+    list_for_each_entry(sl, ...)            w1_unref_slave()
+      bulk_read_slave(sl)                     list_del()
+                                              w1_therm_remove_slave()
+                                                kfree(sl-&amp;gt;family_data)
+                                              kfree(sl)
+      SLAVE_CONVERT_TRIGGERED(sl) = 1
+
+The walk reads, and writes to, memory which has been freed, and follows
+the poisoned list pointers.
+
+Take list_mutex around each of the four walks.  No pointer to a slave is
+kept from one walk to the next.
+
+This could not be done as long as w1_unref_slave() held the mutex while
+it waited, in w1_therm_remove_slave(), for these very callbacks and for
+the readers of the sensor, who need the bus_mutex which
+trigger_bulk_read() holds around its second walk.  Now nothing is waited
+for with list_mutex held, and none of the other mutexes of the subsystem
+is taken under it, so it can be nested inside bus_mutex.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143479 — KEYS: serialise key instantiation against keyctl_chown_key()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143479</link>
+<guid isPermaLink="false">CVE-2026-143479</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KEYS: serialise key instantiation against keyctl_chown_key()
+
+keyctl_chown_key() looks up the target key by calling lookup_user_key()
+with the KEY_LOOKUP_PARTIAL flag. That flag lets a caller with
+CAP_SYS_ADMIN change the UID of an uninstantiated key during construction.
+When the UID changes, keyctl_chown_key() replaces key-&amp;gt;user under key-&amp;gt;sem
+and drops the old reference with key_user_put().
+
+__key_instantiate_and_link() and key_reject_and_link() hold
+key_construction_mutex during instantiation, but neither function takes
+key-&amp;gt;sem. Both functions increment key-&amp;gt;user-&amp;gt;nikeys, and
+__key_instantiate_and_link() also calls key-&amp;gt;type-&amp;gt;instantiate() without
+holding key-&amp;gt;sem. When a key is in quota and its size changes,
+key_payload_reserve() reads key-&amp;gt;user seven times without key-&amp;gt;sem. Those
+reads include spin_lock_irqsave(&amp;amp;key-&amp;gt;user-&amp;gt;lock, flags) at the start and
+spin_unlock_irqrestore(&amp;amp;key-&amp;gt;user-&amp;gt;lock, flags) at the end.
+
+If keyctl_chown_key() swaps key-&amp;gt;user between those two calls,
+key_payload_reserve() unlocks the new owner's spinlock and leaves the old
+spinlock held. By source inspection, key_user_put() can also kfree() the
+old struct key_user while instantiation still dereferences it. That struct
+key_user use-after-free was found by reading the code and did not trigger
+during our KASAN runs.
+
+  =====================================
+  WARNING: bad unlock balance detected!
+  7.4.0-rc2-g23c62304dde2 #3 Not tainted
+  -------------------------------------
+  request-key/163 is trying to release lock (&amp;amp;candidate-&amp;gt;lock) at:
+  [&amp;lt;ffffffff82698fff&amp;gt;] key_payload_reserve+0x29f/0x370
+  but there are no more locks to release!
+
+  other info that might help us debug this:
+  locks held by request-key/163: 2, on CPU#3:
+   #0: ffffffff871c10a0 (key_construction_mutex){+.+.}-{4:4}, at: __key_instantiate_and_link+0x38/0x370
+   #1: ffff88800de4a8b8 (&amp;amp;candidate-&amp;gt;lock){..-.}-{3:3}, at: key_payload_reserve+0x160/0x370
+
+  Call Trace:
+   lock_release+0x286/0x2e0
+   _raw_spin_unlock_irqrestore+0x1a/0x50
+   key_payload_reserve+0x29f/0x370
+   generic_key_instantiate+0x42/0x230
+   __key_instantiate_and_link+0xd7/0x370
+   key_instantiate_and_link+0x40d/0x4b0
+   keyctl_instantiate_key_common+0x2d2/0x450
+   keyctl_instantiate_key+0x167/0x180
+   __do_sys_keyctl+0x391/0x550
+
+Take key-&amp;gt;sem for write with down_write_nested(&amp;amp;key-&amp;gt;sem, 2) inside
+key_construction_mutex in __key_instantiate_and_link() and
+key_reject_and_link().&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-143580 — net/tls: serialize context removal in tls_device_down()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143580</link>
+<guid isPermaLink="false">CVE-2026-143580</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net/tls: serialize context removal in tls_device_down()
+
+tls_device_down() moves each context to tls_device_down_list while
+holding tls_device_lock. It then drops its reference and removes the
+context after releasing the lock.
+
+tls_device_queue_ctx_destruction() removes contexts from the same list
+under tls_device_lock. If it removes an adjacent context while
+tls_device_down() is deleting its node, the two list updates can
+interleave. One update can then target a context freed by the other path,
+causing a use-after-free write.
+
+Drop the reference and remove the context in the existing
+tls_device_lock critical section. Keep tls_device_free_ctx() after
+releasing the lock.
+
+This issue was found with a static analysis tool.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143481 — KEYS: Fix crash on big_key read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143481</link>
+<guid isPermaLink="false">CVE-2026-143481</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+KEYS: Fix crash on big_key read
+
+big_key_update() reserves quota with the raw payload length and then
+destroys the old payload before instantiating the new one.  For a payload
+of N &amp;lt; 16 bytes that reserve releases 16-N bytes, so the reserve of 16
+done by generic_key_instantiate() charges them again and can fail with
+-EDQUOT once the payload is already destroyed.  big_key_destroy() keeps
+payload-&amp;gt;length but clears path and data, so the key stays positive with
+a stale length that KEYCTL_READ and KEYCTL_REVOKE then follow:
+
+kernel BUG at fs/open.c:1145!
+Oops: invalid opcode: 0000 [#1] SMP KASAN NOPTI
+RIP: 0010:dentry_open+0x7b/0x90
+ big_key_read+0x141/0x280
+
+Instantiate the new payload first and destroy the old one only on success;
+a positive key's reservation is already 16 bytes, so it cannot fail.
+
+This issue was discovered by Tencent CodeBuddy Security.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143685 — bpf: Clear the data that bpf_msg_push_data() adds</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143685</link>
+<guid isPermaLink="false">CVE-2026-143685</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+bpf: Clear the data that bpf_msg_push_data() adds
+
+The helper puts a new page into the message as the allocator gave it.
+Bytes that the program does not write can be read by it, and are sent
+to the peer. Allocate zeroed memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143520 — net: stmmac: honour Rx checksum errors in the AF_XDP zero-copy path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143520</link>
+<guid isPermaLink="false">CVE-2026-143520</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: stmmac: honour Rx checksum errors in the AF_XDP zero-copy path
+
+Commit ee0aace5f844 ("net: stmmac: Correctly handle Rx checksum offload
+errors") taught stmmac_rx() to honour the csum_none status, but
+stmmac_dispatch_skb_zc() still ignores it and sets CHECKSUM_UNNECESSARY
+for every IP frame whenever the checksum offload engine (CoE) is
+enabled.
+
+Since commit fe4042797651 ("net: stmmac: dwmac4: stop hardware from
+dropping checksum-error packets") dwmac4 delivers such frames instead of
+dropping them, so this path receives them.
+
+Mark the skb CHECKSUM_NONE when csum_none is set, as stmmac_rx() does.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-143755 — net: bcm4908_enet: publish the buffer address before OWN</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143755</link>
+<guid isPermaLink="false">CVE-2026-143755</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+net: bcm4908_enet: publish the buffer address before OWN
+
+bcm4908_enet_dma_alloc_rx_buf() hands a descriptor to the DMA by
+writing its control word, with DMA_CTL_STATUS_OWN, first and the new
+buffer address second. If the DMA read the descriptor between the two
+stores, it would write the next frame into the old buffer, which
+poll_rx() is turning into an skb. start_xmit() writes the address
+first, but nothing orders the two stores, and the descriptors live in
+coherent memory, where arm64 may make them visible in either order.
+
+Write the address first on both paths and order it before the control
+word with dma_wmb(). In poll_rx(), read what the DMA wrote only after
+seeing OWN clear (dma_rmb()), as Documentation/memory-barriers.txt
+describes for descriptors shared with a device.
+
+Found by reading the code; I have no test that shows the DMA reading a
+descriptor while it is being refilled.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145902 — irqchip/gic-v4: Unwind what its_alloc_vcpu_irqs() allocated on failure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145902</link>
+<guid isPermaLink="false">CVE-2026-145902</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+irqchip/gic-v4: Unwind what its_alloc_vcpu_irqs() allocated on failure
+
+A failure in the its_alloc_vcpu_sgis() loop leaves behind both the SGI
+domains created for the vPEs below the failing index and the vPE irqs
+allocated before the loop, since irq_domain_remove() frees neither. Each
+leaked vPE takes its ITS state with it, a vpe_id and an LPI pending
+table.
+
+Free both from a second label before the existing unwind. With the
+freed pointers now cleared, its_free_sgi_irqs() can skip a vPE with no
+SGI domain and be reused there. The check has to precede the lookup:
+irq_find_mapping(NULL, 0) falls back to irq_default_domain, and the
+live irq it returns would then be freed.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-145917 — ksmbd: refuse to read a handle that is not open for reading</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145917</link>
+<guid isPermaLink="false">CVE-2026-145917</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ksmbd: refuse to read a handle that is not open for reading
+
+smb2_create_open_flags() picks the open mode from the read and write
+bits of the desired access. FILE_EXECUTE and FILE_READ_ATTRIBUTES select
+neither, so a request for FILE_WRITE_DATA | FILE_EXECUTE |
+FILE_READ_ATTRIBUTES opens the file O_WRONLY.
+
+smb2_read() accepts FILE_READ_ATTRIBUTES and ksmbd_vfs_read() accepts
+FILE_EXECUTE, so a later READ on that handle passes both checks and
+reaches __kernel_read() on a file that has no FMODE_READ:
+
+  WARNING: fs/read_write.c:518 at __kernel_read
+   __kernel_read
+   ksmbd_vfs_read
+   smb2_read
+   handle_ksmbd_work
+
+Any client that can open a file with write access on a share, including
+a guest session, can trigger it; with panic_on_warn it takes the machine
+down.
+
+Return STATUS_ACCESS_DENIED when the file is not readable.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143647 — drm/amdkfd: Don't reuse a VRAM page that is still referenced</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143647</link>
+<guid isPermaLink="false">CVE-2026-143647</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/amdkfd: Don't reuse a VRAM page that is still referenced
+
+In svm_migrate_copy_to_vram(), skip VRAM pages with a non-zero refcount
+and leave those pages in system memory for this migration.
+
+When an svm_bo is reused, a VRAM page can still be held by an in-flight
+CPU fault (do_swap_page -&amp;gt; svm_migrate_to_ram). Migrating to VRAM then
+re-initializes the page via zone_device_page_init(), resetting its
+refcount. The fault's late put_page() frees the page mid-migration, so
+migrate_vma_finalize() never restores that PTE. It is left pointing at a
+freed system page and hmm_range_fault() hits BUG_ON in
+pfn_swap_entry_to_page() (swapops.h).
+
+(cherry picked from commit 1f19aa7acacbce35584dd8f75a30880096fda6a4)&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143645 — drm/amdkfd: wait for the queue quiesce in concurrent SVM evictions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143645</link>
+<guid isPermaLink="false">CVE-2026-143645</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 13 (trixie), Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/amdkfd: wait for the queue quiesce in concurrent SVM evictions
+
+With XNACK off, svm_range_evict() leaves the GPU page tables in place
+and relies on the process's queues being stopped before the MMU
+notifier returns.
+
+Only the first eviction (evicted_ranges == 1) calls
+kgd2kfd_quiesce_mm(). The quiesce preempts every GPU the process has
+opened and takes milliseconds. Any other range invalidated in the
+meantime sees evicted_ranges &amp;gt; 1 and returns at once. The core mm then
+frees, migrates or reuses the page while the queues still run, and an
+in-flight SDMA or blit copy accesses it through the old GPU PTE. The
+result is silent corruption of the copy, or of whatever process now
+owns the page.
+
+Hold a new svms-&amp;gt;evict_lock across the first evictor's quiesce, so that
+concurrent evictions return only after the queues have stopped. This is
+the scheme amdgpu_amdkfd_evict_userptr() uses with
+process_info-&amp;gt;notifier_lock. evict_lock nests inside prange-&amp;gt;lock and
+is taken nowhere else. Under it, the quiesce path takes the dqm lock,
+which is already used in MMU notifiers (memalloc_noreclaim).
+
+One way to reach this: a pageable hipMemcpy() larger than 1 MiB. ROCclr
+pins the buffer with hsa_amd_memory_lock(), libhsakmt registers it as
+a KFD SVM range, and host memory pressure (reclaim, compaction,
+allocator purge) invalidates the range.
+
+(cherry picked from commit d443bd2512c04a5d34c4473ce9ce2f2a6f7bf8f5)&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

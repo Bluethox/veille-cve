@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Wazuh</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/wazuh.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Wazuh</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 2.0] CVE-2026-154863 — Path traversal dans Wazuh core configuration</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154863</link>
+<guid isPermaLink="false">CVE-2026-154863</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été découverte dans les versions de Wazuh jusqu'à la version 4.14.10 au niveau de plusieurs fonctions du fichier framework/wazuh/core/configuration.py. Une manipulation de l'argument group_id conduit à un contournement de répertoire (path traversal). L'attaque peut être initiée à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Wazuh vers la version 4.14.11 ou appliquer le correctif associé (patch c710e6a80eb5b53f925c76242961c5f0e5bf3977).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-116777 — wazuh has out-of-bounds read and write in wazuh-syscheckd gen_diff_str() that allows unprivileged local DoS of FIM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-116777</link>
+<guid isPermaLink="false">CVE-2026-116777</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. Starting in version 4.4.4 and prior to version 4.14.10, an out-of-bounds read and write in wazuh-syscheckd gen_diff_str() (FIM report_changes) lets an unprivileged local user terminate the FIM daemon. Version 4.14.10 fixes the issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-147497 — Wazuh Agent 4.14.1 before 4.14.10 Symlink Following in wazuh-logcollector</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147497</link>
+<guid isPermaLink="false">CVE-2026-147497</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Agent from 4.14.1 before 4.14.10 contains a symlink following vulnerability in wazuh-logcollector that allows local low-privileged users to read root-only files via glob-matched monitored log paths. Attackers can plant or swap a symlink in a monitored directory pointing at files like /etc/shadow, causing the root-run collector to forward their contents to the Wazuh manager.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-147496 — Wazuh API 4.0.0 before 4.14.10 RBAC Bypass via run_as Regex Rules</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147496</link>
+<guid isPermaLink="false">CVE-2026-147496</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh API from 4.0.0 before 4.14.10 contains an authorization bypass vulnerability in the RBAC engine that allows attackers to gain privileged roles because run_as role-mapping rules strip the trailing regex anchor and use prefix matching. Attackers who can influence authorization context values passed to POST /security/user/authenticate/run_as can supply prefixed claims like 'administrators-guest' to obtain roles up to API administrator access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-147495 — Wazuh API 4.9.0 before 4.14.10 Unauthenticated Denial of Service via Access-Logging Middleware</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147495</link>
+<guid isPermaLink="false">CVE-2026-147495</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh API from 4.9.0 before 4.14.10 contains a denial of service vulnerability in WazuhAccessLoggerMiddleware that allows unauthenticated attackers to stop wazuh-apid because request bodies are buffered without size limits before authentication. Attackers can send large or repeated request bodies to any API endpoint, forcing JSON parsing that exhausts memory.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-147498 — Wazuh Manager 4.1.0 before 4.14.10 NULL Pointer Dereference in wazuh-db FIM save2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147498</link>
+<guid isPermaLink="false">CVE-2026-147498</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Manager from 4.1.0 before 4.14.10 contains a NULL pointer dereference vulnerability in wdb_fim_insert_entry2() that allows authenticated agents to crash wazuh-db via non-string path values. Attackers holding a valid agent key can send syscheck save2 events with a numeric path or index to repeatedly crash the manager's database daemon.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-147500 — Wazuh Manager 4.2.0 before 4.14.10 Path Traversal via Syslog Hostname in doDiff()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147500</link>
+<guid isPermaLink="false">CVE-2026-147500</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Manager from 4.2.0 before 4.14.10 contains a path traversal vulnerability in wazuh-analysisd doDiff() that allows remote unauthenticated attackers to write files outside the diff directory via crafted syslog hostnames. Attackers can send syslog messages matching check_diff rules with hostnames like ../../etc/x to create directories and overwrite last-entry files within the /var/ossec chroot.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-147490 — Wazuh API 4.14.5 before 4.14.10 Cluster Key Disclosure via Incomplete Configuration Masking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147490</link>
+<guid isPermaLink="false">CVE-2026-147490</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh API from 4.14.5 before 4.14.10 contains an information disclosure vulnerability in the mask_sensitive_config decorator that allows authenticated read-only users to obtain the cleartext cluster key from raw XML configuration responses. Attackers can request raw manager configuration where ossec.conf uses spaced, attributed, differently-cased, or commented tags to bypass cluster.key redaction and act as a cluster peer.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-147499 — Wazuh Manager 4.14.6 before 4.14.10 Path Traversal via Agent Name in delete_diff()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147499</link>
+<guid isPermaLink="false">CVE-2026-147499</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Manager from 4.14.6 before 4.14.10 contains a path traversal vulnerability in delete_diff() that allows authenticated non-administrator API users to delete the /var/ossec/queue directory by registering an agent named '..'. Attackers with agent:create and agent:delete permissions can create and remove such an agent so delete_diff() recursively deletes the queue, destroying sockets and databases and stopping Wazuh services.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-147492 — Wazuh API 4.14.0 before 4.14.10 Credential Disclosure via Configuration Endpoints</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147492</link>
+<guid isPermaLink="false">CVE-2026-147492</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh API from 4.14.0 before 4.14.10 contains an information disclosure vulnerability in the mask_sensitive_config decorator that allows authenticated read-only users to retrieve unmasked credentials because it redacts only authd.pass and cluster.key. Attackers holding only group:read can query manager, cluster, and group agent.conf configuration endpoints to obtain AWS, Azure, and GCP keys, integration API keys, hook URLs, and passwords.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-147489 — Wazuh Agent 4.1.0 before 4.14.10 Symlink Following in syscheck report_changes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147489</link>
+<guid isPermaLink="false">CVE-2026-147489</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Agent from 4.1.0 before 4.14.10 contains a symlink following vulnerability in wazuh-syscheckd report_changes that allows local unprivileged users to read root-only files via a TOCTOU race. Attackers can replace a monitored file with a symbolic link to files like /etc/shadow or client.keys, leaking their contents through FIM content_changes alerts while bypassing nodiff exclusions.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-147493 — Wazuh API 4.14.6 before 4.14.10 Username Enumeration via Login Timing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147493</link>
+<guid isPermaLink="false">CVE-2026-147493</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh API from 4.14.6 before 4.14.10 contains a timing side-channel vulnerability in AuthenticationManager.check_user() that allows unauthenticated attackers to enumerate usernames with legacy password hashes. Attackers can time POST /security/user/authenticate responses, where legacy pbkdf2 hash verification differs from the dummy scrypt hash, to identify valid accounts for credential attacks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-147501 — Wazuh Agent 4.8.0 before 4.14.10 Path Traversal via Merged File Entry Names in UnmergeFiles()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147501</link>
+<guid isPermaLink="false">CVE-2026-147501</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Agent from 4.8.0 before 4.14.10 contains a path traversal vulnerability in UnmergeFiles() that allows attackers controlling the manager to write files outside the shared directory. Attackers can push a merged.mg with '..' entry names to create or truncate arbitrary root-owned files on every agent host in the group.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-147488 — Wazuh Manager 4.0.0 before 4.14.10 Memory Leak in wazuh-remoted Keepalive Parsing</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147488</link>
+<guid isPermaLink="false">CVE-2026-147488</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Manager from 4.0.0 before 4.14.10 contains a memory leak vulnerability in parse_agent_update_msg() that allows enrolled agents to exhaust manager memory by sending repeated OS/version records. Attackers holding a valid agent key can send keepalives with many repeated uname lines to crash wazuh-remoted and interrupt event collection from all agents.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-147494 — Wazuh API 4.0.0 before 4.14.10 RBAC Bypass via Multigroup Hash Collision</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147494</link>
+<guid isPermaLink="false">CVE-2026-147494</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh API from 4.0.0 before 4.14.10 contains an authorization bypass vulnerability that allows group-scoped API users to push agent.conf to agents outside their RBAC scope by exploiting truncated 32-bit multigroup directory hashes. Attackers can brute-force group names offline so their multigroup collides with another multigroup's directory, causing wazuh-remoted to deliver attacker-controlled merged.mg configuration that alters monitoring and collection settings on other agents.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-147491 — Wazuh Agent 4.0.0 before 4.14.10 OS Command Injection via Rootcheck Interface Name</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147491</link>
+<guid isPermaLink="false">CVE-2026-147491</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Agent from 4.0.0 before 4.14.10 contains an OS command injection vulnerability in check_rc_if() that allows local attackers to execute commands as root via crafted network interface names. Attackers able to create or rename a promiscuous interface with shell metacharacters can have the name executed by system() during the next rootcheck scan.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-138029 — Wazuh-MCP-Server before commit 2bbfe12 SSRF via blueteam_check_webshell Hostname Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138029</link>
+<guid isPermaLink="false">CVE-2026-138029</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh-MCP-Server before commit 2bbfe12 contains a server-side request forgery vulnerability in the blueteam_check_webshell tool because WebshellCheckInput.validate_url accepts DNS hostnames without resolving them. Attackers can supply URLs whose hostnames resolve or redirect to loopback, private, or link-local addresses, making curl reach internal services and cloud metadata endpoints and leak response details.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-112334 — Wazuh 1.0.0 before 4.14.9 Out-of-Bounds Write in wazuh-execd via ar.conf</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112334</link>
+<guid isPermaLink="false">CVE-2026-112334</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 1.0.0 before 4.14.9 contains an out-of-bounds write vulnerability in wazuh-execd that allows privileged manager-configuration attackers to corrupt root process memory via excess ar.conf entries. Attackers controlling ossec.conf active-response blocks can push over 64 commands to agents, overflowing ReadExecConfig() arrays and crashing Active Response fleet-wide.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-112338 — Wazuh from 4.3.0 before 4.14.9 SSRF via GitHub Module Link Pagination</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112338</link>
+<guid isPermaLink="false">CVE-2026-112338</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.3.0 before 4.14.9 contains a server-side request forgery vulnerability in the GitHub module (wm_github.c) that trusts unvalidated Link rel="next" pagination URLs. Attackers controlling the next-page URL can make the manager send requests with the GitHub API token to attacker hosts, exposing organization repositories and settings.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-112335 — Wazuh Agent 1.0.0 before 4.14.9 Stack Buffer Overflow via read_snortfull</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112335</link>
+<guid isPermaLink="false">CVE-2026-112335</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh agent from 1.0.0 before 4.14.9 contains a stack-based buffer overflow in the logcollector snort-full log reader that miscalculates remaining buffer space in read_snortfull(). Attackers who write crafted multi-line content to a monitored snort-full log can overflow the 65,280-byte stack buffer, crashing the agent or overwriting an SEH handler on 32-bit Windows agents running as SYSTEM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-112336 — Wazuh Manager 3.0.0 before 4.14.9 Memory Leak DoS via JSON Decoder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112336</link>
+<guid isPermaLink="false">CVE-2026-112336</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh Manager from 3.0.0 before 4.14.9 contains a memory leak vulnerability in the generic JSON decoder that allows remote attackers to exhaust wazuh-analysisd memory via repeated static fields. Attackers can enroll an agent through passwordless enrollment and send events with duplicate fields such as id, triggering an OOM kill that disables alerting.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-112339 — Wazuh 3.9.0 before 4.14.9 Missing TLS Hostname Verification in fluent-forward Module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112339</link>
+<guid isPermaLink="false">CVE-2026-112339</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 3.9.0 before 4.14.9 contains a missing TLS hostname verification vulnerability in the fluent-forward module's wm_fluent_ssl_ctx() that allows network attackers to impersonate the Fluentd collector by presenting any certificate chaining to the configured ca_file. Attackers who redirect the connection via DNS, ARP, or on-path positions can receive forwarded security telemetry and the shared_key_hexdigest for offline cracking.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-112341 — Wazuh before 4.14.9 SQL Injection via WazuhDBBackend _substitute_params</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112341</link>
+<guid isPermaLink="false">CVE-2026-112341</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh versions from 4.0.0 before 4.14.9 contain a sql injection vulnerability in WazuhDBBackend._substitute_params due to sequential regex placeholder cross-contamination. Authenticated users with agent:read on one agent can inject UNION SELECT via the q and search parameters to extract every agent's internal_key through a blind boolean oracle on total_affected_items.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-112337 — Wazuh 3.7.0 before 4.14.9 SSRF via Azure Graph nextLink Pagination</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112337</link>
+<guid isPermaLink="false">CVE-2026-112337</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 3.7.0 before 4.14.9 contains a server-side request forgery vulnerability in the Azure wodle get_graph_events() function that follows @odata.nextLink without host or HTTPS validation. Attackers who influence the nextLink value can redirect manager requests to attacker-controlled endpoints, capturing the reused Microsoft Graph bearer token and reaching internal services.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-112340 — Wazuh 4.9.0 before 4.14.9 Authorization Header Override via /api/request</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112340</link>
+<guid isPermaLink="false">CVE-2026-112340</guid>
+<pubDate>Fri, 06 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh dashboard plugins from 4.9.0 before 4.14.9 contain an authorization bypass vulnerability that allows authenticated dashboard users to override the Manager API Authorization header via the /api/request proxy endpoint. Attackers can supply nested body.headers.Authorization values that replace the server-side session Bearer token, letting them act as another Manager API identity or send unauthenticated upstream requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-62365 — Wazuh: Heap Buffer Overflow in DecodeWinevt() join_data Accumulation via Crafted EventChannel XML</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62365</link>
+<guid isPermaLink="false">CVE-2026-62365</guid>
+<pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. DecodeWinevt in src/analysisd/decoders/winevtchannel.c accumulates unnamed Windows EventChannel Data element contents into the fixed 65,535-byte join_data heap buffer but passes the growing content length, rather than the OS_MAXSTR buffer capacity, as the snprintf size. An enrolled agent can submit an EventChannel message containing four maximum-sized unnamed Data elements, causing the fourth accumulation to write beyond join_data and corrupt adjacent heap metadata. The subsequent free of join_data2 causes the wazuh-analysisd process to terminate, stopping log ingestion for all agents handled by that manager. This vulnerability is fixed in 4.14.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-61729 — SOCFortress CoPilot: Hardcoded Default Header Secret - Unauthenticated Active-Response Invocation and Alert Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61729</link>
+<guid isPermaLink="false">CVE-2026-61729</guid>
+<pubDate>Fri, 30 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;SOCFortress CoPilot focuses on providing a single pane of glass for all your security operations needs. Prior to 0.1.76, `verify_graylog_header` in `backend/app/active_response/routes/graylog.py` and `verify_velociraptor_header` in `backend/app/incidents/routes/incident_alert.py` authenticate webhooks against `GRAYLOG_API_HEADER_VALUE` and `VELOCIRAPTOR_API_HEADER_VALUE` with the same publicly hardcoded fallback. The same default is shipped in `.env.example`. Deployments that leave either setting unset or unchanged permit an anonymous caller with the known header value to bypass the JWT authentication required by normal APIs. `POST /api/graylog/invoke` forwards attacker-selected `COMMAND`, `ACTION`, `VALUE` and `AGENT_ID` to the configured Wazuh manager without the command-enum validation of the authenticated invocation route, allowing active-response scripts to disrupt endpoints and manipulate defensive controls. `POST /api/incidents/alerts/create/threshold` and `POST /api/incidents/alerts/create/velo-sigma` accept forged alerts for arbitrary `customer_code` values and drive attacker-controlled OpenSearch queries. Active-response delivery requires a configured reachable Wazuh manager. Deployments with independently changed header secrets are not subject to this default-secret bypass. This issue is fixed in version 0.1.76.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-74030 — Wazuh 3.9.0 before 4.14.8 Memory Exhaustion via SCA YAML Alias Expansion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74030</link>
+<guid isPermaLink="false">CVE-2026-74030</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 3.9.0 before 4.14.8 contains an uncontrolled YAML alias expansion vulnerability in yaml2json_node that allows a manager-controlled policy to exhaust agent memory. Attackers controlling the manager can push a small SCA policy with nested aliases via merged.mg to OOM-kill wazuh-modulesd on every agent in a group.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-93346 — Wazuh 4.0.0 before 4.14.8 API Brute-Force Protection Bypass via Race Condition</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93346</link>
+<guid isPermaLink="false">CVE-2026-93346</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.0.0 before 4.14.8 contains a race condition in API login throttling that allows unauthenticated attackers to bypass max_login_attempts by sending concurrent requests. Attackers can fire concurrent login bursts to the authenticate and run_as endpoints, each passing the block check before failures are counted, enabling unlimited password guessing.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-74033 — Wazuh from 4.1.1 before 4.14.8 Path Traversal in CDB List Cluster Handlers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74033</link>
+<guid isPermaLink="false">CVE-2026-74033</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.1.1 before 4.14.8 contains a path traversal vulnerability in the get_lists() and delete_list_file() CDB list handlers that allows compromised cluster workers to read or delete master files. Attackers can send traversal or absolute-path filenames through the internal cluster RPC path, bypassing REST validation and RBAC to delete files like rbac.db.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-74047 — Wazuh 4.0.0 before 4.14.8 authd.pass Disclosure via Agent 000 Config Endpoint</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74047</link>
+<guid isPermaLink="false">CVE-2026-74047</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.0.0 before 4.14.8 contains an information disclosure vulnerability that allows low-privileged users with agent:read to retrieve the plaintext authd.pass enrollment password via the unmasked agent configuration endpoint. Attackers holding the default readonly role can request the auth component configuration for pseudo-agent ID 000 to obtain the secret and enroll rogue agents against the manager.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-74035 — Wazuh 4.6.0 before 4.14.8 Authentication Bypass via Empty Password in update_user</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74035</link>
+<guid isPermaLink="false">CVE-2026-74035</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh versions from 4.6.0 before 4.14.8 contain an authentication bypass vulnerability where security.update_user places the reserved user guard and password policy inside a falsy truthiness check. A delegated user administrator can send an empty password to the user update endpoint, bypassing the reserved user guard to take over the wazuh superuser account and authenticate with empty credentials.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-74040 — Wazuh 3.9.0 before 4.14.8 Arbitrary File Overwrite RCE via process_files_from_worker</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74040</link>
+<guid isPermaLink="false">CVE-2026-74040</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh versions from 3.9.0 before 4.14.8 contain an arbitrary file overwrite vulnerability in MasterHandler.process_files_from_worker allowing a cluster worker to overwrite protected master files. Attackers controlling a worker can use a trailing-slash basename bypass and missing extra_valid enforcement to overwrite ossec.conf and agent.conf, achieving root remote code execution across the manager and every agent.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-74032 — Wazuh 4.0.0 before 4.14.8 RBAC Authorization Bypass via /security/actions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74032</link>
+<guid isPermaLink="false">CVE-2026-74032</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.0.0 before 4.14.8 contains an authorization bypass vulnerability that allows low-privileged authenticated users to read the RBAC catalog by querying unprotected security endpoints. Attackers can request GET /security/actions and /security/resources, which omit the caller's RBAC policies, to map privileged actions and endpoints for privilege escalation planning.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-74043 — Wazuh 4.1.1 before 4.14.8 Path Traversal via Cluster Upload Functions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74043</link>
+<guid isPermaLink="false">CVE-2026-74043</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.1.1 before 4.14.8 contains a path traversal vulnerability in upload_list_file, upload_rule_file, and upload_decoder_file that allows malicious cluster workers to write files at arbitrary paths. Attackers holding the cluster key can send DistributedAPI requests with ../ sequences in filename, bypassing REST controller validation, to write files as the wazuh user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-74037 — Wazuh 4.0.0 before 4.14.8 Session Invalidation Bypass in check_token</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74037</link>
+<guid isPermaLink="false">CVE-2026-74037</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh 4.0.0 before 4.14.8 fails to invalidate issued tokens for run_as users with zero static roles, because check_token never consults the blacklist. Attackers with revoked administrator grants can continue authenticating and self-link the administrator role to permanently retain privileged access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-74045 — Wazuh 3.12.0 before 4.14.8 Heap Buffer Overflow in wazuh-analysisd FIM Decoder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74045</link>
+<guid isPermaLink="false">CVE-2026-74045</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 3.12.0 before 4.14.8 contains a heap buffer overflow in fim_generate_alert() where full_log is sized from input but written bounded by OS_MAXSTR. An enrolled agent can send a crafted FIM syscheck event to corrupt manager heap memory and deterministically crash wazuh-analysisd, causing a fleet-wide detection outage.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-74031 — Wazuh 4.1.1 before 4.14.8 Path Traversal File Deletion via Rule/Decoder Delete Helpers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74031</link>
+<guid isPermaLink="false">CVE-2026-74031</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.1.1 before 4.14.8 contains a path traversal vulnerability in the delete_rule_file and delete_decoder_file helpers that allows malicious cluster workers to delete arbitrary files via an unvalidated filename parameter. Attackers holding the cluster key can invoke these helpers through DistributedAPI with traversal sequences to delete ossec.conf, client.keys, or rules as the wazuh user.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-93347 — Wazuh 4.1.1 before 4.14.8 Path Traversal via Cluster get_list_file</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-93347</link>
+<guid isPermaLink="false">CVE-2026-93347</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.1.1 before 4.14.8 contains a path traversal vulnerability in the get_list_file helper that allows malicious cluster workers to read arbitrary files via unvalidated filename values. Attackers holding the cluster key can send DistributedAPI requests with traversal filenames to read client.keys, ossec.conf with the cluster key, and other wazuh-readable files.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-74034 — Wazuh 4.1.0 before 4.14.8 Arbitrary File Read via upgrade_custom Command</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74034</link>
+<guid isPermaLink="false">CVE-2026-74034</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.1.0 before 4.14.8 contains a missing origin check in wm_agent_upgrade that allows enrolled agents to issue upgrade_custom commands with attacker-controlled file_path. Attackers can inject an upgrade_custom message over the agent channel to read arbitrary files as root, exfiltrating /etc/shadow and client.keys.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-74036 — Wazuh 4.3.0 before 4.14.8 Remote Code Execution via SCA Command Policies</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74036</link>
+<guid isPermaLink="false">CVE-2026-74036</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh from 4.3.0 before 4.14.8 contains a remote code execution vulnerability where SCA policy trust is determined by file path rather than configuration source. Attackers controlling a manager can write unsigned policy files to var/incoming via the upgrade channel and reference them to execute command checks as root on agents.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-74041 — Wazuh 4.14.3 &lt; 4.14.8 / 4.10.4 Remote Command Validation Bypass via Case Mismatch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-74041</link>
+<guid isPermaLink="false">CVE-2026-74041</guid>
+<pubDate>Tue, 13 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh 4.14.3 before 4.14.8 and 4.10.4 contains a case-sensitivity mismatch between the ossec.conf validator and wazuh-logcollector that bypasses remote-command validation. Authenticated users with manager:update_config can inject an uppercase LOG_FORMAT command localfile that the collector runs as root on reload.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-61811 — Wazuh: Unbounded Recursion in os_xml `_getattributes()` Causes analysisd Worker Thread Stack Exhaustion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61811</link>
+<guid isPermaLink="false">CVE-2026-61811</guid>
+<pubDate>Thu, 24 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. From 3.8.0 until 4.14.7, the _getattributes() function in src/os_xml/os_xml.c recursively processes every XML attribute without a depth limit while allocating two large local buffers in each stack frame. An enrolled agent can submit a Windows EventChannel event containing an element with enough attributes to exhaust the analysisd worker-thread stack, trigger a segmentation fault, and interrupt log ingestion. The element-depth limit in _ReadElem() does not constrain the number of attributes on one element, so it does not prevent this condition. This issue is fixed in version 4.14.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-71540 — Wazuh Manager cluster header parsing allows pre-authentication memory exhaustion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71540</link>
+<guid isPermaLink="false">CVE-2026-71540</guid>
+<pubDate>Thu, 24 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. From 3.9.0 until 4.14.7, wazuh-clusterd in framework/wazuh/core/cluster/common.py allocates a payload buffer using the size declared in a 20-byte cluster protocol header before Fernet decryption validates the peer. An unauthenticated network peer can declare a payload of up to 256 MiB, stop sending after the header, and retain that allocation until the TCP connection closes. The cluster listener has no application-level per-source connection budget in affected versions, allowing concurrent sockets to multiply memory consumption and potentially terminate the cluster process, disrupt synchronization, and interrupt distributed API forwarding. This issue is fixed in version 4.14.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-61783 — Wazuh: RBAC permission-effect check in mask_sensitive_config allows low-privilege users to read cluster.key</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61783</link>
+<guid isPermaLink="false">CVE-2026-61783</guid>
+<pubDate>Fri, 28 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. In versions 4.14.0 through 4.14.6, an authenticated low-privilege user can read the cluster secret from the manager configuration because the logic that masks sensitive values is disabled by any update-config RBAC rule, including an explicit deny. The mask_sensitive_config() decorator applies masking only when _has_update_permissions() returns false, but that gate treats a user as able to update the config whenever a  manager:update_config  or  cluster:update_config  rule exists, without ever checking whether the rule's effect is allow or deny. Because a deny rule is stored as a real entry, a read-only account that is hardened by explicitly denying config edits is counted as having update permission, which turns masking off. A single authenticated GET request to the configuration endpoint with  raw=true  then returns the verbatim ossec.conf XML with  cluster.key  in clear, whereas an otherwise identical account without the deny rule sees the value masked. This issue is fixed in version 4.14.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-54085 — Wazuh: Missing input validation in multiple active response scripts allows argument injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-54085</link>
+<guid isPermaLink="false">CVE-2026-54085</guid>
+<pubDate>Fri, 28 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. In versions 4.2.0 through 4.14.6, multiple active response scripts pass attacker-influenced alert fields to privileged system commands without validating their format, allowing argument injection into tools that run as root. Five of the eight scripts that handle the srcip field, route-null.c, netsh.c, pf.c, npf.c, and ipfw.c, omit the get_ip_version() check that rejects non-IP input, and disable-account.c passes the dstuser field to passwd/chuser with only a comparison against "root". An attacker who can inject crafted log events, for example via syslog, can supply srcip or dstuser values that, when an active response rule triggers, are passed unvalidated to firewall and account-management commands such as pfctl, npfctl, ipfw, route, netsh, and passwd. This enables injecting additional command arguments, and on Windows the unquoted CreateProcess command-line concatenation in wpopenv() lets a srcip containing spaces add further arguments, while disable-account.c can be abused to lock arbitrary system accounts. This issue is fixed in version 4.14.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-54083 — Wazuh: Path traversal in ip-customblock active response allows arbitrary file creation and deletion</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-54083</link>
+<guid isPermaLink="false">CVE-2026-54083</guid>
+<pubDate>Fri, 28 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. The  ip-customblock  active response script contains a path traversal vulnerability that lets an attacker create or delete arbitrary files on the filesystem as root. The script builds a file path by concatenating the  srcip  field taken from alert JSON directly onto the fixed  /ipblock/  base directory, without validating that the value is a well-formed IP address. Because the extraction routine returns the raw string unchecked, an attacker who can trigger alert-matching log events with a crafted  srcip  containing  ../  sequences can escape the base directory. The block action opens the resulting path in append mode, creating an empty file at an arbitrary location, while the unblock action passes it to remove(), deleting an arbitrary file; since the active response daemon runs as root, this includes sensitive files such as system credentials and Wazuh configuration. Unlike the sibling scripts host-deny.c, default-firewall-drop.c, and firewalld-drop.c, which reject non-IP input via get_ip_version(), ip-customblock.c omits this validation. This issue is fixed in version 4.14.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-54084 — Wazuh agent enrollment NULL pointer dereference via malformed manager response</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-54084</link>
+<guid isPermaLink="false">CVE-2026-54084</guid>
+<pubDate>Fri, 28 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. In versions 4.0.0 through 4.14.6, a malicious or man-in-the-middle enrollment manager can crash a Wazuh agent during enrollment by returning a malformed key response with fewer than four fields, causing a NULL pointer dereference. The  w_enrollment_process_agent_key()  routine splits the manager-provided key into four space-separated fields but does not verify that all fields are present before passing them to validators. Because OS_StrBreak() leaves missing trailing entries as NULL and OS_IsValidName() calls strlen() on its argument without a NULL check, a response such as  OSSEC K:'1'  reaches OS_IsValidName(NULL) and terminates the agent process. Since Wazuh permits enrollment against an unverified manager when no CA certificate is configured, an attacker operating a rogue manager or intercepting the enrollment flow can deterministically crash agents, resulting in denial of service. This issue is fixed in version 4.14.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-61802 — Wazuh discloses cleartext cluster key to low-privilege API users via GET /cluster/local/config</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61802</link>
+<guid isPermaLink="false">CVE-2026-61802</guid>
+<pubDate>Fri, 28 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. In versions 4.14.0 through 4.14.6, a low-privilege API user can read the cleartext cluster key from a configuration endpoint that fails to redact it. The REST API provides a masking control, mask_sensitive_config, that redacts sensitive fields such as authd.pass and cluster.key from configuration responses for users who lack update-config permission, and every config-read endpoint carries this decorator except GET /cluster/local/config. That endpoint, backed by read_config_wrapper, is gated only by cluster:read and returns the local node's cluster configuration including the cleartext key, whereas its siblings return the same value masked. As a result, any account with the default readonly or cluster_readonly role, which is explicitly denied update-config precisely so it cannot view secrets, receives the real cluster key. Because the cluster key authenticates and encrypts traffic between cluster nodes, disclosing it to an unprivileged account provides the authentication precondition for the cluster-peer remote code execution chains established by prior advisories. This issue is fixed in version 4.14.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-61800 — Wazuh cluster worker file sync allows arbitrary file write under /var/ossec (incomplete fix for CVE-2026-30893)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61800</link>
+<guid isPermaLink="false">CVE-2026-61800</guid>
+<pubDate>Fri, 28 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is an open-source security platform providing unified XDR and SIEM protection for endpoints and cloud workloads. In versions 4.4.0 through 4.14.6, a party holding the cluster key can write, overwrite, or delete arbitrary files under /var/ossec on worker nodes, leading to remote code execution as root. During cluster file synchronization, the non-merged branch of update_master_files_in_worker() moves each staged file to a destination derived only from safe_join(), which confines the path to /var/ossec but never verifies that the file lands in the directory declared by its cluster_item_key. Because the destination check present on the primary node and on the worker's merged branch was not applied, a peer can place files at attacker-chosen locations under /var/ossec, including paths that are executed as root, and the delete branch has the same gap. This is an incomplete fix for CVE-2026-30893, which addressed traversal outside /var/ossec but left this path able to redirect files anywhere within it. This issue is fixed in version 4.14.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-44256 — Wazuh: CRLF Log Injection via Unsanitized Basic-Auth Username</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44256</link>
+<guid isPermaLink="false">CVE-2026-44256</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 4.4.0 until 4.14.6 and 5.0.0-beta2, api/api/middlewares.py decodes the Basic authentication username before credential validation and passes it to the access logger without neutralizing control characters. api/api/alogging.py interpolates that value into the plain-text API log. An unauthenticated attacker can include carriage returns or line feeds in the username to forge entries, obscure activity, or poison systems that consume the plain-text audit log. The JSON log format is not affected because JSON serialization escapes these characters. This issue is fixed in versions 4.14.6 and 5.0.0-beta2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-44252 — Wazuh Manager dapi RBAC Bypass Allows Privilege Escalation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44252</link>
+<guid isPermaLink="false">CVE-2026-44252</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 4.0.0 until 4.14.5, Wazuh Manager allows a low-privilege read-only API user with manager:read permission to retrieve the cluster key from the element in ossec.conf through GET /manager/configuration?raw=true. An attacker with network access to TCP port 1516 can use the disclosed Fernet key to impersonate a cluster worker and submit distributed API requests containing attacker-controlled rbac_permissions with rbac_mode set to black. Because the master trusts the worker-supplied authorization context, the attacker can create users, assign administrator roles, access credentials and API tokens, modify configuration, and execute actions across agents. This issue is fixed in version 4.14.5.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-46343 — Wazuh: Arbitrary File Deletion via Cluster Protocol – Incomplete Path Validation in end_receiving_file()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-46343</link>
+<guid isPermaLink="false">CVE-2026-46343</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 4.0.0 until 4.14.6 and 5.0.0-beta2, WazuhCommon.end_receiving_file() in framework/wazuh/core/cluster/common.py allows a cluster-authenticated node to delete files outside WAZUH_PATH. A syn_i_w_m_e request with an unknown task_id reaches the cleanup branch, where an attacker-controlled filename is passed to os.path.join without canonicalization or confinement. Absolute paths and traversal sequences can therefore target files such as ossec.conf, jwt_secret.json, TLS certificates, and ruleset files that are accessible to the Wazuh manager process. Deletion can disable the manager, invalidate API tokens, or disrupt cluster and API connectivity. This issue is fixed in versions 4.14.6 and 5.0.0-beta2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-44254 — Wazuh: Stack Out-of-Bounds Write in remoted Decompression Path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44254</link>
+<guid isPermaLink="false">CVE-2026-44254</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 1.0.0 until 4.14.6 and 5.0.0-beta2, HandleSecureMessage() in src/remoted/secure.c passes a pointer inside its stack buffer to ReadSecMSG(), and src/os_crypto/shared/msgs.c decompresses up to OS_MAXSTR bytes at that offset. For an encrypted agent message on TCP port 1514 that expands to 65,536 bytes, os_zlib_uncompress() writes a terminating null byte beyond the end of the destination buffer. The resulting stack out-of-bounds write in the root-level remoted daemon can crash message processing and disrupt agent communications. This issue is fixed in versions 4.14.6 and 5.0.0-beta2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-48024 — Wazuh: merged-file header path traversal in cluster sync allows arbitrary file write under WAZUH_PATH in Wazuh manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48024</link>
+<guid isPermaLink="false">CVE-2026-48024</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 4.0.0 until 4.14.6 and 5.0.0-beta3, cluster.unmerge_info() in framework/wazuh/core/cluster/cluster.py constructs paths from peer-controlled merge_type and name values in a merged synchronization archive. process_files_from_worker() in framework/wazuh/core/cluster/master.py does not adequately confine the resulting path to the declared cluster item directory. A cluster peer holding the shared Fernet key can use traversal in files_metadata.json or a merged-file header to write files such as /var/ossec/etc/ossec.conf. Replacing ossec.conf can configure root-executed commands and lead to code execution when Wazuh services reload. This issue is fixed in versions 4.14.6 and 5.0.0-beta3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-44901 — Wazuh Cluster DAPI Protocol Deserialization of Untrusted Data Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44901</link>
+<guid isPermaLink="false">CVE-2026-44901</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 4.0.0 until 4.14.6 and 5.0.0-beta2, AffectedItemsWazuhResult.merge() in framework/wazuh/core/results.py trusts the sort_casting field in a cluster worker's JSON response. During a distributed API merge, attacker-controlled type names are resolved through Python builtins without an allowlist. A compromised worker can set sort_casting to exec and place Python source in affected_items, causing the master to execute the payload as root when responses from multiple nodes are merged. This issue is fixed in versions 4.14.6 and 5.0.0-beta2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-49441 — Wazuh : peer-controlled metadata key in process_files_from_worker non-merged branch allows arbitrary file write under WAZUH_PATH on Wazuh manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-49441</link>
+<guid isPermaLink="false">CVE-2026-49441</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 4.3.0 until 4.14.6 and 5.0.0-beta3, the non-merged branch of process_files_from_worker() in framework/wazuh/core/cluster/master.py trusts a peer-controlled file_path key from files_metadata.json. The destination is joined to WAZUH_PATH without proving that it remains inside the directory selected by cluster_item_key. A cluster peer holding the shared Fernet key can upload a crafted extra-valid archive and overwrite security-sensitive files such as /var/ossec/etc/ossec.conf. Replacing ossec.conf can configure root-executed commands and lead to code execution after a service reload. This issue is fixed in versions 4.14.6 and 5.0.0-beta3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-44255 — Wazuh: Username Enumeration via Timing Side-Channel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44255</link>
+<guid isPermaLink="false">CVE-2026-44255</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 4.0.0 until 4.14.6 and 5.0.0-beta2, AuthenticationManager.check_user() in framework/wazuh/rbac/orm.py performs check_password_hash() only when the supplied username exists. A nonexistent username returns immediately, while a valid username causes an expensive bcrypt calculation. An unauthenticated remote attacker can compare authentication response times to enumerate valid Wazuh usernames and use that information in subsequent credential attacks. This issue is fixed in versions 4.14.6 and 5.0.0-beta2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-45798 — Wazuh: Pre-auth stack-buffer-overflow in compare_wazuh_versions reachable from wazuh-authd (TCP/1515) via crafted enrollment V: field</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-45798</link>
+<guid isPermaLink="false">CVE-2026-45798</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 4.5.0 until 4.14.6 and 5.0.0-beta2, compare_wazuh_versions() in src/shared/version_op.c copies the attacker-controlled enrollment V: field into a 10-byte stack buffer with strncpy() but does not explicitly terminate the buffer. The function is reachable before authentication through wazuh-authd on TCP port 1515 when anonymous TLS enrollment is enabled. A version string of at least nine non-null bytes can cause strchr() and strtok() to read beyond ver2 and can make strtok() write a null byte into adjacent stack memory, allowing a remote denial of service. This issue is fixed in versions 4.14.6 and 5.0.0-beta2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-44253 — Wazuh: Cluster Protocol Memory Exhaustion (DoS) via unbounded receive_str allocation and div_msg_box accumulation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44253</link>
+<guid isPermaLink="false">CVE-2026-44253</guid>
+<pubDate>Wed, 19 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Wazuh&lt;/p&gt;&lt;p&gt;Wazuh is a free and open source platform used for threat prevention, detection, and response. From 3.9.0 until 4.14.5 and 5.0.0-beta2, the Wazuh cluster protocol in framework/wazuh/core/cluster/common.py allows an authenticated cluster node to exhaust memory on the master. The receive_str() method accepts an attacker-controlled total for InBuffer without a maximum, so a new_str command can request a multi-gigabyte bytearray and repeated requests accumulate in in_str. The divided-message path also retains flag_divided fragments under unique counters in div_msg_box without a count, aggregate-size, or expiration limit. Exploitation can disrupt agent connectivity and alert processing across the monitored environment. This issue is fixed in versions 4.14.5 and 5.0.0-beta2.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,506 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Atlassian Jira</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/jira.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Atlassian Jira</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.2] CVE-2026-160022 — Défaut d'autorisation dans RolesGuard de Taskosaur</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160022</link>
+<guid isPermaLink="false">CVE-2026-160022</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'autorisation incorrecte réside dans le composant RolesGuard de Taskosaur. Elle permet à des utilisateurs authentifiés d'accéder aux intégrations Jira et Trello d'autres organisations en fournissant leur propre paramètre organizationId. L'isolation des accès entre tenants n'est pas correctement assurée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Taskosaur vers la version 0.1.4 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160021 — Contournement d'autorisation dans JiraSyncService de Taskosaur</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160021</link>
+<guid isPermaLink="false">CVE-2026-160021</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Taskosaur comporte une vulnérabilité de contournement d'autorisation dans le composant JiraSyncService. La faille provient d'une correspondance globale des identifiants jiraIssueId entre différents locataires (tenants). Un utilisateur authentifié peut ainsi lier un projet à une instance Jira sous son contrôle pour manipuler les données d'autres utilisateurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Taskosaur vers la version 0.1.4 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-156610 — Contournement d'autorisation et fuite de données dans SolDevelo Worklogs pour Jira</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156610</link>
+<guid isPermaLink="false">CVE-2026-156610</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;L'application SolDevelo Worklogs pour Jira Data Center présente un défaut de contrôle d'accès sur l'API de consultation des journaux de travail. Une requête POST envoyée à l'URL /rest/com.soldevelo.apps.worklogs/1.0/issue/worklogs ne vérifie pas l'autorisation « Browse Projects » associée au ticket demandé. L'application retourne alors les informations associées aux tickets ciblés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-152965 — Falsification de requête côté serveur (SSRF) dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152965</link>
+<guid isPermaLink="false">CVE-2026-152965</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type Server-Side Request Forgery (SSRF) est présente dans mcp-atlassian en mode d'authentification externe (external-auth mode). Le composant ignore la vérification des adresses IP non globales pour les URL d'en-tête correspondant à MCP_ALLOWED_URL_DOMAINS, les considérant à tort comme approuvées par l'opérateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.1 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 10.0] CVE-2026-152979 — Contournement d'authentification dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152979</link>
+<guid isPermaLink="false">CVE-2026-152979</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;mcp-atlassian de la version 0.22.0 à 0.23.1 contient une vulnérabilité de contournement d'authentification. Le middleware UserTokenMiddleware ne correspond jamais aux chemins /sse et /messages sous le transport SSE, permettant à des attaquants non authentifiés d'exécuter des outils si ALLOW_GLOBAL_CRED_FALLBACK est activé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers une version corrigée&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-152967 — Divulgation d'informations dans mcp-atlassian via jira_add_comment</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152967</link>
+<guid isPermaLink="false">CVE-2026-152967</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;La fonction jira_add_comment de mcp-atlassian publie par inadvertance des notes internes de Jira Service Management sous forme de commentaires visibles par les clients. Les commentaires demandés avec public=false sont réécrits et envoyés via l'API de commentaires Jira classique, exposant du contenu réservé aux agents via le portail et les notifications par e-mail.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour appliquer la mise à jour corrective.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-152962 — Divulgation de justificatifs d'identité dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152962</link>
+<guid isPermaLink="false">CVE-2026-152962</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Les fonctions de téléchargement de pièces jointes Jira et Confluence de mcp-atlassian réutilisent la session Atlassian authentifiée pour les URL de pièces jointes absolues hors origine et conservent des en-têtes secrets personnalisés lors de redirections inter-origines. Des attaquants capables d'influencer les métadonnées d'une pièce jointe ou une redirection peuvent capturer les en-têtes Authorization ou des en-têtes secrets personnalisés lors de l'appel d'un outil de téléchargement.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-152938 — Contournement de filtre par traversée de chemin dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152938</link>
+<guid isPermaLink="false">CVE-2026-152938</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Le composant mcp-atlassian contient une vulnérabilité de traversée de chemin permettant de contourner la protection par segments de points lorsque le support proxy PAC/WPAD est activé. Des attaquants peuvent fournir des arguments d'outils contenant des segments '..' pour rediriger les requêtes REST Jira ou Confluence vers d'autres ressources.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.8 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-152968 — Contournement de restriction de chemin dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152968</link>
+<guid isPermaLink="false">CVE-2026-152968</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Les méthodes ConfluenceFetcher download_attachment() et download_content_attachments() manquent de restrictions de chemin appropriées et s'appuient uniquement sur validate_safe_path(). Cela permet l'écriture de fichiers à la racine du répertoire de travail courant, permettant l'exécution de code si un module Python importable y est écrasé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-152948 — Contournement des filtres d'autorisation dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152948</link>
+<guid isPermaLink="false">CVE-2026-152948</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Le paquet mcp-atlassian n'applique pas de manière constante les filtres de restriction sur les projets Jira et espaces Confluence. La fourniture d'arguments vides permet de sauter les contrôles de sécurité sur plusieurs fonctions de recherche et de consultation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.5 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-152976 — Injection JQL/CQL dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152976</link>
+<guid isPermaLink="false">CVE-2026-152976</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Le composant mcp-atlassian présente une vulnérabilité d'injection JQL/CQL. Un utilisateur du serveur MCP peut contourner les listes d'autorisation JIRA_PROJECTS_FILTER et CONFLUENCE_SPACES_FILTER en injectant des parenthèses non équilibrées. En fournissant des valeurs contenant « ) OR ( » dans les paramètres jql, cql ou project_key, il est possible de sortir du filtre d'autorisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-152945 — Déni de service dans mcp-atlassian lié au transport HTTP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152945</link>
+<guid isPermaLink="false">CVE-2026-152945</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Une vulnérabilité de déni de service dans mcp-atlassian permet à des appelants distants de bloquer les serveurs de transport HTTP en déclenchant des appels bloquants Jira et Confluence sur la boucle d'événements. Les attaquants peuvent choisir des URL amont lentes ou demander du contenu avec de nombreuses mentions d'utilisateurs ou de commentaires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-152978 — Falsification de requête côté serveur dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152978</link>
+<guid isPermaLink="false">CVE-2026-152978</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Le composant mcp-atlassian contient une vulnérabilité de type Server-Side Request Forgery permettant de contourner la protection SSRF en fournissant des adresses IPv4 internes encodées en NAT64 (64:ff9b::/96). Les attaquants peuvent définir l'en-tête X-Atlassian-Jira-Url ou X-Atlassian-Confluence-Url.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-152961 — Exposition d'informations dans mcp-atlassian pour Atlassian Jira</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152961</link>
+<guid isPermaLink="false">CVE-2026-152961</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;La fonction get_masked_session_headers de mcp-atlassian consigne en clair les en-têtes d'autorisation, de cookie et les en-têtes secrets personnalisés en minuscules. Les attaquants ayant accès aux journaux peuvent lire ces valeurs écrites au niveau de débogage (DEBUG) lors d'échecs d'authentification client.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-152975 — Contournement d'autorisation d'accès aux projets et espaces dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152975</link>
+<guid isPermaLink="false">CVE-2026-152975</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Une faille de contournement d'autorisation a été découverte dans l'application mcp-atlassian. Les filtres de restriction JIRA_PROJECTS_FILTER et CONFLUENCE_SPACES_FILTER ne sont appliqués que sur la recherche et sur la fonction get_issue de Jira. Les autres outils ne vérifient pas ces filtres de manière adéquate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.1 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-152930 — Déni de service par complexité algorithmique dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152930</link>
+<guid isPermaLink="false">CVE-2026-152930</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Le composant mcp-atlassian présente une vulnérabilité de déni de service par complexité algorithmique lors du traitement de contenu Markdown. Les fonctions _PairScanner pour Confluence et _sub_list_items pour Jira sont sensibles à une consommation excessive de CPU lors de l'analyse de structures Markdown spécifiques. Cette surconsommation permet de bloquer les processus d'exécution partagés sur le serveur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet mcp-atlassian vers la version 0.24.9 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-152963 — Server-Side Request Forgery (SSRF) dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152963</link>
+<guid isPermaLink="false">CVE-2026-152963</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type Server-Side Request Forgery (SSRF) affecte le composant SsrfPinningAdapter de mcp-atlassian. Ce dernier fait confiance aux noms d'hôtes fournis dans les en-têtes X-Atlassian-Jira-Url ou X-Atlassian-Confluence-Url pour la conservation du proxy. Un attaquant peut effectuer un changement de résolution DNS (DNS rebinding) après la phase de validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-152947 — Défaut de restriction des hôtes et validation TLS dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152947</link>
+<guid isPermaLink="false">CVE-2026-152947</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Le composant mcp-atlassian ne restreint pas le téléchargement des pièces jointes Jira ni les paramètres TLS de l'opérateur à l'origine Atlassian configurée sur ses transports sse et streamable-http. Un appelant peut forcer le serveur à interroger un autre port d'un hôte privé ou local Jira/Confluence. La désactivation de la vérification SSL s'applique également aux hôtes et cibles de redirection fournis par l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.5 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-152966 — Falsification de requête côté serveur et contournement d'authentification dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152966</link>
+<guid isPermaLink="false">CVE-2026-152966</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;La bibliothèque mcp-atlassian contient une vulnérabilité de type Server-Side Request Forgery (SSRF) et de contournement d'authentification lorsque les transports streamable-http ou sse sont utilisés. Le composant UserTokenMiddleware traite les en-têtes non vides et les jetons personnels comme une authentification valide, tandis que _get_fetcher utilise l'en-tête d'URL sans validation comme URL de base.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.1 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-152944 — Déni de service dans mcp-atlassian lié à la conversion Markdown</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152944</link>
+<guid isPermaLink="false">CVE-2026-152944</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;mcp-atlassian contient une vulnérabilité de déni de service permettant aux utilisateurs disposant d'un accès en écriture de bloquer le serveur en stockant du contenu Jira ou Confluence manipulé. Des correspondances de motifs superlinéaires sont déclenchées lors de la conversion Markdown pour bloquer les processus du serveur HTTP partagé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-152936 — Épuisement de threads dans les transports sse et streamable-http de mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152936</link>
+<guid isPermaLink="false">CVE-2026-152936</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Un défaut dans mcp-atlassian permet l'épuisement des threads de travail partagés sur les transports sse et streamable-http. Les appels vers des sites Jira ou Confluence nommés dans les en-têtes X-Atlassian-*-Url partagent les travailleurs, n'ont pas de délai d'expiration (deadline) et maintiennent les sockets ouverts lorsqu'ils sont annulés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.8 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-152977 — Traversée de répertoire dans l'outil jira_remove_issue_link de mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152977</link>
+<guid isPermaLink="false">CVE-2026-152977</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Le composant mcp-atlassian présente une vulnérabilité de traversée de répertoire dans l'outil jira_remove_issue_link. La valeur link_id fournie n'est pas contrôlée pour vérifier qu'elle est numérique avant d'être insérée dans le chemin de l'URL. En injectant des valeurs relatives, la requête DELETE est redirigée vers le point d'accès de suppression de tickets Jira.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-152933 — Contournement de contrôle d'accès aux tickets Jira dans mcp-atlassian</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152933</link>
+<guid isPermaLink="false">CVE-2026-152933</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement de contrôle d'accès est présente dans mcp-atlassian. La restriction définie par JIRA_PROJECTS_FILTER peut être contournée au moyen de références JQL, de liens interprétés ou d'outils de file d'attente. Cela expose des tickets et projets Jira qui devraient être inaccessibles ou restreints.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.8 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-152929 — Contournement d'autorisation dans mcp-atlassian via jira_update_issue</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152929</link>
+<guid isPermaLink="false">CVE-2026-152929</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Le composant mcp-atlassian contient une vulnérabilité de contournement d'autorisation permettant à des appelants d'envoyer des mises à jour de projets en dehors de JIRA_PROJECTS_FILTER via jira_update_issue. Les attaquants peuvent imbriquer une clé 'fields' de niveau supérieur pour ignorer les vérifications de projet _process_additional_fields.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour mcp-atlassian vers la version 0.24.9 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-151785 — Prise de contrôle de compte par liaison automatique dans JetBrains Hub</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151785</link>
+<guid isPermaLink="false">CVE-2026-151785</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Dans JetBrains Hub avant la version 2026.3.2121, une prise de contrôle de compte était possible via la liaison automatique de comptes. Les modules d'authentification Jira, Entra ID, LDAP et OIDC faisaient toujours confiance aux adresses e-mail fournies par le fournisseur d'identité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour JetBrains Hub vers la version 2026.3.2121 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.2] CVE-2026-149710 — XWiki Platform Panels Application vulnerable to remote code execution via the EditTranslations panel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149710</link>
+<guid isPermaLink="false">CVE-2026-149710</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;XWiki Platform is a generic wiki platform.
+
+
+
+A vulnerability in the Panels.EditTranslations page allows a guest attacker to perform remote code execution. The vulnerability can only be exploited if the wiki uses multilanguage and has the panel displayed. That being said, the vulnerability exists since XWiki 1.1RC2.
+
+
+
+The vulnerability has been patched in XWiki 16.10.18, 17.10.10, 18.4.1 and 18.5.0RC1.
+
+
+
+It's possible for impacted instances to fix the vulnerability directly by editing the Panels.EditTranslations page to apply the changes performed in commit  6274f90191ca400bd2bd969b206730234f5b4a63 https://github.com/xwiki/xwiki-platform/commit/6274f90191ca400bd2bd969b206730234f5b4a63 , after checking that the macro created as part of  XWIKI-24420 https://jira.xwiki.org/browse/XWIKI-24420  exists.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-21615 — This High severity IDOR (Insecure Direct Object Reference) vulnerability was introduced in versions 10.3.26 and 11.3.12 of Jira Service Management Data Center.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21615</link>
+<guid isPermaLink="false">CVE-2026-21615</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity IDOR (Insecure Direct Object Reference) vulnerability was introduced in versions 10.3.26 and 11.3.12 of Jira Service Management Data Center. 
+	
+	This IDOR (Insecure Direct Object Reference) vulnerability, with a CVSS Score of 7.1, allows an unauthenticated attacker to bypass authorization and access resources in the system directly when given direct access to the object based on the user-supplied input. 
+	
+	Atlassian recommends that Jira Service Management Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+		
+		* Jira Service Management Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27
+		
+		* Jira Service Management Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13
+		
+		
+	
+	See the release notes (https://confluence.atlassian.com/servicemanagement/jira-service-management-release-notes-780083086.html). You can download the latest version of Jira Service Management Data Center from the download center (https://www.atlassian.com/software/jira/service-management/download-archives). 
+	
+	This vulnerability was reported via our Bug Bounty program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-21608 — This High severity Reflected XSS vulnerability was introduced in version 11.3.12 of Jira Software Data Center.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21608</link>
+<guid isPermaLink="false">CVE-2026-21608</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity Reflected XSS vulnerability was introduced in version 11.3.12 of Jira Software Data Center. 
+	
+	This Reflected XSS vulnerability, with a CVSS Score of 7.1, allows an unauthenticated attacker to execute arbitrary HTML or JavaScript code on a victims browser. 
+	
+	Atlassian recommends that Jira Software Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+		
+		* Jira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13
+		
+		
+	
+	See the release notes (https://www.atlassian.com/software/jira/download-archives). You can download the latest version of Jira Software Data Center from the download center (https://www.atlassian.com/software/jira/download-archives). 
+	
+	This vulnerability was discovered by UpdateLap and reported via our Bug Bounty program&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-81173 — matrix-hookshot: Potential Denial of Service when certain integrations are enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81173</link>
+<guid isPermaLink="false">CVE-2026-81173</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira, GitLab&lt;/p&gt;&lt;p&gt;matrix-hookshot is a Matrix bot for connecting to external services like GitHub, GitLab, JIRA, and more. Prior to 7.4.3, when matrix-hookshot is configured with Jira, GitHub, or OpenProject support, a missing check can cause the Hookshot service to crash, resulting in a denial of service. This issue is fixed in version 7.4.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-145373 — MCP Atlassian: SSRF via attachment URL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145373</link>
+<guid isPermaLink="false">CVE-2026-145373</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can result in server-side request forgery enabling internal network reconnaissance and cloud metadata theft. This issue has been patched in version 0.22.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-77245 — MCP Atlassian: SSRF via icon_url</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77245</link>
+<guid isPermaLink="false">CVE-2026-77245</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts a URL that is fetched server-side without validation. An attacker controlling the AI tool invocation (or a malicious MCP client) can supply an arbitrary http:// URL including internal/cloud-metadata endpoints, causing the server process to make outbound HTTP requests to attacker-controlled hosts. This issue has been patched in version 0.22.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-145476 — MCP Atlassian: JQL Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145476</link>
+<guid isPermaLink="false">CVE-2026-145476</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, Jira Query Language (JQL) strings are constructed by concatenating user-supplied input without parameterization. An attacker who can influence the JQL query (e.g. via a specially crafted Confluence page with LLM instructions) can break out of the intended query scope and exfiltrate arbitrary Jira data. This issue has been patched in version 0.22.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-145477 — MCP Atlassian: Stored XSS via Confluence comments</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145477</link>
+<guid isPermaLink="false">CVE-2026-145477</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, content written to Confluence comments/pages is not sanitized before storage. An attacker can inject JavaScript via an AI agent session that creates/updates Confluence content, and the malicious script executes when a human views the Confluence page in a browser. This issue has been patched in version 0.22.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-142290 — OpenReplay through 1.28.0 SSRF via Jira Cloud Integration Host Check</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142290</link>
+<guid isPermaLink="false">CVE-2026-142290</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;OpenReplay through 1.28.0 contains a server-side request forgery vulnerability in the POST /integrations/jira endpoint that accepts any Jira URL merely ending with atlassian.net. Authenticated attackers can register a look-alike domain that redirects backend requests to internal services or cloud metadata addresses, leaking response data through API error messages.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-21590 — This High severity Information Path Traversal (Arbitrary Read/Write) vulnerability was introduced in versions 9.12.0, 10.3.0, and 11.3.0 of Jira Software Dat…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21590</link>
+<guid isPermaLink="false">CVE-2026-21590</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity Information Path Traversal (Arbitrary Read/Write) vulnerability was introduced in versions 9.12.0, 10.3.0, and 11.3.0 of Jira Software Data Center. 
+	
+	This Path Traversal (Arbitrary Read/Write) vulnerability, with a CVSS Score of 8.7, allows a remote unauthenticated attacker to read files from the Jira web application root. 
+	
+	Atlassian recommends that Jira Software Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+		
+		Jira Software Data Center 9.12: Upgrade to a release greater than or equal to 9.12.40
+		
+		Jira Software Data Center 10.3: Upgrade to a release greater than or equal to 10.3.26
+		
+		Jira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.12
+		
+		
+	
+	See the release notes (https://confluence.atlassian.com/jirasoftware/jira-software-data-center-release-notes.html). You can download the latest version of Jira Software Data Center from the download center (https://www.atlassian.com/software/jira/download-archives). 
+	
+	This vulnerability was reported via our Bug Bounty program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-21609 — This High severity Improper Authorization vulnerability was introduced in versions 5.12.0, 10.3.0, and 11.3.0 of Jira Service Management Data Center.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21609</link>
+<guid isPermaLink="false">CVE-2026-21609</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity Improper Authorization vulnerability was introduced in versions 5.12.0, 10.3.0, and 11.3.0 of Jira Service Management Data Center.  	 	This Improper Authorization vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to gain unintended access and can lead to the exposure of resources or functionality, possibly providing attackers with sensitive information or even execute arbitrary code.  	 	Atlassian recommends that Jira Service Management Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions: 		 		 Jira Service Management Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27 		 		 Jira Service Management Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13 		 		 	 	See the release notes (https://confluence.atlassian.com/servicemanagement/jira-service-management-release-notes-780083086.html). You can download the latest version of Jira Service Management Data Center from the download center (https://www.atlassian.com/software/jira/service-management/download-archives).  	 	This vulnerability was reported via our Bug Bounty program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-21603 — This High severity Stored XSS vulnerability was introduced in version 10.3.26 of Jira Core Data Center and Jira Software Data Center.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21603</link>
+<guid isPermaLink="false">CVE-2026-21603</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity Stored XSS vulnerability was introduced in version 10.3.26 of Jira Core Data Center and Jira Software Data Center. 
+	
+	This Stored XSS vulnerability, with a CVSS Score of 8.4, allows an authenticated attacker to execute arbitrary HTML or JavaScript code on a victims browser. 
+	
+	Atlassian recommends that Jira Core Data Center and Jira Software Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+		
+		* Jira Core Data Center and Jira Software Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27
+		
+		* Jira Core Data Center and Jira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13
+		
+		
+	
+	See the release notes (https://www.atlassian.com/software/jira/download-archives). You can download the latest version of Jira Core Data Center and Jira Software Data Center from the download center (https://www.atlassian.com/software/jira/download-archives). 
+	
+	This vulnerability was reported via our Penetration Testing program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-21606 — This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21606 was introduced in versions 10.3.26 and 11.3.12.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21606</link>
+<guid isPermaLink="false">CVE-2026-21606</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21606 was introduced in versions 10.3.26 and 11.3.12.
+
+This Path Traversal (Arbitrary Read/Write) vulnerability, with a CVSS Score of 8.7 and a CVSS Vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N allows an unauthenticated attacker to disclose protected resources outside declared resource directories, which has high impact to confidentiality, no impact to integrity, no impact to availability, and requires no user interaction.
+
+Atlassian recommends that Jira Software Data Center customers upgrade to the latest version. If you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+
+Jira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13
+Jira Software Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27
+
+See the release notes (https://confluence.atlassian.com/jirasoftware/jira-software-data-center-release-notes.html). You can download the latest version of Jira Software Data Center from the Jira Data Center Download Archives (https://www.atlassian.com/software/jira/download-archives).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-21601 — This High severity BASM (Broken Authentication &amp; Session Management) vulnerability was introduced in versions 10.0.0 and 11.0.0 of Jira Service Management Da…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21601</link>
+<guid isPermaLink="false">CVE-2026-21601</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity BASM (Broken Authentication &amp;amp; Session Management) vulnerability was introduced in versions 10.0.0 and 11.0.0 of Jira Service Management Data Center. 
+	
+	This BASM (Broken Authentication &amp;amp; Session Management) vulnerability, with a CVSS Score of 8.7, allows an unauthenticated attacker to perform actions as another user. 
+	
+	Atlassian recommends that Jira Service Management Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+		
+		* Jira Service Management Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27
+		
+		* Jira Service Management Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13
+		
+		
+	
+	See the release notes (https://confluence.atlassian.com/servicemanagement/jira-service-management-release-notes-780083086.html). You can download the latest version of Jira Service Management Data Center from the download center (https://www.atlassian.com/software/jira/service-management/download-archives). 
+	
+	This vulnerability was discovered by Nagli and reported via our Bug Bounty program&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-21602 — This High severity Stored XSS vulnerability was introduced in version 10.3.26 of Jira Core Data Center and Jira Software Data Center.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21602</link>
+<guid isPermaLink="false">CVE-2026-21602</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity Stored XSS vulnerability was introduced in version 10.3.26 of Jira Core Data Center and Jira Software Data Center. 
+	
+	This Stored XSS vulnerability, with a CVSS Score of 7.4, allows an authenticated attacker to execute arbitrary HTML or JavaScript code on a victims browser. 
+	
+	Atlassian recommends that Jira Core Data Center and Jira Software Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+		
+		* Jira Core Data Center and Jira Software Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27
+		
+		* Jira Core Data Center and Jira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13
+		
+		
+	
+	See the release notes (https://www.atlassian.com/software/jira/download-archives). You can download the latest version of Jira Core Data Center and Jira Software Data Center from the download center (https://www.atlassian.com/software/jira/download-archives). 
+	
+	This vulnerability was reported via our Penetration Testing program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-21607 — This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21607 was introduced in versions 10.3.26 and 11.3.12.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21607</link>
+<guid isPermaLink="false">CVE-2026-21607</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity Path Traversal (Arbitrary Read/Write) vulnerability known as CVE-2026-21607 was introduced in versions 10.3.26 and 11.3.12.
+
+This Path Traversal (Arbitrary Read/Write) vulnerability, with a CVSS Score of 8.7 and a CVSS Vector of CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N allows an unauthenticated attacker to disclose protected web application files outside the intended resource location, which has high impact to confidentiality, no impact to integrity, no impact to availability, and requires no user interaction.
+
+Atlassian recommends that Jira Software Data Center customers upgrade to the latest version. If you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+
+Jira Software Data Center 11.3: Upgrade to a release greater than or equal to 11.3.13
+Jira Software Data Center 10.3: Upgrade to a release greater than or equal to 10.3.27
+
+See the release notes (https://confluence.atlassian.com/jirasoftware/jira-software-data-center-release-notes.html). You can download the latest version of Jira Software Data Center from the Jira Data Center Download Archives (https://www.atlassian.com/software/jira/download-archives).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-62267 — matrix-hookshot: Denial of service by replying to an event Hookshot can not read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-62267</link>
+<guid isPermaLink="false">CVE-2026-62267</guid>
+<pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira, GitLab&lt;/p&gt;&lt;p&gt;matrix-hookshot is a Matrix bot for connecting to external services like GitHub, GitLab, JIRA, and more. Prior to 7.3.3, Hookshot can crash in src/Bridge.ts while processing a modern Matrix reply whose m.relates_to.m.in_reply_to.event_id identifies an event that the bot cannot read. Bridge event handling calls botClient.getEvent() for the parent event without catching the resulting M_NOT_FOUND error, allowing the rejected request to escape reply processing and terminate the service. This issue is fixed in version 7.3.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-115975 — Broken access control in JiraController</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-115975</link>
+<guid isPermaLink="false">CVE-2026-115975</guid>
+<pubDate>Sat, 24 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Broken access control in JiraController in Cervantes version v1.3-beta could allow an attacker to create, edit, or delete Jira tickets for vulnerabilities in other projects&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.3] CVE-2026-21589 — Atlassian Multiple Products Files or Directories Accessible to External Parties Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21589</link>
+<guid isPermaLink="false">CVE-2026-21589</guid>
+<pubDate>Tue, 06 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Confluence, Atlassian Jira&lt;/p&gt;&lt;p&gt;This is a vulnerability in Bitbucket Data Center, Confluence Data Center, Jira Service Management Data Center, Jira Software Data Center, Bamboo Data Center. Crowd Data Center, Crucible and Fisheye. This Arbitrary File Access vulnerability allows an unauthenticated attacker to access specific files within the web application root directory in affected versions. Exploitation requires prior knowledge of the target file's exact name and path; this vulnerability does not allow attackers to enumerate or list directory contents. In some configurations, there may be some sensitive files that make this highly severe. This vulnerability allows an unauthenticated remote attacker to access specific files within the web application root directory in affected versions. The vulnerability must be addressed for affected versions of: -- Bitbucket Data Center, introduced in version &amp;gt;= 4.6.0, fix versions: 9.4.26, 10.2.8, 10.5.1 -- Confluence Data Center, introduced in version &amp;gt;= 5.10.0, fix versions 9.2.26, 10.2.19 -- Crowd Data Center, introduced in version &amp;gt;= 2.11.0, fix versions 6.3.7, 7.0.3, 7.1.7, 7.2.4 -- Jira Software Data Center, introduced in version &amp;gt;= 7.1.0, fix versions 9.12.40, 10.3.26, 11.3.12 -- Jira Service Management Data Center, introduced in version &amp;gt;= 3.1.0, fix versions 5.12.40, 10.3.26, 11.3.12 -- Bamboo Data Center &amp;gt;= 7.0.1, fix versions 10.2.24, 12.1.12 -- Crucible, fix versions 4.9.15 -- Fisheye, fix version 4.9.15 -- Exploitation requires prior knowledge of the target file's exact name and path. The vulnerability does not include the capability to enumerate or list directory contents.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-100900 — DevaslanPHP project-management Jira Import jira-import updateJiraProjects server-side request forgery</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-100900</link>
+<guid isPermaLink="false">CVE-2026-100900</guid>
+<pubDate>Mon, 28 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;A vulnerability has been found in DevaslanPHP project-management 1.2.1/1.2.2/1.2.3/1.2.4/v2.0.0-beta1. Affected is the function updateJiraProjects of the file /jira-import of the component Jira Import. The manipulation of the argument host/username/token leads to server-side request forgery. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-52741 — GoCD has stored XSS possible via tracking tool link highlighting on Compare Pipeline pages</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-52741</link>
+<guid isPermaLink="false">CVE-2026-52741</guid>
+<pubDate>Mon, 21 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;GoCD is a continuous deliver server. From 18.3.0 until 26.1.0, GoCD can generate unescaped tracking-tool links from commit comments when a project uses a lenient Tracking Tool regular expression with an ID capturing group, such as JIRA-(.+). An attacker with commit access to a tracked material can place URI or HTML special characters in a matching commit comment, causing stored cross-site scripting when a victim views an affected Compare Pipeline page. Deployments without Tracking Tool integration, without an ID capturing group, or with conservative matchers that cannot match special characters are not affected. Successful exploitation can expose a privileged user session or allow changes using the victim's credentials and privileges. This issue is fixed in version 26.1.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-21587 — This High severity Improper Authorization vulnerability was introduced in version 11.3.0 of Jira Service Management Data Center.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21587</link>
+<guid isPermaLink="false">CVE-2026-21587</guid>
+<pubDate>Tue, 15 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;This High severity Improper Authorization vulnerability was introduced in version 11.3.0 of Jira Service Management Data Center. 
+	
+	This Improper Authorization vulnerability, with a CVSS Score of 7.1, allows an authenticated attacker to gain unintended access and can lead to the exposure of resources or functionality, possibly providing attackers with sensitive information or even execute arbitrary code. 
+	
+	Atlassian recommends that Jira Service Management Data Center customers upgrade to latest version, if you are unable to do so, upgrade your instance to one of the specified supported fixed versions:
+		
+		* Jira Service Management Data Center 11.3: Upgrade to a release greater than or equal to 11.3.11
+		
+		
+	
+	See the release notes (https://confluence.atlassian.com/servicemanagement/jira-service-management-release-notes-780083086.html). You can download the latest version of Jira Service Management Data Center from the download center (https://www.atlassian.com/software/jira/service-management/download-archives). 
+	
+	This vulnerability was reported via our Penetration Testing program.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-73497 — MCP Atlassian is a Model Context Protocol (MCP): DNS-rebinding TOCTOU bypass of the SSRF fix (CVE-2026-27826): unauthenticated SSRF to cloud metadata</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73497</link>
+<guid isPermaLink="false">CVE-2026-73497</guid>
+<pubDate>Mon, 14 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). From 0.17.0 until 0.22.0, validate_url_for_ssrf resolves the attacker-controlled X-Atlassian-Jira-Url and X-Atlassian-Confluence-Url header host once at middleware time, but the outbound request is built with the raw hostname and resolves it again at connection time with no IP pinning. An attacker-controlled DNS-rebinding name can return a public IP during validation and 169.254.169.254 or another internal IP during connection, enabling unauthenticated server-side requests to cloud metadata or internal services. The flaw spans src/mcp_atlassian/utils/urls.py, src/mcp_atlassian/servers/main.py, and src/mcp_atlassian/servers/dependencies.py; validate_url_for_ssrf returns only a verdict rather than a pinned IP, UserTokenMiddleware processes the attacker-controlled headers before fetcher creation, and the Jira and Confluence fetchers use the raw hostname. This issue is fixed in version 0.22.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-73496 — MCP Atlassian: Arbitrary server-side file read via attachment upload</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73496</link>
+<guid isPermaLink="false">CVE-2026-73496</guid>
+<pubDate>Mon, 14 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to 0.22.0, the confluence_upload_attachment and confluence_upload_attachments tools pass a client-controlled file_path through src/mcp_atlassian/confluence/attachments.py upload_attachment, and the jira_update_issue attachments parameter reaches src/mcp_atlassian/jira/attachments.py upload_attachment, without confining either path to an approved server workspace. In a remote HTTP, SSE, or multi-user deployment, absolute or traversing paths are resolved on the MCP server and uploaded to Atlassian, allowing a client with write-tool access to disclose server files, environment-held Atlassian credentials, or another tenant's data. A local single-user stdio deployment does not cross this trust boundary because the server runs in the caller's environment. This issue is fixed in version 0.22.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-73498 — MCP Atlassian is a Model Context Protocol (MCP): Arbitrary file read via missing path validation in confluence_upload_attachment</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-73498</link>
+<guid isPermaLink="false">CVE-2026-73498</guid>
+<pubDate>Thu, 13 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to 0.22.0, confluence_upload_attachment passes its client-supplied file_path directly to open(file_path, "rb") in src/mcp_atlassian/confluence/attachments.py through _upload_attachment_direct() without calling validate_safe_path. An authenticated MCP client can read any file accessible to the server process and exfiltrate it to Confluence as an attachment. If an AI agent can be induced to call the tool through untrusted content, the same flaw can disclose server environment variables such as CONFLUENCE_API_TOKEN and other credentials. This issue is fixed in version 0.22.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 1.9] CVE-2026-19369 — KS-GEN-AI jira-mcp-server add_attachment_from_public_url index.ts axios.get server-side request forgery</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19369</link>
+<guid isPermaLink="false">CVE-2026-19369</guid>
+<pubDate>Sun, 09 Aug 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;A vulnerability was found in KS-GEN-AI jira-mcp-server 0.2.0. This affects the function axios.get of the file src/index.ts of the component add_attachment_from_public_url. The manipulation of the argument imageUrl results in server-side request forgery. The attack requires a local approach. The project was informed of the problem early through an issue report but has not responded yet.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-48206 — Apache Camel JIRA: A set of non-Camel-prefixed Exchange header constants bypass the HTTP header filter, allowing an HTTP client to drive arbitrary JIRA issue operations using the endpoint's configured</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-48206</link>
+<guid isPermaLink="false">CVE-2026-48206</guid>
+<pubDate>Mon, 06 Jul 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;Improper Input Validation, Authorization Bypass Through User-Controlled Key vulnerability in Apache Camel JIRA component.
+
+The camel-jira producers read their operation parameters - the issue key, project key, transition id, summary, type, assignee, components, watchers, link type, work-log minutes and others - from Exchange message headers. The header constants defined in JiraConstants (for example ISSUE_KEY = IssueKey, ISSUE_PROJECT_KEY = ProjectKey, ISSUE_TRANSITION_ID = IssueTransitionId, LINK_TYPE = linkType) used plain, non-Camel-prefixed values. Because these names do not start with the Camel / camel prefix, HttpHeaderFilterStrategy - which blocks only the Camel header namespace on the HTTP boundary - let them pass from an inbound HTTP request straight into the Exchange. In a route that bridges an HTTP consumer (for example platform-http) into a jira: producer, any HTTP client could therefore supply these headers and override the values the route intended, driving JIRA operations against the configured JIRA instance with the endpoint's configured service-account credentials - for example deleting or transitioning an arbitrary issue (via IssueKey / IssueTransitionId), creating an issue in a different project (via ProjectKey), modifying issue fields, adding or removing watchers, or logging work. The operations are bounded by what the configured service account is permitted to do. No credentials are required from the attacker when the bridging consumer is unauthenticated.
+This issue affects Apache Camel: from 4.0.0 before 4.14.8, from 4.15.0 before 4.18.3, from 4.19.0 before 4.21.0.
+
+Users are recommended to upgrade to version 4.21.0, which fixes the issue. If users are on the 4.14.x LTS releases stream, then they are suggested to upgrade to 4.14.8. If users are on the 4.18.x releases stream, then they are suggested to upgrade to 4.18.3. After upgrading, routes that drive JIRA operations via the raw header names must use the CamelJira* names (for example CamelJiraIssueKey) instead of the old values. For deployments that cannot upgrade immediately, strip the camel-jira control headers from any untrusted ingress before the jira: producer (for example removing the IssueKey, ProjectKey, IssueTransitionId and related headers at the start of the route), and set the required JIRA operation parameters from a trusted source.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

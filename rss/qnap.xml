@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — QNAP QTS</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/qnap.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant QNAP QTS</description>
+<language>fr</language>
+<lastBuildDate>Sat, 26 Dec 2026 21:06:24 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.7] CVE-2025-62839 — Hard-coded Cryptographic Key #1</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-62839</link>
+<guid isPermaLink="false">CVE-2025-62839</guid>
+<pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An use of hard-coded cryptographic key vulnerability has been reported to affect Hybrid Backup Sync. If exploited, the vulnerability could allow remote attackers to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+Hybrid Backup Sync 26.4.0.521 and later
+Hybrid Backup Sync 26.4.1.563 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2025-62841 — Hard-coded Cryptographic Key #2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-62841</link>
+<guid isPermaLink="false">CVE-2025-62841</guid>
+<pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An use of hard-coded cryptographic key vulnerability has been reported to affect Hybrid Backup Sync. If exploited, the vulnerability could allow remote attackers to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+Hybrid Backup Sync 26.4.0.521 and later
+Hybrid Backup Sync 26.4.1.563 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-24715 — Lack of Reproducible Vulnerability Evidence in QNAP Report</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-24715</link>
+<guid isPermaLink="false">CVE-2026-24715</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An observable timing discrepancy vulnerability has been reported to affect QuRouter. If exploited, the vulnerability could allow remote attackers to obtain sensitive data.
+
+We have already fixed the vulnerability in the following version:
+QuRouter 2.7.2.113 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-50619 — Unauthenticated remote code execution vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50619</link>
+<guid isPermaLink="false">CVE-2026-50619</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A path traversal vulnerability has been reported to affect Qsirch. If exploited, the vulnerability could allow remote attackers to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+Qsirch 7.0.3.0 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-44084 — Access Code Forgery in Video Station leading to unauthorized media access</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-44084</link>
+<guid isPermaLink="false">CVE-2026-44084</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An authorization bypass through user-controlled key vulnerability has been reported to affect Video Station. If exploited, the vulnerability could allow remote attackers to obtain sensitive data.
+
+We have already fixed the vulnerability in the following version:
+Video Station 5.8.8 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-26244 — SQLi#1 SQL Injection in class_videos.php _getFilters</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-26244</link>
+<guid isPermaLink="false">CVE-2026-26244</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A SQL injection vulnerability has been reported to affect Video Station. If a remote attacker gains a user account, they can then exploit the vulnerability to execute unauthorized code or commands.
+
+We have already fixed the vulnerability in the following version:
+Video Station 5.8.8 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-41545 — WebSocket timelapse path traversal and command injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41545</link>
+<guid isPermaLink="false">CVE-2026-41545</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A relative path traversal vulnerability has been reported to affect QuMagie. If a remote attacker gains an administrator account, they can then exploit the vulnerability to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+QuMagie 2.9.1 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-39989 — SSRF in QNAP Download Station</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-39989</link>
+<guid isPermaLink="false">CVE-2026-39989</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A server-side request forgery (SSRF) vulnerability has been reported to affect Download Station. If a remote attacker gains a user account, they can then exploit the vulnerability to read application data.
+
+We have already fixed the vulnerability in the following version:
+Download Station 5.10.1.312 and later
+Download Station 5.11.2.321 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-34007 — **RCE** Unsanitized `X-Forwarded-For` header passed to `shell_exec()` via broken IP validation fallback in `getClientIP()`</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34007</link>
+<guid isPermaLink="false">CVE-2026-34007</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An OS command injection vulnerability has been reported to affect Notes Station 3. If exploited, the vulnerability could allow remote attackers to execute arbitrary commands.
+
+We have already fixed the vulnerability in the following version:
+Notes Station 3 3.9.11 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-34014 — ds-move-files.sh is writable and executed as root</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34014</link>
+<guid isPermaLink="false">CVE-2026-34014</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An incorrect permission assignment for critical resource vulnerability has been reported to affect Download Station. If a local attacker gains an administrator account, they can then exploit the vulnerability to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+Download Station 5.10.1.312 and later
+Download Station 5.11.2.321 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-34009 — **Container Escape** Host user home directory mounted with write access into application container</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34009</link>
+<guid isPermaLink="false">CVE-2026-34009</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An improper isolation or compartmentalization vulnerability has been reported to affect Notes Station 3. If a local attacker gains an administrator account, they can then exploit the vulnerability to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+Notes Station 3 3.9.11 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-24722 — Null Pointer Dereference in File Station 5</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-24722</link>
+<guid isPermaLink="false">CVE-2026-24722</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A NULL pointer dereference vulnerability has been reported to affect File Station 5. If a remote attacker gains a user account, they can then exploit the vulnerability to launch a denial-of-service (DoS) attack.
+
+We have already fixed the vulnerability in the following version:
+File Station 5 5.5.6.5243 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-39993 — Path Traversal to Root RCE in QNAP Download Station via Addon/Search addon Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-39993</link>
+<guid isPermaLink="false">CVE-2026-39993</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A relative path traversal vulnerability has been reported to affect Download Station. If a remote attacker gains a user account, they can then exploit the vulnerability to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+Download Station 5.10.2.313 and later
+Download Station 5.11.3.322 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-34015 — Remote Code Execution in upload.php of Video Station</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34015</link>
+<guid isPermaLink="false">CVE-2026-34015</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A path traversal vulnerability has been reported to affect Video Station. If a remote attacker gains a user account, they can then exploit the vulnerability to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+Video Station 5.8.8 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.2] CVE-2026-22896 — Stored XSS via Interface Name in Network &amp; Virtual Switch App</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-22896</link>
+<guid isPermaLink="false">CVE-2026-22896</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A cross-site scripting (XSS) vulnerability has been reported to affect Network &amp;amp; Virtual Switch. If a remote attacker gains an administrator account, they can then exploit the vulnerability to inject malicious code.
+
+We have already fixed the vulnerability in the following version:
+Network &amp;amp; Virtual Switch in QTS 5.1.8.2823 build 20240712 and later
+Network &amp;amp; Virtual Switch in QTS 5.2.1.2930 build 20241025 and later
+Network &amp;amp; Virtual Switch in QuTS cloud c5.2.4.3041 build 20250211 and later
+Network &amp;amp; Virtual Switch in QuTS hero h5.1.8.2823 build 20240712 and later
+Network &amp;amp; Virtual Switch in QuTS hero h5.2.1.2929 build 20241025 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-41541 — Symlink creation in qsyncsrv.cgi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41541</link>
+<guid isPermaLink="false">CVE-2026-41541</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An unix symbolic link (symlink) following vulnerability has been reported to affect Qsync Central. If a remote attacker gains a user account, they can then exploit the vulnerability to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+Qsync Central 5.0.0.7 and later
+Qsync Central 5.1.0.3 and later
+Qsync Central 5.2.0.5 and later
+Qsync Central 5.3.0.2 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-50612 — Import Symlink Following Remote Code Execution Vulnerability in QuMagie</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-50612</link>
+<guid isPermaLink="false">CVE-2026-50612</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An unix symbolic link (symlink) following vulnerability has been reported to affect QuMagie. If a remote attacker gains a user account, they can then exploit the vulnerability to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+QuMagie 2.9.2 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-53882 — Path Traversal in Virtualization Station VM Import</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-53882</link>
+<guid isPermaLink="false">CVE-2026-53882</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An improper link resolution before file access ('link following') vulnerability has been reported to affect Virtualization Station. If a remote attacker gains a user account, they can then exploit the vulnerability to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+Virtualization Station 4.1.1.130 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-26245 — SQLi#2 SQL Injection in class_videos.php getSmartVideosByOffset</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-26245</link>
+<guid isPermaLink="false">CVE-2026-26245</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A SQL injection vulnerability has been reported to affect Video Station. If a remote attacker gains a user account, they can then exploit the vulnerability to execute unauthorized code or commands.
+
+We have already fixed the vulnerability in the following version:
+Video Station 5.8.8 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-47786 — Pre-Authentication Command Injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47786</link>
+<guid isPermaLink="false">CVE-2026-47786</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An OS command injection vulnerability has been reported to affect HybridDesk Station. If exploited, the vulnerability could allow remote attackers to execute arbitrary commands.
+
+We have already fixed the vulnerability in the following version:
+HybridDesk Station 4.2.23 and later
+HybridDesk Station 4.3.4 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-34008 — **Privilege Escalation** World-writable crontab path monitored and executed by root-owned process</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34008</link>
+<guid isPermaLink="false">CVE-2026-34008</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An incorrect permission assignment for critical resource vulnerability has been reported to affect Notes Station 3. If a local attacker gains a user account, they can then exploit the vulnerability to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+Notes Station 3 3.9.11 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-24723 — NULL Pointer Dereference in utilRequest.cgi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-24723</link>
+<guid isPermaLink="false">CVE-2026-24723</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A NULL pointer dereference vulnerability has been reported to affect File Station 5. If a remote attacker gains a user account, they can then exploit the vulnerability to launch a denial-of-service (DoS) attack.
+
+We have already fixed the vulnerability in the following version:
+File Station 5 5.5.6.5243 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-26243 — Arbitrary Folder Deletion in Qsync Central 5.0.0.5</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-26243</link>
+<guid isPermaLink="false">CVE-2026-26243</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A path traversal vulnerability has been reported to affect Qsync Central. If a remote attacker gains a user account, they can then exploit the vulnerability to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+Qsync Central 5.0.0.6 and later
+Qsync Central 5.1.0.2 and later
+Qsync Central 5.2.0.4 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-39991 — Stored Cross-Site Scripting (XSS) in Note Station file upload functionality</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-39991</link>
+<guid isPermaLink="false">CVE-2026-39991</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A cross-site scripting (XSS) vulnerability has been reported to affect Notes Station 3. If a remote attacker gains a user account, they can then exploit the vulnerability to inject malicious code.
+
+We have already fixed the vulnerability in the following version:
+Notes Station 3 3.9.12 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-41544 — Path Traversal leading to Arbitrary File Move, Docker Escape, and Host RCE in /calapi/renameUpload endpoint</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-41544</link>
+<guid isPermaLink="false">CVE-2026-41544</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A path traversal vulnerability has been reported to affect QcalAgent. If a remote attacker gains a user account, they can then exploit the vulnerability to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+QcalAgent 1.1.10 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-24718 — Path Traversal Vulnerability in Qsync Central's qsyncsrv.cgi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-24718</link>
+<guid isPermaLink="false">CVE-2026-24718</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A path traversal vulnerability has been reported to affect Qsync Central. If a remote attacker gains a user account, they can then exploit the vulnerability to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+Qsync Central 5.0.0.7 and later
+Qsync Central 5.1.0.3 and later
+Qsync Central 5.2.0.5 and later
+Qsync Central 5.3.0.2 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-34006 — Pre-Authentication Multiple Critical Vulnerabilities in QNAP sMedioDTCPServer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-34006</link>
+<guid isPermaLink="false">CVE-2026-34006</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A missing authentication for critical function vulnerability has been reported to affect sMedio DTCP MOVE. If exploited, the vulnerability could allow remote attackers to gain access to the system.
+
+We have already fixed the vulnerability in the following version:
+sMedio DTCP MOVE 1.4.5 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-24721 — Null Pointer Dereference in File Station 5</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-24721</link>
+<guid isPermaLink="false">CVE-2026-24721</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A NULL pointer dereference vulnerability has been reported to affect File Station 5. If a remote attacker gains a user account, they can then exploit the vulnerability to launch a denial-of-service (DoS) attack.
+
+We have already fixed the vulnerability in the following version:
+File Station 5 5.5.6.5243 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.9] CVE-2026-39997 — Unauthenticated Remote Input Injection in QNAP HD Station's remotepad</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-39997</link>
+<guid isPermaLink="false">CVE-2026-39997</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A missing authentication for critical function vulnerability has been reported to affect HybridDesk Station. If exploited, the vulnerability could allow remote attackers to gain access to the system.
+
+We have already fixed the vulnerability in the following version:
+HybridDesk Station 4.2.22 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-47790 — Privilege Escalation via QuFTP Log-based XSS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47790</link>
+<guid isPermaLink="false">CVE-2026-47790</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A cross-site scripting (XSS) vulnerability has been reported to affect QuFTP Service. If a remote attacker gains a user account, they can then exploit the vulnerability to inject malicious code.
+
+We have already fixed the vulnerability in the following version:
+QuFTP Service 1.4.6 and later
+QuFTP Service 1.5.5 and later
+QuFTP Service 1.6.5 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2025-68403 — Inadequate Steps to Confirm Vulnerability in QuRouter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-68403</link>
+<guid isPermaLink="false">CVE-2025-68403</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An external control of system or configuration setting vulnerability has been reported to affect QuRouter. If a local attacker gains an administrator account, they can then exploit the vulnerability to modify data on the system.
+
+We have already fixed the vulnerability in the following version:
+QuRouter 2.7.2.113 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2025-66272 — Arbitrary file deletion and remote code execution</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-66272</link>
+<guid isPermaLink="false">CVE-2025-66272</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A path traversal vulnerability has been reported to affect Video Station. If a remote attacker gains a user account, they can then exploit the vulnerability to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+Video Station 5.8.5 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2025-29896 — NULL Pointer Dereference in qsyncsrv.cgi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-29896</link>
+<guid isPermaLink="false">CVE-2025-29896</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A NULL pointer dereference vulnerability has been reported to affect Qsync Central. If a remote attacker gains a user account, they can then exploit the vulnerability to launch a denial-of-service (DoS) attack.
+
+We have already fixed the vulnerability in the following version:
+Qsync Central 5.0.0.4 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2025-29897 — Stack-based Buffer Overflow in qsyncsrv.cgi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-29897</link>
+<guid isPermaLink="false">CVE-2025-29897</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A buffer copy without checking size of input vulnerability has been reported to affect Qsync Central. If a remote attacker gains a user account, they can then exploit the vulnerability to modify memory or crash processes.
+
+We have already fixed the vulnerability in the following version:
+Qsync Central 5.0.0.4 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2025-66275 — Remote code execution via command injection</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-66275</link>
+<guid isPermaLink="false">CVE-2025-66275</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A path traversal vulnerability has been reported to affect Video Station. If a remote attacker gains a user account, they can then exploit the vulnerability to read the contents of unexpected files or system data.
+
+We have already fixed the vulnerability in the following version:
+Video Station 5.8.5 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2025-68404 — vcs_pentest Race Condition Authentication Bypass Vulnerability in QuRouter management interface</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-68404</link>
+<guid isPermaLink="false">CVE-2025-68404</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A time-of-check time-of-use (toctou) race condition vulnerability has been reported to affect QuRouter. If exploited, the vulnerability could allow remote attackers to compromise the security of the system.
+
+We have already fixed the vulnerability in the following version:
+QuRouter 2.6.4.001 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2025-29895 — NULL Pointer Dereference in qsyncsrv.cgi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-29895</link>
+<guid isPermaLink="false">CVE-2025-29895</guid>
+<pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A NULL pointer dereference vulnerability has been reported to affect Qsync Central. If a remote attacker gains a user account, they can then exploit the vulnerability to launch a denial-of-service (DoS) attack.
+
+We have already fixed the vulnerability in the following version:
+Qsync Central 5.0.0.4 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.2] CVE-2024-27123 — QcalAgent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-27123</link>
+<guid isPermaLink="false">CVE-2024-27123</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;A cross-site scripting (XSS) vulnerability has been reported to affect QcalAgent. The local attackers can then exploit the vulnerability to bypass security mechanisms or read application data.
+
+We have already fixed the vulnerability in the following version:
+QcalAgent 1.1.9 and later&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2024-38639 — QTS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-38639</link>
+<guid isPermaLink="false">CVE-2024-38639</guid>
+<pubDate>Fri, 18 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; QNAP QTS&lt;/p&gt;&lt;p&gt;An improper authentication vulnerability has been reported to affect product. The remote attackers can then exploit the vulnerability to compromise the security of the system.
+QTS is not affected.
+
+We have already fixed the vulnerability in the following version:&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-80975 — mfd: qnap-mcu: keep the reply buffer alive past a command timeout</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-80975</link>
+<guid isPermaLink="false">CVE-2026-80975</guid>
+<pubDate>Fri, 11 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux, QNAP QTS&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mfd: qnap-mcu: keep the reply buffer alive past a command timeout
+
+qnap_mcu_exec() publishes an on-stack buffer to the receive path:
+
+	unsigned char rx[QNAP_MCU_RX_BUFFER_SIZE];
+	...
+	reply-&amp;gt;data = rx;
+	reply-&amp;gt;length = length;
+
+and qnap_mcu_receive_buf() writes into it from the serdev receive path,
+which runs out of flush_to_ldisc() and is not serialized against
+qnap_mcu_exec() at all. bus_lock cannot cover it, because qnap_mcu_exec()
+holds that mutex across wait_for_completion_timeout().
+
+On a timeout qnap_mcu_exec() returns with reply-&amp;gt;data still pointing at
+its own frame. A reply that arrives late, or an unsolicited message from
+the MCU, is then written into a stack frame that has been left, corrupting
+whatever runs next on that stack. The same applies when qnap_mcu_write()
+fails, since that path returns without touching the reply state either.
+
+Move the receive buffer into struct qnap_mcu. It is 37 bytes and the
+structure is devm_kzalloc()ed, so it lives as long as the driver, and a
+late write lands in memory that is still valid and is reinitialized by the
+next command. bus_lock keeps commands from sharing it.
+
+This deliberately does not clear reply-&amp;gt;data or reply-&amp;gt;length on the
+timeout path. Doing so races with qnap_mcu_receive_buf(), which reads both
+after its
+
+	if (!reply-&amp;gt;length)
+		return size;
+
+check: clearing reply-&amp;gt;data gives a NULL dereference, and clearing
+reply-&amp;gt;length alone removes the reply-&amp;gt;received == reply-&amp;gt;length exit
+condition, so the copy loop runs until the uart chunk is consumed and
+overruns the buffer. Leaving both set keeps the write bounded by
+reply-&amp;gt;length, which qnap_mcu_exec() has already checked against
+sizeof(mcu-&amp;gt;rx).&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
