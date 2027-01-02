@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1150","vu_le":"2026-12-18T23:02:26Z","certfr":["CERTFR-2026-AVI-1150"],"produits_certfr":[],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Apereo CAS. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.","publie":"2026-09-10","produits":[],"date":"2026-09-10"}

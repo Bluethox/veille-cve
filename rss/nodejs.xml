@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Node.js</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/nodejs.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Node.js</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:46 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.7] CVE-2026-163744 — Déni de service par exception non gérée dans Needle pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163744</link>
+<guid isPermaLink="false">CVE-2026-163744</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée est présente dans les fonctions send_request() et StreamDecoder de la bibliothèque Needle. Un serveur distant malveillant peut renvoyer des valeurs spécifiques pour provoquer une erreur de type (TypeError). Cela entraîne l'interruption inopinée du processus client Node.js demandeur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque Needle vers la version 2.9.2, 3.5.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-163712 — Épuisement de connexions via des en-têtes lents dans @green-tea/core</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163712</link>
+<guid isPermaLink="false">CVE-2026-163712</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le composant @green-tea/core sur Node.js ne limite pas les en-têtes de requêtes lents. Cela permet à des attaquants distants de saturer les connexions et de provoquer un déni de service lorsque le serveur est exposé sans proxy de limitation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour @green-tea/core vers la version 26.11.0-rc.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-163713 — Épuisement de connexions WebSocket semi-ouvertes dans @green-tea/core</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163713</link>
+<guid isPermaLink="false">CVE-2026-163713</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le composant @green-tea/core sur Node.js ne limite pas les connexions WebSocket semi-ouvertes. Cela permet à des attaquants distants de saturer les connexions et de provoquer un déni de service lorsque le serveur est exposé sans proxy de limitation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour @green-tea/core vers la version 26.11.0-rc.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-162657 — Déni de service par injection d'expression régulière dans MCPHub</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162657</link>
+<guid isPermaLink="false">CVE-2026-162657</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection d'expression régulière (ReDoS) affecte le gestionnaire prompts/get dans le fichier src/services/mcpPrompts.ts de MCPHub. Des noms d'arguments non échappés sont directement interpolés dans une expression régulière (RegExp).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour MCPHub vers la version 1.3.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-162431 — Déni de service (ReDoS) dans le validateur email du module Checkeasy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162431</link>
+<guid isPermaLink="false">CVE-2026-162431</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de déni de service par expression régulière (ReDoS) est présente dans le validateur email() du fichier src/index.ts du composant Checkeasy. Le problème découle d'une correspondance ambiguë d'antislashes dans le motif address-literal. Elle affecte Checkeasy des versions 1.0.1 à avant 1.2.2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Checkeasy vers la version 1.2.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162100 — Reclassification erronée d'en-tête ustar dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162100</link>
+<guid isPermaLink="false">CVE-2026-162100</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar accepte certains en-têtes ustar de fichiers réguliers avec une barre oblique finale et les reclassifie en répertoires en mettant leur taille à zéro. Les blocs de corps déclarés sont alors traités comme des en-têtes suivants, contrairement à d'autres outils.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.0.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-162095 — Ignorance du marqueur étendu dans node-tar pour les entrées creuses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162095</link>
+<guid isPermaLink="false">CVE-2026-162095</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Dans node-tar pour Node.js, l'analyseur ignore le marqueur isextended et les blocs de continuation d'une ancienne entrée creuse de type S, ce qui fausse le décalage de lecture des données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.1.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162110 — Déni de service par ReDoS et complexité algorithmique dans HTML Minifier</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162110</link>
+<guid isPermaLink="false">CVE-2026-162110</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;HTML Minifier utilise des expressions régulières et des étapes de traitement dont la durée d'exécution croît de façon quadratique avec la taille d'une entrée forgée. Par défaut, des séquences d'espaces étendues dans divers attributs ou balises, des chiffres dans les balises meta viewport ou des virgules dans srcset déclenchent ce comportement. D'autres configurations spécifiques (collapseWhitespace, minifyJS, minifyCSS) sont également exposées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour HTML Minifier vers la version 5.6.1 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-61522 — Évasion de bac à sable dans cohere-terrarium et exécution de code</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61522</link>
+<guid isPermaLink="false">CVE-2026-61522</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une faille de contournement de bac à sable affecte le composant basé sur Pyodide de cohere-terrarium. Le module Python « ctypes » n'étant pas bloqué, le code exécuté dans le bac à sable peut accéder aux symboles du programme hôte. Le projet n'est plus maintenu et son dépôt est archivé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : le projet étant archivé et non maintenu, cesser son utilisation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-162092 — Divulgation d'informations sensibles dans la bibliothèque node-tar pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162092</link>
+<guid isPermaLink="false">CVE-2026-162092</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque de gestion d'archives tar 'node-tar' pour Node.js comporte un défaut dans les fonctions ReadEntry.arrayBuffer() et ReadEntry.bytes() du fichier src/read-entry.ts. En raison de l'utilisation de Buffer.prototype.slice() dans src/concat.ts, ces méthodes peuvent retourner le tampon ArrayBuffer sous-jacent au lieu d'une copie du corps de l'entrée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet 'node-tar' vers la version 8.1.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162208 — Croissance mémoire persistante dans minimatch et nonrecursive-glob-match</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162208</link>
+<guid isPermaLink="false">CVE-2026-162208</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le chemin Matcher.testUnchecked() atteint Dfa.next(), qui peut stocker une transition de caractère Unicode inédite sans appliquer le budget de ressources du DFA. Les applications réutilisant des motifs fixes de confiance lors de la correspondance avec des chaînes contrôlées par un attaquant peuvent construire une carte de transition persistante, entraînant une croissance mémoire persistante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour minimatch vers la version 11.0.23 (ou supérieure) et @isaacs/nonrecursive-glob-match vers la version 1.1.11 (ou supérieure).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162293 — Déni de service par retour arrière d'expression régulière dans serialize-javascript (escapeFunctionBody)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162293</link>
+<guid isPermaLink="false">CVE-2026-162293</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La variable STRING_OR_COMMENT_REGEXP dans escapeFunctionBody() interprète de manière ambiguë les expressions entre crochets après une barre oblique lors de l'analyse du code source d'une fonction sérialisée. Une fonction valide contenant une expression de division suivie d'expressions entre crochets répétées peut provoquer un retour arrière catastrophique d'expression régulière.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour serialize-javascript vers la version 7.1.6 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-162021 — Incohérence d'analyse d'archives dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162021</link>
+<guid isPermaLink="false">CVE-2026-162021</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque de manipulation d'archives node-tar pour Node.js présente une faille de confusion d'analyse (CWE-436). La fonction decNumber lit de manière erronée le champ de somme de contrôle, provoquant un échec de validation et un traitement incorrect du corps de l'entrée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.1.6 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162251 — Déni de service par complexité quadratique dans le composant ws pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162251</link>
+<guid isPermaLink="false">CVE-2026-162251</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque WebSocket 'ws' pour Node.js présente une vulnérabilité de complexité temporelle quadratique. Lors du traitement d'un grand nombre de petits fragments en mémoire tampon au moyen de Array.prototype.shift(), la boucle d'événements du processus récepteur peut être bloquée pendant plusieurs secondes. L'utilisation de TLS rend l'attaque pratique en exposant les enregistrements déchiffrés sous forme de fragments séparés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant 'ws' vers la version 5.2.10, 6.2.9, 7.5.16 ou 8.23.4 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162252 — Déni de service par exception non capturée dans le composant ws pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162252</link>
+<guid isPermaLink="false">CVE-2026-162252</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le composant WebSocket 'ws' pour Node.js contient une vulnérabilité déclenchée par l'envoi de trames WebSocket spécifiques et synchronisées. Un enchaînement incluant une trame compressée suivie de caractères UTF-8 invalides et d'octets supplémentaires provoque une exception TypeError non capturée, ce qui entraîne le plantage du processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant 'ws' vers les versions 5.2.9, 6.2.8, 7.5.15 ou 8.23.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-162093 — Déni de service par complexité algorithmique dans node-tar (splitPrefix)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162093</link>
+<guid isPermaLink="false">CVE-2026-162093</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar pour Node.js est vulnérable en raison d'un traitement inefficace des chemins d'archives contrôlés par un attaquant lors de l'encodage des en-têtes. Le retraitement d'une archive non fiable via les fonctions delete(), deleteSync(), create() ou createSync() avec une opérande @archive provoque une charge CPU quadratique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque node-tar vers la version 8.1.4 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162250 — Déni de service lié à l'extension permessage-deflate dans ws</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162250</link>
+<guid isPermaLink="false">CVE-2026-162250</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans la bibliothèque WebSocket ws lorsque l'extension permessage-deflate est activée. Un pair distant peut transmettre une trame compressée compacte dont l'inflation zlib se poursuit même après le dépassement du seuil maxPayload. Cette décompression continue effectue des gigaoctets de travail par trame et accapare les créneaux partagés de concurrence.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau le paquet ws vers les versions 5.2.10, 6.2.9, 7.5.16, 8.23.4 ou ultérieures selon la branche concernée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-161993 — Déni de service par complexité algorithmique dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161993</link>
+<guid isPermaLink="false">CVE-2026-161993</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar pour Node.js présente une vulnérabilité de complexité algorithmique lors de l'extraction d'archives contenant de nombreuses racines c: répétées. Cette manipulation entraîne une consommation excessive de CPU synchrone, bloquant le processus d'extraction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque node-tar vers la version 8.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162099 — Désaccord d'analyse des entrées GNU et PAX dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162099</link>
+<guid isPermaLink="false">CVE-2026-162099</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar gère différemment les entrées GNU L et K combinées à un en-tête PAX par rapport à d'autres outils comme Python tarfile. Un scanner basé sur node-tar ou GNU peut approuver un chemin ou une cible de lien tandis qu'un autre extracteur traite un chemin différent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.0.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162101 — Passage sous silence d'en-têtes PAX ou GNU dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162101</link>
+<guid isPermaLink="false">CVE-2026-162101</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar ignore silencieusement les en-têtes PAX ou les entrées de métadonnées GNU dépassant la taille maximale et traite l'entrée suivante avec ses seuls champs ustar. Cela permet de remplacer des fichiers de paquets révisés par du contenu caché.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.0.4 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162048 — Déni de service lors de l'extraction d'archives gzip dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162048</link>
+<guid isPermaLink="false">CVE-2026-162048</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Dans la bibliothèque node-tar, le composant codecStream peut recevoir un événement 'data' zlib après qu'une erreur d'entrée a fermé le contrôleur de sortie et détruit le flux zlib. Le gestionnaire appelle enqueue() sans vérifier l'état terminé, ce qui laisse l'erreur ERR_INVALID_STATE s'échapper de la promesse extract(). Cela entraîne l'arrêt complet du service traitant une archive gzip tronquée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque node-tar vers la version 8.1.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-162094 — Différence d'interprétation PAX dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162094</link>
+<guid isPermaLink="false">CVE-2026-162094</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar pour Node.js ne rejette pas les espaces blancs de tête avant une clé d'enregistrement PAX dans parseKVLine. Cela crée une divergence d'analyse entre node-tar et d'autres outils comme GNU tar.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.1.3 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-162102 — Anomalie d'analyse d'archives tar et contournement de chemin dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162102</link>
+<guid isPermaLink="false">CVE-2026-162102</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Dans la bibliothèque 'node-tar' pour Node.js, les contrôles de parser.ts qui rejettent un en-tête d'archive (linkpath interdit ou requis) s'exécutent avant d'avoir défini la longueur de saut du corps et avant d'avoir réinitialisé les champs PAX ou GNU long-name en attente. Le parseur peut ainsi lire le corps de l'entrée refusée comme de nouveaux en-têtes et appliquer ses métadonnées à une entrée ultérieure.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque 'node-tar' vers la version 8.0.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162207 — Déni de service par compilation superlinéaire dans minimatch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162207</link>
+<guid isPermaLink="false">CVE-2026-162207</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La fonction Minimatch.mergeRows() dans minimatch peut recalculer de manière répétée la matrice complète des clés de préfixes et de suffixes après des fusions de lignes lors de la compilation d'un motif glob non sécurisé et forgé. Cela peut bloquer la boucle d'événements de Node.js et provoquer un déni de service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour minimatch vers la version 11.0.25 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162209 — Déni de service par consommation de tas dans minimatch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162209</link>
+<guid isPermaLink="false">CVE-2026-162209</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La fonction cacheWeight() omet les éléments globParts et l'état du matcher créés par firstPhasePreProcess() pour les motifs compilés avec optimizationLevel: 2. Des motifs distincts contrôlés par un attaquant contenant des paires globstar et répertoire-parent répétées peuvent s'étendre en milliers de lignes tout en conservant un poids de cache faible, épuisant le tas Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour minimatch vers la version 11.0.14 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162009 — Création de lien symbolique arbitraire dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162009</link>
+<guid isPermaLink="false">CVE-2026-162009</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar pour Node.js gère mal la séparation des chemins de liens symboliques sur les barres obliques inverses. Un attaquant peut fournir une archive spécialement conçue pour planter un lien symbolique vers un chemin lisible arbitraire en dehors du répertoire d'extraction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.1.9 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162253 — Déni de service par épuisement de mémoire dans le composant ws pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162253</link>
+<guid isPermaLink="false">CVE-2026-162253</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Dans le composant WebSocket 'ws' pour Node.js, l'envoi d'un message fragmenté incomplet pousse chaque petit fragment non final à conserver un tampon sous-jacent beaucoup plus grand. Seule la taille réelle des fragments étant comptabilisée dans maxPayload, de nombreux grands tampons restent en mémoire jusqu'à la fin du message ou l'épuisement de la mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant 'ws' vers la version 5.2.9, 6.2.8, 7.5.15 ou 8.23.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-162149 — Déni de service par complexité algorithmique dans adm-zip</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162149</link>
+<guid isPermaLink="false">CVE-2026-162149</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque adm-zip présente une vulnérabilité de complexité algorithmique inefficace dans la fonction makeTemporaryFolders() du fichier zipFile.js. Cette fonction consomme un temps et une mémoire quadratiques en fonction de la profondeur du nom des entrées. Un attaquant peut fournir une archive forgée de 64 Ko contenant des dizaines de milliers de segments dans le nom d'une entrée pour saturer l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet adm-zip vers la version 0.6.2 ou une version plus récente.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-162147 — Déni de service par exception non interceptée dans Needle</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162147</link>
+<guid isPermaLink="false">CVE-2026-162147</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée a été identifiée dans le gestionnaire de réponse send_request() de lib/needle.js au sein de la bibliothèque Needle. Des serveurs malveillants peuvent répondre avec des redirections contenant des en-têtes Location invalides, des redirections HTTPS associées à un http.Agent personnalisé ou des défis 401 Digest forgés. Cela entraîne l'arrêt inopiné du processus Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Needle vers la version 2.9.2, 3.5.3, 4.0.1 ou ultérieure selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162097 — Désaccord d'interprétation d'en-tête ustar dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162097</link>
+<guid isPermaLink="false">CVE-2026-162097</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar rejette certains en-têtes ustar avec des octets de version NUL que d'autres outils acceptent avec leur préfixe intact. Cela provoque un désaccord entre le scanner et l'extracteur concernant un chemin ou une traversée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.0.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162287 — Déni de service par retour arrière d'expression régulière dans serialize-javascript</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162287</link>
+<guid isPermaLink="false">CVE-2026-162287</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Les fonctions IS_PURE_FUNCTION et IS_ARROW_FUNCTION utilisent une alternative de commentaire de bloc répété ambiguë lors de la classification du code source d'une fonction. Un attaquant capable d'influencer la source sérialisée peut forcer un retour arrière exponentiel d'expression régulière et bloquer la boucle d'événements Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour serialize-javascript vers la version 7.1.6 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-162146 — Déni de service par exception non interceptée dans Needle</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162146</link>
+<guid isPermaLink="false">CVE-2026-162146</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée est présente dans la fonction send_request() du fichier lib/needle.js de Needle. Le problème survient lorsque du contenu décompressé dépasse la taille maximale autorisée pour une chaîne de caractères par Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la dépendance Needle vers les versions 2.9.2, 3.5.3, 4.0.1 ou supérieures selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.5] CVE-2026-161970 — Contournement de la validation de chemin dans node-tar sous Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161970</link>
+<guid isPermaLink="false">CVE-2026-161970</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans node-tar concerne le traitement des chemins sous Windows lorsque l'option platform: 'win32' est activée. La méthode PackBase.#finish() découpe et décode les caractères réservés après la validation du chemin d'accès. Un nom de fichier commençant par une lettre de lecteur et le caractère U+F03A peut ainsi outrepasser la validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque node-tar vers la version 8.2.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-161566 — Déni de service dans MQTT.js lors du traitement CONNACK MQTT 5</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161566</link>
+<guid isPermaLink="false">CVE-2026-161566</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de validation incorrecte des entrées a été identifiée dans MQTT.js lors de la gestion des messages CONNACK de MQTT 5. Un courtier malveillant peut répéter la propriété « Server Keep Alive » pour provoquer une erreur non interceptée dans KeepaliveManager.setKeepalive(). Ce dysfonctionnement entraîne l'arrêt inopiné du processus Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour MQTT.js vers la version 5.18.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.5] CVE-2026-161966 — Écriture de fichier arbitraire sous Windows dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161966</link>
+<guid isPermaLink="false">CVE-2026-161966</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte la bibliothèque node-tar sous Windows lors de l'utilisation des fonctions extract() et extractSync(). En raison de l'utilisation du fanion O_EXCL avant lstat dans le code source, l'extraction peut suivre un lien symbolique dont la cible n'existe pas encore. Cela permet d'écrire du contenu à un emplacement non souhaité sans émettre d'avertissement.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet node-tar vers la version 8.2.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-161344 — Vulnérabilité de complexité d'expression régulière dans CloudTAK</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161344</link>
+<guid isPermaLink="false">CVE-2026-161344</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;CloudTAK contient une vulnérabilité de complexité d'expression régulière inefficace dans les fonctions FormControl.ensureValidSchema() et FormControl.validateResponse(). Un utilisateur authentifié non administrateur peut fournir des motifs d'expressions régulières catastrophiques provoquant un retour arrière excessif.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour CloudTAK vers la version 14.20.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-161314 — Déni de service dans Forge lors de la reprise de session TLS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161314</link>
+<guid isPermaLink="false">CVE-2026-161314</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une faille est présente dans la bibliothèque Forge (node-forge) lors de la gestion de session TLS avec sessionCache. Une connexion enregistre sa session à la fermeture même si la poignée de main n'est pas terminée et qu'aucun secret maître n'existe. La reprise de cette session incomplète provoque la levée d'une exception TypeError non captée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque Forge vers la version 1.4.5.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-159083 — Déni de service par consommation de ressources dans node-forge</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159083</link>
+<guid isPermaLink="false">CVE-2026-159083</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de consommation excessive de ressources a été identifiée dans la bibliothèque TLS JavaScript Forge (node-forge). La fonction pki.verifyCertificateChain() ne limite pas la charge de calcul lors de l'analyse de chaînes de certificats contrôlées par un tiers. L'usage d'exposants publics RSA coûteux ou de longues valeurs directoryName avec des contraintes de nom engendre un traitement excessif avant le rejet de la chaîne.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau la dépendance node-forge vers la version 1.5.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-159085 — Divergence de traitement de messages PEM dans node-forge</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159085</link>
+<guid isPermaLink="false">CVE-2026-159085</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL, Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la fonction pem.decode() de la bibliothèque node-forge. En présence de caractères invalides ou d'en-têtes spécifiques, l'analyseur peut omettre un message PEM antérieur au profit d'un message suivant avec le même libellé. Une application validant un certificat avec node-forge avant de le transmettre à OpenSSL ou Node.js peut ainsi opérer sur un objet non validé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-forge vers la version 1.5.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-160654 — Injection de code dans Semantic Notes Vault MCP pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160654</link>
+<guid isPermaLink="false">CVE-2026-160654</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de code est présente dans ExpressionEvaluator.evaluate() du plugin obsidian-mcp-plugin (Semantic Notes Vault MCP). Elle permet d'éviter le contrôle assertNoForbiddenAccess() via l'utilisation de clés de propriétés calculées non littérales.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour obsidian-mcp-plugin vers la version 0.13.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160214 — Déni de service par complexité algorithmique dans @inverz/shield</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160214</link>
+<guid isPermaLink="false">CVE-2026-160214</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de complexité algorithmique inefficace (CWE-407) est présente dans la fonction setNested() du fichier src/body.js de la bibliothèque @inverz/shield. Le traitement d'un corps de requête contenant des clés de tableau répétées consomme excessivement les ressources. Cela entraîne le blocage de la boucle d'événements de Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @inverz/shield vers la version 0.4.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160211 — Déni de service distant dans Engine.IO via une exception non interceptée</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160211</link>
+<guid isPermaLink="false">CVE-2026-160211</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée (CWE-248) affecte la fonction Server.handleUpgrade() de la bibliothèque Engine.IO. Le problème survient car aucun gestionnaire d'erreur n'est attaché pendant la vérification asynchrone de la mise à niveau. Le processus Node.js peut ainsi être interrompu pour l'ensemble des clients.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Engine.IO vers la version 3.6.3 (pour la branche 3.x) ou vers une version supérieure à 6.6.13.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-160131 — Injection de commandes OS dans @smenikdov/libreoffice-convert</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160131</link>
+<guid isPermaLink="false">CVE-2026-160131</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de commandes du système d'exploitation a été identifiée dans la fonction convertWordFiles() du paquet @smenikdov/libreoffice-convert. La faille provient de l'absence de guillemets pour le paramètre outputDir et d'une validation insuffisante de l'argument extOutput. Ces paramètres non assainis sont directement passés à la commande soffice exécutée via execSync().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @smenikdov/libreoffice-convert vers la version 1.0.6 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160132 — Déni de service dans css-select via une complexité algorithmique inefficace</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160132</link>
+<guid isPermaLink="false">CVE-2026-160132</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de complexité algorithmique inefficace affecte la bibliothèque css-select. Elle se situe dans le comparateur sibling() du fichier src/general.ts, qui réévalue les éléments frères sans mettre en cache les résultats. Un attaquant fournissant du HTML à des applications utilisant selectAll ou selectOne avec des sélecteurs de frères chaînés peut soumettre une liste d'éléments provoquant un traitement au cube qui bloque la boucle d'événements Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160125 — Déni de service par ReDoS dans la détection CRLF de @inverz/shield</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160125</link>
+<guid isPermaLink="false">CVE-2026-160125</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le module @inverz/shield contient une vulnérabilité d'expression régulière inefficace (ReDoS) dans la signature de détection d'injection d'en-têtes CRLF (src/detectors/payload.js). L'évaluation de corps de requêtes volumineux entraîne un retour sur trace quadratique. Cette saturation affecte toutes les routes protégées par shield.middleware().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @inverz/shield vers la version 0.4.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-160126 — Déni de service par ReDoS dans le hook XML de @inverz/shield</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160126</link>
+<guid isPermaLink="false">CVE-2026-160126</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de complexité algorithmique d'expression régulière (ReDoS) touche le hook libxmljs dans src/hooks/xml.js du module @inverz/shield. Elle concerne spécifiquement la vérification ENTITY lors du traitement de documents XML. L'envoi d'une charge contenant la chaîne « &amp;lt;!ENTITY » suivie de nombreux espaces provoque un retour sur trace cubique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @inverz/shield vers la version 0.4.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2022-51037 — Déni de service par exception non interceptée dans node-fetch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-51037</link>
+<guid isPermaLink="false">CVE-2022-51037</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée est présente dans node-fetch au niveau de l'écouteur de réponse de redirection dans fetch() (src/index.js). Un attaquant contrôlant un serveur ou la cible d'une redirection peut renvoyer une URL de redirection spécifique ou chaîner des redirections. Cette manipulation entraîne le plantage du processus d'exécution Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2023-54429 — Déni de service à distance via l'en-tête Trailer dans http-proxy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-54429</link>
+<guid isPermaLink="false">CVE-2023-54429</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'exception non interceptée a été identifiée dans la fonction setupOutgoing() de http-proxy (lib/http-proxy/common.js). Le composant copie l'en-tête Trailer dans des requêtes sortantes non fragmentées (non-chunked), générant l'erreur ERR_HTTP_TRAILER_INVALID. Cette anomalie provoque l'arrêt brutal du processus Node.js faisant office de mandataire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159428 — Déni de service via la résolution de prototype dans JsSIP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159428</link>
+<guid isPermaLink="false">CVE-2026-159428</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;JsSIP contient une vulnérabilité de modification incorrectement contrôlée d'attributs de prototype dans UA._findDialog() et UA._findSession(). Le problème se produit lorsque les clés de recherche sont résolues vers des membres de Object.prototype. L'erreur génère une exception TypeError non gérée mettant fin à l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet JsSIP vers la version 3.14.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-159416 — Déni de service par récursion non contrôlée dans jsonpath</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159416</link>
+<guid isPermaLink="false">CVE-2026-159416</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le paquet jsonpath contient une vulnérabilité de récursion non contrôlée dans la fonction descend() de lib/handlers.js. L'absence de limite de profondeur sur les requêtes descendantes (..) provoque un épuisement de la pile d'appels lors de l'évaluation de structures JSON profondément imbriquées. Cela entraîne l'arrêt inopiné du processus applicatif.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159427 — Déni de service par exception non gérée dans rpc-websockets</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159427</link>
+<guid isPermaLink="false">CVE-2026-159427</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;rpc-websockets présente une vulnérabilité liée à une exception non interceptée dans la méthode Server._runMethod(). Un client WebSocket peut transmettre des paramètres non itérables pour provoquer une erreur de type non gérée. Cela entraîne l'arrêt brutal du processus Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet rpc-websockets vers la version 10.0.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2020-37295 — Injection de commandes du système d'exploitation dans node-git-lib</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2020-37295</link>
+<guid isPermaLink="false">CVE-2020-37295</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de commandes de l'OS affecte node-git-lib jusqu'à la version 1.6.0. La fonction add() du fichier git.js concatène directement l'argument files dans une commande « git add ». Cela permet à un attaquant maîtrisant cette entrée d'injecter des métacaractères shell.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159169 — Déni de service par épuisement mémoire dans Directus convertWildcards()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159169</link>
+<guid isPermaLink="false">CVE-2026-159169</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Directus contient une vulnérabilité de déni de service dans convertWildcards() permettant à des attaquants disposant d'un accès en lecture aux collections d'épuiser la mémoire en fournissant une clé d'alias avec caractère générique. L'envoi d'une requête combinant fields=* et alias[*] entraîne une réinsertion répétée de jokers, saturant le tas Node.js et plantant l'API.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Directus vers la version 12.8.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-158807 — Déni de service dans Outline avant la version 1.14.0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158807</link>
+<guid isPermaLink="false">CVE-2026-158807</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Outline contient une vulnérabilité liée à une complexité algorithmique inefficace dans le composant de recherche Postgres. Le système effectue des appels répétés à String.replace pour supprimer les URL avant de tronquer les requêtes, ce qui permet de bloquer la boucle d'événements Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Outline vers la version 1.14.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-158285 — Déréférencement de pointeur NULL dans JsSIP (Node.js)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158285</link>
+<guid isPermaLink="false">CVE-2026-158285</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;JsSIP avant la version 3.14.1 contient une vulnérabilité de déréférencement de pointeur NULL dans RTCSession._receiveNotify(). Un pair distant peut envoyer une requête NOTIFY sans en-tête Event pour provoquer une erreur non interceptée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour JsSIP vers la version 3.14.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-158338 — Traversée de chemin dans zip-a-folder</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158338</link>
+<guid isPermaLink="false">CVE-2026-158338</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;zip-a-folder contient une vulnérabilité de traversée de chemin dans collectGlobEntries() qui permet aux attaquants contrôlant l'argument source de compresser des fichiers en dehors du répertoire de travail. Les attaquants peuvent fournir des motifs glob absolus ou '..' à zip(), tar() ou sevenZip().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour zip-a-folder vers la version 7.0.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2018-25446 — Traversée de répertoire dans le module Servedir</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2018-25446</link>
+<guid isPermaLink="false">CVE-2018-25446</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoire est présente dans lib/servedir.js du module Servedir. Le composant décode et joint sans validation des séquences point-point-slash (brutes ou encodées URL). Cela permet d'accéder à des fichiers situés en dehors du répertoire racine configuré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le module Servedir vers la version 1.0.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2017-20293 — Évasion de bac à sable et exécution de code dans localeval pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2017-20293</link>
+<guid isPermaLink="false">CVE-2017-20293</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le paquet localeval pour Node.js présente une vulnérabilité d'évasion de bac à sable dans la fonction localeval() et le gestionnaire de messages child.js. Elle permet de sortir du contexte vm.runInNewContext() en fournissant du code évalué.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet localeval vers la version 15.3.0 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2019-25789 — Injection de commandes système dans le paquet node-wifi pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2019-25789</link>
+<guid isPermaLink="false">CVE-2019-25789</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le paquet node-wifi pour Node.js contient une vulnérabilité d'injection de commandes système. Elle survient lors de l'utilisation des fonctions connect() ou deleteConnection() avec des valeurs de ssid ou de mot de passe manipulées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet node-wifi vers la version 2.0.12 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2019-25787 — Traversée de répertoire et exécution de commandes dans require-node</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2019-25787</link>
+<guid isPermaLink="false">CVE-2019-25787</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoire affecte la fonction getModuleInstance() du composant require-node dans index.js. Elle permet l'injection de séquences de traversée dans le corps de requêtes HTTP POST.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour require-node vers les versions 1.3.4, 2.0.4 ou supérieures.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

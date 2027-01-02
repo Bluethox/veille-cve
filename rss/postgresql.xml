@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/postgresql.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant PostgreSQL</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:46 +0000</lastBuildDate>
+<item>
+<title>[CVSS 5.1] CVE-2026-163908 — Contournement d'autorisation dans Modoboa</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163908</link>
+<guid isPermaLink="false">CVE-2026-163908</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'autorisation a été identifiée dans la fonction WritableAccountSerializer.validate_aliases() de Modoboa. Elle permet à un administrateur de domaine de modifier des alias inaccessibles en altérant la casse des lettres. Sur les déploiements utilisant PostgreSQL ou SQLite, l'exploitation permet d'ajouter sa propre boîte aux lettres comme destinataire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Modoboa vers la version 2.14.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-163483 — Condition de concurrence dans les paiements de SlowBooks Pro</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163483</link>
+<guid isPermaLink="false">CVE-2026-163483</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;SlowBooks Pro 2026 présente une condition de concurrence lors du traitement des paiements. Les fonctions create_batch_payment() et create_bill_payment() vérifient le solde dû (balance_due) sans appliquer de verrous de ligne sur les déploiements PostgreSQL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour SlowBooks Pro 2026 vers la version 2.9.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.0] CVE-2026-161548 — Élévation de privilèges via identifiants par défaut dans REDCELL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161548</link>
+<guid isPermaLink="false">CVE-2026-161548</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;REDCELL présente une vulnérabilité liée à l'utilisation d'identifiants par défaut dans sa configuration docker-compose.yml de production. Par défaut, le mot de passe de la base PostgreSQL est configuré à « redcell ». Cette faiblesse permet à du code exécuté dans un conteneur connecté au réseau hôte d'obtenir des privilèges élevés sur le système hôte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour REDCELL vers la version 0.23.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-158640 — Débordement de tas off-by-one dans le décodage bytea de psycopg2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158640</link>
+<guid isPermaLink="false">CVE-2026-158640</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Un dépassement de tas de type off-by-one (CWE-122) a été identifié dans la fonction parse_hex() du module psycopg2 lors du décodage des valeurs binaires de type bytea. Cette vulnérabilité est déclenchée automatiquement lors d'une requête de base de données ordinaire lorsqu'un point de terminaison malveillant renvoie une valeur de longueur impaire commençant par \\x.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour obtenir un correctif ou une mise à jour.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-160082 — Validation de certificat défaillante dans le pilote PostgreSQL jackc pgx</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160082</link>
+<guid isPermaLink="false">CVE-2026-160082</guid>
+<pubDate>Sat, 26 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote Go PostgreSQL jackc pgx présente un défaut de validation d'hôte de certificat TLS dans la fonction configTLS() du fichier pgconn/config.go. Cette vulnérabilité se manifeste lorsque l'option sslmode=verify-ca est configurée sans spécifier de certificat racine. Un attaquant sur le réseau peut ainsi exploiter ce défaut de validation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant jackc pgx vers la version 5.14.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-160039 — Élévation de privilèges dans HexaCluster pg_dbms_job pour PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160039</link>
+<guid isPermaLink="false">CVE-2026-160039</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans l'extension HexaCluster pg_dbms_job pour PostgreSQL. Le composant exécute des tâches sous une identité non prévue en raison d'une mauvaise gestion des rôles. Par exemple, l'exécution d'un RESET ROLE au sein d'une tâche peut permettre l'exécution d'instructions SQL avec les privilèges superutilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'extension HexaCluster pg_dbms_job vers la version 2.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-159038 — Conditions de concurrence et libérations multiples dans le pilote ODBC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159038</link>
+<guid isPermaLink="false">CVE-2026-159038</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote ne verrouille pas les données partagées lorsqu'une même connexion est utilisée par plusieurs threads avec des descripteurs d'instructions distincts. Des lectures après libération ou des doubles libérations de mémoire peuvent survenir lors de la gestion des erreurs, des curseurs ou des transactions. Dans certains scénarios, des données sont perdues silencieusement alors que les opérations indiquent un succès.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-159034 — Confusion d'objets volumineux et fuite de données dans le pilote PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159034</link>
+<guid isPermaLink="false">CVE-2026-159034</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la gestion des objets volumineux (large objects) par le pilote de base de données PostgreSQL. Lors du traitement de requêtes préparées ou de certains paramètres et types, des lignes peuvent référencer ou renvoyer des objets appartenant à d'autres utilisateurs. Les appels rapportent pourtant un succès d'exécution, masquant la corruption ou le mélange des données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-159036 — Multiples failles dans pgxalib et la gestion des logs sous Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159036</link>
+<guid isPermaLink="false">CVE-2026-159036</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Sous Windows, des vulnérabilités affectent les transactions distribuées MSDTC via la bibliothèque pgxalib ainsi que les fichiers journaux du pilote. Des transactions peuvent être validées à tort en autocommit après une annulation, et la bibliothèque peut transmettre la mémoire de la pile du service MSDTC ou dépasser un tampon de pile. De plus, la gestion des permissions et verrous (oplocks) sur les journaux peut bloquer l'application ou divulguer des requêtes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-159033 — Dégradation de sécurité TLS et fuite d'identifiants dans psqlODBC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159033</link>
+<guid isPermaLink="false">CVE-2026-159033</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote psqlODBC omet ou tronque certains paramètres de connexion sans émettre d'erreur, et peut inscrire des secrets en clair dans ses journaux de débogage. Des connexions devant imposer la vérification TLS peuvent ainsi être établies sans chiffrement, ou être redirigées vers un hôte arbitraire en cas de troncature de chaîne. Par ailleurs, des mots de passe sont exposés dans les journaux avec le mode Debug activé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version psqlODBC 18.00.0010.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-159039 — Multiples corruptions de mémoire dans le pilote PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159039</link>
+<guid isPermaLink="false">CVE-2026-159039</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote gère les lignes et clés de curseurs défilants ou modifiables dans des caches dédiés. Plusieurs scénarios mènent à des lectures/écritures hors limites, des doubles libérations ou des utilisations après libération de mémoire. L'application peut crasher, sa mémoire être altérée ou d'autres zones mémoires peuvent être retournées comme données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-159035 — Dépassements de mémoire tampon et déni de service dans le pilote PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159035</link>
+<guid isPermaLink="false">CVE-2026-159035</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Plusieurs anomalies de traitement d'entrées inattendues ou très volumineuses affectent le pilote PostgreSQL. Le composant peut subir des dépassements de tampon sur le tas, des blocages de processeur ou des lectures et écritures hors limites. De plus, l'activation du journal de débogage peut conduire à la saturation complète du système de fichiers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-159032 — Altération ou suppression involontaire de données via SQLSetPos dans PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159032</link>
+<guid isPermaLink="false">CVE-2026-159032</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte les fonctions positionnées SQLSetPos et SQLBulkOperations dans les opérations de pilote PostgreSQL. Sous certaines conditions, telles que l'exécution de VACUUM ou un échec de lecture (fetch), ces fonctions peuvent cibler une mauvaise ligne en base. L'opération peut modifier ou supprimer une ligne appartenant à un autre utilisateur tout en renvoyant un statut de succès.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité fournies pour PostgreSQL et ses pilotes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-159037 — Dépassement de tampon lors de la liaison de colonnes dans le pilote ODBC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159037</link>
+<guid isPermaLink="false">CVE-2026-159037</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée au dimensionnement des tampons affecte le pilote ODBC lors de la liaison de colonnes avec SQL_C_DEFAULT. Le pilote lit ou écrit des types de données plus larges que la mémoire allouée en cas de changement de type ou lors d'appels de procédures. Ces opérations hors limites peuvent altérer la mémoire ou provoquer le crash de l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-159141 — Contournement d'authentification dans FileGator Provider.fetch()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159141</link>
+<guid isPermaLink="false">CVE-2026-159141</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;FileGator contient une vulnérabilité de contournement d'authentification dans Provider.fetch() qui met en cache les recherches d'utilisateurs SQL sous des noms d'utilisateur en minuscules sans vérifier le nom demandé. Sur les bases de données sensibles à la casse comme PostgreSQL, des attaquants peuvent empoisonner le cache pour bloquer des comptes ou détourner des sessions via des connexions SSO liées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour FileGator vers la version 8.1.3 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-154788 — Divulgation d'informations de groupes dans Open WebUI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154788</link>
+<guid isPermaLink="false">CVE-2026-154788</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Open WebUI souffre d'une absence de vérification d'appartenance lors du filtrage des listes de groupes configurés avec le paramètre de partage 'No one'. Un utilisateur authentifié non membre peut lire les permissions, configurations, identifiants de propriétaire et compte de membres de ces groupes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Open WebUI vers la version 0.13.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-154789 — Déni de service dans Open WebUI via la fonction SQLite LIKE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154789</link>
+<guid isPermaLink="false">CVE-2026-154789</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Open WebUI intègre une fonction SQLite personnalisée sensible aux caractères Unicode qui transforme les motifs de recherche en expression régulière sujette au retour arrière excessif (backtracking). Un utilisateur approuvé peut bloquer un travailleur de requête via la recherche par chat ou par fichier, rendant le déploiement SQLite par défaut non そんな (non-réactif).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Open WebUI vers la version 0.12.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-158823 — Vulnérabilité SSRF dans Teable via les requêtes PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158823</link>
+<guid isPermaLink="false">CVE-2026-158823</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type Server-Side Request Forgery (SSRF) existe dans la méthode validateNetwork() de Teable. La liste noire isPrivateIp() ne bloque que l'adresse littérale 127.0.0.1. Un attaquant authentifié peut soumettre des URL PostgreSQL ciblant d'autres adresses de bouclage pour interroger des bases de données locales.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Teable vers la version 2026-09-02T03-16-51Z.2899 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-158314 — Déni de service par allocation excessive de mémoire dans Cube</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-158314</link>
+<guid isPermaLink="false">CVE-2026-158314</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Cube est une couche sémantique pour la construction d'applications de données. Lorsque son API SQL compatible PostgreSQL est activée et accessible, Cube peut allouer une mémoire excessive lors du traitement des messages réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cube vers les versions 1.4.4, 1.6.70, 1.7.11 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-77211 — Défaut d'autorisation et lecture de tables dans Flowable</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77211</link>
+<guid isPermaLink="false">CVE-2026-77211</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'absence d'autorisation touche le point de terminaison REST de gestion des données de tables dans Flowable. Le système vérifie uniquement l'existence de la table demandée dans la base de données sans s'assurer qu'elle appartient bien à l'application Flowable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-141174 — Injection SQL dans qcadoo MES via le paramètre sidx de documentPositions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141174</link>
+<guid isPermaLink="false">CVE-2026-141174</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;qcadoo MES est vulnérable à une injection SQL via le paramètre sidx dans l'endpoint documentPositions. La valeur du paramètre est insérée dans une requête SQL sans validation préalable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour qcadoo MES vers la version 3.2.3 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-156777 — Injection SQL dans Yiisoft db-pgsql</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156777</link>
+<guid isPermaLink="false">CVE-2026-156777</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection SQL affecte le composant Yiisoft db-pgsql. Elle est située dans la fonction MultiRangeValueBuilder::build(), qui concatène les éléments de tableaux multirange dans un littéral SQL sans échappement ni liaison de paramètres. Les opérations insert(), insertBatch(), update() et upsert() sont concernées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque Yiisoft db-pgsql vers la version 2.1.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-156301 — Identifiants par défaut et exposition de PostgreSQL/Redis dans HeadlessX</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156301</link>
+<guid isPermaLink="false">CVE-2026-156301</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, Redis&lt;/p&gt;&lt;p&gt;HeadlessX présente une vulnérabilité liée à l'utilisation d'identifiants par défaut et de configurations non sécurisées. Sa pile Docker Compose expose les services PostgreSQL et Redis sur toutes les interfaces réseau sans authentification adéquate.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour HeadlessX vers la version 2.2.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.2] CVE-2026-141176 — Injection SQL aveugle dans qcadoo MES via les filtres d'attributs</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141176</link>
+<guid isPermaLink="false">CVE-2026-141176</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;qcadoo MES présente une vulnérabilité d'injection SQL via les noms des paramètres de filtrage d'attributs (attrs.*) de l'endpoint documentPositions. Un nom de paramètre forgé est inséré dans une requête SQL sans assainissement adéquat.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour qcadoo MES vers la version 3.2.3 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-153824 — Contournement de liaison de canal dans Eclipse Vert.x PostgreSQL Client</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153824</link>
+<guid isPermaLink="false">CVE-2026-153824</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Dans Eclipse Vert.x, l'option ChannelBinding.REQUIRE n'est pas appliquée en dehors du chemin d'authentification SCRAM dans le client PostgreSQL. Un attaquant en position d'homme du milieu (MitM) peut exploiter cette faille pour usurper l'identité du serveur PostgreSQL et obtenir le mot de passe en clair ou une réponse MD5.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-122268 — Fuite et altération d'état de session dans PgCat</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122268</link>
+<guid isPermaLink="false">CVE-2026-122268</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans le gestionnaire de connexions PostgreSQL PgCat. Certains messages émis par un client peuvent interrompre le traitement d'une connexion authentifiée alors qu'elle conserve une connexion backend, laquelle est retournée au pool sans nettoyage complet. Le client suivant réutilisant ce pool peut alors hériter de transactions et de paramètres de session ouverts.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PgCat vers la version 1.2.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.1] CVE-2026-139965 — Consommation excessive de CPU dans elixir-ecto postgrex via paramètre Decimal</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139965</link>
+<guid isPermaLink="false">CVE-2026-139965</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;La bibliothèque Elixir postgrex présente une vulnérabilité de validation des données d'entrée lors de l'encodage des paramètres de requête. La fonction calcule la puissance de dix de l'exposant d'un objet Decimal avant de vérifier si la valeur respecte les limites du type numeric de PostgreSQL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet postgrex vers la version 0.23.1 ou supérieure, ou utiliser la bibliothèque decimal en version 3.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-151446 — Défaut d'authentification dans la liaison de canal de Postgrex (PostgreSQL)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151446</link>
+<guid isPermaLink="false">CVE-2026-151446</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une étape d'authentification critique manquante dans elixir-ecto postgrex permet à un attaquant positionné sur le réseau d'usurper l'identité d'un serveur PostgreSQL auprès d'un client configuré avec channel_binding: :require. Le protocole ne vérifie pas correctement la signature du serveur ni le message final SASL, complétant la liaison sans prouver que le serveur détient les informations d'authentification.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque postgrex vers la version 0.23.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-150269 — Épuisement mémoire dans PgCat via la longueur de message PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150269</link>
+<guid isPermaLink="false">CVE-2026-150269</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PgCat alloue de la mémoire en se basant sur la longueur d'un message PostgreSQL déclarée par le client avant l'arrivée effective du corps du message. Un client distant authentifié peut abuser de ce comportement pour épuiser la mémoire du répartiteur et terminer les sessions de tous les pools.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PgCat vers la version 1.2.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-152713 — Déni de service via boucle infinie dans IcsBuilder lors du traitement UTF-8</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152713</link>
+<guid isPermaLink="false">CVE-2026-152713</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une faille liée à la gestion de caractères UTF-8 malformés affecte la méthode IcsBuilder::fold(). Lors du traitement de 74 octets de continuation consécutifs, mb_strcut() retourne une chaîne vide, bloquant la boucle d'avancement. L'application génère alors en continu des sauts de ligne jusqu'à épuisement de la mémoire PHP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif remplaçant les séquences UTF-8 malformées avant le pliage des lignes. Versions précises non indiquées dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-145685 — Débordement de tampon de pile dans PgBouncer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145685</link>
+<guid isPermaLink="false">CVE-2026-145685</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Un correctif incomplet pour la vulnérabilité CVE-2026-6665 a été constaté dans PgBouncer. Un serveur PostgreSQL malveillant envoyant un message SCRAM « server-first-message » avec un nonce trop long peut provoquer un dépassement de tampon sur la pile pouvant atteindre 45 octets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-151726 — Non-vérification TLS dans PdoSessionHandler avec PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151726</link>
+<guid isPermaLink="false">CVE-2026-151726</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Lors de l'utilisation d'une URL de base de données PostgreSQL, PdoSessionHandler ignore les paramètres de la chaîne de requête tels que sslmode ou sslrootcert. Le composant libpq bascule alors silencieusement sur son mode par défaut qui n'exige pas la vérification du certificat du serveur et autorise des connexions non chiffrées si le serveur refuse TLS. L'application pense pourtant que les connexions sont protégées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant PdoSessionHandler vers la version intégrant la prise en compte des options SSL/TLS pour les URL PostgreSQL.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-143876 — Journalisation insuffisante dans ash_authentication</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143876</link>
+<guid isPermaLink="false">CVE-2026-143876</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité de journalisation insuffisante dans ash_authentication de team-alembic permet à un attaquant non authentifié de masquer des événements d'authentification des journaux d'audit. En raison d'un échec d'insertion globale lors de l'utilisation du traitement par lots par défaut, un événement refusé efface toute la file d'attente de la fenêtre, et les stratégies configurées avec brute_force_strategy peuvent contourner la limitation de débit.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour ash_authentication vers les versions corrigées&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-150649 — Configuration par défaut non sécurisée exposant PostgreSQL dans Letta</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150649</link>
+<guid isPermaLink="false">CVE-2026-150649</guid>
+<pubDate>Sat, 12 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Letta jusqu'à la version 0.16.8 contient une configuration par défaut non sécurisée dans compose.yaml qui expose le superutilisateur PostgreSQL letta_db sur le port 5432 avec des identifiants par défaut.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Modifier la configuration par défaut (compose.yaml) pour supprimer l'exposition non sécurisée ou changer les identifiants par défaut.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-84983 — Injection SQL dans Hestia Control Panel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-84983</link>
+<guid isPermaLink="false">CVE-2026-84983</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection SQL a été identifiée dans Hestia Control Panel. Avant la version 1.9.7, l'application intègre directement le mot de passe de base de données d'un utilisateur authentifié dans des instructions SQL MySQL et PostgreSQL dans func/db.sh sans l'échapper. Cela permet d'exécuter des requêtes supplémentaires avec les privilèges de l'administrateur de la base de données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Hestia Control Panel vers la version 1.9.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-136496 — Exposition de statistiques et de sel dans PostgreSQL Anonymizer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136496</link>
+<guid isPermaLink="false">CVE-2026-136496</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer expose les statistiques de colonnes masquées et le sel secret aux rôles masqués utilisant une politique de masquage non par défaut. Les règles de masquage des catalogues système n'étant déclarées que pour la politique par défaut, un rôle configuré sous une politique additionnelle peut lire les statistiques brutes dans pg_stats et pg_stats_ext ainsi que la valeur de anon.salt dans pg_db_role_setting.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PostgreSQL Anonymizer vers la version 3.4.0 ou ultérieure en suivant les préconisations du bulletin de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-136494 — Élévation de privilèges superutilisateur dans PostgreSQL Anonymizer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136494</link>
+<guid isPermaLink="false">CVE-2026-136494</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Les fonctions anon.pseudo_*() de PostgreSQL Anonymizer sont définies en SECURITY DEFINER et acceptent un argument polymorphe converti en texte dans le contexte du superutilisateur. Un utilisateur non privilégié peut définir un type composite et un cast sur-mesure dans pg_temp exécutant sa propre fonction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PostgreSQL Anonymizer vers la version 3.4.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-136492 — Contournement du masquage dans PostgreSQL Anonymizer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136492</link>
+<guid isPermaLink="false">CVE-2026-136492</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer contient une vulnérabilité permettant à un rôle masqué de lire des données authentiques lorsque le masquage dynamique transparent est activé. Les requêtes contenues dans CREATE TABLE AS, SELECT INTO ou CREATE MATERIALIZED VIEW ne sont pas réécrites par le moteur de masquage, exposant ainsi les valeurs d'origine. Ce problème peut être exploité par tout utilisateur masqué disposant du privilège TEMPORARY accordé par défaut à PUBLIC.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PostgreSQL Anonymizer vers la version 3.4.0 ou ultérieure en suivant les préconisations du bulletin de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-136498 — Élévation de privilèges vers superutilisateur dans PostgreSQL Anonymizer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136498</link>
+<guid isPermaLink="false">CVE-2026-136498</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;L'extension PostgreSQL Anonymizer intègre des fonctions SECURITY DEFINER exécutables par PUBLIC qui emploient des conversions de types non qualifiées vers BYTEA et TEXT. En exploitant la résolution prioritaire du schéma temporaire pg_temp, un utilisateur peut intercepter ce transtypage via un domaine personnalisé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PostgreSQL Anonymizer vers la version 3.4.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-136495 — Contournement de masquage dans PostgreSQL Anonymizer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136495</link>
+<guid isPermaLink="false">CVE-2026-136495</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans PostgreSQL Anonymizer permet à des rôles masqués d'exécuter des fonctions RESTRICTED telles que anon.hash(). Lorsque le masquage dynamique transparent est actif, le contrôle de sécurité ne vérifie que les appels de fonctions ordinaires de premier niveau. Ce mécanisme peut être contourné par l'intermédiaire d'opérateurs définis par l'utilisateur, d'instructions CREATE TABLE AS ou de valeurs par défaut de colonnes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PostgreSQL Anonymizer vers la version 3.4.0 ou ultérieure. Se référer au bulletin de sécurité de l'éditeur pour l'application des correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-136493 — Injection SQL dans PostgreSQL Anonymizer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136493</link>
+<guid isPermaLink="false">CVE-2026-136493</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;PostgreSQL Anonymizer permet à un propriétaire de table ou de base de données d'injecter du code SQL arbitraire dans les requêtes de masquage. La validation du libellé de sécurité vérifie uniquement qu'il s'agit d'une instruction unique, sans appliquer la protection anon.nosuperuser ni contraindre la structure de la clause d'échantillonnage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour PostgreSQL Anonymizer vers la version 3.4.0 ou ultérieure en se référant au bulletin de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-145791 — Exécution de commandes système à la restauration dans pgAdmin 4</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145791</link>
+<guid isPermaLink="false">CVE-2026-145791</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;En mode serveur, pgAdmin 4 utilise l'utilitaire psql pour restaurer des fichiers de sauvegarde au format texte. Une vulnérabilité dans psql (CVE-2026-18408) permet d'évaluer des rétro-quotes dans les arguments de la commande \unrestrict au sein d'un fichier malveillant, contournant les restrictions de métacommandes instaurées depuis pgAdmin 9.11.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour pgAdmin 4 en version 9.20 ou supérieure et s'assurer que les utilitaires clients psql proviennent d'une version corrigée de PostgreSQL (14.24, 15.19, 16.15, 17.11, 18.6 ou ultérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-149457 — Falsification de requête côté serveur (SSRF) dans NocoDB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149457</link>
+<guid isPermaLink="false">CVE-2026-149457</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, Microsoft SQL Server&lt;/p&gt;&lt;p&gt;NocoDB contient une vulnérabilité de falsification de requête côté serveur qui permet aux utilisateurs authentifiés d'atteindre des cibles internes en fournissant des hôtes d'intégration de base de données sous forme NAT64, 6to4 ou Teredo. Les intégrations PostgreSQL, MySQL et SQL Server sont concernées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour NocoDB vers la version 2026.08.1 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-149020 — Exécution de code et manipulation de données dans le pilote PostgreSQL via les curseurs et fonctions de catalogue</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149020</link>
+<guid isPermaLink="false">CVE-2026-149020</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Pour les curseurs modifiables et les fonctions de catalogue, le pilote lit les noms de tables et de schémas à partir du texte SQL et construit ses propres requêtes. Un autre utilisateur de la base de données peut exploiter cette construction pour exécuter du code arbitraire avec les privilèges de l'application ou provoquer des écritures positionnées non désirées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-149019 — Multiples vulnérabilités dans psqlODBC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149019</link>
+<guid isPermaLink="false">CVE-2026-149019</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Les versions 18.00.0007 et 18.00.0008 du pilote psqlODBC réintroduisent ou contiennent cinq défauts de sécurité lors de la correction de vulnérabilités précédentes. Les problèmes incluent des injections SQL, des écritures hors limites, des chaînes de connexion non terminées et des blocages de transactions MSDTC.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant psqlODBC vers la version 18.00.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-19496 — Injection SQL dans sources-api-go lié à PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19496</link>
+<guid isPermaLink="false">CVE-2026-19496</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une faille d'injection SQL est présente dans sources-api-go. Le problème survient lors du filtrage des paramètres de requête qui permet l'injection d'expressions SQL arbitraires.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-149018 — Injections SQL et de chaîne de connexion dans le pilote PostgreSQL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149018</link>
+<guid isPermaLink="false">CVE-2026-149018</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Le pilote PostgreSQL gère de manière incorrecte certaines valeurs issues des applications ou des utilisateurs dans le texte SQL ou les chaînes de connexion. Plusieurs cas d'injections SQL et de contournements de paramètres de connexion sont identifiés, notamment lors de l'utilisation de certains encodages (Big5, SHIFT_JIS_2004, GBK) ou en présence d'octets NUL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-145349 — pldebugger missing authorization on debug-session attach allows SQL execution as another role</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145349</link>
+<guid isPermaLink="false">CVE-2026-145349</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;pldebugger before 1.11 is affected by a missing authorization vulnerability (CWE-862) in the path a debugger client uses to attach to a debug session. When the plugin_debugger library is loaded and a user is debugging a PL/pgSQL or SPL function, pldbg_attach_to_port() lets any database role attach to that session without checking which role it belongs to, and pldbg_deposit_value() then evaluates caller-supplied SQL expressions in the debugged backend. Because the pldbg_* functions are executable by PUBLIC by default, any authenticated role can take over another role's debug session and run SQL with that role's privileges, including superuser privileges when a superuser is debugging. Exploitation requires plugin_debugger in shared_preload_libraries, the pldbgapi extension installed, and a debug session in progress that the attacker attaches to before the legitimate debugger client. pldebugger is shipped as a server extension for EDB Postgres Advanced Server, EDB Postgres Extended Server and PostgreSQL. The issue is fixed in pldebugger 1.11, which rejects the attach unless the caller is the debugged role or a superuser, and adds pldbgapi extension version 1.2, which revokes EXECUTE on the pldbg_* functions from PUBLIC.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-146691 — eosphoros-ai DB-GPT RDBMS PostgreSQL Connector conn_postgresql.py table_simple_info information disclosure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146691</link>
+<guid isPermaLink="false">CVE-2026-146691</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;A vulnerability was found in eosphoros-ai DB-GPT up to 0.8.3. This affects the function table_simple_info of the file packages/dbgpt-ext/src/dbgpt_ext/datasource/rdbms/conn_postgresql.py of the component RDBMS PostgreSQL Connector. Performing a manipulation results in information disclosure. The attack may be initiated remotely. The exploit has been made public and could be used. The pull request to fix this issue awaits acceptance.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-146752 — Sleede Fab-manager 5.5.0 before 6.6.0 SQL Injection via Product Sort Parameter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146752</link>
+<guid isPermaLink="false">CVE-2026-146752</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Sleede Fab-manager 5.5.0 before 6.6.0 contains an sql injection vulnerability that allows unauthenticated attackers to inject ORDER BY expressions via the sort parameter of GET /api/products. Attackers can perform boolean-based blind injection using CASE divide-by-zero expressions to read the PostgreSQL database, including bcrypt password hashes and Stripe and PayZen secrets.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-144602 — pgRouting through 4.0.3 Denial of Service via pgr_turnRestrictedPath NULL Restriction Path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144602</link>
+<guid isPermaLink="false">CVE-2026-144602</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;pgRouting through 4.0.3 contains a NULL pointer dereference vulnerability in pgr_turnRestrictedPath that allows database users to crash the PostgreSQL backend by supplying restriction rows with NULL or empty path arrays. Attackers can influence the restrictions query so the Rule constructor calls back() and pop_back() on an empty vector, triggering a segmentation fault that terminates all sessions and forces crash recovery.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-144683 — plv8 through 3.2.5 Denial of Service via GetJsonbValue Stack Allocation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144683</link>
+<guid isPermaLink="false">CVE-2026-144683</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;plv8 through 3.2.5 contains an unbounded stack allocation vulnerability in GetJsonbValue that allows low-privileged database roles to crash backends by passing large jsonb strings. Attackers can call any plv8 function with a jsonb string of tens of megabytes to overflow the stack and repeatedly restart the entire PostgreSQL cluster.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-142643 — Laravel: Validation exists rule can be bypassed with integer or boolean input on MySQL/MariaDB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142643</link>
+<guid isPermaLink="false">CVE-2026-142643</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL, MariaDB&lt;/p&gt;&lt;p&gt;Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, The exists and unique validation rules passed integer and boolean values from the request unchanged to the database query. On MySQL and MariaDB, comparing a string column with an integer casts the column to a number. As a result, JSON input such as 0, false or [0] could satisfy a rule like required|exists:invites,code on a non-numeric string column without a valid value. An unauthenticated attacker who can submit JSON could bypass "must reference an existing record" checks. PostgreSQL and SQLite are not affected. Form-encoded input is always a string and is not affected. This issue is fixed in versions 13.43.0 and 12.73.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-142650 — Laravel: SQL Injection in Laravel PostgreSQL Query Grammar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142650</link>
+<guid isPermaLink="false">CVE-2026-142650</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Laravel is a web application framework. Prior to 13.24.0 and 12.67.0, Laravel's PostgreSQL Query Grammar does not escape embedded single quotes in JSON path attributes when compiling non-raw Query Builder APIs. A user-influenced JSON path / identifier segment can break out of the single-quoted SQL string literal context used by PostgreSQL JSON operators. This can lead to SQL structure injection and WHERE-condition manipulation when an application passes user-influenced JSON path input into affected Query Builder APIs. This issue is fixed in versions 13.24.0 and 12.67.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-142190 — Knex through 3.3.0 SQL Injection via unescaped enu() schema builder values</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142190</link>
+<guid isPermaLink="false">CVE-2026-142190</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Knex through 3.3.0 contains an sql injection vulnerability that allows attackers to inject SQL into DDL statements by supplying enum values containing single quotes to the enu() column method. Attackers can terminate the literal to neutralize SQLite CHECK constraints or execute stacked statements like DROP TABLE on PostgreSQL with the database connection's privileges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-76091 — go-base: Race condition allows reuse of passwordless login tokens</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-76091</link>
+<guid isPermaLink="false">CVE-2026-76091</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;go-base is a Go RESTful API Boilerplate template with JWT Authentication, backed by PostgreSQL. Prior to version 2026-07-09, the passwordless login flow allows a single login token to be redeemed more than once when concurrent requests submit the same token at nearly the same time. A magic-link login token is expected to be single-use. However, the application checks the token and deletes it in separate lock operations. This creates a race condition where multiple requests can validate the same token before it is removed. As a result, one magic-link login token can create multiple valid authenticated sessions. This issue has been patched in version 2026-07-09.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-140990 — In Eclipse BaSyx Go Components versions up to and including 1.1.5, ABAC-enabled deployments evaluate casts and comparisons of stored values in access rule fo…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140990</link>
+<guid isPermaLink="false">CVE-2026-140990</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;In Eclipse BaSyx Go Components versions up to and including 1.1.5, ABAC-enabled deployments evaluate casts and comparisons of stored values in access rule formulas with PostgreSQL semantics instead of the XPath semantics that the AAS Query Language requires. Boolean casts accept spellings such as `yes`, `t` or `on`, strings are ordered by the database collation instead of by code point, and hex values are compared as text. In versions 1.1.0 to 1.1.5, number casts also accept `NaN`, `inf` and hexadecimal input, and a stored `NaN` satisfies every `$gt` and `$ge` comparison.
+
+
+
+If stored values come from a source that the rule author does not control, an authenticated caller can therefore read or modify resources whose values the access rules are meant to exclude, for example by storing `NaN` in a value that a rule compares with `$gt`.
+
+
+
+The issue is fixed in Eclipse BaSyx Go Components v1.1.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-140991 — Failed casts under $not grant access in ABAC formulas in Eclipse BaSyx Go Components</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140991</link>
+<guid isPermaLink="false">CVE-2026-140991</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;In Eclipse BaSyx Go Components versions 1.0.12 to 1.1.5, ABAC-enabled deployments treat a comparison on a related table, such as Submodel Elements, as false when a cast of the stored value fails or when a `$regex` pattern taken from a stored value or claim is rejected by PostgreSQL. Under `$not`, such a comparison makes the rule allow the resource, although the AAS Query Language requires a failed cast to exclude the candidate. `$hexCast` of a field also compares the stored text without normalizing it, so `16#0a` does not equal `16#0A`.
+
+
+
+A rule such as "every Submodel except those whose `Code` is `16#0A`" therefore allows Submodels whose `Code` is stored as `16#0a`, and a rule that excludes a numeric value allows Submodels whose value cannot be cast to a number. An authenticated caller can therefore read, and where the rule grants it modify, resources that the access rules are meant to deny.
+
+
+
+The issue is fixed in Eclipse BaSyx Go Components v1.1.6.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-142224 — DBHub 1.1.0 before 1.6.1 Validation Bypass via explain_sql ANALYSE Keyword</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142224</link>
+<guid isPermaLink="false">CVE-2026-142224</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;DBHub 1.1.0 before 1.6.1 contains a validation bypass in the explain_sql tool that allows MCP clients to execute statements instead of only planning them. Attackers can submit ANALYSE SELECT or (ANALYSE) SELECT input to run arbitrary read-only queries and functions like pg_sleep against PostgreSQL sources.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-139820 — Relative path traversal in AWS postgresql-logfdw</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139820</link>
+<guid isPermaLink="false">CVE-2026-139820</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Relative path traversal in the foreign table file name validation in the AWS postgresql-logfdw (log_fdw) extension before version 1.5 allows an authenticated non-superuser user who has been granted log_fdw privileges to read files outside the configured log directory via a crafted foreign table file name. The user can only read files that the database server process has permission to read.
+
+
+
+To remediate this issue, users should upgrade to version 1.5 or later and recreate or alter any foreign table whose file name is not a plain file name in the log directory.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

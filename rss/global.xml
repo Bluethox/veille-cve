@@ -1,0 +1,1061 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — toutes les alertes</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/global.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité pour tous les produits du catalogue</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:45 +0000</lastBuildDate>
+<item>
+<title>[CVSS 4.8] CVE-2026-52346 — Lecture hors limites dans le pare-feu TLS de MikroTik RouterOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-52346</link>
+<guid isPermaLink="false">CVE-2026-52346</guid>
+<pubDate>Sat, 02 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MikroTik RouterOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites existe dans MikroTik RouterOS. Elle se situe dans l'implémentation des règles de pare-feu pour TLS. L'envoi d'un paquet spécialement forgé permet de déclencher ce défaut.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour MikroTik RouterOS vers la version 7.21.4, 7.22.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-147263 — Cross-Site Scripting stocké dans l'extension WordPress Email Log</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147263</link>
+<guid isPermaLink="false">CVE-2026-147263</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type Cross-Site Scripting (XSS) stocké a été identifiée dans l'extension Email Log pour WordPress. Cette faille découle d'un assainissement insuffisant des entrées et d'un échappement inadéquat des sorties lors de la journalisation des e-mails. Elle peut être déclenchée via l'envoi d'un commentaire public contenant du balisage encodé, décodé ensuite par le cœur de WordPress dans l'e-mail journalisé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour obtenir la version corrective.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-163908 — Contournement d'autorisation dans Modoboa</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163908</link>
+<guid isPermaLink="false">CVE-2026-163908</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'autorisation a été identifiée dans la fonction WritableAccountSerializer.validate_aliases() de Modoboa. Elle permet à un administrateur de domaine de modifier des alias inaccessibles en altérant la casse des lettres. Sur les déploiements utilisant PostgreSQL ou SQLite, l'exploitation permet d'ajouter sa propre boîte aux lettres comme destinataire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Modoboa vers la version 2.14.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-163903 — Divulgation de mémoire du tas dans 7-Zip</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163903</link>
+<guid isPermaLink="false">CVE-2026-163903</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; 7-Zip&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'utilisation de ressources non initialisées a été découverte dans la fonction XzUnpacker_CodeFull() de 7-Zip. Elle se produit lors du traitement de flux XZ multi-blocs. Un attaquant peut concevoir des archives spécifiques provoquant l'écriture d'octets non décodés de la mémoire du tas dans les fichiers extraits.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour 7-Zip vers la version 26.07 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-163773 — Contournement de Gatekeeper via Cram pour macOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163773</link>
+<guid isPermaLink="false">CVE-2026-163773</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS&lt;/p&gt;&lt;p&gt;Une faiblesse dans le mécanisme de protection a été identifiée dans l'utilitaire Cram pour macOS. Le programme omet de transmettre l'attribut étendu com.apple.quarantine aux fichiers extraits d'une archive téléchargée. Cette anomalie compromet les contrôles de sécurité du système d'exploitation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cram pour macOS vers la version 2.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-163748 — Injection d'URL dans le client PHP pour Mailjet</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163748</link>
+<guid isPermaLink="false">CVE-2026-163748</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PHP&lt;/p&gt;&lt;p&gt;Une faille d'injection a été identifiée dans la méthode Client::buildURL() du paquet mailjet-apiv3-php. Le composant n'encode pas correctement les valeurs des paramètres id ou actionid. Cela permet à un attaquant de modifier la structure des requêtes transmises à l'API Mailjet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet mailjet-apiv3-php vers la version 1.6.9 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-163749 — Contournement d'authentification dans CortenDesk</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163749</link>
+<guid isPermaLink="false">CVE-2026-163749</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; RustDesk&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'authentification réside dans la fonction SyncController::uuidMatches() de CortenDesk. Le système traite un UUID vide comme une correspondance valide avec l'UUID épinglé d'un équipement. Cela affecte les points de terminaison non authentifiés de l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau CortenDesk vers la version 1.24.3, 2.0.0-beta.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-163744 — Déni de service par exception non gérée dans Needle pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163744</link>
+<guid isPermaLink="false">CVE-2026-163744</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée est présente dans les fonctions send_request() et StreamDecoder de la bibliothèque Needle. Un serveur distant malveillant peut renvoyer des valeurs spécifiques pour provoquer une erreur de type (TypeError). Cela entraîne l'interruption inopinée du processus client Node.js demandeur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque Needle vers la version 2.9.2, 3.5.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-163712 — Épuisement de connexions via des en-têtes lents dans @green-tea/core</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163712</link>
+<guid isPermaLink="false">CVE-2026-163712</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le composant @green-tea/core sur Node.js ne limite pas les en-têtes de requêtes lents. Cela permet à des attaquants distants de saturer les connexions et de provoquer un déni de service lorsque le serveur est exposé sans proxy de limitation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour @green-tea/core vers la version 26.11.0-rc.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-163713 — Épuisement de connexions WebSocket semi-ouvertes dans @green-tea/core</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163713</link>
+<guid isPermaLink="false">CVE-2026-163713</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le composant @green-tea/core sur Node.js ne limite pas les connexions WebSocket semi-ouvertes. Cela permet à des attaquants distants de saturer les connexions et de provoquer un déni de service lorsque le serveur est exposé sans proxy de limitation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour @green-tea/core vers la version 26.11.0-rc.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-163718 — Boucle infinie menant à un déni de service dans uFTP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163718</link>
+<guid isPermaLink="false">CVE-2026-163718</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;La fonction evaluateControlChannel() dans uFTP souffre d'une boucle longue en raison d'une mauvaise gestion des erreurs TCP et SSL lors de l'appel à SSL_accept(). Un attaquant distant non authentifié peut envoyer des requêtes spécifiques et fermer la socket TCP pour provoquer un blocage entraînant une forte consommation processeur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour uFTP vers la version 4.2.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-163720 — Conditions de concurrence et double libération mémoire dans uFTP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163720</link>
+<guid isPermaLink="false">CVE-2026-163720</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;La fonction handleThreadReuse() dans uFTP présente une condition de concurrence lors de la réutilisation de threads de workers de canaux de données. L'enchaînement de commandes PASV/EPSV/PORT/EPRT dans un même segment TCP crée des workers concurrents qui manipulent et libèrent les mêmes objets OpenSSL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour uFTP vers la version 4.2.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-163632 — Écriture hors limites dans nginx-stream-upsync-module</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163632</link>
+<guid isPermaLink="false">CVE-2026-163632</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Le module nginx-stream-upsync-module contient une vulnérabilité d'écriture hors limites causée par une absence de vérification de la longueur lors de la copie de données en provenance de Consul ou etcd. Un attaquant contrôlant le registre ou le trafic réseau peut envoyer des réponses forgées provoquant le plantage des processus workers de Nginx.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour nginx-stream-upsync-module vers la version 1.4.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-163044 — Validation de certificat TLS incorrecte dans glib-networking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163044</link>
+<guid isPermaLink="false">CVE-2026-163044</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, macOS, OpenSSL&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans glib-networking au niveau du backend macOS OpenSSL TLS. Le backend ne conserve pas les décisions de refus (kSecTrustSettingsResultDeny) des domaines Utilisateur ou Admin lors de la création du magasin de confiance OpenSSL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-163475 — Contournement d'autorisation et fuite de secrets dans Dokploy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163475</link>
+<guid isPermaLink="false">CVE-2026-163475</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'autorisation est présente dans Dokploy. Elle permet à des propriétaires ou administrateurs d'organisation authentifiés de prendre le contrôle de fournisseurs git d'autres organisations en fournissant un gitProviderId arbitraire via des mutations tRPC.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dokploy vers la version 0.31.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-163478 — Contournement d'autorisation et déplacement de service dans Dokploy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163478</link>
+<guid isPermaLink="false">CVE-2026-163478</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MariaDB&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'autorisation affecte Dokploy. Elle découle d'une absence de validation du paramètre targetEnvironmentId lors de l'exécution de mutations de déplacement de services.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dokploy vers la version 0.31.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.3] CVE-2026-163483 — Condition de concurrence dans les paiements de SlowBooks Pro</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163483</link>
+<guid isPermaLink="false">CVE-2026-163483</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; PostgreSQL&lt;/p&gt;&lt;p&gt;SlowBooks Pro 2026 présente une condition de concurrence lors du traitement des paiements. Les fonctions create_batch_payment() et create_bill_payment() vérifient le solde dû (balance_due) sans appliquer de verrous de ligne sur les déploiements PostgreSQL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour SlowBooks Pro 2026 vers la version 2.9.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-154266 — Déni de service distant dans le module imdtls de rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154266</link>
+<guid isPermaLink="false">CVE-2026-154266</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le module de réception imdtls de rsyslog. Lorsqu'un pair DTLS ferme sa session, le module peut conserver la session allouée jusqu'à l'expiration d'un délai d'attente. L'envoi de datagrammes additionnels pour cette session peut entraîner une boucle active consommant l'intégralité du processeur et bloquer l'arrivée de nouveaux clients.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-162343 — Fuite de mémoire dans le module imdtls de rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162343</link>
+<guid isPermaLink="false">CVE-2026-162343</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le module imdtls de rsyslog lors de l'utilisation de l'authentification par certificat client. Le module conserve une copie du certificat de chaque session sans la libérer en mémoire, y compris pour les clients refusés. Le mode par défaut « anon » n'est pas concerné par ce défaut.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-162893 — Divulgation de fichiers et de secrets dans m3u-editor</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162893</link>
+<guid isPermaLink="false">CVE-2026-162893</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Redis&lt;/p&gt;&lt;p&gt;Une faille de contrôle externe du nom de fichier affecte l'intégration Local Media de m3u-editor. En configurant des chemins arbitraires dans local_media_paths, un utilisateur authentifié non administrateur peut lire des fichiers situés sur le serveur. Cela permet d'accéder à des répertoires sensibles et de télécharger des fichiers via des URL de flux multimédia.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour m3u-editor vers la version 0.14.16 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-162792 — Sous-filtrage des suites de chiffrement SSL/TLS dans le serveur web Puma</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162792</link>
+<guid isPermaLink="false">CVE-2026-162792</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;Le serveur web Puma décode les valeurs de requêtes de liaison SSL comme des données de formulaire HTML, remplaçant le caractère '+' par un espace dans ssl_cipher_filter. Dans OpenSSL, l'espace signifiant une union et le '+' une intersection, un filtre comme AES+SHA accepte plus de suites de chiffrement que prévu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Puma vers la version 7.2.2 ou 8.0.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-162783 — Consommation excessive de mémoire dans le serveur web Puma</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162783</link>
+<guid isPermaLink="false">CVE-2026-162783</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;Dans le serveur web Puma, l'extension MRI MiniSSL vérifie SSL_want_read() avant SSL_get_error() après une erreur fatale de registre TLS. Cette mauvaise classification conserve les données ultérieures du client dans un tampon OpenSSL qui n'est plus relu, entraînant une consommation mémoire excessive.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Puma vers la version 7.2.3, 8.0.4 ou 8.1.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162345 — Déni de service par condition de concurrence dans les modules rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162345</link>
+<guid isPermaLink="false">CVE-2026-162345</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Un défaut est présent dans certains modules rsyslog (imhttp, omhttp, omelasticsearch) qui partagent un limiteur de débit entre threads sans verrouillage approprié. Lorsque la fonctionnalité RepeatedMsgReduction est activée, des accès concurrents peuvent faire défaillir la mémoire libérée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-21799 — Mauvaise configuration de sécurité dans HCL BigFix Service Management</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21799</link>
+<guid isPermaLink="false">CVE-2026-21799</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;HCL BigFix Service Management est vulnérable à une mauvaise configuration de sécurité due à des en-têtes de réponse HTTP en double ou inutiles configurés au niveau de NGINX et Keycloak. Un attaquant peut inspecter ces valeurs d'en-têtes redondantes dans les réponses de l'application. Cela peut entraîner une application incohérente des politiques de sécurité ou une divulgation mineure d'informations.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-162657 — Déni de service par injection d'expression régulière dans MCPHub</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162657</link>
+<guid isPermaLink="false">CVE-2026-162657</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection d'expression régulière (ReDoS) affecte le gestionnaire prompts/get dans le fichier src/services/mcpPrompts.ts de MCPHub. Des noms d'arguments non échappés sont directement interpolés dans une expression régulière (RegExp).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour MCPHub vers la version 1.3.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-162670 — Divulgation d'informations via les cookies dans Violentmonkey pour Firefox</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162670</link>
+<guid isPermaLink="false">CVE-2026-162670</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Mozilla Firefox&lt;/p&gt;&lt;p&gt;Une vulnérabilité de divulgation d'informations affecte l'extension Violentmonkey pour Firefox Manifest V2. Lors d'une requête GM_xmlhttpRequest, les cookies de l'URL d'origine sont transmis aux cibles de redirection inter-domaines.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Violentmonkey vers la version 2.50.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-71998 — Déni de service par débordement de tampon dans Robustel M1200</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71998</link>
+<guid isPermaLink="false">CVE-2026-71998</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de tampon sur la pile affecte le micrologiciel des routeurs Robustel M1200 dans le gestionnaire /ajax/get_call_records. La fonction c_web_get_call_records dans roscgi.so copie le paramètre filter_msg dans un tampon sans contrôle de taille adéquat.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le micrologiciel vers la version 5.3.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-156608 — Divulgation d'identifiants dans l'extension Amazon Q Business</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156608</link>
+<guid isPermaLink="false">CVE-2026-156608</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Mozilla Firefox&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une vérification incorrecte du point de terminaison de communication affecte la fonctionnalité d'auto-découverte d'expérience web de l'extension de navigateur Amazon Q Business pour Chrome et Firefox. Une page web spécialement conçue peut être présentée par l'extension comme une expérience web de confiance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau l'extension vers la version 1.0.2003.0 ou ultérieure. Pour les utilisateurs s'étant connectés via une suggestion d'expérience web sur une version vulnérable, réinitialiser l'URL de l'expérience web enregistrée dans l'extension.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-21818 — Divulgation d'informations dans HCL BigFix Service Management via NGINX</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-21818</link>
+<guid isPermaLink="false">CVE-2026-21818</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;HCL BigFix Service Management présente une vulnérabilité de divulgation d'informations via des pages d'erreur verbeuses générées lors du plantage du serveur API NGINX sous forte charge. Un attaquant peut observer des réponses serveur non gérées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-71999 — Injection de commandes OS dans le firmware Robustel M1200</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71999</link>
+<guid isPermaLink="false">CVE-2026-71999</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection de commandes OS affecte le point de terminaison /weblogin du firmware Robustel M1200. En cas d'échec de validation ou d'authentification, le script weblogin.lua concatène le nom d'utilisateur non validé dans une commande os.execute exécutant /usr/bin/black_box. Cela permet d'exécuter des commandes via le processus nginx exécuté sous les privilèges root.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau le firmware du Robustel M1200 vers la version 5.3.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162346 — Déni de service par fuite mémoire dans rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162346</link>
+<guid isPermaLink="false">CVE-2026-162346</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de gestion de mémoire affecte le mécanisme de limitation de débit (rate-limiting) de rsyslog. Lorsqu'un message ne peut être analysé avant la décision de rate-limiting, il peut être rejeté sans que la mémoire allouée ne soit libérée. L'envoi répété d'entrées non analysables entraîne une saturation de la mémoire jusqu'à l'arrêt du processus rsyslogd ou la dégradation de l'hôte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-162344 — Contournement de validation de certificats TLS dans le pilote gtls de rsyslog</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162344</link>
+<guid isPermaLink="false">CVE-2026-162344</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité existe dans le pilote netstream GnuTLS (gtls) de rsyslog. Lorsque l'option streamDriver.permitExpiredCerts est activée ou réglée sur avertissement, la validation s'arrête dès qu'un certificat expiré est détecté et ignore les vérifications ultérieures.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-162583 — Divulgation de champs masqués dans @feathersjs/mongodb</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162583</link>
+<guid isPermaLink="false">CVE-2026-162583</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une vulnérabilité de divulgation d'informations a été identifiée dans la bibliothèque Feathers @feathersjs/mongodb. Elle permet à des utilisateurs authentifiés de lire des champs masqués en injectant des expressions de projection dans le paramètre $select.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant @feathersjs/mongodb vers la version 5.1.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-162316 — Défaut de contrôle d'accès dans SolDevelo Worklogs pour Jira Data Center</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162316</link>
+<guid isPermaLink="false">CVE-2026-162316</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira&lt;/p&gt;&lt;p&gt;L'application SolDevelo Worklogs pour Jira Data Center présente un manque de vérification des autorisations d'administration sur plusieurs points d'accès REST.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-162393 — Exécution de commandes via dpkg-www-installer et OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162393</link>
+<guid isPermaLink="false">CVE-2026-162393</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans l'outil dpkg-www-installer du paquet Debian dpkg-www. Le composant transmet la valeur Install-host d'un fichier application/dpkg-www-installer à ssh sans empêcher sa lecture en tant qu'option command-line. L'exploitation nécessite la présence du paquet openssh-client.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet dpkg-www. Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-162487 — Identifiants par défaut dans l'instance SQL Server de COPA-DATA zenon</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162487</link>
+<guid isPermaLink="false">CVE-2026-162487</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft SQL Server&lt;/p&gt;&lt;p&gt;Le produit COPA-DATA zenon utilise des identifiants par défaut pour le compte zenOnSrv intégré à l'instance SQL Server ZENON_2022. Cette faiblesse permet de compromettre l'accès aux bases de données hébergées. La faille touche les versions du produit antérieures à la version 16 build 714421.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour COPA-DATA zenon vers la version 16 build 714421 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-162382 — Suppression de fichiers arbitraires dans libqb</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162382</link>
+<guid isPermaLink="false">CVE-2026-162382</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été identifiée dans l'implémentation de la communication inter-processus (IPC) en mémoire partagée de libqb. Les chemins de fichiers utilisés pour le nettoyage lors de la fermeture d'une connexion sont stockés dans une zone mémoire partagée avec le client.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque libqb. Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-162394 — Usurpation et redirection d'enrôlement dans le registrar Keylime</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162394</link>
+<guid isPermaLink="false">CVE-2026-162394</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Un défaut d'authentification existe dans le registrar de Keylime lors des demandes de réenregistrement d'un agent. Le registrar accepte les requêtes omettant les champs d'identité TPM, remplaçant l'adresse de contact et le certificat TLS de l'agent avant la fin de la vérification par défi-réponse TPM. L'état actif et les clés TPM d'origine restent inchangés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-162381 — Élévation de privilèges locale via des liens symboliques dans libqb</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162381</link>
+<guid isPermaLink="false">CVE-2026-162381</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans l'implémentation de la communication inter-processus (IPC) de la bibliothèque libqb. Lors de la connexion d'un client, un répertoire temporaire accessible en lecture par tous est créé et attribué au client avant que le service n'y crée ses fichiers de communication. Cette séquence permet une manipulation malveillante des fichiers de communication du service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-162533 — Contournement d'autorisation dans GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162533</link>
+<guid isPermaLink="false">CVE-2026-162533</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'autorisation affecte plusieurs versions de GLPI au niveau du composant ajax/getDropdownMyDevices.php. Un utilisateur authentifié peut spécifier le paramètre userID pour consulter les actifs appartenant à d'autres utilisateurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour de GLPI vers une version corrigée. Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-162431 — Déni de service (ReDoS) dans le validateur email du module Checkeasy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162431</link>
+<guid isPermaLink="false">CVE-2026-162431</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité de déni de service par expression régulière (ReDoS) est présente dans le validateur email() du fichier src/index.ts du composant Checkeasy. Le problème découle d'une correspondance ambiguë d'antislashes dans le motif address-literal. Elle affecte Checkeasy des versions 1.0.1 à avant 1.2.2.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Checkeasy vers la version 1.2.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-162399 — Exécution de commandes root dans le composant redis de resource-agents</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162399</link>
+<guid isPermaLink="false">CVE-2026-162399</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Redis&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans l'agent de ressource redis du paquet resource-agents, utilisé pour gérer les serveurs Redis ou Valkey dans les clusters Pacemaker. L'agent traite la réponse INFO du serveur géré d'une manière non sécurisée. Cela permet à un client du serveur géré de faire exécuter des commandes arbitraires sur le nœud du cluster.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161750 — Fuite de comptabilité mémoire dans io_uring du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161750</link>
+<guid isPermaLink="false">CVE-2026-161750</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à la gestion du comptage de la mémoire dans le composant io_uring/rsrc du noyau Linux a été résolue. Le problème survient lors du clonage de tampons enregistrés utilisant des pages composées (huge pages) entre plusieurs anneaux (rings).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers une version intégrant le correctif. Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2025-71507 — Exposition d'identifiants DNS dans les journaux de Nginx Proxy Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-71507</link>
+<guid isPermaLink="false">CVE-2025-71507</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Nginx&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'exposition d'informations affecte Nginx Proxy Manager. Lorsque la fonction setupCertbotPlugins() transmet des commandes shell contenant des identifiants à utils.exec(), les informations d'authentification du fournisseur DNS sont écrites dans les logs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Nginx Proxy Manager vers la version 2.15.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-159692 — Divulgation d'informations dans l'extension MotoPress Hotel Booking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159692</link>
+<guid isPermaLink="false">CVE-2026-159692</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans l'extension MotoPress Hotel Booking pour WordPress. Le plugin utilise un nom de statut de réservation non unique qui écrase un statut natif du cœur de WordPress avec une visibilité publique. Cela expose des contenus internes non finalisés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'extension MotoPress Hotel Booking vers la version 6.6.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-149301 — Exfiltration de données via JavaScript PDF dans Foxit PDF Editor pour iOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149301</link>
+<guid isPermaLink="false">CVE-2026-149301</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Foxit PDF Editor pour iOS ne demande pas correctement le consentement de l'utilisateur lors de la soumission de données initiée par du code JavaScript intégré dans un PDF. Un document spécialement conçu peut ainsi déclencher une transmission réseau automatique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-152110 — Traversée de répertoires dans Foxit PDF Editor pour Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152110</link>
+<guid isPermaLink="false">CVE-2026-152110</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoires (path traversal) a été identifiée dans le traitement des documents au sein de Foxit PDF Editor pour Android. Cette faille réside dans la gestion des fichiers au niveau du stockage interne de l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-149302 — Suppression de fichiers via CSRF dans Foxit PDF Editor pour iOS Wi-Fi Transfer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149302</link>
+<guid isPermaLink="false">CVE-2026-149302</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type falsification de requête intersites (CSRF) affecte la fonctionnalité Wi-Fi Transfer de Foxit PDF Editor pour iOS. Elle est déclenchée lors de la visite d'une page web frauduleuse par l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-162298 — Défaut d'autorisation dans l'extension WordPress WPS Hide Login</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162298</link>
+<guid isPermaLink="false">CVE-2026-162298</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;L'extension WordPress WPS Hide Login présente un défaut de contrôle d'autorisation dans son gestionnaire AJAX dismiss_admin_notice(). Cette faille permet d'altérer des options temporaires sans privilège adéquat.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'extension WPS Hide Login vers la version 1.9.24 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-159620 — Divulgation d'informations dans l'extension MotoPress Appointment Booking</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159620</link>
+<guid isPermaLink="false">CVE-2026-159620</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; WordPress&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans l'extension MotoPress Appointment Booking pour WordPress. Le composant n'isole pas correctement un statut de publication interne lors de son enregistrement, le rendant public à l'échelle du site. Cette mauvaise configuration permet d'accéder à des contenus non publiés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'extension MotoPress Appointment Booking vers la version 2.4.13 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162100 — Reclassification erronée d'en-tête ustar dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162100</link>
+<guid isPermaLink="false">CVE-2026-162100</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar accepte certains en-têtes ustar de fichiers réguliers avec une barre oblique finale et les reclassifie en répertoires en mettant leur taille à zéro. Les blocs de corps déclarés sont alors traités comme des en-têtes suivants, contrairement à d'autres outils.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.0.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-162095 — Ignorance du marqueur étendu dans node-tar pour les entrées creuses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162095</link>
+<guid isPermaLink="false">CVE-2026-162095</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Dans node-tar pour Node.js, l'analyseur ignore le marqueur isextended et les blocs de continuation d'une ancienne entrée creuse de type S, ce qui fausse le décalage de lecture des données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.1.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162110 — Déni de service par ReDoS et complexité algorithmique dans HTML Minifier</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162110</link>
+<guid isPermaLink="false">CVE-2026-162110</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;HTML Minifier utilise des expressions régulières et des étapes de traitement dont la durée d'exécution croît de façon quadratique avec la taille d'une entrée forgée. Par défaut, des séquences d'espaces étendues dans divers attributs ou balises, des chiffres dans les balises meta viewport ou des virgules dans srcset déclenchent ce comportement. D'autres configurations spécifiques (collapseWhitespace, minifyJS, minifyCSS) sont également exposées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour HTML Minifier vers la version 5.6.1 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-136763 — Contournement de validation de certificat via échange de clés GOST dans OpenSSL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136763</link>
+<guid isPermaLink="false">CVE-2026-136763</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;Dans OpenSSL, les serveurs utilisant les suites de chiffrement à échange de clés GOST et demandant un certificat client peuvent achever une renégociation sans message CertificateVerify, car un indicateur de l'échange GOST n'est pas effacé pour le handshakes suivant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSL et désactiver ou reconfigurer l'utilisation des suites de chiffrement GOST si elles ne sont pas indispensables.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-61522 — Évasion de bac à sable dans cohere-terrarium et exécution de code</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-61522</link>
+<guid isPermaLink="false">CVE-2026-61522</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une faille de contournement de bac à sable affecte le composant basé sur Pyodide de cohere-terrarium. Le module Python « ctypes » n'étant pas bloqué, le code exécuté dans le bac à sable peut accéder aux symboles du programme hôte. Le projet n'est plus maintenu et son dépôt est archivé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : le projet étant archivé et non maintenu, cesser son utilisation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-162092 — Divulgation d'informations sensibles dans la bibliothèque node-tar pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162092</link>
+<guid isPermaLink="false">CVE-2026-162092</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque de gestion d'archives tar 'node-tar' pour Node.js comporte un défaut dans les fonctions ReadEntry.arrayBuffer() et ReadEntry.bytes() du fichier src/read-entry.ts. En raison de l'utilisation de Buffer.prototype.slice() dans src/concat.ts, ces méthodes peuvent retourner le tampon ArrayBuffer sous-jacent au lieu d'une copie du corps de l'entrée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet 'node-tar' vers la version 8.1.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162208 — Croissance mémoire persistante dans minimatch et nonrecursive-glob-match</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162208</link>
+<guid isPermaLink="false">CVE-2026-162208</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le chemin Matcher.testUnchecked() atteint Dfa.next(), qui peut stocker une transition de caractère Unicode inédite sans appliquer le budget de ressources du DFA. Les applications réutilisant des motifs fixes de confiance lors de la correspondance avec des chaînes contrôlées par un attaquant peuvent construire une carte de transition persistante, entraînant une croissance mémoire persistante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour minimatch vers la version 11.0.23 (ou supérieure) et @isaacs/nonrecursive-glob-match vers la version 1.1.11 (ou supérieure).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162293 — Déni de service par retour arrière d'expression régulière dans serialize-javascript (escapeFunctionBody)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162293</link>
+<guid isPermaLink="false">CVE-2026-162293</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La variable STRING_OR_COMMENT_REGEXP dans escapeFunctionBody() interprète de manière ambiguë les expressions entre crochets après une barre oblique lors de l'analyse du code source d'une fonction sérialisée. Une fonction valide contenant une expression de division suivie d'expressions entre crochets répétées peut provoquer un retour arrière catastrophique d'expression régulière.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour serialize-javascript vers la version 7.1.6 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-133887 — Déni de service par déréférencement de pointeur NULL dans OpenSSL (X9.31)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133887</link>
+<guid isPermaLink="false">CVE-2026-133887</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;Lors de la vérification d'une signature RSA avec un remplissage X9.31, OpenSSL peut déréférencer un pointeur NULL si l'opération RSA produit un résultat nul sans allocation de mots BIGNUM. Cela entraîne un arrêt anormal de l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSL vers une version corrigeant le problème en suivant les recommandations de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-162021 — Incohérence d'analyse d'archives dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162021</link>
+<guid isPermaLink="false">CVE-2026-162021</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque de manipulation d'archives node-tar pour Node.js présente une faille de confusion d'analyse (CWE-436). La fonction decNumber lit de manière erronée le champ de somme de contrôle, provoquant un échec de validation et un traitement incorrect du corps de l'entrée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.1.6 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-162078 — Traversée de répertoires et exécution de code dans UVdesk core-framework</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162078</link>
+<guid isPermaLink="false">CVE-2026-162078</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoires a été identifiée dans la fonction TicketService::saveThreadEmailAttachments() de UVdesk core-framework. La faille réside dans l'absence d'assainissement des noms de pièces jointes Microsoft 365. Cela permet l'écriture de fichiers arbitraires sur le serveur cible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162251 — Déni de service par complexité quadratique dans le composant ws pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162251</link>
+<guid isPermaLink="false">CVE-2026-162251</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque WebSocket 'ws' pour Node.js présente une vulnérabilité de complexité temporelle quadratique. Lors du traitement d'un grand nombre de petits fragments en mémoire tampon au moyen de Array.prototype.shift(), la boucle d'événements du processus récepteur peut être bloquée pendant plusieurs secondes. L'utilisation de TLS rend l'attaque pratique en exposant les enregistrements déchiffrés sous forme de fragments séparés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant 'ws' vers la version 5.2.10, 6.2.9, 7.5.16 ou 8.23.4 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162252 — Déni de service par exception non capturée dans le composant ws pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162252</link>
+<guid isPermaLink="false">CVE-2026-162252</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Le composant WebSocket 'ws' pour Node.js contient une vulnérabilité déclenchée par l'envoi de trames WebSocket spécifiques et synchronisées. Un enchaînement incluant une trame compressée suivie de caractères UTF-8 invalides et d'octets supplémentaires provoque une exception TypeError non capturée, ce qui entraîne le plantage du processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant 'ws' vers les versions 5.2.9, 6.2.8, 7.5.15 ou 8.23.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-107495 — Validation incorrecte de l'intégrité des données associées CCM dans OpenSSL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107495</link>
+<guid isPermaLink="false">CVE-2026-107495</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;Dans OpenSSL, lorsque les données associées (AAD) pour un chiffrement CCM sont fournies sur plusieurs appels à EVP_EncryptUpdate() ou EVP_DecryptUpdate(), seule la dernière portion est authentifiée et l'appel indique un succès. Un attaquant en mesure de modifier ou de supprimer des données associées dans un bloc autre que le dernier peut faire accepter un message falsifié par une application fractionnant l'AAD ainsi.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-162093 — Déni de service par complexité algorithmique dans node-tar (splitPrefix)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162093</link>
+<guid isPermaLink="false">CVE-2026-162093</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar pour Node.js est vulnérable en raison d'un traitement inefficace des chemins d'archives contrôlés par un attaquant lors de l'encodage des en-têtes. Le retraitement d'une archive non fiable via les fonctions delete(), deleteSync(), create() ou createSync() avec une opérande @archive provoque une charge CPU quadratique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque node-tar vers la version 8.1.4 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-72896 — Tronquage silencieux de nonce dans les implémentations CCM d'OpenSSL</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-72896</link>
+<guid isPermaLink="false">CVE-2026-72896</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSL&lt;/p&gt;&lt;p&gt;Les implémentations CCM d'OpenSSL pour AES, ARIA et SM4 présentent un défaut si une application installe la clé avant de configurer la longueur d'IV, la longueur de tag ou la valeur L. Dans ce cas, le nonce est silencieusement tronqué à 14 - L octets. L'implémentation TLS d'OpenSSL n'est pas touchée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter l'avis de l'éditeur pour appliquer les correctifs ou modifier le code applicatif afin de configurer les paramètres CCM avant d'installer la clé.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162250 — Déni de service lié à l'extension permessage-deflate dans ws</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162250</link>
+<guid isPermaLink="false">CVE-2026-162250</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans la bibliothèque WebSocket ws lorsque l'extension permessage-deflate est activée. Un pair distant peut transmettre une trame compressée compacte dont l'inflation zlib se poursuit même après le dépassement du seuil maxPayload. Cette décompression continue effectue des gigaoctets de travail par trame et accapare les créneaux partagés de concurrence.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau le paquet ws vers les versions 5.2.10, 6.2.9, 7.5.16, 8.23.4 ou ultérieures selon la branche concernée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-161993 — Déni de service par complexité algorithmique dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161993</link>
+<guid isPermaLink="false">CVE-2026-161993</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar pour Node.js présente une vulnérabilité de complexité algorithmique lors de l'extraction d'archives contenant de nombreuses racines c: répétées. Cette manipulation entraîne une consommation excessive de CPU synchrone, bloquant le processus d'extraction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque node-tar vers la version 8.0.0 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162099 — Désaccord d'analyse des entrées GNU et PAX dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162099</link>
+<guid isPermaLink="false">CVE-2026-162099</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar gère différemment les entrées GNU L et K combinées à un en-tête PAX par rapport à d'autres outils comme Python tarfile. Un scanner basé sur node-tar ou GNU peut approuver un chemin ou une cible de lien tandis qu'un autre extracteur traite un chemin différent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.0.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162101 — Passage sous silence d'en-têtes PAX ou GNU dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162101</link>
+<guid isPermaLink="false">CVE-2026-162101</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar ignore silencieusement les en-têtes PAX ou les entrées de métadonnées GNU dépassant la taille maximale et traite l'entrée suivante avec ses seuls champs ustar. Cela permet de remplacer des fichiers de paquets révisés par du contenu caché.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.0.4 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162048 — Déni de service lors de l'extraction d'archives gzip dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162048</link>
+<guid isPermaLink="false">CVE-2026-162048</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Dans la bibliothèque node-tar, le composant codecStream peut recevoir un événement 'data' zlib après qu'une erreur d'entrée a fermé le contrôleur de sortie et détruit le flux zlib. Le gestionnaire appelle enqueue() sans vérifier l'état terminé, ce qui laisse l'erreur ERR_INVALID_STATE s'échapper de la promesse extract(). Cela entraîne l'arrêt complet du service traitant une archive gzip tronquée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque node-tar vers la version 8.1.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-162094 — Différence d'interprétation PAX dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162094</link>
+<guid isPermaLink="false">CVE-2026-162094</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar pour Node.js ne rejette pas les espaces blancs de tête avant une clé d'enregistrement PAX dans parseKVLine. Cela crée une divergence d'analyse entre node-tar et d'autres outils comme GNU tar.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.1.3 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-162102 — Anomalie d'analyse d'archives tar et contournement de chemin dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162102</link>
+<guid isPermaLink="false">CVE-2026-162102</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Dans la bibliothèque 'node-tar' pour Node.js, les contrôles de parser.ts qui rejettent un en-tête d'archive (linkpath interdit ou requis) s'exécutent avant d'avoir défini la longueur de saut du corps et avant d'avoir réinitialisé les champs PAX ou GNU long-name en attente. Le parseur peut ainsi lire le corps de l'entrée refusée comme de nouveaux en-têtes et appliquer ses métadonnées à une entrée ultérieure.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la bibliothèque 'node-tar' vers la version 8.0.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162207 — Déni de service par compilation superlinéaire dans minimatch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162207</link>
+<guid isPermaLink="false">CVE-2026-162207</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La fonction Minimatch.mergeRows() dans minimatch peut recalculer de manière répétée la matrice complète des clés de préfixes et de suffixes après des fusions de lignes lors de la compilation d'un motif glob non sécurisé et forgé. Cela peut bloquer la boucle d'événements de Node.js et provoquer un déni de service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour minimatch vers la version 11.0.25 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162209 — Déni de service par consommation de tas dans minimatch</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162209</link>
+<guid isPermaLink="false">CVE-2026-162209</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La fonction cacheWeight() omet les éléments globParts et l'état du matcher créés par firstPhasePreProcess() pour les motifs compilés avec optimizationLevel: 2. Des motifs distincts contrôlés par un attaquant contenant des paires globstar et répertoire-parent répétées peuvent s'étendre en milliers de lignes tout en conservant un poids de cache faible, épuisant le tas Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour minimatch vers la version 11.0.14 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-162164 — Injection NoSQL dans Meteor via la méthode requestLoginTokenForUser</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162164</link>
+<guid isPermaLink="false">CVE-2026-162164</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'injection NoSQL affecte la méthode DDP accounts-passwordless requestLoginTokenForUser dans Meteor. La faille est causée par un traitement non sécurisé du paramètre selector.id sous forme d'objet, permettant l'injection de requêtes MongoDB.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Meteor vers la version 3.4.4 ou 3.5.5 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162009 — Création de lien symbolique arbitraire dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162009</link>
+<guid isPermaLink="false">CVE-2026-162009</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar pour Node.js gère mal la séparation des chemins de liens symboliques sur les barres obliques inverses. Un attaquant peut fournir une archive spécialement conçue pour planter un lien symbolique vers un chemin lisible arbitraire en dehors du répertoire d'extraction.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.1.9 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-162010 — Traversée de chemins dans VN Video Editor pour Android</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162010</link>
+<guid isPermaLink="false">CVE-2026-162010</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type Path Traversal a été découverte dans VN Video Editor pour Android. Elle permet à un acteur malveillant d'induire un utilisateur en erreur pour qu'il ouvre un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-162253 — Déni de service par épuisement de mémoire dans le composant ws pour Node.js</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162253</link>
+<guid isPermaLink="false">CVE-2026-162253</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Dans le composant WebSocket 'ws' pour Node.js, l'envoi d'un message fragmenté incomplet pousse chaque petit fragment non final à conserver un tampon sous-jacent beaucoup plus grand. Seule la taille réelle des fragments étant comptabilisée dans maxPayload, de nombreux grands tampons restent en mémoire jusqu'à la fin du message ou l'épuisement de la mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant 'ws' vers la version 5.2.9, 6.2.8, 7.5.15 ou 8.23.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-162116 — Pollution de prototype dans Mongoose pour MongoDB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162116</link>
+<guid isPermaLink="false">CVE-2026-162116</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Mongoose, un outil de modélisation d'objets MongoDB, souffre d'une vulnérabilité de type pollution de prototype via le passage d'objets non fiables dans les options de requêtes ou d'agrégations. Une clé __proto__ personnelle peut remplacer le prototype d'un objet d'options copié, modifiant le traitement des requêtes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Mongoose vers les versions 6.13.15, 7.8.17, 8.24.14, 9.13.5 ou supérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-162149 — Déni de service par complexité algorithmique dans adm-zip</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162149</link>
+<guid isPermaLink="false">CVE-2026-162149</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque adm-zip présente une vulnérabilité de complexité algorithmique inefficace dans la fonction makeTemporaryFolders() du fichier zipFile.js. Cette fonction consomme un temps et une mémoire quadratiques en fonction de la profondeur du nom des entrées. Un attaquant peut fournir une archive forgée de 64 Ko contenant des dizaines de milliers de segments dans le nom d'une entrée pour saturer l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet adm-zip vers la version 0.6.2 ou une version plus récente.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-162147 — Déni de service par exception non interceptée dans Needle</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162147</link>
+<guid isPermaLink="false">CVE-2026-162147</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée a été identifiée dans le gestionnaire de réponse send_request() de lib/needle.js au sein de la bibliothèque Needle. Des serveurs malveillants peuvent répondre avec des redirections contenant des en-têtes Location invalides, des redirections HTTPS associées à un http.Agent personnalisé ou des défis 401 Digest forgés. Cela entraîne l'arrêt inopiné du processus Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Needle vers la version 2.9.2, 3.5.3, 4.0.1 ou ultérieure selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-159501 — Usurpation de données en clair lors de la mise à niveau TLS dans Python asyncio</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159501</link>
+<guid isPermaLink="false">CVE-2026-159501</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Python&lt;/p&gt;&lt;p&gt;Dans Python, lors de la mise à niveau d'une connexion vers TLS avec asyncio.StreamWriter.start_tls(), les données reçues avant la mise à niveau et non lues restaient dans le tampon StreamReader. Un attaquant modifiant la partie en clair pouvait ajouter des données avant la poignée de main, lues ensuite par l'application comme provenant du serveur authentifié.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif fourni par l'éditeur pour que tout texte en clair résiduel provoque l'échec de la poignée de main.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.7] CVE-2026-162097 — Désaccord d'interprétation d'en-tête ustar dans node-tar</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162097</link>
+<guid isPermaLink="false">CVE-2026-162097</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;La bibliothèque node-tar rejette certains en-têtes ustar avec des octets de version NUL que d'autres outils acceptent avec leur préfixe intact. Cela provoque un désaccord entre le scanner et l'extracteur concernant un chemin ou une traversée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour node-tar vers la version 8.0.5 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-162162 — Divulgation d'informations par divergence de sélecteur dans Meteor</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162162</link>
+<guid isPermaLink="false">CVE-2026-162162</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; MongoDB&lt;/p&gt;&lt;p&gt;Meteor contient une vulnérabilité de divulgation d'informations due à une évaluation divergente des sélecteurs entre MongoDB et Minimongo dans les observateurs d'oplog et de Change Streams. Les abonnés utilisant certains sélecteurs (comme $elemMatch négatif, $type, interclassements ou expressions régulières PCRE) peuvent recevoir des champs projetés de documents exclus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Meteor vers la version 3.4.4, 3.5.5, 3.6.1 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-162287 — Déni de service par retour arrière d'expression régulière dans serialize-javascript</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162287</link>
+<guid isPermaLink="false">CVE-2026-162287</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Les fonctions IS_PURE_FUNCTION et IS_ARROW_FUNCTION utilisent une alternative de commentaire de bloc répété ambiguë lors de la classification du code source d'une fonction. Un attaquant capable d'influencer la source sérialisée peut forcer un retour arrière exponentiel d'expression régulière et bloquer la boucle d'événements Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour serialize-javascript vers la version 7.1.6 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-162146 — Déni de service par exception non interceptée dans Needle</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162146</link>
+<guid isPermaLink="false">CVE-2026-162146</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Node.js&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une exception non interceptée est présente dans la fonction send_request() du fichier lib/needle.js de Needle. Le problème survient lorsque du contenu décompressé dépasse la taille maximale autorisée pour une chaîne de caractères par Node.js.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour la dépendance Needle vers les versions 2.9.2, 3.5.3, 4.0.1 ou supérieures selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 9.1] CVE-2020-15175 — Suppression de fichier et divulgation d'informations sensibles dans GLPI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2020-15175</link>
+<guid isPermaLink="false">CVE-2020-15175</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GLPI&lt;/p&gt;&lt;p&gt;Une vulnérabilité au sein du point de terminaison « pluginimage.send.php » de GLPI permet de manipuler des paramètres pour cibler des fichiers système. Cette manipulation permet de supprimer le fichier .htaccess protégeant le répertoire « /files/ ». La faille est exploitée activement selon le catalogue CISA KEV.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GLPI vers la version 9.5.2 ou appliquer le correctif logiciel recommandé par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157740 — Lecture hors limites dans les pilotes réseau Intel du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157740</link>
+<guid isPermaLink="false">CVE-2026-157740</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans les pilotes réseau Intel (i40e, igb, igc, ixgbe) du noyau Linux lors de la copie de paquets XSk zero-copy vers des skb. La longueur de la copie est arrondie au multiple de 8 octets supérieur, ce qui provoque une lecture allant jusqu'à 7 octets au-delà des données. Lorsque les données s'arrêtent à la fin du dernier bloc UMEM, cette lecture atteint la page de garde et génère un plantage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif du noyau Linux permettant de copier la longueur exacte des paquets XSk vers les skb.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161682 — Avertissement et incohérence de contexte dans perf_sigtrap du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161682</link>
+<guid isPermaLink="false">CVE-2026-161682</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le sous-système perf du noyau Linux entraînait un dysfonctionnement lors des échanges rapides de contexte. Une mauvaise hypothèse sur la correspondance entre la tâche du contexte d'événement et la tâche courante provoquait le déclenchement intempestif d'un avertissement WARN_ON_ONCE dans perf_sigtrap(). Le problème a été corrigé en utilisant event-&amp;gt;ctx-&amp;gt;task dans task_work_add().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux intégrant la modification de task_work_add dans le sous-système perf.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157827 — Corruption d'état de contrôle de congestion TCP dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157827</link>
+<guid isPermaLink="false">CVE-2026-157827</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans la pile TCP du noyau Linux concerne la gestion de l'état de contrôle de congestion hérité pour les enfants clonés. Si un algorithme de contrôle de congestion différent est sélectionné, des structures de données peuvent contenir des index obsolètes situés en dehors des nouveaux tableaux alloués.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux pour réinitialiser icsk_ca_initialized et nettoyer icsk_ca_priv de manière appropriée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161653 — Accès mémoire hors limites dans le pilote pinctrl Tegra186 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161653</link>
+<guid isPermaLink="false">CVE-2026-161653</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le sous-système pinctrl du SOC Tegra186 dans le noyau Linux contenait un mauvais index de banque de registres pour les groupes de broches AON. L'index 1 était spécifié alors que seule la banque 0 existe sur cet équipement. La lecture ou l'écriture des propriétés de configuration provoquait un accès hors limites dans le tableau pmx-&amp;gt;regs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la correction du noyau modifiant l'index de banque de registres de 1 à 0 pour les définitions AON du Tegra186. (Non précisé dans les sources : consulter l'avis de l'éditeur).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161693 — Pointeur pendant dans l'initialisation de l'hôte USB dwc3 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161693</link>
+<guid isPermaLink="false">CVE-2026-161693</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans le sous-système USB dwc3 du noyau Linux, liée à la gestion des erreurs lors de l'initialisation de l'hôte. En cas d'échec, le pointeur xhci était libéré sans être réinitialisé à NULL, laissant un pointeur pendant provoquant un déréférencement invalide lors du retrait ou de l'arrêt.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux qui réinitialise le pointeur à NULL en cas d'échec d'initialisation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161716 — Race condition dans Bluetooth RFCOMM du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161716</link>
+<guid isPermaLink="false">CVE-2026-161716</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le sous-système Bluetooth RFCOMM du noyau Linux. Une condition de concurrence (race condition) existait lors de la vérification et du déférencement de dlc-&amp;gt;session dans rfcomm_sock_getsockopt_old() par rapport à la fermeture de session concurrente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif du noyau Linux ajoutant la fonction rfcomm_dlc_get_conninfo() pour sécuriser la lecture des champs sous verrou.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-157765 — Défaut de gestion de VMID dans KVM arm64 lors de l'émulation AT</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157765</link>
+<guid isPermaLink="false">CVE-2026-157765</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte la virtualisation imbriquée (nested virtualization) sur arm64 au sein du noyau Linux. Lors de l'émulation de l'instruction AT dans __kvm_at_s1e01_fast(), l'appel à kvm_arm_vmid_update() est manquant avant de charger le shadow stage 2. Les entrées TLB peuvent alors être associées à un VMID obsolète ou réassigné à une autre machine virtuelle.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif du noyau Linux mettant à jour le VMID via kvm_arm_vmid_update() avant le chargement du shadow stage 2 et restaurant l'état à la fin de la fonction.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161698 — Déréférencement de pointeur NULL dans le journal du gadget USB u_ether</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161698</link>
+<guid isPermaLink="false">CVE-2026-161698</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le module USB gadget u_ether du noyau Linux provoque un déréférencement de pointeur NULL lors de la journalisation (debugging) après le détachement ou le non-liage (unbind) d'un périphérique réseau dont le gadget a été effacé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux remplaçant les macros de journalisation composite.h par les fonctions standard netdev_*().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161611 — Utilisation de mémoire après libération dans le sous-système Hyper-V vmbus</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161611</link>
+<guid isPermaLink="false">CVE-2026-161611</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une faille de type Use-After-Free affecte le pilote Hyper-V vmbus du noyau Linux. La fonction hv_vmbus_dynid_match() renvoyait un pointeur vers un identifiant dynamique après le déverrouillage de dynids.lock. Une suppression simultanée d'identifiant pouvait libérer la mémoire avant que la fonction de détection (probe) n'y accède.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif copiant les identifiants sous le verrou. Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157759 — Race condition dans KVM s390 _do_shadow_crste() du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157759</link>
+<guid isPermaLink="false">CVE-2026-157759</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type race condition a été corrigée dans le sous-système KVM pour l'architecture s390 du noyau Linux. La boucle de comparaison et d'échange ne vérifiait pas si la grande page en cours d'ombrage l'était toujours, ce qui pouvait conduire à l'installation d'une entrée obsolète dans le gmap hôte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux ou le correctif fourni par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-157698 — Déni de service et plantage du noyau Linux via br_netfilter</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157698</link>
+<guid isPermaLink="false">CVE-2026-157698</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le noyau Linux au niveau du composant netfilter. En raison de dysfonctionnements dans br_netfilter, la réinjection de trames dans la pile réseau après la reconfiguration d'un périphérique peut provoquer un plantage du système en supposant à tort que le périphérique dispose toujours des données de réception du pont.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif désactivant le composant br_netfilter dans les espaces de noms utilisateur (user namespaces).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157830 — Déréférencement de pointeur NULL dans riscv stacktrace du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157830</link>
+<guid isPermaLink="false">CVE-2026-157830</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans l'architecture RISC-V du noyau Linux. Lors d'un appel à dump_backtrace() avec un argument de tâche NULL, le traitement de la pile via ftrace_graph_ret_addr() utilisait ce pointeur non initialisé. Cela entraînait un déréférencement de pointeur NULL lors de l'accès à task-&amp;gt;curr_ret_stack.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau attribuant le pointeur de tâche à la tâche courante dans walk_stackframe() lorsqu'il est NULL. (Non précisé dans les sources : consulter l'avis de l'éditeur).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161642 — Utilisation après libération (UAF) dans le pilote wifi nxpwifi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161642</link>
+<guid isPermaLink="false">CVE-2026-161642</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans le noyau Linux dans le pilote wifi nxpwifi lors du traitement de paquets pontés. Suite à un appel à skb_realloc_headroom() allouant un nouveau skb et libérant l'ancien, les pointeurs uap_rx_pd et rx_pkt_hdr se trouvaient dans un état pendant (dangling), entraînant une utilisation après libération (UAF).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157712 — Plantage du noyau Linux via le pilote bnxt_en et XDP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157712</link>
+<guid isPermaLink="false">CVE-2026-157712</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une faille est présente dans le pilote bnxt_en du noyau Linux lors de l'arrêt d'un anneau XDP. La réinitialisation erronée de la limite BQL de la file TX 0 au lieu de vérifier l'index d'anneau provoque un dysfonctionnement interne et un plantage du noyau (kernel BUG dans dynamic_queue_limits.c).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec la version corrigée du pilote bnxt_en.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-157778 — Problème d'éviction de contexte dans drm/amdkfd du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157778</link>
+<guid isPermaLink="false">CVE-2026-157778</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité réside dans le pilote graphique drm/amdkfd du noyau Linux lors de la réutilisation d'un contexte KFD secondaire après un appel execve(). Lors d'une éviction de tampon mémoire, la recherche du contexte échouait, entraînant l'écriture de données par une file d'attente active dans de la mémoire VRAM déjà libérée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux stockant la référence propre du descripteur mm du contexte dans le barrière d'éviction (fence).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161607 — Alerte kernfs dans le noyau Linux lors de la manipulation de cgroup.pressure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161607</link>
+<guid isPermaLink="false">CVE-2026-161607</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le noyau Linux concernant kernfs. L'écriture simultanée de valeurs dans cgroup.pressure et de déclencheurs PSI peut déclencher un avertissement (kernfs_activate_one) en raison d'une référence active inattendue sur un nœud caché.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161712 — Utilisation de mémoire après libération dans kernfs du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161712</link>
+<guid isPermaLink="false">CVE-2026-161712</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le sous-système kernfs du noyau Linux présente un défaut de concurrence dans kernfs_get_active_of(). Une opération de masquage et réactivation de fichier peut survenir entre la vérification de l'état du fichier et la prise de sa référence active. Cela permet l'exécution d'opérations sur un fichier déjà libéré, notamment au niveau des fichiers de pression cgroup.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux. Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157729 — Gestion d'erreur incorrecte dans la couche bloc du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157729</link>
+<guid isPermaLink="false">CVE-2026-157729</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une faille a été corrigée dans la couche bloc du noyau Linux au niveau de bdev_file_open_by_path(). Lors du rejet d'une ouverture en écriture sur un périphérique en lecture seule, la réservation n'était pas libérée sur le chemin d'erreur. Cela pouvait provoquer des erreurs -EBUSY injustifiées pour d'autres processus ou des comportements inattendus lors du nettoyage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif introduisant bdev_fput() sur le chemin d'erreur -EACCES.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-157835 — Double libération de mémoire dans le sous-système macvlan du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157835</link>
+<guid isPermaLink="false">CVE-2026-157835</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type double-free est présente dans le composant macvlan du noyau Linux lors de la manipulation des paquets en mode source. Les clones de trames partagent l'entrée conntrack d'origine, qui peut ne pas être confirmée. En activant RPS et des règles nftables ct expectation dans un espace de noms utilisateur, deux processeurs peuvent libérer la même zone mémoire simultanément.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux qui supprime l'entrée conntrack du clone de trame macvlan.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-157807 — Gestion de la mémoire DMA dans le pilote I2C MXS du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157807</link>
+<guid isPermaLink="false">CVE-2026-157807</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Des dysfonctionnements liés au cycle de vie des tampons DMA ont été corrigés dans le pilote I2C MXS (`i2c: mxs`) du noyau Linux. En cas de dépassement de délai ou d'interruption, le pilote pouvait provoquer une utilisation après libération (use-after-free), un double démappage ou l'écrasement des données de message.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer la version mise à jour du noyau Linux corrigeant le séquençage DMA et l'arrêt du canal dans `mxs_i2c_xfer_msg()`.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161658 — Blocage de réception ou saturation dans le pilote réseau sparx5 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161658</link>
+<guid isPermaLink="false">CVE-2026-161658</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le pilote réseau sparx5 du noyau Linux survient lorsqu'une trame provient d'un port inactif ne disposant pas de netdev. La trame n'étant pas consommée, le tampon conserve son bit DONE, entraînant soit un dépassement de tampon (skb_over_panic), soit un arrêt de la réception (RX stall).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux modifiant le comportement pour rejeter et consommer correctement ces trames.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161654 — Lecture hors limites dans le pilote SCSI mpt3sas du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161654</link>
+<guid isPermaLink="false">CVE-2026-161654</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture au-delà des limites d'un tampon a été identifiée dans le pilote SCSI mpt3sas du noyau Linux. Lors du traitement des commandes SMP passthrough, la validation de taille vérifiait uniquement l'absence d'un pointeur NULL avant de lire les octets de données. Un paquet d'une longueur inférieure à 11 octets entraînait une lecture hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux incluant le contrôle de taille avant la vérification des réinitialisations de liaison SMP.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161660 — Défaut dans la gestion des régions CXL du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161660</link>
+<guid isPermaLink="false">CVE-2026-161660</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le sous-système CXL du noyau Linux. Une modification précédente avait supprimé la restauration de la position d'interleave (cxled-&amp;gt;pos) après le tri des cibles, ce qui entraînait des avertissements du noyau et des incohérences lors du détachement de décodeurs de régions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux contenant le correctif pour cxl/region.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157737 — Corruption de données et plantage dans la sonde MTU TCP du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157737</link>
+<guid isPermaLink="false">CVE-2026-157737</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte le traitement des sondes MTU TCP (tcp_mtu_probe) lors de l'utilisation de zerocopy ou devmem skb. Les structures uarg et skb-&amp;gt;unreadable n'étaient pas propagées lors du clonage de la charge utile, et la comparaison de fragments pouvait renvoyer NULL pour les fragments net_iov. Cela a été résolu en propageant correctement uarg et skb-&amp;gt;unreadable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux corrigeant la gestion des sockets zerocopy et devmem dans tcp_mtu_probe().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161726 — Dépassement de décalage dans le pilote mlx5 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161726</link>
+<guid isPermaLink="false">CVE-2026-161726</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un problème de dépassement de décalage à gauche (shift overflow) a été résolu dans le pilote Ethernet mlx5 pour le noyau Linux. Si la capacité du micrologiciel log_min_sf_size est supérieure ou égale à 20, le calcul de sf_bar_length produit un dépassement d'entier 32 bits.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-157794 — Utilisation de mémoire libérée dans le pilote pmdomain StarFive du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157794</link>
+<guid isPermaLink="false">CVE-2026-157794</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation de mémoire après libération (use-after-free) affecte le pilote pmdomain StarFive dans le noyau Linux. En cas d'échec d'initialisation lors de la procédure de sondage (probe), les domaines déjà enregistrés dans la liste générique des domaines d'alimentation étaient libérés sans être désinscrits.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec la version intégrant le correctif.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161740 — Erreurs de définitions de correctifs alc269 dans ALSA hda/realtek du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161740</link>
+<guid isPermaLink="false">CVE-2026-161740</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une correction a été apportée au sous-système ALSA hda/realtek du noyau Linux pour deux définitions de correctifs incorrectes dans alc269_fixups[], évitant notamment une lecture hors limites d'un tableau de configuration de broches.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec les correctifs incluant la résolution ALSA hda/realtek.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161615 — Absence de rejet de changement de format de trame dans can: gw du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161615</link>
+<guid isPermaLink="false">CVE-2026-161615</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une correction a été apportée dans le noyau Linux pour le module can: gw afin de rejeter les modifications de format de trame lors des mises à jour d'identifiant unique (UID). Auparavant, une requête modifiant les drapeaux pouvait installer des opérations de données CAN FD sur une tâche CAN classique. Le correctif exige désormais que les drapeaux et la limite de sauts coïncident lors de la mise à jour.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour ou le correctif du noyau Linux contenant la modification pour can: gw.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-157840 — Dépassement de tampon à distance dans le noyau Linux via ICMPv4</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157840</link>
+<guid isPermaLink="false">CVE-2026-157840</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans la gestion des erreurs ICMPv4 (tcp_v4_err et udp_err) du noyau Linux permet à des paquets ICMPv4 de cibler des sockets IPv6 n'envoyant jamais d'IPv4. Cela provoque des erreurs d'accès mémoire et de routage au niveau du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers une version corrigée. Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161619 — Condition de concurrence dans le pilote gpiolib ACPI du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161619</link>
+<guid isPermaLink="false">CVE-2026-161619</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Dans le composant gpiolib ACPI du noyau Linux, `acpi_dev_gpio_irq_wake_get_by()` n'obtenait pas de référence sur `gpio_device`. Un déliement concurrent du contrôleur GPIO pouvait libérer la structure avant l'exécution des assistants de configuration du descripteur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui acquiert une référence `gpio_device` via `gpio_device_get()` dans la section critique SRCU.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157772 — Corruption potentielle de rbtree dans KVM x86 lors de la mise à jour du compteur de division</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157772</link>
+<guid isPermaLink="false">CVE-2026-157772</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une correction a été appliquée dans le noyau Linux pour KVM x86 afin d'annuler le minuteur hôte (hrtimer) lors de la mise à jour du compteur de division en réponse à une écriture TDCR. Cela évite que KVM ne corrompre l'arbre rouge-noir (rbtree) du hrtimer si celui-ci expire ou est reprogrammé pendant des préemptions ou des migrations de vCPU.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour ou le correctif du noyau Linux pour KVM x86.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-161599 — Lectures et écritures hors limites dans le pilote GPIO DaVinci du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161599</link>
+<guid isPermaLink="false">CVE-2026-161599</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la fonction davinci_gpio_probe() du pilote GPIO DaVinci pour le noyau Linux. La valeur ti,ngpio n'est pas correctement bornée par rapport à MAX_REGS_BANKS. Une valeur excessive entraîne des opérations de lecture et d'écriture hors limites dans la mémoire du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux pour appliquer la validation de la valeur ngpio lors de l'initialisation du périphérique.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161708 — Défaut de référence de port TTY dans Bluetooth RFCOMM du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161708</link>
+<guid isPermaLink="false">CVE-2026-161708</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le pilote Bluetooth RFCOMM du noyau Linux. Lors de l'enregistrement TTY par rfcomm_dev_add(), une ouverture concurrente pouvait libérer le périphérique prématurément pendant son utilisation. Le correctif maintient une référence supplémentaire tty_port lors de l'enregistrement et de l'initialisation pour éviter toute libération prématurée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec la version corrective pour le sous-système Bluetooth RFCOMM.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157748 — Problème de mode cache regmap dans ASoC fsl_sai du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157748</link>
+<guid isPermaLink="false">CVE-2026-157748</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une correction a été apportée au sous-système ASoC fsl_sai du noyau Linux. La mise en veille (runtime suspend) désactivait l'horloge du bus SAI avant de placer le regmap en mode cache-only, permettant l'accès au matériel avec l'horloge coupée si un gestionnaire d'interruptions s'exécutait.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec la modification faisant basculer le regmap en mode cache-only avant de couper les horloges.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161704 — Absence de caractère nul de terminaison pour le nom de média TIPC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161704</link>
+<guid isPermaLink="false">CVE-2026-161704</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Dans le noyau Linux, TIPC_NLA_MEDIA_NAME pouvait manquer d'un terminateur NUL, ce qui amenait la fonction strcmp() à lire au-delà de l'attribut lors de la recherche du nom du média.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif modifiant le type en NLA_NUL_STRING borné par TIPC_MAX_MEDIA_NAME.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-157783 — Problème de synchronisation mémoire dans le pilote drm/nouveau du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157783</link>
+<guid isPermaLink="false">CVE-2026-157783</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le pilote drm/nouveau du noyau Linux. Un ordre incorrect des écritures BAR2 WC par rapport à la lecture de vidage (flush read) pouvait permettre à la lecture de s'exécuter avant que les écritures précédentes ne soient effectives.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux contenant le correctif pour drm/nouveau/bar.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-157821 — Race d'initialisation dans le pilote fastrpc du noyau Linux menant à un UAF</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157821</link>
+<guid isPermaLink="false">CVE-2026-157821</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un problème d'ordre d'initialisation lors de la sonde rpmsg dans le pilote fastrpc expose prématurément le nœud de périphérique à l'espace utilisateur. Cela permet une ouverture concurrente sur un contexte de canal partiellement initialisé, déclenchant un usage après libération (use-after-free) et un plantage du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau ou le correctif source correspondant fourni par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161639 — Avertissement erroné lié à une concurrence dans le sous-système smbdirect</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161639</link>
+<guid isPermaLink="false">CVE-2026-161639</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Dans le sous-système smb/smbdirect du noyau Linux, un avertissement non pertinent pouvait se déclencher lorsqu'une déconstruction concurrente de connexion survenait pendant l'initialisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux ou le correctif source correspondant.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157711 — Échec d'initialisation d'interface dans le pilote bnxt_en du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157711</link>
+<guid isPermaLink="false">CVE-2026-157711</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte le pilote réseau bnxt_en du noyau Linux. La fonction bnxt_queue_start() alloue un anneau d'agrégation dans le microprogramme même si le périphérique n'en utilise pas. Après plusieurs redémarrages de files d'attente RX, la réservation d'anneau échoue et l'interface réseau reste bloquée à l'état fermé jusqu'à réinitialisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif du pilote bnxt_en.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-157808 — Vulnérabilité DMA dans le pilote I2C MediaTek du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157808</link>
+<guid isPermaLink="false">CVE-2026-157808</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le pilote I2C MediaTek (`i2c: mediatek`) du noyau Linux. Lors d'un transfert interrompu ou d'une erreur d'acquittement (NACK), les tampons DMA sont démappés et libérés avant la réinitialisation du matériel. Le moteur APDMA actif continue alors de pointer vers un tampon mémoire déjà libéré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux intégrant la réinitialisation matérielle avant la libération des tampons DMA.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-157756 — Ajustement de la taille de page dans KVM s390 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157756</link>
+<guid isPermaLink="false">CVE-2026-157756</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte le sous-système KVM pour l'architecture s390 dans le noyau Linux. La vérification unique de la taille d'un folio s'avère insuffisante pour déterminer la taille maximale de page autorisée lors d'un mappage, car plusieurs zones de mémoire virtuelle (vma) avec des permissions différentes peuvent partager un même grand folio.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux afin d'ajuster correctement la taille réelle du mappage espace utilisateur avant d'appeler _gmap_link().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161601 — Utilisation après libération dans le pilote idpf du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161601</link>
+<guid isPermaLink="false">CVE-2026-161601</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une condition de concurrence est présente dans le pilote réseau idpf du noyau Linux. Lors de la suppression d'un périphérique, les événements de la boîte aux lettres réseau (comme VIRTCHNL2_EVENT_LINK_CHANGE) restent traités alors que les vports et netdev associés sont libérés en mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif qui ignore les événements de changement de lien dès le début de la procédure de retrait (IDPF_REMOVE_IN_PROG).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157842 — Utilisation de mémoire après libération (use-after-free) dans iomap lors de lectures directes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157842</link>
+<guid isPermaLink="false">CVE-2026-157842</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans le sous-système iomap du noyau Linux. La fonction __iomap_dio_read_simple() accédait à iocb après avoir appelé submit_bio() sur une lecture asynchrone directe, entraînant une lecture use-after-free si le point de traçage était activé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161692 — Débordement de tampon dans le pilote USB dwc3 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161692</link>
+<guid isPermaLink="false">CVE-2026-161692</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le noyau Linux au sein du pilote USB dwc3. Un dépassement de capacité dans le tableau props[] pouvait se produire lorsque toutes les options de configuration (« quirks ») étaient activées, en raison d'un emplacement manquant pour le terminateur NULL requis par property_entries_dup().&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs du noyau Linux fournis par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161749 — Problème d'estimation RTT TCP dans le noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161749</link>
+<guid isPermaLink="false">CVE-2026-161749</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée au calcul des échantillons RTT a été résolue dans la pile TCP du noyau Linux. Des échantillons trop importants ou mal gérés pouvaient provoquer un dépassement des champs de l'estimateur RTT.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif limitant (clamp) chaque échantillon RTT à 120 secondes dans tcp_rtt_estimator().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161674 — Interruption externe synchrone dans le noyau Linux sur Qualcomm Glymur</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161674</link>
+<guid isPermaLink="false">CVE-2026-161674</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un problème de configuration de l'arbre de périphériques (DTS) arm64 sur les plateformes Qualcomm Glymur dans le noyau Linux a été résolu. Le tas distant ADSP était défini comme un pool DMA réutilisable, permettant au noyau de réaccéder à des zones mémoire transférées au DSP. Cette situation causait des échecs d'accès mémoire en raison d'autorisations absentes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux modifiant la réservation du tas distant ADSP avec l'attribut no-map.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-157798 — Absence de déclenchement de délai d'attente de fermeture dans MPTCP</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157798</link>
+<guid isPermaLink="false">CVE-2026-157798</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Dans le sous-système MPTCP du noyau Linux, la fermeture initiale d'un sous-flux sans trame DATA_FIN peut laisser la socket dans un état bloqué sans délai d'attente de fermeture (close timeout). Les appels système send() ou recv() associés restent alors bloqués indéfiniment.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer la mise à jour du noyau MPTCP&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-161971 — Déni de service par Use-After-Free dans gnome-remote-desktop</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161971</link>
+<guid isPermaLink="false">CVE-2026-161971</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de type utilisation de mémoire après libération (use-after-free) existe dans gnome-remote-desktop lors de la redirection de carte à puce pour RDP. Lors du retrait d'une carte à puce, la mémoire des requêtes en attente de réponse du client est libérée tandis que leurs enregistrements sont conservés. L'envoi différé d'une réponse déclenche l'accès à la mémoire libérée et provoque le crash du service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161677 — Validation des adresses utilisateur dans le noyau Linux (tracing)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161677</link>
+<guid isPermaLink="false">CVE-2026-161677</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans le noyau Linux au niveau du sous-système de traçage. La fonction trace_user_fault_read() utilisait __copy_from_user() sans valider correctement l'adresse source, permettant à un appelant de copier de la mémoire noyau mappée dans le tampon de traçage.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux ou le correctif source remplaçant __copy_from_user() par copy_from_user().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157703 — Défaut de masquage contre l'exécution spéculative dans nospec du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157703</link>
+<guid isPermaLink="false">CVE-2026-157703</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un défaut dans les assistants génériques array_index_mask_nospec() et ternary_nospec() du noyau Linux permettait au compilateur de transformer le masquage d'index en instructions conditionnelles. Cela peut neutraliser les protections contre les exécutions spéculatives sur certaines architectures comme riscv64 ou ppc64.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec la révision masquant la logique de génération de masque vis-à-vis du compilateur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161689 — Problème de contexte atomique dans le sous-système fbcon du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161689</link>
+<guid isPermaLink="false">CVE-2026-161689</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le sous-système fbcon du noyau Linux. Lors de l'affichage de la console, la fonction fbcon_cursor() peut s'exécuter dans un contexte atomique et appeler cancel_delayed_work_sync(), ce qui peut provoquer un endormissement non autorisé et déclencher une erreur si CONFIG_DEBUG_ATOMIC_SLEEP est activé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : appliquer les correctifs officiels du noyau Linux.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157846 — Affectation incorrecte des rappels sysfs hwmon selon les permissions</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157846</link>
+<guid isPermaLink="false">CVE-2026-157846</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le noyau Linux au sein du cœur hwmon. L'attribution inconditionnelle des pointeurs de rappel show_const et store_const, combinée à une modification ultérieure des permissions via chmod par un utilisateur privilégié, permettait d'exécuter des opérations inattendues et de provoquer un déréférencement de pointeur NULL.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157828 — Dysfonctionnement du verrouillage de pipe lors d'opérations io_uring et sendfile</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157828</link>
+<guid isPermaLink="false">CVE-2026-157828</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans la gestion des pipes du noyau Linux affecte les opérations io_uring (IORING_OP_SPLICE) et sendfile. Contrairement à l'appel système splice(2), ces fonctions ne réinitialisaient pas le fanion FMODE_NOWAIT sur le pipe utilisé. Si l'opération bloquait avec le verrou de pipe actif, des appels ultérieurs preadv2() ou pwritev2() avec RWF_NOWAIT se retrouvaient bloqués au lieu d'échouer avec l'erreur -EOPNOTSUPP.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers une version incluant le déplacement des appels pipe_clear_nowait() dans do_splice() et do_sendfile().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161624 — Utilisation incorrecte de l'en-tête de transport dans BPF du noyau Linux après une décapsulation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161624</link>
+<guid isPermaLink="false">CVE-2026-161624</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Un problème a été corrigé dans le sous-système BPF du noyau Linux lorsqu'une décapsulation supprime l'en-tête de transport externe sans mettre à jour correctement les structures associées. Le noyau pouvait lire par erreur l'en-tête IP interne comme un en-tête TCP (via qdisc_pkt_len_segs_init()), entraînant potentiellement la suppression de paquets valides.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif copiant skb-&amp;gt;inner_transport_header vers skb-&amp;gt;transport_header lors d'une décapsulation effaçant skb-&amp;gt;encapsulation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161646 — Lecture hors limites (OOB) dans le pilote phy exynos5-usbdrd du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161646</link>
+<guid isPermaLink="false">CVE-2026-161646</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Le pilote phy exynos5-usbdrd du noyau Linux utilisait une valeur d'itération fixe au lieu d'adapter la boucle à la taille réelle du tableau phy_cfg selon les SoCs Exynos. Sur certains modèles ne possédant qu'un seul élément, le pilote effectuait une lecture hors limites dans la mémoire rodata pour remplir une seconde instance PHY avec des données corrompues.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers une version incluant le champ n_phy_cfg dans la structure du pilote exynos5-usbdrd.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157804 — Utilisation après libération dans vdpa/mlx5 lors de l'échec de configuration VQ</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157804</link>
+<guid isPermaLink="false">CVE-2026-157804</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été résolue dans le sous-système vdpa/mlx5 du noyau Linux lors d'un échec de configuration dans .dev_add. Le chemin d'erreur désenregistrait le périphérique tout en continuant à l'utiliser, ce qui menait à une sous-utilisation du compteur de références et à une utilisation après libération (use-after-free). Le correctif utilise une procédure de nettoyage appropriée et s'assure qu'une référence supplémentaire est prise.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif vdpa/mlx5&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161718 — Fuite de mémoire dans la gestion TCP Fast Open du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161718</link>
+<guid isPermaLink="false">CVE-2026-161718</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été corrigée dans la gestion de la file d'attente RST TCP Fast Open lorsque l'appel à listen() échoue dans le noyau Linux. Un socket en échec pouvait laisser une structure request_sock en fuite.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux intégrant le nettoyage de la file d'attente via un traitement dédié sur le chemin d'erreur de inet_csk_listen_start().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-161650 — Gestion incorrecte des interruptions dans le pilote USB mtu3 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161650</link>
+<guid isPermaLink="false">CVE-2026-161650</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le pilote USB mtu3 du noyau Linux concernant l'exécution des fonctions de rappel de complétion des gadgets. Lors du traitement de l'interruption, le gestionnaire conserve les interruptions matérielles désactivées alors que les fonctions comme netif_rx() nécessitent leur activation. Cela provoque des avertissements dans le noyau, des incohérences de verrous et des blocages ou réinitialisations lors de transferts de données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec le correctif adaptant la gestion des verrous (utilisation de spin_lock_bh dans mtu3_irq).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157829 — Déréférencement de pointeur NULL dans splice_to_socket du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157829</link>
+<guid isPermaLink="false">CVE-2026-157829</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le sous-système splice du noyau Linux concerne la gestion d'un résultat de sendmsg sur-rapporté dans splice_to_socket(). Un socket de paquet avec un anneau de transmission peut renvoyer une taille supérieure à celle fournie, amenant la boucle à libérer un tampon de canal vide.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux fournie par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-161875 — Injection de commandes dans Skyphone via launch_app</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161875</link>
+<guid isPermaLink="false">CVE-2026-161875</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android&lt;/p&gt;&lt;p&gt;Skyphone présente une vulnérabilité d'injection de commandes de système d'exploitation dans la fonction launch_app(). Des noms d'applications non assainis sont directement interpolés dans une commande adb monkey. Cette faille peut être déclenchée via l'agent IA à partir de contenus d'écrans, de notifications ou de pages web.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Skyphone vers la version 0.3.5 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157724 — Condition de concurrence dans le planificateur réseau taprio du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157724</link>
+<guid isPermaLink="false">CVE-2026-157724</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Une condition de concurrence existe entre taprio_change() et advance_sched() dans le composant net/sched: taprio du noyau Linux. La fonction advance_sched() modifie la date d'expiration d'hrtimer après avoir libéré le verrou current_entry_lock, permettant à taprio_start_sched() d'enregistrer le temporisateur avec une date d'expiration passée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Intégrer le correctif qui annule le temporisateur via hrtimer_cancel() dans taprio_change() avant toute modification de la planification. Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-157767 — Réinitialisation incorrecte de l'état MMIO dans KVM ARM64</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-157767</link>
+<guid isPermaLink="false">CVE-2026-157767</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Noyau Linux&lt;/p&gt;&lt;p&gt;Dans le noyau Linux, le sous-système de virtualisation KVM sur architecture ARM64 ne réinitialise pas l'état d'émulation MMIO lors de l'injection d'exceptions imbriquées (EL1 vers EL2). L'utilisation directe de __kvm_adjust_pc() laisse la variable mmio_needed active. Lors de l'exécution suivante de KVM_RUN, le système saute la première instruction du vecteur d'exception de L1 et altère ses registres.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour du noyau Linux réinitialisant l'état MMIO via commit_pending_events(). Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-0997","vu_le":"2026-12-18T23:01:23Z","certfr":["CERTFR-2026-AVI-0997"],"produits_certfr":["openssh"],"sans_cve":true,"description":"De multiples vulnérabilités ont été découvertes dans OpenSSH. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.","publie":"2026-08-11","produits":["openssh"],"date":"2026-08-11"}

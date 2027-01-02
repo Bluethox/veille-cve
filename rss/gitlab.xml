@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — GitLab</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/gitlab.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant GitLab</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:47 +0000</lastBuildDate>
+<item>
+<title>[CVSS 8.6] CVE-2026-163475 — Contournement d'autorisation et fuite de secrets dans Dokploy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-163475</link>
+<guid isPermaLink="false">CVE-2026-163475</guid>
+<pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'autorisation est présente dans Dokploy. Elle permet à des propriétaires ou administrateurs d'organisation authentifiés de prendre le contrôle de fournisseurs git d'autres organisations en fournissant un gitProviderId arbitraire via des mutations tRPC.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dokploy vers la version 0.31.1 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2026-160197 — Violation de frontière de confiance dans gastownhall beads</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160197</link>
+<guid isPermaLink="false">CVE-2026-160197</guid>
+<pubDate>Sun, 27 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans gastownhall beads au niveau de la fonction Init du fichier internal/gitlab/tracker.go, composant Tracker Integration. Une manipulation de ce composant peut mener à une violation de frontière de confiance. Un code d'exploitation est publiquement disponible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau le composant gastownhall beads vers la version 1.4.0 ou appliquer le patch eda3326ba198fe86668a1bee19ed36b29363c62d.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-159575 — Divulgation d'identifiants Dex en clair dans Argo CD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159575</link>
+<guid isPermaLink="false">CVE-2026-159575</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans la gestion de la configuration Dex au sein d'Argo CD. Le système écrit la configuration générée avec l'ensemble des références de secrets résolues en texte clair dans /tmp/dex.yaml ainsi que dans la sortie de la commande argocd-dex gendexcfg -o. De plus, ces données sont créées avec des permissions 0644 lisibles par tous les utilisateurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Argo CD vers les versions 3.4.15, 3.5.9, 3.6.3 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.4] CVE-2026-155136 — Divulgation de jeton d'accès dans le module BBOT gitlab_onprem</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155136</link>
+<guid isPermaLink="false">CVE-2026-155136</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Le module `gitlab_onprem` de BBOT envoie son jeton d'accès configuré à tout serveur web inclus dans le périmètre qui s'identifie comme étant GitLab. Le module traite un hôte comme une instance GitLab auto-hébergée lorsqu'une réponse transporte un en-tête `X-Gitlab-Meta`, puis interroge l'API de cet hôte avec le jeton dans un en-tête `Authorization`. Les versions antérieures à 2.7.2 présentent le même comportement dans le module `gitlab`, que `gitlab_onprem` a remplacé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la version 2.7.2 ou ultérieure&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-154432 — Traversée de répertoires et écriture de fichiers arbitraires dans Ubi</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154432</link>
+<guid isPermaLink="false">CVE-2026-154432</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;La fonction Ubi::download_asset de l'outil Ubi ne valide pas correctement les noms d'assets téléchargés depuis des forges de code. Un projet malveillant ou une forge GitLab compromise peut fournir des chemins contenant des séquences de traversée ou des chemins absolus. Les fichiers téléchargés sont alors écrits en dehors du répertoire temporaire prévu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'outil Ubi vers la version 0.14.0 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-152885 — Falsification de requête côté serveur (SSRF) dans Tracecat</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152885</link>
+<guid isPermaLink="false">CVE-2026-152885</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type falsification de requête côté serveur (SSRF) affecte l'application Tracecat. Le composant GitLabWorkspaceSyncTransport._client contourne la politique de restriction des flux sortants (egress). Cela permet d'initier des connexions réseau vers des hôtes internes non autorisés lors de la synchronisation de l'espace de travail.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour obtenir et appliquer une version corrective.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-149510 — Falsification de requête côté serveur (SSRF) dans Multica</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149510</link>
+<guid isPermaLink="false">CVE-2026-149510</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Multica contient une vulnérabilité de falsification de requête côté serveur permettant aux propriétaires d'espaces de travail ou aux administrateurs d'envoyer des requêtes à des hôtes internes en fournissant un instance_url arbitraire au gestionnaire ConnectVCS.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Multica vers une version corrigée&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-81512 — Injection de commandes et d'arguments Git dans Holocron</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81512</link>
+<guid isPermaLink="false">CVE-2026-81512</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Dans Holocron avant la version 1.4.1, le composant d'écoute webhook transmet l'URL de clonage d'un dépôt sans validation du schéma à travers la fonction sync_one_repo vers _ensure_local_mirror, où elle est utilisée par git clone. Un attaquant peut fournir un webhook forgé pour sélectionner le transport ext:: de Git et exécuter des commandes arbitraires. Un tiret initial dans l'URL permet également une injection d'arguments Git, l'image Docker s'exécutant en tant que root.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Holocron vers la version 1.4.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-81513 — Traversée de répertoire dans l'outil Holocron</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81513</link>
+<guid isPermaLink="false">CVE-2026-81513</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Dans Holocron avant la version 1.4.1, un nom de dépôt contrefait reçu en mode webhook est utilisé sans validation suffisante comme composant de chemin de fichiers via os.path.join, permettant une traversée de répertoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Holocron vers la version 1.4.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-81514 — Exposition de jeton OAuth dans Holocron</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81514</link>
+<guid isPermaLink="false">CVE-2026-81514</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Dans Holocron avant la version 1.4.1, la fonction GitHubProvider.get_remote_url insère le jeton OAuth GitHub configuré dans l'URL de clonage d'un dépôt sans vérifier le serveur de destination.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Holocron vers la version 1.4.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-148503 — Absence de contrôle de permission dans Jenkins GitLab Branch Source Plugin</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-148503</link>
+<guid isPermaLink="false">CVE-2026-148503</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Jenkins, GitLab&lt;/p&gt;&lt;p&gt;Des vérifications de permissions manquantes dans le plugin Jenkins GitLab Branch Source permettent à des utilisateurs disposant de la permission Item/Read de se connecter à un serveur GitLab configuré en utilisant des identifiants spécifiés par l'attaquant et obtenus par une autre méthode.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-102494 — Défaut d'autorisation dans la gestion de conformité sous GitLab EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102494</link>
+<guid isPermaLink="false">CVE-2026-102494</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à un contrôle d'autorisation incorrect (CWE-863) a été corrigée dans GitLab Enterprise Edition (EE). Elle permet la suppression non autorisée de configurations de pipelines de conformité au sein des cadres de conformité (compliance frameworks). La faille nécessite des conditions spécifiques pour être exploitée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers les versions 19.4.12, 19.5.10, 19.6.3 ou ultérieures selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-145260 — Déni de service par envoi excessif de courriels dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145260</link>
+<guid isPermaLink="false">CVE-2026-145260</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité de déni de service à distance affecte GitLab CE/EE. Le problème résulte d'un manque de limitation sur l'utilisation des ressources lors de l'envoi de notifications. Un attaquant peut déclencher l'émission massive de courriels sortants.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab CE/EE vers les versions corrigées 19.4.12, 19.5.10 ou 19.6.3 selon la branche d'origine.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-1006 — Déni de service par consommation excessive de ressources dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-1006</link>
+<guid isPermaLink="false">CVE-2026-1006</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab CE/EE comporte un problème de limitation de ressources lors du rendu des snippets, en raison de limites manquantes. Un utilisateur authentifié peut provoquer une consommation excessive de ressources sous certaines conditions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.4.12, 19.5.10, 19.6.3 ou une version ultérieure selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-135063 — Validation d'entrée incorrecte dans GitLab Duo Agent Platform</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135063</link>
+<guid isPermaLink="false">CVE-2026-135063</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à une validation d'entrée incorrecte affecte GitLab Enterprise Edition. Le problème concerne les sessions GitLab Duo Agent Platform lors de l'utilisation de modèles d'IA.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour appliquer les correctifs et mettre à jour GitLab vers les versions 19.5.10, 19.6.3 ou 19.4.12.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-102431 — Contrôle d'accès incorrect sur les notes système dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102431</link>
+<guid isPermaLink="false">CVE-2026-102431</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vérification d'autorisation incorrecte affecte GitLab CE et EE. Le défaut réside dans la gestion des privilèges lors de l'ajout de notes système dans les tickets de projets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour installer les correctifs (versions 19.4.12, 19.5.10 ou 19.6.3).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-107339 — Contournement des paramètres GitLab Duo dans GitLab EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-107339</link>
+<guid isPermaLink="false">CVE-2026-107339</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'absence de vérification d'autorisation a été identifiée dans GitLab EE. Elle concerne l'écrasement des paramètres de disponibilité de GitLab Duo définis par un administrateur. Les branches 19.2, 19.5 et 19.6 sont concernées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.4.12, 19.5.10 ou 19.6.3 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-108294 — Accès non autorisé aux fonctionnalités GitLab Duo Agent Platform</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108294</link>
+<guid isPermaLink="false">CVE-2026-108294</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à un contrôle d'accès incorrect affecte GitLab EE. Elle concerne les fonctionnalités de la plateforme GitLab Duo Agent soumises à des restrictions par groupe. Les branches 18.8 à 19.6 sont touchées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.4.12, 19.5.10 ou 19.6.3 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.7] CVE-2026-139868 — Gestion incorrecte des privilèges dans GitLab EE pour les sessions GitLab Duo</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139868</link>
+<guid isPermaLink="false">CVE-2026-139868</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une mauvaise gestion des privilèges dans GitLab EE peut permettre, sous certaines conditions, à un utilisateur authentifié disposant d'un accès à un compte de service d'automatisation GitLab Duo de lancer des sessions au-delà du périmètre prévu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.6.3 ou supérieure en consultant le bulletin de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-141181 — Contournement d'authentification par certificat dans GitLab Pages</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141181</link>
+<guid isPermaLink="false">CVE-2026-141181</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Un problème de gestion de configuration a été corrigé dans GitLab CE et EE. La vulnérabilité touche le service GitLab Pages lorsque celui-ci exige une authentification par certificat client. Elle permet de passer outre les contrôles d'accès sous certaines conditions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab CE/EE vers les versions 19.4.12, 19.5.10 ou 19.6.3 selon la branche installée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-137112 — Déni de service par consommation excessive de mémoire dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137112</link>
+<guid isPermaLink="false">CVE-2026-137112</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Un problème de gestion inadéquate des réponses provenant de serveurs externes a été corrigé dans GitLab CE/EE. Sous certaines conditions, un utilisateur authentifié pouvait provoquer un déni de service via une consommation excessive de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-137811 — Déni de service dans GitLab via la validation des entrées</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137811</link>
+<guid isPermaLink="false">CVE-2026-137811</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Un problème de validation incorrecte des entrées a été corrigé dans GitLab CE/EE. Sous certaines conditions, cette faiblesse permettait à un utilisateur authentifié d'empêcher l'affichage des discussions sur les demandes de fusion (merge requests).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab Community Edition (CE) ou Enterprise Edition (EE) vers la version 19.4.12, 19.5.10, 19.6.3 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-18735 — Atteinte à la confidentialité dans GitLab EE via un contrôle d'autorisation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-18735</link>
+<guid isPermaLink="false">CVE-2026-18735</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Un défaut de contrôle d'autorisation dans GitLab EE permettait, sous certaines conditions, à un utilisateur authentifié de lire des épopées (epics) et des libellés provenant de sous-groupes privés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab Enterprise Edition vers la version 19.4.12, 19.5.10, 19.6.3 ou une version corrective ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-103689 — Divulgation de noms de groupes privés dans GitLab EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-103689</link>
+<guid isPermaLink="false">CVE-2026-103689</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une absence de contrôle d'autorisation dans les paramètres des branches protégées de GitLab EE permet, sous certaines conditions, à un utilisateur non authentifié de consulter les noms de groupes privés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.4.12, 19.5.10, 19.6.3 ou supérieure en suivant les préconisations du bulletin de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-92884 — Contournement de politique de sécurité dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-92884</link>
+<guid isPermaLink="false">CVE-2026-92884</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à un contrôle d'autorisation incorrect a été identifiée dans GitLab EE et CE. Elle touche la gestion des règles d'exécution des pipelines. L'éditeur a publié des correctifs pour colmater cette brèche.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers les versions corrigées 19.4.12, 19.5.10 ou 19.6.3 selon la branche utilisée, en consultant le bulletin de sécurité de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-140331 — Défaut d'autorisation dans GitLab EE sur les résumés d'approbation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140331</link>
+<guid isPermaLink="false">CVE-2026-140331</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Un défaut d'autorisation dans GitLab EE, lié au rendu des résumés d'approbation, permettait sous certaines conditions à un utilisateur authentifié de consulter des informations d'approbation de déploiement appartenant à d'autres déploiements. Le problème concerne les versions de GitLab EE de 14.10 avant 19.4.12, 19.5 avant 19.5.10 et 19.6 avant 19.6.3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.4.12, 19.5.10, 19.6.3 ou supérieure selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-108091 — Contournement de politique de sécurité dans GitLab CE/EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-108091</link>
+<guid isPermaLink="false">CVE-2026-108091</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Un défaut dans GitLab CE/EE permet à un utilisateur authentifié de modifier ou supprimer des relations entre des tickets et des contacts appartenant à des groupes non liés lors du transfert d'un groupe. Cette anomalie provient d'une migration de données mal cloisonnée et d'une insuffisance de vérification des permissions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab CE/EE vers la version 19.4.12, 19.5.10 ou 19.6.3 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-137125 — Déni de service sur les sessions GitLab Duo Agent Platform</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137125</link>
+<guid isPermaLink="false">CVE-2026-137125</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une absence de contrôles d'autorisation dans GitLab EE peut permettre, sous certaines conditions, à un utilisateur authentifié de perturber les sessions de la plateforme d'agents GitLab Duo d'un autre utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab EE vers la version 19.4.12, 19.5.10 ou 19.6.3 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.6] CVE-2026-137111 — Contournement de vérification d'autorisation dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137111</link>
+<guid isPermaLink="false">CVE-2026-137111</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab CE/EE comporte un problème de vérification d'autorisation sous certaines conditions pour les utilisateurs authentifiés disposant d'un jeton d'identité composite. Cela permettait d'exécuter des pipelines sur des branches et tags protégés que le compte de service n'était pas autorisé à utiliser.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur et mettre à jour GitLab vers les versions 19.6.3, 19.5.10 ou 19.4.12 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-13349 — Contournement des politiques d'exécution de scan dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-13349</link>
+<guid isPermaLink="false">CVE-2026-13349</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une validation incorrecte des entrées fournies par l'utilisateur a été identifiée dans GitLab CE et EE. Ce défaut permet de neutraliser certaines politiques de sécurité d'analyse automatique. La faille concerne les branches 14.3 à 19.6.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur et appliquer les correctifs en mettant à jour GitLab vers les versions 19.6.3, 19.5.10 ou 19.4.12 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-141365 — Déni de service par consommation de mémoire dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141365</link>
+<guid isPermaLink="false">CVE-2026-141365</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab CE/EE souffre d'une mauvaise gestion des requêtes volumineuses pouvant mener à une consommation excessive de mémoire. Sous certaines conditions, cela permet à un utilisateur non authentifié de provoquer un déni de service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers les versions 19.4.12, 19.5.10, 19.6.3 ou ultérieures en suivant le bulletin de sécurité de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.8] CVE-2026-110942 — Contournement de la politique de sécurité dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110942</link>
+<guid isPermaLink="false">CVE-2026-110942</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans GitLab CE/EE en raison d'une mauvaise vérification des requêtes entrantes. Sous certaines conditions, elle permet à un utilisateur non authentifié d'exécuter des commandes GitLab pour Slack pour le compte d'autres utilisateurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour appliquer les correctifs (versions 19.4.12, 19.5.10, 19.6.3 ou ultérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-144707 — Exécution de code JavaScript distant (XSS) via fichiers téléversés dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144707</link>
+<guid isPermaLink="false">CVE-2026-144707</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type injection de code indirecte à distance (XSS) a été corrigée dans GitLab CE/EE. Le problème provient d'une manipulation incorrecte du contenu des fichiers téléversés dans l'application. Elle permet d'exécuter du code JavaScript arbitraire dans le navigateur d'un autre utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin de sécurité de l'éditeur et mettre à jour GitLab CE/EE vers la version 19.4.12, 19.5.10 ou 19.6.3 selon la branche concernée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-137740 — Injection XSS via l'intégration Kroki dans GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137740</link>
+<guid isPermaLink="false">CVE-2026-137740</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type injection de code indirecte (XSS) est présente dans GitLab CE/EE au niveau de l'intégration Kroki. Elle découle d'une gestion incorrecte du contenu des diagrammes. Cela permet l'exécution de code JavaScript arbitraire dans le navigateur d'un utilisateur tiers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur et installer la version 19.4.12, 19.5.10 ou 19.6.3 de GitLab CE/EE.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-19227 — Manipulation de balises protégées dans GitLab EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19227</link>
+<guid isPermaLink="false">CVE-2026-19227</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une mauvaise application des règles de balises protégées dans GitLab EE peut permettre, sous certaines conditions, à un utilisateur non authentifié contrôlant un dépôt amont de supprimer ou d'écraser des balises protégées dans les projets répliqués (mirrors).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.4.12, 19.5.10, 19.6.3 ou supérieure conformément au bulletin de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-144986 — Atteinte à la confidentialité des données dans GitLab par contournement d'autorisation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144986</link>
+<guid isPermaLink="false">CVE-2026-144986</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Un défaut d'absence de vérification d'autorisation dans GitLab CE/EE peut permettre, sous certaines conditions, à un utilisateur authentifié de lire le contenu de projets privés et de tickets confidentiels auxquels il ne devrait pas avoir accès, via les éléments de type to-do.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab Community Edition (CE) et Enterprise Edition (EE) vers la version 19.4.12, 19.5.10, 19.6.3 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-104903 — Divulgation d'informations de jalons dans GitLab CE/EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-104903</link>
+<guid isPermaLink="false">CVE-2026-104903</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;L'absence de contrôles d'autorisation dans GitLab CE/EE, suite au transfert de sous-groupes, peut permettre à un utilisateur non authentifié de visualiser des informations limitées provenant de jalons de groupes privés au sein de projets publics.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.4.12, 19.5.10, 19.6.3 ou supérieure en se référant au bulletin de sécurité de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-100167 — Divulgation d'informations de contacts clients dans GitLab CE/EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-100167</link>
+<guid isPermaLink="false">CVE-2026-100167</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'absence de vérification d'autorisation affecte GitLab CE/EE. Dans certaines conditions, elle permet à un utilisateur authentifié de lire les contacts des relations clients d'autres groupes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab CE/EE vers la version 19.4.12, 19.5.10 ou 19.6.3 selon la branche utilisée, en suivant le bulletin de sécurité de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-109113 — Défaut de contrôle d'autorisation dans les pipelines de GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109113</link>
+<guid isPermaLink="false">CVE-2026-109113</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Un problème de contrôle d'autorisation incorrect dans GitLab CE/EE permettait, sous certaines conditions, à un utilisateur authentifié d'exécuter du code dans des pipelines de requêtes de fusion disposant d'accès aux secrets et runners réservés aux branches protégées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab Community Edition (CE) et Enterprise Edition (EE) vers les versions corrigées (19.4.12, 19.5.10, 19.6.3 ou supérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.5] CVE-2026-144987 — Divulgation de titres et descriptions de requêtes de fusion dans GitLab CE/EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144987</link>
+<guid isPermaLink="false">CVE-2026-144987</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une absence de contrôle d'autorisation dans GitLab CE/EE peut permettre à un utilisateur authentifié de consulter les titres et descriptions de requêtes de fusion (merge requests) de projets auxquels il n'a pas accès, via les éléments de type tâches (to-do items).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab vers la version 19.4.12, 19.5.10, 19.6.3 ou supérieure en suivant les indications du bulletin de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-146781 — Contournement de protection de branche par défaut dans GitLab EE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-146781</link>
+<guid isPermaLink="false">CVE-2026-146781</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans GitLab EE permet, sous certaines conditions, à un utilisateur authentifié de modifier du contenu protégé par des verrouillages de branches par défaut via des requêtes de fusion (merge requests). Cette faille est due à une protection inadéquate d'un chemin alternatif.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour GitLab EE vers la version 19.4.12, 19.5.10, 19.6.3 ou ultérieure selon la branche utilisée, en consultant le bulletin de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-81173 — matrix-hookshot: Potential Denial of Service when certain integrations are enabled</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81173</link>
+<guid isPermaLink="false">CVE-2026-81173</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Atlassian Jira, GitLab&lt;/p&gt;&lt;p&gt;matrix-hookshot is a Matrix bot for connecting to external services like GitHub, GitLab, JIRA, and more. Prior to 7.4.3, when matrix-hookshot is configured with Jira, GitHub, or OpenProject support, a missing check can cause the Hookshot service to crash, resulting in a denial of service. This issue is fixed in version 7.4.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-122261 — Coolify Git source HTTP clients allow redirect and DNS-rebinding SSRF</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122261</link>
+<guid isPermaLink="false">CVE-2026-122261</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Coolify is an open-source and self-hostable tool for managing servers, applications, and databases. Prior to 4.4.0, Coolify validates Git source api_url and html_url values through SafeExternalUrl only when the values are saved, but outbound requests made by Http::GitHub, Http::GitLab, the GitHub App manifest conversion callback, and direct GitHub and GitLab helper calls omit SafeWebhookUrl::httpClientOptions(). A low-privileged authenticated user can configure a self-hosted Git source with a public address that redirects or later resolves to a private, loopback, or link-local target, allowing Coolify to reach internal Docker services or cloud instance metadata because redirects remain enabled and DNS is not pinned. This issue is fixed in version 4.4.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-144678 — Flagsmith through 2.297.1 Authorization Bypass via FeatureExternalResourceViewSet Create</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-144678</link>
+<guid isPermaLink="false">CVE-2026-144678</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Flagsmith through 2.297.1 contains an authorization bypass vulnerability that allows authenticated users to link external resources to features in other projects and organisations by supplying a foreign feature ID. Attackers with CREATE_FEATURE permission on any project can POST to the feature-external-resources endpoint to trigger victim GitHub and GitLab integrations, posting labels, comments, and webhooks using the victim's stored credentials.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-140426 — Zereight gitlab-mcp 2.1.26 before 3.0.0 Project Allowlist Bypass via CI/CD Catalog Tools</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140426</link>
+<guid isPermaLink="false">CVE-2026-140426</guid>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;Zereight gitlab-mcp 2.1.26 before 3.0.0 contains an authorization bypass vulnerability that allows restricted MCP clients to escape project allowlists via the get_ci_catalog_resource and list_ci_catalog_resources tools. Attackers can issue GraphQL queries with the server's GitLab token to enumerate instance-wide CI/CD catalog resources and read other projects' metadata, component specifications and README content.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.4] CVE-2026-137187 — @zereight/mcp-gitlab gitlab_api_request: project allowlist is silently skipped for any GitLab API path that has no parseable project ID</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137187</link>
+<guid isPermaLink="false">CVE-2026-137187</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;@zereight/mcp-gitlab is a Model Context Protocol server for GitLab. From 2.2.5 until 2.3.7, assertProjectAllowlist for gitlab_api_request in tools/gitlab-api-request.ts returns without enforcing the configured allowedProjectIds check when readProjectIdFromApiRelativePath cannot extract a project ID from the requested /api/v4 path. Group, user, instance, and other unrecognized paths bypass the intended project restriction in both initial requests and redirect revalidation; redirect revalidation also returns early for an empty relative path. A caller can reach GitLab API operations allowed by the server's token outside the configured project boundary. This issue is fixed in 2.3.7.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-138944 — media: venus: Fix iova allocation from restrict region</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138944</link>
+<guid isPermaLink="false">CVE-2026-138944</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux, GitLab&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+media: venus: Fix iova allocation from restrict region
+
+The VPU issues DMA through several SMMU streams, and the hardware does
+not give every stream the same addressable range. The non-pixel stream
+cannot address the low 600MB of IOVA space, while the pixel stream can
+address the full range:
+    +-----------------------------------------------------------+
+    | non-pixel stream addressable range (600 MB - 3.5 GB)      |
+    | 0x25800000 - 0xe0000000                                   |
+    +-----------------------------------------------------------+
+    | pixel stream addressable range (0 - 3.5 GB)               |
+    | 0x00000000 - 0xe0000000                                   |
+    +-----------------------------------------------------------+
+
+A single "iommus" property on the video-codec node puts every stream
+in one IOMMU domain sharing one IOVA space, so nothing stops a
+non-pixel buffer from landing below 600MB. Once an allocation lands
+below that boundary the hardware faults, which shows up as unhandled
+SMMU page faults and spontaneous reboots.
+https://gitlab.freedesktop.org/drm/msm/-/work_items/100
+
+Fix this by reserving the 0-600MB range, below the boundary the
+non-pixel stream cannot address, using dma_iova_try_alloc() so the
+IOMMU-DMA core never hands that range out to a real DMA mapping. This
+reserves only IOVA space, it does not allocate any physical memory.
+
+Since sub-nodes for non-pixel, pixel, and secure streams do not exist
+yet and only a single device is available, the restriction is applied
+to both non-pixel and pixel stream IDs.
+
+[bod: took iova_state description from iris and applied to venus in core.h]&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-138943 — media: iris: Fix iova allocation from restrict region</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138943</link>
+<guid isPermaLink="false">CVE-2026-138943</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux, GitLab&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+media: iris: Fix iova allocation from restrict region
+
+The VPU issues DMA through several SMMU streams, and the hardware does
+not give every stream the same addressable range. The non-pixel stream
+cannot address the low 600MB of IOVA space, while the pixel stream can
+address the full range:
+    +-----------------------------------------------------------+
+    | non-pixel stream addressable range (600 MB - 3.5 GB)      |
+    | 0x25800000 - 0xe0000000                                   |
+    +-----------------------------------------------------------+
+    | pixel stream addressable range (0 - 3.5 GB)               |
+    | 0x00000000 - 0xe0000000                                   |
+    +-----------------------------------------------------------+
+
+A single "iommus" property on the video-codec node puts every stream
+in one IOMMU domain sharing one IOVA space, so nothing stops a
+non-pixel buffer from landing below 600MB. Once an allocation lands
+below that boundary the hardware faults, which shows up as unhandled
+SMMU page faults and spontaneous reboots.
+https://gitlab.freedesktop.org/drm/msm/-/work_items/100
+
+Fix this by reserving the 0-600MB range, below the boundary the
+non-pixel stream cannot address, using dma_iova_try_alloc() so the
+IOMMU-DMA core never hands that range out to a real DMA mapping. This
+reserves only IOVA space, it does not allocate any physical memory.
+
+Since sub-nodes for non-pixel, pixel, and secure streams do not exist
+yet and only a single device is available, the restriction is applied
+to both non-pixel and pixel stream IDs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-77679 — epiphany: path traversal in WebExtension XPI extraction (ZIP slip)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77679</link>
+<guid isPermaLink="false">CVE-2026-77679</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;A path traversal (ZIP slip) vulnerability exists in Epiphany when installing WebExtension packages from .xpi files.
+
+In src/webextension/ephy-web-extension-manager.c, the decompress_xpi_thread() function extracts XPI archives (ZIP format) to disk using libarchive. For each archive entry, the output path is built by concatenating the intended extraction directory with the raw pathname from the archive:
+
+    full_path = g_build_filename(path, archive_entry_pathname(entry), NULL);
+    archive_entry_set_pathname(entry, full_path);
+    ret = archive_write_header(ext, entry);
+
+The libarchive extraction options did not include ARCHIVE_EXTRACT_SECURE_NODOTDOT or ARCHIVE_EXTRACT_SECURE_SYMLINKS. As a result, archive entries containing parent-directory traversal sequences (for example "../../../../../.bashrc") are written outside the intended web_extensions extraction directory.
+
+A malicious .xpi file can therefore overwrite arbitrary files writable by the user running Epiphany, such as ~/.bashrc, ~/.config/autostart/*.desktop, or ~/.ssh/authorized_keys. This can lead to persistent code execution on subsequent shell startup or GNOME login.
+
+Exploitation requires the victim to install or open a crafted .xpi file. The reporter notes that opening an XPI can trigger extraction even when the WebExtensions feature is not enabled by default.
+
+Affected versions: Epiphany &amp;gt;= 47.rc.
+Fixed upstream in epiphany 50.6 and 49.9 via merge request !2143, which adds ARCHIVE_EXTRACT_SECURE_NODOTDOT and ARCHIVE_EXTRACT_SECURE_SYMLINKS to archive_write_disk_set_options().
+Upstream report: https://gitlab.gnome.org/GNOME/epiphany/-/issues/2922&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-77682 — epiphany: JavaScript code injection in autofill via unsanitized CSS selector from element id</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77682</link>
+<guid isPermaLink="false">CVE-2026-77682</guid>
+<pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;A code injection vulnerability exists in Epiphany when the user invokes form autofill from the context menu on a page containing a malicious HTML form.
+
+In embed/web-process-extension/resources/js/ephy_autofill.js, getSelector() builds a CSS selector by directly interpolating an element's id attribute:
+
+    path.unshift(`#${el.id}`);
+
+When the user selects an autofill entry, the browser process in embed/ephy-web-view.c previously constructed JavaScript using sprintf with the selector embedded in single quotes:
+
+    EphyAutofill.fill(PAGE_ID, 'SELECTOR', FILL_CHOICE);
+
+Because SELECTOR comes from attacker-controlled page content and is not escaped, a crafted id such as a'); PAYLOAD; var _=(' breaks out of the string literal and executes arbitrary JavaScript when the script is evaluated.
+
+The injected code runs in Epiphany's private autofill script world, which hosts EphyAutofill credential APIs and password manager save/request handlers. The reporter demonstrated a proof of concept that injects credentials into another domain and uses Ephy.permissionsManager to enumerate domains with special permissions. Full exfiltration of all saved passwords was not demonstrated but may be possible given the privileges of this context.
+
+Exploitation requires the victim to visit a malicious page, right-click on a form field, and choose an Autofill context menu item. This is a deliberate user action but does not require installing software or entering credentials manually.
+
+Affected versions: Epiphany &amp;gt;= 47.beta.
+Fixed upstream in epiphany 50.6 and 49.9 via merge request !2147, which replaces sprintf-based script evaluation with a WebKit user message and jsc_value_object_invoke_method() passing the selector as a typed string argument.
+Upstream report: https://gitlab.gnome.org/GNOME/epiphany/-/issues/2921&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-17194 — Use of Weak Hash in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-17194</link>
+<guid isPermaLink="false">CVE-2026-17194</guid>
+<pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab CE/EE affecting all versions from 16.7.0 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user with developer-role permissions to merge code changes into protected branches without triggering approval resets due to the use of a weak hash function in the merge request approval change detection mechanism.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132822 — Allocation of Resources Without Limits or Throttling in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132822</link>
+<guid isPermaLink="false">CVE-2026-132822</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab CE/EE affecting all versions from 11.7 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user with Maintainer-role permissions to cause denial of service due to missing resource limits in the error tracking integration.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2026-16744 — Server-Side Request Forgery in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16744</link>
+<guid isPermaLink="false">CVE-2026-16744</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab EE affecting all versions from 17.4 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that on instances with receptive cluster agents enabled could have allowed an authenticated user with Maintainer-role permissions to make requests to internal network services through the GitLab agent server due to insufficient validation of destination addresses.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-132794 — Incorrect Authorization in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132794</link>
+<guid isPermaLink="false">CVE-2026-132794</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab CE/EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user with a fine-grained personal access token to read work items in projects or groups they have access to but that were not granted to the token due to incorrect authorization checks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-129982 — Incorrect Authorization in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129982</link>
+<guid isPermaLink="false">CVE-2026-129982</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.2 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user with a fine-grained personal access token to read and apply merge request suggestions from projects outside the token's scope due to incorrect authorization checks.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-119452 — Session Fixation in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119452</link>
+<guid isPermaLink="false">CVE-2026-119452</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab CE/EE affecting all versions from 13.7.0 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user with Maintainer-role permissions to obtain another user's authenticated session cookie and gain unauthorized access to that user's account due to improper session storage handling in the dependency proxy authentication flow when a redirect-pending state was triggered.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-131867 — Exposure of Sensitive System Information to an Unauthorized Control Sphere in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131867</link>
+<guid isPermaLink="false">CVE-2026-131867</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab CE/EE affecting all versions from 19.0 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that on instances with incoming email enabled could have allowed an authenticated user with CI job access to obtain sensitive information belonging to another user due to improper scope validation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-135221 — Server-Side Request Forgery in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135221</link>
+<guid isPermaLink="false">CVE-2026-135221</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab EE affecting all versions from 18.10 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an authenticated user to perform server-side request forgery against internal network resources due to insufficient URL validation in MCP server OAuth handling.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-132102 — Inefficient Regular Expression Complexity in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132102</link>
+<guid isPermaLink="false">CVE-2026-132102</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab CE/EE affecting all versions from 14.4 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that under certain conditions could have allowed an unauthenticated user to cause denial of service due to unconstrained backtracking in regular expression evaluation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-81336 — Improper Neutralization of Quoting Syntax in GitLab</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81336</link>
+<guid isPermaLink="false">CVE-2026-81336</guid>
+<pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; GitLab&lt;/p&gt;&lt;p&gt;GitLab has remediated an issue in GitLab CE/EE affecting all versions from 12.8 before 19.4.11, 19.5 before 19.5.9, and 19.6 before 19.6.2 that could have allowed an unauthenticated user to execute quick actions through Service Desk emails due to improper input sanitization.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1641","vu_le":"2026-12-18T23:05:50Z","certfr":["CERTFR-2026-AVI-1641"],"produits_certfr":["kubernetes"],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.","publie":"2026-11-30","produits":["kubernetes"],"date":"2026-11-30"}

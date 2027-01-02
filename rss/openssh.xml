@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/openssh.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant OpenSSH</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:46 +0000</lastBuildDate>
+<item>
+<title>[CVSS 6.8] CVE-2026-162393 — Exécution de commandes via dpkg-www-installer et OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162393</link>
+<guid isPermaLink="false">CVE-2026-162393</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans l'outil dpkg-www-installer du paquet Debian dpkg-www. Le composant transmet la valeur Install-host d'un fichier application/dpkg-www-installer à ssh sans empêcher sa lecture en tant qu'option command-line. L'exploitation nécessite la présence du paquet openssh-client.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet dpkg-www. Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.6] CVE-2026-161229 — Collision de multiplexage ControlPath dans ssh OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161229</link>
+<guid isPermaLink="false">CVE-2026-161229</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Dans certaines configurations ambigües, le client ssh d'OpenSSH peut rencontrer une collision de multiplexage ControlPath en raison de difficultés lors de l'analyse du format de données ProxyJump.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161186 — Usurpation d'hôte dans le client ssh d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161186</link>
+<guid isPermaLink="false">CVE-2026-161186</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le client ssh d'OpenSSH contient une vulnérabilité permettant l'usurpation d'hôte (host impersonation). Le problème est causé par une intégration inadéquate de LDNS, conduisant au spoofing de la relation de confiance VerifyHostKeyDNS.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.2] CVE-2026-161184 — Substitution de ticket Kerberos via Man-in-the-Middle dans OpenSSH sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161184</link>
+<guid isPermaLink="false">CVE-2026-161184</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte le démon sshd d'OpenSSH. Le problème survient en raison de l'absence de krb5_kuserok et de l'utilisation d'un principal incorrect lors de l'initialisation du cache. Cette faiblesse permet de réaliser des attaques par substitution de ticket Kerberos.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161202 — Énumération d'utilisateurs dans OpenSSH sshd via requêtes DNS inversées</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161202</link>
+<guid isPermaLink="false">CVE-2026-161202</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans le composant sshd d'OpenSSH permet d'effectuer une énumération d'utilisateurs. Le défaut est causé par une mauvaise gestion des requêtes DNS inversées pour les domaines se terminant par un point.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-161179 — Utilisation de mémoire après libération dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161179</link>
+<guid isPermaLink="false">CVE-2026-161179</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;OpenSSH est une suite d'outils de communication réseau sécurisée. Dans les versions d'OpenSSH antérieures à 10.7, la commande ssh présente une vulnérabilité d'utilisation de mémoire après libération (use-after-free). Le problème se manifeste lors de l'utilisation de l'option -O proxy combinée avec le multiplexage de session.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161212 — Gestion incorrecte des pénalités lors de l'expiration de LoginGraceTime dans sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161212</link>
+<guid isPermaLink="false">CVE-2026-161212</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans le démon sshd d'OpenSSH. Lors de l'expiration de la directive LoginGraceTime, sshd applique des pénalités inférieures à ce qui est attendu dans certaines situations. Le problème relève d'une mauvaise gestion des limites de ressources (CWE-770).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161240 — Problème de filtrage de noms de fichiers récursifs dans scp OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161240</link>
+<guid isPermaLink="false">CVE-2026-161240</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;La commande scp d'OpenSSH gère incorrectement le filtrage récursif des noms de fichiers au niveau supérieur. Cette vulnérabilité concerne le composant scp.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur ou passer à la version 10.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161206 — Incohérence de nom d'utilisateur dans l'authentification par hôte OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161206</link>
+<guid isPermaLink="false">CVE-2026-161206</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;En cas d'utilisation de l'authentification basée sur l'hôte, sshd présente un défaut de cohérence dans la gestion des noms d'utilisateur et de leur style entre le processus moniteur et le processus enfant non privilégié. Cela concerne le module de contrôle des privilèges de sshd.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161230 — Persistance des permissions de transfert dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161230</link>
+<guid isPermaLink="false">CVE-2026-161230</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;La commande ssh dans OpenSSH avant la version 10.7 permet aux permissions de transfert de persister après un échec de transfert distant dynamique (effectué avec l'option -R). Le composant touché est le client ssh.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.5] CVE-2026-161261 — Mauvaise gestion de l'authentification par hôte dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161261</link>
+<guid isPermaLink="false">CVE-2026-161261</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant ssh-keysign d'OpenSSH peut mal gérer HostbasedAuthentication en raison des effets de variables d'environnement et d'une recherche de nom d'hôte non sécurisée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161200 — Absence de réduction de privilèges après destruction de cache Kerberos dans sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161200</link>
+<guid isPermaLink="false">CVE-2026-161200</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant sshd d'OpenSSH ne réduit pas ses privilèges après l'appel à krb5_cc_destroy. Cet appel survient lors de la destruction d'un cache de tickets Kerberos transférés. La vulnérabilité touche directement la gestion des privilèges du démon sshd.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161213 — Mauvaise gestion de LoginGraceTime dans OpenSSH sshd avec l'option -i</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161213</link>
+<guid isPermaLink="false">CVE-2026-161213</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte le composant sshd d'OpenSSH lorsque l'option -i est utilisée. Le démon gère de manière incorrecte la fonctionnalité LoginGraceTime si le processus n'est pas leader du groupe de processus. Cette faille concerne la restriction d'allocation des ressources (CWE-770).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161238 — Mauvaise gestion de l'expansion ~user dans scp OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161238</link>
+<guid isPermaLink="false">CVE-2026-161238</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;L'utilitaire scp dans OpenSSH avant la version 10.7 gère incorrectement l'expansion ~user ainsi que l'échappement associé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161235 — Contournement de motif CNAME dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161235</link>
+<guid isPermaLink="false">CVE-2026-161235</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le client ssh dans OpenSSH avant la version 10.7 permet l'utilisation d'une casse de nom d'hôte inattendue afin de contourner un motif CNAME qui aurait dû interdire un nom d'hôte.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161187 — Usurpation de connexion dans sshd d'OpenSSH via Kerberos</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161187</link>
+<guid isPermaLink="false">CVE-2026-161187</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le démon sshd d'OpenSSH comporte une faille permettant l'usurpation de connexion lorsque l'option KerberosAuthentication est activée. La vulnérabilité est due à la mauvaise gestion d'un fichier keytab d'hôte manquant ou ne contenant pas le principal du serveur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-161266 — Gestion incorrecte des OID GSSAPI dans OpenSSH sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161266</link>
+<guid isPermaLink="false">CVE-2026-161266</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le service sshd d'OpenSSH ne prend pas en compte les identifiants d'objets (OID) GSSAPI malformés lorsqu'il compare une valeur de décompte au paramètre MaxAuthTries.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.6] CVE-2026-161251 — Absence de vérification de l'état des clés dans ssh-agent d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161251</link>
+<guid isPermaLink="false">CVE-2026-161251</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Dans le composant ssh-agent d'OpenSSH, aucune vérification n'est effectuée avant chaque requête pour déterminer si une clé a expiré ou a été supprimée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161197 — Gestion incorrecte de l'expiration d'autorisation dans OpenSSH sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161197</link>
+<guid isPermaLink="false">CVE-2026-161197</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;La fonction sshauthopt_merge du démon sshd dans OpenSSH gère de manière incorrecte l'expiration des options d'autorisation. Ce défaut survient lorsqu'une option d'autorisation secondaire possède une expiration et que son paramètre valid_before s'applique. La vulnérabilité concerne le composant sshd.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161215 — Mise à jour incorrecte de known_hosts via UpdateHostKeys dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161215</link>
+<guid isPermaLink="false">CVE-2026-161215</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité touche le client ssh d'OpenSSH. La fonctionnalité UpdateHostKeys permet la mise à jour d'entrées known_hosts sous la forme de noms composés (nom,nom). Cette faiblesse concerne la validation d'entrées (CWE-348).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161236 — Insertion de caractères inattendus dans les journaux d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161236</link>
+<guid isPermaLink="false">CVE-2026-161236</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans OpenSSH permet l'insertion de caractères inattendus dans certaines chaînes de caractères. Cela concerne notamment les entrées écrites dans les journaux d'événements (logs), par exemple l'ajout de sauts de ligne.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161204 — Absence de vérification de révocation dans l'authentification par hôte OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161204</link>
+<guid isPermaLink="false">CVE-2026-161204</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Lorsque l'authentification basée sur l'hôte est utilisée, sshd dans OpenSSH ne réalise pas de vérification de révocation associée à known_hosts2 (fichiers d'hôtes alternatifs hérités). Le problème réside dans le mécanisme d'authentification par hôte de sshd.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161244 — Transmission d'un chemin erroné à process_get dans sftp d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161244</link>
+<guid isPermaLink="false">CVE-2026-161244</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité touche le composant sftp d'OpenSSH. La fonction process_get reçoit le chemin d'accès développé par le serveur au lieu du nom de fichier fourni par le client.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161210 — Oracle de validité de nom d'utilisateur dans OpenSSH sshd via PerSourcePenalties</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161210</link>
+<guid isPermaLink="false">CVE-2026-161210</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant sshd d'OpenSSH contient une vulnérabilité liée à l'implémentation de la fonctionnalité PerSourcePenalties. Cette faille crée un oracle permettant de vérifier la validité des noms d'utilisateurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161271 — Absence de limitation de débit des journaux indésirables dans sshd d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161271</link>
+<guid isPermaLink="false">CVE-2026-161271</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le démon sshd d'OpenSSH ne définit pas correctement de limite de débit (rate limit) pour les données de journalisation potentiellement indésirables (« spammy »).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161243 — Omission d'échappement de caractères dans sftp OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161243</link>
+<guid isPermaLink="false">CVE-2026-161243</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;L'implémentation de sftp d'OpenSSH omet l'échappement de certains caractères, tels que { et }, dans les mécanismes de globbing et de complétion par tabulation. Cette vulnérabilité touche le composant sftp.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161199 — Utilisation d'un état de session obsolète dans OpenSSH sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161199</link>
+<guid isPermaLink="false">CVE-2026-161199</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le démon sshd d'OpenSSH peut utiliser un état obsolète pour une session active. Cela est dû au fait que l'état d'un sous-système peut persister même après l'échec de son exécution. Le défaut affecte la gestion des sous-systèmes dans sshd.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161209 — Oracle temporel d'énumération d'utilisateurs dans OpenSSH sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161209</link>
+<guid isPermaLink="false">CVE-2026-161209</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le démon sshd d'OpenSSH présente un canal auxiliaire temporel (timing oracle) permettant de déterminer la validité d'un nom d'utilisateur. Le problème survient lorsque PAM n'est pas utilisé et que la base de données de mots de passe est exclusivement basée sur bcrypt, car la génération de faux sel par xcrypt ne prend pas en compte les hachages bcrypt.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161239 — Altération des enregistrements de contrôle de protocole dans scp</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161239</link>
+<guid isPermaLink="false">CVE-2026-161239</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;L'utilitaire scp dans OpenSSH avant la version 10.7, lorsqu'il est utilisé avec l'option -O, ne parvient parfois pas à maintenir intacts les enregistrements de contrôle du protocole en présence d'un saut de ligne ou d'un message d'erreur long.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.6] CVE-2026-161255 — Condition de concurrence chmod dans ssh-keygen d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161255</link>
+<guid isPermaLink="false">CVE-2026-161255</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité de condition de concurrence (race condition) a été identifiée dans le composant ssh-keygen d'OpenSSH. Ce problème survient lors de l'utilisation des options -R et -H.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161247 — Condition de concurrence lors d'un téléversement récursif dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161247</link>
+<guid isPermaLink="false">CVE-2026-161247</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Lors d'un téléversement récursif avec scp ou sftp, OpenSSH est sujet à une condition de concurrence. Ce dysfonctionnement découle d'une gestion incorrecte des métadonnées de fichier stat due à la non-utilisation de LSETSTAT.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.0] CVE-2026-161193 — Exécution hors temps constant du code d'accord de clé dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161193</link>
+<guid isPermaLink="false">CVE-2026-161193</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;OpenSSH peut exécuter du code d'accord de clé et de signature en temps non constant. Ce comportement est causé par la présence de l'option -ftrapv.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161191 — Contournement des restrictions PubkeyAcceptedAlgorithms dans sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161191</link>
+<guid isPermaLink="false">CVE-2026-161191</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le service sshd dans OpenSSH permet de contourner les restrictions d'algorithmes imposées par PubkeyAcceptedAlgorithms. Le contournement s'effectue au moyen d'une bannière client spécialement conçue.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161234 — Comportement fail-open dans xauth de OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161234</link>
+<guid isPermaLink="false">CVE-2026-161234</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans la fonction xauth de ssh au sein d'OpenSSH. Une gestion incorrecte du paramètre ForwardX11Timeout=0 peut parfois entraîner un comportement de type fail-open.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161217 — Dysfonctionnement lors de la recherche SSHFP dans le client OpenSSH ssh</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161217</link>
+<guid isPermaLink="false">CVE-2026-161217</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant client ssh d'OpenSSH gère de manière incorrecte la recherche d'enregistrements SSHFP. Ce problème survient lorsqu'un type de clé ne dispose pas d'un numéro d'algorithme SSHFP associé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.2] CVE-2026-161257 — Traitement incorrect des chaînes d'application FIDO dans OpenSSH ssh-keygen</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161257</link>
+<guid isPermaLink="false">CVE-2026-161257</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;La commande ssh-keygen dans OpenSSH continue d'utiliser une clé résidente FIDO stockée dans la mémoire d'un authentificateur matériel même si la chaîne d'application contient un caractère de contrôle.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.6] CVE-2026-161256 — Condition de concurrence chmod dans ssh-keygen d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161256</link>
+<guid isPermaLink="false">CVE-2026-161256</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant ssh-keygen d'OpenSSH présente une vulnérabilité de condition de concurrence liée aux opérations chmod. La faille se manifeste en lien avec les options -R et -H.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161195 — Défaut de vérification des comptes verrouillés dans OpenSSH sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161195</link>
+<guid isPermaLink="false">CVE-2026-161195</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le service sshd d'OpenSSH s'appuie sur la constante LOCKED_PASSWD_PREFIX pour déterminer le verrouillage d'un compte uniquement dans le fichier /etc/shadow, sans effectuer cette vérification dans /etc/passwd.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161245 — Manipulation de chemins de répertoires par le serveur dans scp et sftp OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161245</link>
+<guid isPermaLink="false">CVE-2026-161245</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Dans OpenSSH, scp et sftp permettent au serveur de spécifier si un chemin réservé aux répertoires doit être traité comme tel. La vulnérabilité réside dans la gestion de ces chemins par le client.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161218 — Comportement non sécurisé du client ssh lors de l'utilisation de StrictHostKeyChecking=no</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161218</link>
+<guid isPermaLink="false">CVE-2026-161218</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité réside dans le client ssh d'OpenSSH. Le composant s'exécute de façon non sécurisée dans certains scénarios utilisant l'option StrictHostKeyChecking=no, notamment lors d'opérations comme -O proxy. Il s'agit d'un problème d'usurpation d'identité (CWE-290).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.0] CVE-2026-161242 — Débordement de tampon dans le composant sftp d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161242</link>
+<guid isPermaLink="false">CVE-2026-161242</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;La fonction makeargv dans le composant sftp d'OpenSSH présente un débordement de tampon basé sur la pile lors de l'utilisation de la complétion par tabulation. La vulnérabilité réside dans le traitement des arguments lors de l'autocomplétion.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-161248 — Création de fichiers accessibles en écriture globale dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161248</link>
+<guid isPermaLink="false">CVE-2026-161248</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Dans les versions d'OpenSSH antérieures à 10.7, les utilitaires scp et sftp présentent un défaut lors du traitement des permissions de fichiers. Lorsque l'option -p est utilisée, la création de fichiers locaux peut être affectée en cas de réponse spécifique du serveur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161241 — Gestion incorrecte des antislashs dans scp d'OpenSSH sur Cygwin</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161241</link>
+<guid isPermaLink="false">CVE-2026-161241</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le composant scp d'OpenSSH. Lors de son exécution sur la plateforme Cygwin, scp traite de manière inappropriée les caractères antislash (\) contenus dans le nom d'un fichier reçu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.2] CVE-2026-161249 — Perte de contraintes de destination dans ssh-agent d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161249</link>
+<guid isPermaLink="false">CVE-2026-161249</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant ssh-agent d'OpenSSH peut perdre les contraintes de destination lorsqu'un second fournisseur PKCS#11 doté d'une clé identique est chargé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.5] CVE-2026-161260 — Gestion incorrecte de clé d'hôte FIDO dans OpenSSH ssh-keysign</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161260</link>
+<guid isPermaLink="false">CVE-2026-161260</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant ssh-keysign d'OpenSSH traite de manière incorrecte l'utilisation d'une clé d'hôte FIDO.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.0] CVE-2026-161192 — Exécution hors temps constant de smult_curve25519_ref.c dans OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161192</link>
+<guid isPermaLink="false">CVE-2026-161192</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;OpenSSH peut parfois exécuter le code contenu dans smult_curve25519_ref.c de manière non constante dans le temps.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.2] CVE-2026-161246 — Permissions de répertoire faibles dans scp et sftp d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161246</link>
+<guid isPermaLink="false">CVE-2026-161246</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Les utilitaires scp et sftp d'OpenSSH peuvent appliquer des permissions de répertoire faibles lors d'un téléchargement, d'un téléversement ou d'un transfert croisé récursif.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2026-161250 — Contraintes de destination mal conservées dans ssh-agent d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161250</link>
+<guid isPermaLink="false">CVE-2026-161250</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant ssh-agent d'OpenSSH présente un défaut de logique. Il autorise à tort le maintien des contraintes de destination après l'échec d'une requête session-bind@openssh.com.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-161263 — Absence de limitation des réponses PK_OK dans OpenSSH sshd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161263</link>
+<guid isPermaLink="false">CVE-2026-161263</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le démon sshd d'OpenSSH ne restreint pas le nombre de réponses PK_OK réussies autorisées pour une même connexion, notamment au regard de la configuration MaxAuthTries.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161231 — Écrasement de clés dans l'agent OpenSSH via AddKeysToAgent</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161231</link>
+<guid isPermaLink="false">CVE-2026-161231</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;La fonctionnalité AddKeysToAgent de ssh dans OpenSSH avant la version 10.7 peut écraser des données de clés pour une clé contrainte déjà présente dans un agent.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.2] CVE-2026-161253 — Mauvaise gestion des données principales dans OpenSSH ssh-keygen</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161253</link>
+<guid isPermaLink="false">CVE-2026-161253</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;La commande ssh-keygen dans OpenSSH gère incorrectement les données principales dans certaines situations impliquant une virgule, un caractère de contrôle ou un motif inversé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.5] CVE-2026-161258 — Contrôle d'adresse de socket insuffisant dans OpenSSH ssh-keysign</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161258</link>
+<guid isPermaLink="false">CVE-2026-161258</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant ssh-keysign d'OpenSSH ne vérifie pas correctement si l'adresse locale d'un socket fourni par un appelant appartient à une interface locale, ce qui peut permettre l'utilisation d'un socket AF_UNIX.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.8] CVE-2026-161208 — Fuite d'informations sensibles dans les journaux par sshd OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161208</link>
+<guid isPermaLink="false">CVE-2026-161208</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le démon sshd d'OpenSSH peut écrire des réponses interactives au clavier bsdauth dans un fichier journal. Un facteur atténuant est que cela ne se produit qu'au niveau de journalisation DEBUG3.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-161252 — Défaut de vérification de révocation dans ssh-add d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161252</link>
+<guid isPermaLink="false">CVE-2026-161252</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Le composant ssh-add d'OpenSSH omet de prendre en compte la révocation lors du chargement des entrées known_hosts pour les contraintes de destination de l'action « ssh-add -h ».&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.1] CVE-2026-161214 — Non-respect des directives revocation et CheckHostIP dans le client ssh d'OpenSSH</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161214</link>
+<guid isPermaLink="false">CVE-2026-161214</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le client ssh d'OpenSSH. Le programme ne respecte pas correctement certaines directives de révocation ainsi que la directive CheckHostIP configurées dans ssh_config. Ce défaut est associé à l'utilisation de clés ou ressources révoquées (CWE-324).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour OpenSSH vers la version 10.7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-159627 — Contournement de restriction permitlisten dans Dropbear</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159627</link>
+<guid isPermaLink="false">CVE-2026-159627</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Une faille d'autorisation incorrecte a été identifiée dans la fonction svr_remotestreamlocalreq() de Dropbear. Elle permet à des utilisateurs authentifiés de contourner les restrictions permitlisten du fichier authorized_keys sur les requêtes streamlocal-forward@openssh.com. Le composant affecté gère le relais de flux vers des sockets.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-159628 — Contournement de restriction permitopen dans Dropbear</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159628</link>
+<guid isPermaLink="false">CVE-2026-159628</guid>
+<pubDate>Fri, 25 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Dropbear présente une vulnérabilité de contrôle d'accès dans sa fonction newstreamlocal(). La restriction permitopen configurée dans authorized_keys n'est jamais appliquée aux canaux direct-streamlocal@openssh.com. Cela permet à des utilisateurs restreints de communiquer avec des sockets locaux non autorisés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Dropbear vers la version 2026.95 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-156311 — Déni de service par sous-flux d'entiers dans ProFTPD mod_sftp</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156311</link>
+<guid isPermaLink="false">CVE-2026-156311</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;ProFTPD contient un sous-flux d'entiers dans l'analyseur de certificats OpenSSH du module mod_sftp, permettant à des attaquants distants non authentifiés de faire planter les processus de session SFTP. L'attaque consiste à envoyer une requête d'authentification SSH contenant un blob de certificat forgé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour ProFTPD vers la version 1.3.10rc7 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-47811 — salt-ssh ProxyCommand filter bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-47811</link>
+<guid isPermaLink="false">CVE-2026-47811</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;The salt-ssh option filter that blocks ProxyCommand used a case-sensitive check, but OpenSSH treats option names case-insensitively. An eauth user with permission to use client: ssh can bypass the filter and run arbitrary commands on the Salt master during an SSH invocation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-110480 — Apache Camel: Camel-SSH Host Key Verification Bypass via Substring Matching of known_hosts Entries</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-110480</link>
+<guid isPermaLink="false">CVE-2026-110480</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; OpenSSH&lt;/p&gt;&lt;p&gt;Incorrect Comparison and Authentication Bypass by Spoofing vulnerability in Apache Camel SSH component.
+
+
+
+This issue affects Apache Camel: from 2.20.0 before 4.18.6, from 4.19.0 before 4.22.3, from 4.23.0 before 4.24.0.
+
+
+
+In Apache Camel's camel-ssh component, the ResourceBasedSSHKeyVerifier used when a knownHostsResource is configured selected the server's trusted key by matching the connecting host against known_hosts entries with substring comparison and first-match-wins, instead of OpenSSH host-pattern semantics applied to the configured connection host. As a result the public key listed for a different but textually overlapping entry could be accepted when validating the server the client connects to, so host-key verification could confirm the wrong server's identity even with strict checking (failOnUnknownHost=true) enabled. This is fixed in 4.18.6, 4.22.3 and 4.24.0, which match the configured host with OpenSSH-compatible patterns (globbing, negation, hashed and revoked entries, all lines considered) and fail closed on an unreadable resource or entry.
+
+
+
+Upgrade to Apache Camel 4.24.0, which fixes the issue. Users on the 4.22.x LTS release stream should upgrade to 4.22.3. Users on the 4.18.x LTS release stream should upgrade to 4.18.6.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Microsoft 365 (Office, Outlook, Teams, Copilot…)</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/microsoft-365.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Microsoft 365 (Office, Outlook, Teams, Copilot…)</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:46 +0000</lastBuildDate>
+<item>
+<title>[CVSS 9.3] CVE-2026-162078 — Traversée de répertoires et exécution de code dans UVdesk core-framework</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-162078</link>
+<guid isPermaLink="false">CVE-2026-162078</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoires a été identifiée dans la fonction TicketService::saveThreadEmailAttachments() de UVdesk core-framework. La faille réside dans l'absence d'assainissement des noms de pièces jointes Microsoft 365. Cela permet l'écriture de fichiers arbitraires sur le serveur cible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-124115 — Divulgation d'informations à distance dans Microsoft 365 Copilot</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124115</link>
+<guid isPermaLink="false">CVE-2026-124115</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une faille de neutralisation incorrecte d'éléments spéciaux a été identifiée dans Microsoft 365 Copilot. Cette faiblesse permet de contourner les restrictions prévues lors du traitement des données. Elle expose le service à des fuites de données non autorisées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-124132 — Injection de commande et divulgation d'informations dans M365 Copilot</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124132</link>
+<guid isPermaLink="false">CVE-2026-124132</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Microsoft 365 Copilot présente une vulnérabilité de neutralisation incorrecte d'éléments spéciaux utilisés dans une commande (injection de commande). Ce défaut de traitement fragilise l'exécution des instructions internes. La faille peut être exploitée à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-125457 — Divulgation d'informations sensibles dans Microsoft 365 Copilot</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125457</link>
+<guid isPermaLink="false">CVE-2026-125457</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'exposition d'informations sensibles a été découverte dans Microsoft 365 Copilot. La faille permet d'exposer des données confidentielles à un tiers non autorisé à travers le réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-149520 — Stockage en clair d'informations sensibles en mémoire dans Sharegate Migrate</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149520</link>
+<guid isPermaLink="false">CVE-2026-149520</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…), Microsoft SharePoint&lt;/p&gt;&lt;p&gt;Le stockage en clair d'informations sensibles en mémoire dans le composant de gestion des informations d'identification de Sharegate Migrate 26.7.1 permet l'extraction de données sensibles. Les informations ne sont jamais nettoyées de la mémoire après utilisation.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-139933 — Usurpation d'identité dans Microsoft Teams SDK</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139933</link>
+<guid isPermaLink="false">CVE-2026-139933</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de vérification incorrecte de signature cryptographique a été identifiée dans le SDK Microsoft Teams. La faille se situe dans le traitement des signatures lors des communications réseau. Elle permet à un attaquant non authentifié de mener une attaque par usurpation d'identité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur et installer la version 2.2.2 du SDK Microsoft Teams ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-123459 — Falsification de requête côté serveur (SSRF) dans DCS pour Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-123459</link>
+<guid isPermaLink="false">CVE-2026-123459</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Le composant DCS pour Windows traite de manière incorrecte les références de ressources externes lors de l'extraction de métadonnées de certains documents Microsoft Word. Un attaquant distant peut ainsi amener l'application à initier des requêtes HTTP ou SMB sortantes lors du traitement des fichiers.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-122783 — Microsoft Teams for Android Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122783</link>
+<guid isPermaLink="false">CVE-2026-122783</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Incorrect authorization in Microsoft Teams for Android allows an authorized attacker to elevate privileges over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-132567 — GitHub Copilot Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132567</link>
+<guid isPermaLink="false">CVE-2026-132567</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-131669 — M365 Copilot Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131669</link>
+<guid isPermaLink="false">CVE-2026-131669</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-139920 — Microsoft Teams SDK Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-139920</link>
+<guid isPermaLink="false">CVE-2026-139920</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Server-side request forgery (ssrf) in Microsoft Teams SDK allows an authorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130130 — Exécution de code à distance dans Microsoft Office Access</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130130</link>
+<guid isPermaLink="false">CVE-2026-130130</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de mémoire dans la pile (stack-based buffer overflow) a été identifiée dans Microsoft Office Access. La faille réside dans le composant Access lors du traitement de données malveillantes. Son exploitation permet à un attaquant d'exécuter du code arbitraire à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Microsoft CVE-2026-130130 et appliquer les correctifs de sécurité fournis par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-128158 — Microsoft Office Excel Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128158</link>
+<guid isPermaLink="false">CVE-2026-128158</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141649 — Exécution de code à distance dans Microsoft Office Word</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141649</link>
+<guid isPermaLink="false">CVE-2026-141649</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de mémoire dans le tas (heap-based buffer overflow) affecte Microsoft Office Word. Elle est liée au traitement de fichiers malveillants par l'application Word. Son exploitation permet d'exécuter du code arbitraire à distance sur la machine de la victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin de sécurité Microsoft CVE-2026-141649 et appliquer la mise à jour émise pour le produit concerné.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-141669 — Windows Imaging Component Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141669</link>
+<guid isPermaLink="false">CVE-2026-141669</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Numeric truncation error in Windows Imaging Component allows an authorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130239 — Exécution de code à distance dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130239</link>
+<guid isPermaLink="false">CVE-2026-130239</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de réutilisation de mémoire après libération (use after free) a été identifiée dans Microsoft Office Excel. Un attaquant non autorisé peut en profiter pour exécuter du code à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour fournie par l'éditeur en se référant au bulletin de sécurité Microsoft pour la vulnérabilité CVE-2026-130239.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-105019 — Microsoft Windows Codecs Library Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105019</link>
+<guid isPermaLink="false">CVE-2026-105019</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Untrusted pointer dereference in Microsoft Windows Codecs Library allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-130276 — Microsoft Office Excel Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130276</link>
+<guid isPermaLink="false">CVE-2026-130276</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-122637 — Microsoft Office Excel Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122637</link>
+<guid isPermaLink="false">CVE-2026-122637</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-130102 — Microsoft Office Excel Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130102</link>
+<guid isPermaLink="false">CVE-2026-130102</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-135339 — Microsoft Office Word Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135339</link>
+<guid isPermaLink="false">CVE-2026-135339</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130256 — Débordement de mémoire tampon dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130256</link>
+<guid isPermaLink="false">CVE-2026-130256</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de mémoire tampon sur le tas (heap-based buffer overflow) a été détectée dans Microsoft Office Excel. Elle permet à un attaquant non autorisé d'exécuter du code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer la mise à jour de sécurité référencée par l'éditeur pour la vulnérabilité CVE-2026-130256.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-129208 — Microsoft Office Excel Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129208</link>
+<guid isPermaLink="false">CVE-2026-129208</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-130210 — Microsoft Office Excel Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130210</link>
+<guid isPermaLink="false">CVE-2026-130210</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-122945 — Exécution de code à distance dans Microsoft Office Word</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122945</link>
+<guid isPermaLink="false">CVE-2026-122945</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de libération double (double free) a été identifiée dans Microsoft Office Word. Elle permet à un attaquant non autorisé d'exécuter du code arbitraire à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter et appliquer les correctifs fournis dans le bulletin de sécurité Microsoft pour la CVE-2026-122945.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-130264 — Microsoft Office Excel Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130264</link>
+<guid isPermaLink="false">CVE-2026-130264</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-126513 — Microsoft Office Excel Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126513</link>
+<guid isPermaLink="false">CVE-2026-126513</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130249 — Exécution de code à distance dans Microsoft Office Excel (UAF)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130249</link>
+<guid isPermaLink="false">CVE-2026-130249</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'utilisation de mémoire après libération (CWE-416) est présente dans Microsoft Office Excel. Un attaquant non autorisé peut l'exploiter à distance via le réseau afin d'exécuter du code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Microsoft (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130249) pour appliquer la mise à jour adéquate.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-141574 — Microsoft Office Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141574</link>
+<guid isPermaLink="false">CVE-2026-141574</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Use after free in Microsoft Office allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130260 — Exécution de code à distance dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130260</link>
+<guid isPermaLink="false">CVE-2026-130260</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement de tampon basé sur le tas (CWE-122) touche Microsoft Office Excel. Elle permet à un attaquant distant d'exécuter du code arbitraire sur le système vulnérable.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer la mise à jour de sécurité appropriée selon le bulletin de l'éditeur (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130260).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-130104 — Microsoft Office OneNote Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130104</link>
+<guid isPermaLink="false">CVE-2026-130104</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Use after free in Microsoft Office OneNote allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130271 — Débordement de tampon basé sur le tas dans Microsoft Office Word</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130271</link>
+<guid isPermaLink="false">CVE-2026-130271</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type débordement de tampon basé sur le tas a été détectée dans Microsoft Office Word. Elle permet à un attaquant à distance d'exécuter du code arbitraire via le réseau. Le composant affecté est Microsoft Office Word sur plusieurs éditions et plateformes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité disponibles sur la page de l'éditeur https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130271.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-130209 — Microsoft Office Excel Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130209</link>
+<guid isPermaLink="false">CVE-2026-130209</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130229 — Utilisation de mémoire après libération dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130229</link>
+<guid isPermaLink="false">CVE-2026-130229</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type « Use-after-free » a été découverte dans Microsoft Office Excel. Cette faille permet à un attaquant d'exécuter du code à distance sur le système vulnérable via le réseau. La faille touche le composant Microsoft Office Excel sur diverses éditions.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Télécharger et installer les correctifs publiés par l'éditeur via l'adresse https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130229.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130250 — Exécution de code à distance dans Microsoft Office</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130250</link>
+<guid isPermaLink="false">CVE-2026-130250</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de mémoire tampon basé sur le tas (Heap-based buffer overflow) affecte Microsoft Office. Un attaquant non autorisé peut l'exploiter à travers le réseau pour exécuter du code arbitraire. Le bulletin mentionne également des risques de déni de service, d'élévation de privilèges et d'atteinte à la confidentialité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité selon les indications de l'éditeur sur https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130250.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141582 — Exécution de code à distance dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141582</link>
+<guid isPermaLink="false">CVE-2026-141582</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une faille de débordement de mémoire tampon basé sur le tas a été identifiée dans Microsoft Office Excel. Elle permet à un attaquant non authentifié d'exécuter du code à distance via le réseau. Elle peut également entraîner un déni de service, une élévation de privilèges ou un contournement de sécurité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs de sécurité fournis par Microsoft (se référer à https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141582).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-129210 — Exécution de code à distance via lecture hors limites dans Microsoft Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129210</link>
+<guid isPermaLink="false">CVE-2026-129210</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites (Out-of-bounds read) réside dans Microsoft Office Excel. Un attaquant non autorisé peut l'exploiter à distance sur le réseau afin d'exécuter du code arbitraire. Des impacts sur la confidentialité, l'intégrité et la disponibilité sont également rapportés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin de sécurité https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-129210 et installer les correctifs requis.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130128 — Exécution de code à distance dans Microsoft Office Access</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130128</link>
+<guid isPermaLink="false">CVE-2026-130128</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement de tampon sur la pile (stack-based buffer overflow) a été identifiée dans Microsoft Office Access. Elle fait partie de multiples vulnérabilités découvertes au sein de la suite Microsoft Office.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130128) pour obtenir et appliquer les correctifs de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130314 — Exécution de code à distance dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130314</link>
+<guid isPermaLink="false">CVE-2026-130314</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'utilisation d'une ressource non initialisée (use of uninitialized resource) affecte Microsoft Office Excel. Cette faille s'inscrit dans un ensemble de vulnérabilités touchant les produits Microsoft Office.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin de sécurité Microsoft (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130314) pour appliquer la mise à jour adéquate.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141661 — Exécution de code à distance dans Microsoft Office Visio</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141661</link>
+<guid isPermaLink="false">CVE-2026-141661</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'écriture hors limites (out-of-bounds write) a été décelée dans Microsoft Office Visio. Elle figure parmi les vulnérabilités identifiées dans les logiciels Microsoft Office.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Microsoft (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141661) et installer le patch d'éditeur recommandé.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-135341 — Microsoft Office Word Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135341</link>
+<guid isPermaLink="false">CVE-2026-135341</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130142 — Exécution de code à distance dans Microsoft Office Word</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130142</link>
+<guid isPermaLink="false">CVE-2026-130142</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement de tampon dans le tas (heap-based buffer overflow) affecte Microsoft Office Word. Elle permet à un attaquant d'exécuter du code à distance sur les systèmes ciblés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Microsoft (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130142) et appliquer les mises à jour publiées par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130265 — Exécution de code à distance dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130265</link>
+<guid isPermaLink="false">CVE-2026-130265</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Un débordement de mémoire tampon basé sur la pile (stack-based buffer overflow) affecte Microsoft Office Excel. Cette vulnérabilité permet d'exécuter du code à distance lors du traitement de fichiers malveillants par l'application. Elle touche plusieurs versions de Microsoft Office et Microsoft 365.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité MSRC de l'éditeur Microsoft pour télécharger et installer le correctif correspondant à la version du produit utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-130224 — Microsoft Office Excel Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130224</link>
+<guid isPermaLink="false">CVE-2026-130224</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141667 — Exécution de code à distance dans Windows Imaging Component</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141667</link>
+<guid isPermaLink="false">CVE-2026-141667</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Android, Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de mémoire tampon sur le tas (heap-based buffer overflow) est présente dans Windows Imaging Component. Elle a été identifiée dans le cadre des suites Microsoft Office et Microsoft 365 Copilot.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Microsoft pour appliquer les mises à jour adaptées à votre système.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-130136 — Microsoft Office Word Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130136</link>
+<guid isPermaLink="false">CVE-2026-130136</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-130218 — Microsoft Office Visio Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130218</link>
+<guid isPermaLink="false">CVE-2026-130218</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-130247 — Microsoft Office Excel Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130247</link>
+<guid isPermaLink="false">CVE-2026-130247</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-130098 — Libération de mémoire après utilisation dans Microsoft Office Visio</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130098</link>
+<guid isPermaLink="false">CVE-2026-130098</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type libération de mémoire après utilisation (use-after-free) a été découverte dans Microsoft Office Visio. Elle permet à un attaquant non autorisé d'exécuter du code à distance sur le réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130117 — Exécution de code à distance dans Microsoft Office Word</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130117</link>
+<guid isPermaLink="false">CVE-2026-130117</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type lecture hors limites (Out-of-bounds read) a été identifiée dans Microsoft Office Word. Elle fait partie d'un ensemble de multiples vulnérabilités découvertes dans les produits Microsoft Office. Son exploitation peut permettre à un attaquant de compromettre le système à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention et l'installation des correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141671 — Exécution de code à distance dans Windows Text Shaping</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141671</link>
+<guid isPermaLink="false">CVE-2026-141671</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement d'entier (Integer overflow ou wraparound) a été identifiée dans le composant Windows Text Shaping lors de son utilisation avec Microsoft Office. Elle fait partie de plusieurs vulnérabilités découvertes dans les produits de la gamme Office.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour obtenir les correctifs nécessaires.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-130185 — Microsoft Office Excel Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130185</link>
+<guid isPermaLink="false">CVE-2026-130185</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Release of invalid pointer or reference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130288 — Exécution de code à distance dans Microsoft Office</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130288</link>
+<guid isPermaLink="false">CVE-2026-130288</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement de tampon basé sur le tas (heap-based buffer overflow) a été identifiée dans Microsoft Office. Elle permet à un attaquant d'exécuter du code arbitraire à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur et appliquer les mises à jour fournies par Microsoft pour les composants Office concernés.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130113 — Exécution de code à distance dans Microsoft Office Word</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130113</link>
+<guid isPermaLink="false">CVE-2026-130113</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement de tampon basé sur le tas (heap-based buffer overflow) affecte Microsoft Office Word. Elle permet à un attaquant non autorisé d'exécuter du code arbitraire via le réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Microsoft pour obtenir et installer les correctifs appropriés pour Microsoft Word / Office.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-130188 — Microsoft Office Excel Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130188</link>
+<guid isPermaLink="false">CVE-2026-130188</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-129207 — Exécution de code à distance dans Microsoft Office Word</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129207</link>
+<guid isPermaLink="false">CVE-2026-129207</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Un dépassement de tampon basé sur la pile (stack-based buffer overflow) réside dans Microsoft Office Word. La faille permet à un attaquant non authentifié d'exécuter du code arbitraire à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Microsoft pour installer la mise à jour correspondant au produit affecté.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-122599 — Exécution de code à distance dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122599</link>
+<guid isPermaLink="false">CVE-2026-122599</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une vulnérabilité de réutilisation de mémoire après libération (use-after-free) a été découverte dans Microsoft Office Excel. Elle permet à un attaquant à distance d'exécuter du code sur le système cible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs de sécurité fournis par l'éditeur Microsoft pour la version utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-130204 — Exécution de code à distance dans Microsoft Office Excel</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130204</link>
+<guid isPermaLink="false">CVE-2026-130204</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Une faille liée à un déréférencement de pointeur nul (null pointer dereference) est présente dans Microsoft Office Excel. Elle permet à un attaquant non authentifié d'exécuter du code arbitraire à distance.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les logiciels Microsoft Office en suivant les consignes du bulletin de sécurité de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-141672 — Exécution de code à distance dans Microsoft Office</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141672</link>
+<guid isPermaLink="false">CVE-2026-141672</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Un dépassement de tampon basé sur le tas (heap-based buffer overflow) affecte Microsoft Office. La vulnérabilité permet à un attaquant distant non autorisé d'exécuter du code sur la machine de la victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité disponibles via l'avis de l'éditeur Microsoft.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-130111 — Microsoft Office Word Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-130111</link>
+<guid isPermaLink="false">CVE-2026-130111</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Microsoft 365 (Office, Outlook, Teams, Copilot…)&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

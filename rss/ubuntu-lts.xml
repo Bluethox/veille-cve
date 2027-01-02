@@ -1,0 +1,1452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Ubuntu LTS</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/ubuntu-lts.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Ubuntu LTS</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:46 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.8] CVE-2022-49385 — Utilisation après libération dans le noyau Linux lors d'un échec de driver_attach</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-49385</link>
+<guid isPermaLink="false">CVE-2022-49385</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation après libération (UAF) a été découverte dans le composant driver base du noyau Linux. Elle survient lorsque driver_attach échoue, entraînant la libération de driver_private alors qu'il a déjà été ajouté au bus. Cette faille peut être exploitée localement pour provoquer un déni de service ou une exécution de code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par l'éditeur ou mettre à jour le noyau Linux en se référant aux bulletins de sécurité (ex. USN-9779-1, USN-9778-1, etc.).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2022-49555 — Déni de service ou exécution de code dans le noyau Linux (pilote hci_qca)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-49555</link>
+<guid isPermaLink="false">CVE-2022-49555</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;Le pilote hci_qca du noyau Linux ne fait pas appel à del_timer_sync() avant la libération d'une structure, ce qui peut corrompre la liste des temporisateurs. Cette vulnérabilité peut être déclenchée lors de la libération d'un minuteur alors qu'il est encore actif.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour du noyau Linux fournies par les bulletins de sécurité Ubuntu (USN-9705-1, USN-9765-1, USN-9773-1, USN-9775-1, USN-9776-1, USN-9778-1, USN-9779-1, USN-9781-1) ou appliquer les correctifs amont du noyau.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2025-37949 — Déni de service par déréférencement de pointeur NULL dans le noyau Linux (xenbus)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-37949</link>
+<guid isPermaLink="false">CVE-2025-37949</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été identifiée dans le composant xenbus du noyau Linux. Elle est due à la libération prématurée d'une requête (kfree) via xs_wait_for_reply() avant que xenbus_thread n'ait terminé son traitement, provoquant un déréférencement de pointeur NULL lors de la reprise du thread. La correction consiste à utiliser des compteurs de références (kref) pour suivre la durée de vie de la requête.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par la distribution ou mettre à jour le noyau Linux vers les versions corrigées (se référer aux avis USN-9779-1, USN-9778-1, USN-9781-1, USN-9776-1, USN-9775-1, USN-9765-1, USN-9773-1, USN-9705-1).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2023-53285 — Absence de vérification de limites dans le système de fichiers ext4 du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-53285</link>
+<guid isPermaLink="false">CVE-2023-53285</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans le système de fichiers ext4 du noyau Linux, au niveau de la fonction get_max_inline_xattr_value_size(). En cas de corruption de la table des inodes (par exemple, si un périphérique de blocs est modifié pendant son montage), le code peut lire au-delà de la mémoire allouée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux vers les versions corrigées fournies par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2023-53331 — Dépassement de tampon dans pstore/ram du noyau Linux</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2023-53331</link>
+<guid isPermaLink="false">CVE-2023-53331</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type dépassement de tampon a été identifiée dans pstore/ram du noyau Linux lors de l'initialisation. Une absence de vérification de la position de départ (start) des tampons vides (przs) peut conduire à des accès hors limites et provoquer des paniques du noyau lors d'écritures ultérieures.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le noyau Linux avec les correctifs de l'éditeur ou les versions stables listées dans les bulletins (ex. Ubuntu USN).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.2] CVE-2021-3802 — Déni de service par panique du noyau dans udisks2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-3802</link>
+<guid isPermaLink="false">CVE-2021-3802</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Red Hat Enterprise Linux&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été découverte dans le composant udisks2. Elle découle d'un traitement incorrect des entrées lors de l'insertion de certains supports de stockage. L'utilisation d'une image ou d'un périphérique USB spécialement forgé provoque une panique du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour udisks vers la version 2.9.4 ou ultérieure, ou appliquer les correctifs fournis par la distribution Linux (notices Ubuntu USN et Bugzilla Red Hat).&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143425 — hwmon: (aquacomputer_d5next) Check maxcollection when probing AQUAERO devices</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143425</link>
+<guid isPermaLink="false">CVE-2026-143425</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+hwmon: (aquacomputer_d5next) Check maxcollection when probing AQUAERO devices
+
+When a USB HID device matching USB_PRODUCT_ID_AQUAERO presents a
+malformed report descriptor, an out-of-bounds array access occurs in
+aqc_probe() due to an unchecked index into the parsed collections array.
+During device initialization, the driver distinguishes between the
+multiple logical interfaces exposed by the Aquaero device by evaluating
+the type of the second element in the collection array. The driver
+unconditionally accesses hdev-&amp;gt;collection[1] without verifying that
+hdev-&amp;gt;maxcollection is greater than 1. Because the collection array is
+dynamically allocated by the HID core based on the number of collections
+found in the report descriptor, a crafted device exposing fewer than two
+collections causes an immediate heap out-of-bounds read or NULL pointer
+dereference. This leads to a kernel panic during the device probe phase.
+
+Add the missing check to fix the problem.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143416 — exfat: make valid_size and zeroed_size atomic</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143416</link>
+<guid isPermaLink="false">CVE-2026-143416</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+exfat: make valid_size and zeroed_size atomic
+
+ei-&amp;gt;valid_size and ei-&amp;gt;zeroed_size are 64-bit fields read from bio
+completion context (exfat_iomap_read_end_io()) and from -&amp;gt;iomap_begin
+without i_rwsem, while writers update them under i_rwsem.  On 32-bit
+these loads can tear, and the "if (x &amp;lt; new) x = new" read-modify-write
+can lose an update or regress the value when two writers race.
+
+Convert both to atomic64_t and funnel updates through a cmpxchg-based
+monotonic advance helper so the value only moves forward; plain reads use
+exfat_get_*(), and the few shrink/init paths (truncate, inode fill,
+create) use exfat_set_*().  This is a prerequisite for taking
+exfat_page_mkwrite() out from under i_rwsem.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143402 — erofs: hold real inodes for shared files</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143402</link>
+<guid isPermaLink="false">CVE-2026-143402</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+erofs: hold real inodes for shared files
+
+EROFS page cache sharing uses shared inodes. However, a mmaped VMA
+keeps the shared file even after the corresponding fd is closed, while
+currently the real inode is never held by any reference associated
+with the shared file.
+
+As a result, the real inode could be evicted and removed from the
+shared inode's list while the page fault can still invoke on the
+shared inode's address space, which causes no candidate is
+successfully acquired by erofs_real_inode().
+
+Fix this by simply keeping the original inode in the shared backing
+file's private data.
+
+Also replace confusing "realfile"/"rf" names with "sf" (sharedfile)
+to unify the terms as well as nullify realinode in erofs_real_inode()
+to avoid returning an uninitialized pointer.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143407 — crypto: qat - fix use of destroyed vf2pf_lock on VF restart</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143407</link>
+<guid isPermaLink="false">CVE-2026-143407</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+crypto: qat - fix use of destroyed vf2pf_lock on VF restart
+
+adf_dev_stop_async() sends the RESTARTING_COMPLETE message after
+adf_dev_down() has returned, but adf_dev_down() already destroyed the
+lock that message takes.
+
+Both run in sequence in the same worker, so every PF restart locks a
+destroyed mutex. With CONFIG_DEBUG_MUTEXES on a dh895xcc with 32 host-bound
+VFs this trips on the first PF reset:
+
+  DEBUG_LOCKS_WARN_ON(lock-&amp;gt;magic != lock)
+  WARNING: kernel/locking/mutex.c:159 at mutex_lock+0x171/0x1c0
+  Workqueue: adf_vf_stop_wq adf_dev_stop_async [intel_qat]
+  Call Trace:
+   adf_gen2_pfvf_send+0x210/0x530 [intel_qat]
+   adf_vf2pf_notify_restart_complete+0x55/0x80 [intel_qat]
+   adf_dev_stop_async+0xdb/0x140 [intel_qat]
+
+The notification cannot move before adf_dev_down(): the PF waits for it
+before its own reset and the VF must tear down its rings first.
+
+vf2pf_lock protects the VF2PF CSR and is unrelated to the PF2VF bottom half
+it is initialised alongside. Tie its lifetime to the accel device, next to
+state_lock in adf_devmgr_add_dev()/adf_devmgr_rm_dev(), so it stays valid
+for messages sent outside the device up/down cycle. It is only touched for
+VFs, which set is_vf before adf_devmgr_add_dev() and keep it set until
+adf_devmgr_rm_dev().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143413 — crypto: zynqmp-sha - fix NULL pointer dereference in init_tfm</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143413</link>
+<guid isPermaLink="false">CVE-2026-143413</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+crypto: zynqmp-sha - fix NULL pointer dereference in init_tfm
+
+zynqmp_sha_init_tfm() checks crypto_shash_statesize(tfm_ctx-&amp;gt;fbk_tfm)
+before assigning the fallback transform to it, which dereferences a NULL
+pointer since the transform context is zero-initialized. Use the local
+fallback_tfm pointer for the size check instead.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143412 — mailbox: bcm74110: Cap rx_svc_init_list growth to prevent PMC-induced OOM</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143412</link>
+<guid isPermaLink="false">CVE-2026-143412</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mailbox: bcm74110: Cap rx_svc_init_list growth to prevent PMC-induced OOM
+
+bcm74110_rx_push_init_msg() allocates a GFP_ATOMIC struct for every
+BCM_MSG_SVC_INIT word received from the PMC co-processor and appends it
+to rx_svc_init_list with no cap on list length.  The only consumers of
+this list (bcm74110_rx_pop_init_msg_block / bcm74110_rx_flush_msg) are
+called only during probe and at shutdown respectively; after probe
+completes, PMC firmware can continuously inject BCM_MSG_SVC_INIT words,
+exhausting GFP_ATOMIC reserves and causing a whole-device denial of
+service.
+
+Add BCM74110_INIT_MSG_MAX (16 entries) as the maximum list depth.
+bcm74110_rx_push_init_msg() now checks the count under the existing
+rx_svc_list_lock before allocating; if the cap is reached the message is
+dropped and a rate-limited warning is emitted.  The new rx_svc_init_count
+field is decremented by bcm74110_rx_pop_init_msg() on successful dequeue
+and reset to zero by bcm74110_rx_flush_msg() on shutdown.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143411 — platform/x86/amd/pmf: Validate the APTS state index</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143411</link>
+<guid isPermaLink="false">CVE-2026-143411</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+platform/x86/amd/pmf: Validate the APTS state index
+
+The static slider APTS state index is supplied by the BIOS as an 8-bit
+value, but apts_config_store contains only APTS_MAX_STATES entries. An
+invalid firmware value can therefore cause amd_pmf_update_slider_v2() to
+read beyond the end of the array.
+
+Validate the selected index before applying the slider values and return
+an error when it is out of range.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143403 — ntfs: fail the mount when $MFT's data size exceeds its allocation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143403</link>
+<guid isPermaLink="false">CVE-2026-143403</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ntfs: fail the mount when $MFT's data size exceeds its allocation
+
+ntfs_read_inode_mount() takes $MFT's i_size from data_size without
+checking it against allocated_size, unlike the resident case in
+ntfs_read_locked_inode().  mft records between the two are not on disk.
+
+On a crafted volume with 512-byte clusters whose $MFT is cut to 4
+clusters while data_size still says 27 records, reading the folio
+holding records 0-3 finds the end of the runlist at vcn 4.  An unpatched
+kernel hangs there on the folio lock, as in "ntfs: fail the mount when
+$MFT needs its own extent records".  With the previous patch vcn 4-7 are
+past the allocation and so read as a hole: records 2 and 3 come back as
+zeros and the mount carries on until check_mft_mirror() finds the zeroed
+record 2.
+
+Refuse such a $MFT before anything is read through it.  The mount now
+fails with:
+
+  ntfs: (device vda): ntfs_read_inode_mount(): $MFT data size 27648
+    exceeds its allocated size 2048. $MFT is corrupt. Run chkdsk.
+
+fs/ntfs3 rejects any non-resident attribute whose data_size exceeds its
+allocated size.  This patch checks only $MFT; the next one covers the
+other non-resident attributes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143421 — perf powerpc-vpadtl: Fix off-by-one in auxtrace_info minimum size check</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143421</link>
+<guid isPermaLink="false">CVE-2026-143421</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+perf powerpc-vpadtl: Fix off-by-one in auxtrace_info minimum size check
+
+min_sz is set to sizeof(u64) * POWERPC_VPADTL_TYPE, but the code reads
+auxtrace_info-&amp;gt;priv[POWERPC_VPADTL_TYPE], which needs at least
+POWERPC_VPADTL_TYPE + 1 elements.  POWERPC_VPADTL_TYPE is the first
+enumerator of the priv index enum (0), so min_sz evaluates to 0 and the
+check validates only the perf_record_auxtrace_info header itself.  A
+PERF_RECORD_AUXTRACE_INFO event carrying a zero-length priv array then
+passes the size check, and the subsequent priv[POWERPC_VPADTL_TYPE]
+read runs one u64 past the validated region.
+
+This is the same off-by-one fixed for Intel PT by commit c4362d5e1a5e
+("perf intel-pt: Fix off-by-one in auxtrace_info minimum size check")
+and for Intel BTS by commit b9fb8225951c ("perf intel-bts: Fix off-by-one
+in auxtrace_info minimum size check").
+
+Use sizeof(u64) * (POWERPC_VPADTL_TYPE + 1) so the highest accessed
+priv index is covered by the minimum-size validation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143417 — ntfs: write MFT folios through mapped I/O units</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143417</link>
+<guid isPermaLink="false">CVE-2026-143417</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ntfs: write MFT folios through mapped I/O units
+
+Replace the legacy MFT folio writeback loop with a mapped I/O-unit
+writeback path. Map the I/O units covering selected records under the
+runlist lock and submit them through an aggregate parent BIO with optional
+chained child BIOs.
+
+Defer transient mapping failures, preserve partial-progress redirty
+semantics, and complete folio writeback from aggregate parent completion.
+
+Do not set defer for records that generic writeback does not own. Dirty
+FILE records remain under direct inode writeback. other rejected records
+and the special $MFT extent are skipped rather than treated as transient
+failures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143420 — iommu/arm-smmu-v3-iommufd: Reject unsupported bits in invalidation commands</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143420</link>
+<guid isPermaLink="false">CVE-2026-143420</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+iommu/arm-smmu-v3-iommufd: Reject unsupported bits in invalidation commands
+
+The arm_vsmmu_cache_invalidate() op hands a guest's invalidation commands
+to the trusted main command queue after enforcing only the VMID or the SID,
+and passes the rest of the command through to the queue unchanged.
+
+That lets a guest set bits the host never meant to forward: a reserved or
+undefined bit makes a command malformed; per the Arm SMMUv3 specification,
+in its section 4.1.3 "Command errors", a CERROR_ILL is raised, among other
+cases, when:
+
+  A valid command opcode is used and a Reserved or undefined field is
+  optionally detected as non-zero, which results in the command being
+  treated as malformed.
+
+Restrict each opcode to the fields that the driver supports and reject the
+command with -EIO if it sets any other bit, before the command reaches the
+queue. This stops the host from forwarding any bit whose meaning it does
+not control. Document this contract in the uAPI header, so user space must
+take the responsibility to forward valid commands only.
+
+Some fields and whole opcodes are legal only on an SMMU that implements
+the matching feature, so accept them conditionally:
+
+ - NUM, SCALE, TG and TTL need FEAT_RANGE_INV.
+ - SCALE bit 25, for values above 31, and TTL == 0b01 with a 16KB TG
+   need SMMU_IDR5.DS, gated on ARM_SMMU_FEAT_DS so that a VMM exposing
+   DS from the reported IDR5 register keeps working.
+ - ASID is limited to asid_bits, since its upper 8 bits are RES0 on an
+   SMMU that only supports 8-bit ASIDs.
+ - ATC_INV needs FEAT_ATS. Per the specification's section 4.5 "ATS and
+   PRI", CMD_ATC_INV is ILLEGAL when:
+
+     SMMU_IDR0.ATS == 0 and this command is issued on a Non-secure or
+     Secure Command queue.
+
+ - SSV, SSID and Global need a non-zero ssid_bits. Without it, setting
+   them is not illegal but CONSTRAINED UNPREDICTABLE, which a guest
+   should not be able to provoke. Global also takes effect only when
+   SSV == 1, broadening the invalidation from the one SSID to all the
+   PASIDs of the single device that the SID field addresses.
+
+Some values inside the accepted fields are Reserved too:
+
+ - NUM == 0, SCALE == 0 and TTL == 0 together are a Reserved combination
+   and cause a CERROR_ILL.
+ - NUM, SCALE and TTL turn RES0 when TG == 0.
+ - An ATC_INV Size above 52, the invalidate-all span, is permitted to
+   raise a CERROR_ILL.
+
+Reject these Reserved values the same way. In contrast, an out-of-range
+address or ID value is defined as CONSTRAINED UNPREDICTABLE that would
+be scoped to the guest itself, so it does not deserve a check.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143404 — mfd: tps65217: Fix NULL pointer dereference on IRQ init failure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143404</link>
+<guid isPermaLink="false">CVE-2026-143404</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+mfd: tps65217: Fix NULL pointer dereference on IRQ init failure
+
+tps65217_probe() ignores the return value of tps65217_irq_init(), so
+when the irq domain creation fails the probe still completes and the
+driver ends up bound with a NULL tps-&amp;gt;irq_domain. Unloading the
+module then makes tps65217_remove() call irq_domain_remove() on the
+NULL pointer and oops the kernel. On top of that, irq_find_mapping()
+may fall back to the default irq domain and dispose of mappings that
+belong to other interrupt controllers.
+
+Check the return value and abort the probe on failure so the error
+is reported and no inconsistent state is left for removal.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143423 — arm64: sdei: Run the event handler on the kernel vectors</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143423</link>
+<guid isPermaLink="false">CVE-2026-143423</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+arm64: sdei: Run the event handler on the kernel vectors
+
+With KPTI, VBAR_EL1 holds the trampoline vectors from the return to EL0
+until the next exception from EL0 maps the kernel and installs the
+kernel vectors. The trampoline vectors only handle exceptions from EL0;
+their current-EL half is zero-filled.
+
+An SDEI event is dispatched regardless of PSTATE.DAIF, so it lands there
+whenever the CPU is in user space. The SDEI entry trampoline maps the
+kernel but leaves VBAR_EL1 alone. An exception taken by the handler then
+executes the zeros, takes an undefined instruction exception to the same
+vector, and loops there forever. The event never completes and the CPU
+is lost; RCU stall reports are the first sign of it.
+
+RAS notifications land in user space whenever a task consumes the
+error, and NMI backtraces land wherever the CPU happens to be. The GHES
+handler takes no exception on its own, but any exception in the handler
+path does it: a WARN, a kprobe hit, or a fault fixed up by a _nofault()
+accessor.
+
+Install the kernel vectors in __sdei_handler() when VBAR_EL1 holds the
+trampoline vectors, and restore it before returning to firmware. The
+switch covers irqentry_nmi_enter() and irqentry_nmi_exit() too, as Usama
+Arif pointed out: their tracepoints and context tracking WARNs can take
+an exception as well.
+
+The IRQ-like resume into user space must still go through the
+trampoline to map the kernel. do_sdei_event() takes the interrupted
+VBAR_EL1 and keeps basing the resume address on it.
+
+[catalin.marinas@arm.com: use raw_cpu_read() for this_cpu_vector]&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143418 — crypto: omap-sham - fix crypto engine cleanup</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143418</link>
+<guid isPermaLink="false">CVE-2026-143418</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+crypto: omap-sham - fix crypto engine cleanup
+
+omap_sham_probe() allocates and starts a crypto engine, but the remove
+path does not call the matching crypto_engine_exit(). The probe failure
+path already performs this cleanup.
+
+crypto_engine_alloc_init() creates a kthread worker for processing
+requests. Without crypto_engine_exit() during driver removal, the
+worker is left running after the device is removed.
+
+Call crypto_engine_exit() after unregistering the algorithms and before
+tearing down the remaining request handling resources. This stops the
+engine and destroys its worker.
+
+This issue was found by manual code inspection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143406 — spi: jcore: fix divide-by-zero when speed_hz is zero</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143406</link>
+<guid isPermaLink="false">CVE-2026-143406</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+spi: jcore: fix divide-by-zero when speed_hz is zero
+
+jcore_spi_baudrate() computes hw-&amp;gt;clock_freq / 2 / speed without
+validating speed. The SPI core fills transfer.speed_hz from
+spi-&amp;gt;max_speed_hz when it is zero, and jcore_spi_probe() never sets
+host-&amp;gt;max_speed_hz, so the clamp in __spi_setup() is skipped. A
+spi_device created via the sysfs new_device interface (or a DT node
+without spi-max-frequency) therefore has max_speed_hz == 0, and any
+SPI_IOC_MESSAGE transfer reaches jcore_spi_baudrate() with speed == 0,
+causing a division by zero and a kernel panic.
+
+Clamp speed to a minimum of 1 Hz before the division so the divisor is
+never zero. The computed divider then truncates to the register field
+width and the transfer simply runs at the slowest supported rate.
+
+Verified by inspection of the __spi_setup() clamp and
+__spi_validate()'s speed_hz handling; the division-by-zero path
+requires the J-Core controller, which was not available.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143410 — fbdev: ssd1307fb: check for fb_deferred_io_init() error</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143410</link>
+<guid isPermaLink="false">CVE-2026-143410</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+fbdev: ssd1307fb: check for fb_deferred_io_init() error
+
+fb_deferred_io_init() allocates deferred I/O state, populating
+info-&amp;gt;fbdefio_state, or leaving it NULL if an error occurs.
+
+Currently ssd1307fb_probe() ignores its return value.
+
+Therefore if an error arises in fb_deferred_io_init() (for instance, due
+to an allocation failure) info-&amp;gt;fbdefio_state is left NULL.
+
+When the file is subsequently opened, fb_open() will dereference a NULL
+pointer (calling fb_deferred_io_open()).
+
+Fix this by checking for the error.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143424 — can: isotp: check the frame type, not just the length</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143424</link>
+<guid isPermaLink="false">CVE-2026-143424</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+can: isotp: check the frame type, not just the length
+
+isotp_rcv() separates Classic CAN from CAN FD by skb-&amp;gt;len alone:
+
+	if (skb-&amp;gt;len != so-&amp;gt;ll.mtu)
+		return;
+
+	cf = (struct canfd_frame *)skb-&amp;gt;data;
+
+A CAN XL frame with cxl-&amp;gt;len 4 is CAN_MTU bytes, so it passes, and is then
+read as a canfd_frame whose len comes out of canxl_frame.flags: at least
+0x80.
+
+Of the paths that follow, only the flow control one uses that length
+without bounding it first, so check_pad() walks to 255 over a 16-byte
+frame and the caller reports EBADMSG on an unrelated socket.
+
+bcm_rx_handler(), j1939_can_recv(), can_can_gw_rcv() and raw_rcv() check
+the frame type here, and can_dropped_invalid_skb() switches on
+skb-&amp;gt;protocol on the transmit side. isotp_rcv() is the gap.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143430 — assoc_array: don't lose objects when a root shortcut is split at level 4</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143430</link>
+<guid isPermaLink="false">CVE-2026-143430</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+assoc_array: don't lose objects when a root shortcut is split at level 4
+
+assoc_array_insert_mid_shortcut() takes level, the level of the node
+holding the shortcut as assoc_array_walk() reports it, and adds
+ASSOC_ARRAY_LEVEL_STEP to get the level of a node in that shortcut's
+place.  If the new key first differs from the shortcut no further in
+than that, no shortcut is made in front of the split, and new_n0 takes
+the old shortcut's place directly.
+
+A shortcut at the root is held by no node.  assoc_array_walk() reports
+level 0 for it, and whatever takes its place is the root, which is read
+at level 0.  So when the new key first differs from a root shortcut in
+bits 4-7, diff is 4, no shortcut is made in front, and new_n0, whose
+slots are indexed by bits 4-7, becomes the root and is indexed by bits
+0-3.  Objects already in the array can no longer be found, and the new
+one lands in a slot its key does not select.
+
+Eighteen keys are enough: seventeen that agree on bits 0-7 make the root
+a shortcut, and one that agrees with them on bits 0-3 only splits it.
+Three of the eighteen objects can then not be found, and inserting one
+of those keys again adds a second object instead of replacing it.
+
+Only add the step for a shortcut that hangs from a node.  A root
+shortcut split at level 4 then gets a shortcut in front of the split
+that ends at level 4, as assoc_array_insert_into_terminal_node() already
+makes when the leaves of a full root node first differ there.
+
+Found by a userspace test that builds a shortcut ending at every level
+and splits it at every level inside it, from the root and from a node:
+every split of a root shortcut at level 4 failed, and nothing else did.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143426 — vringh: reject empty / undersized indirect descriptor tables</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143426</link>
+<guid isPermaLink="false">CVE-2026-143426</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+vringh: reject empty / undersized indirect descriptor tables
+
+move_to_indirect() validates an indirect descriptor table only with
+"len % sizeof(struct vring_desc)".  A descriptor flagged
+VRING_DESC_F_INDIRECT with len == 0 passes that test, so *desc_max is
+set to 0 while *descs points at the empty table.  __vringh_iov() then
+copies one struct vring_desc from descs[0] -- 16 bytes past the end of
+the table -- before the "indirect_count &amp;gt; desc_max" loop detection
+aborts the walk.  The over-read value is discarded when the walk aborts
+and is never used to map anything, but the access itself is out of
+bounds.
+
+Reject any len smaller than one descriptor, alongside the existing
+stride check, so an empty table is refused with -EINVAL and no
+descriptor is ever fetched from it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143405 — spi: npcm-fiu: limit UMA data_size to the 16-byte staging buffer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143405</link>
+<guid isPermaLink="false">CVE-2026-143405</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+spi: npcm-fiu: limit UMA data_size to the 16-byte staging buffer
+
+npcm_fiu_uma_read() and npcm_fiu_uma_write() use a 16-byte on-stack
+staging buffer (u32 data_reg[4]) and move data_size bytes to or from
+it. data_size comes straight from op-&amp;gt;data.nbytes, which is supplied
+by the SPI MEM operation and is not bounded by the driver:
+npcm_fiu_exec_op() only validates op-&amp;gt;addr.nbytes, and no
+adjust_op_size callback truncates the transfer to the controller FIFO
+size.
+
+A SPI MEM operation with addr.nbytes == 0 and data.nbytes &amp;gt; 16
+therefore overflows data_reg[] on the kernel stack (write path) or
+reads past it (read path), corrupting the stack.
+
+Reject data_size larger than the staging buffer in both UMA helpers
+by returning -EOPNOTSUPP, so spi_mem falls back to the generic SPI
+message path. The chunked path in npcm_fiu_manualwrite() always passes
+at most CHUNK_SIZE bytes, so it is unaffected.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-143409 — sh: intc: Sort the prio and sense lists after filling them</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143409</link>
+<guid isPermaLink="false">CVE-2026-143409</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+sh: intc: Sort the prio and sense lists after filling them
+
+register_intc_controller() sorts d-&amp;gt;prio and d-&amp;gt;sense right after
+allocating them, with hw-&amp;gt;nr_prio_regs and hw-&amp;gt;nr_sense_regs as the
+element count. The lists hold hw-&amp;gt;nr_vectors entries and are only
+filled later, by intc_register_irq().
+
+On SH7785, sh7785-irq0123 and sh7785-irq4567 have four vectors but the
+SoC's eleven priority registers, so sort() swaps 88 bytes in a 32 byte
+kmalloc object at boot. slub_debug=FZPU reports "Right Redzone
+overwritten" in kmalloc-32, and v6.5 and v6.6 panic in
+__kmem_cache_alloc_node() while registering sh7785-irq0123.
+
+Found with a custom QEMU model of the SH7785LCR. On it, v6.4
+sh7785lcr_defconfig boots with SLAB, the defconfig default before v6.5,
+and hangs before the console is up when built with SLUB.
+
+Sort the lists once all vectors are registered, with the number of
+entries that were added.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143419 — crypto: omap-des - fix crypto engine cleanup</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143419</link>
+<guid isPermaLink="false">CVE-2026-143419</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+crypto: omap-des - fix crypto engine cleanup
+
+omap_des_probe() allocates and starts a crypto engine, but the remove
+path does not call the matching crypto_engine_exit(). The probe failure
+path already performs this cleanup.
+
+crypto_engine_alloc_init() creates a kthread worker for processing
+requests. Without crypto_engine_exit() during driver removal, the
+worker is left running after the device is removed.
+
+Call crypto_engine_exit() after unregistering the algorithms and before
+tearing down the remaining request handling resources. This stops the
+engine and destroys its worker.
+
+This issue was found by manual code inspection.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143429 — dmaengine: qcom: bam_dma: free interrupt before the clock in error path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143429</link>
+<guid isPermaLink="false">CVE-2026-143429</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+dmaengine: qcom: bam_dma: free interrupt before the clock in error path
+
+The BAM interrupt is requested with a devres helper and so on error it's
+freed after probe() returns. We disable the clock before freeing or
+masking it so it may still fire and we may end up reading BAM registers
+with clock disabled.
+
+Stop using devres for interrupts as we free it in remove() manually
+anyway. Add an appropriate label and free the interrupt before disabling
+the clock in error path and in remove().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143415 — genirq/kexec: Do not take the bus lock of an interrupt chip on the crash path</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143415</link>
+<guid isPermaLink="false">CVE-2026-143415</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+genirq/kexec: Do not take the bus lock of an interrupt chip on the crash path
+
+machine_kexec_mask_interrupts() calls irq_set_irqchip_state() for every
+started interrupt. That function takes the bus lock of the chip and
+desc-&amp;gt;lock, and syncs the chip when it drops them. On the crash path
+interrupts are off and the other CPUs are stopped, so a chip whose bus
+transfer is completed by an interrupt never returns from the sync.
+
+On RK3399 boards with an RK808 PMIC the RTC alarm interrupt belongs to
+the regmap-irq chip of the RK808, which sits on I2C. rk808_irq_chip sets
+init_ack_masked, so regmap_irq_sync_unlock() writes the ack register on
+every unlock, and the I2C controller needs its own interrupt to finish
+the transfer. A panic with a crash kernel loaded prints
+
+  SMP: stopping secondary CPUs
+
+and then nothing until the watchdog resets the board.
+
+machine_kexec_mask_interrupts() takes neither lock for the other
+operations on the descriptor. Move the search for the chip that
+implements irq_set_irqchip_state() into __irq_set_irqchip_state(), which
+takes no locks, and call it from machine_kexec_mask_interrupts().&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143422 — media: saa7146: Initialize interrupt lock before requesting IRQ</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143422</link>
+<guid isPermaLink="false">CVE-2026-143422</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+media: saa7146: Initialize interrupt lock before requesting IRQ
+
+The saa7146 interrupt handler can call SAA7146_IER_DISABLE(), which
+serializes register access with dev-&amp;gt;int_slock. request_irq() allows the
+shared handler to run before saa7146_init_one() reaches the current lock
+initialization block.
+
+Initialize dev-&amp;gt;int_slock before requesting the interrupt so every handler
+path sees an initialized lock.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-143414 — ntfs3: bound index head insertions by buffer capacity</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143414</link>
+<guid isPermaLink="false">CVE-2026-143414</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ntfs3: bound index head insertions by buffer capacity
+
+hdr_insert_head() shifts the existing index entries by ins_bytes without
+checking that the resulting used size fits within hdr-&amp;gt;total. A directory
+index root larger than the newly allocated index buffer can therefore make
+the memmove write beyond the buffer.
+
+Reject insertions whose size would exceed the index header capacity and
+make both split callers unwind the new node when that happens.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143427 — ksmbd: do not read past the DACL in the access denied debug message</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143427</link>
+<guid isPermaLink="false">CVE-2026-143427</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Debian 13 (trixie), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ksmbd: do not read past the DACL in the access denied debug message
+
+When smb_check_perm_dacl() falls back to the POSIX ACL and then denies
+the request, its debug message prints the access mask of the ACE that
+the second DACL walk stopped at. On that path the walk ran to the end
+of the DACL, so the pointer is one past the last ACE. If the DACL is
+the last part of the stored security descriptor, the message reads 4
+bytes past the buffer, and KASAN reports a slab-out-of-bounds read in
+smb_check_perm_dacl().
+
+Print the requested and allowed masks instead. They are what the check
+compares.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143428 — wifi: rsi: Skip TX aggregation setup for non-QoS frames</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143428</link>
+<guid isPermaLink="false">CVE-2026-143428</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+wifi: rsi: Skip TX aggregation setup for non-QoS frames
+
+When transmitting a non-QoS unicast frame to a station in AP mode,
+rsi_core_xmit() assigns IEEE80211_NONQOS_TID (16) to tid. The station
+lookup succeeds, allowing tid to index start_tx_aggr[], which has only
+IEEE80211_NUM_TIDS (16) elements. This causes an out-of-bounds read and,
+if the value read is zero, an out-of-bounds write.
+
+Only access the aggregation state for tids below IEEE80211_NUM_TIDS,
+excluding the non-QoS sentinel from TX aggregation setup.
+
+Found by Linux Verification Center (linuxtesting.org) with SVACE.&lt;/p&gt;</description>
+</item>
+<item>
+<title>CVE-2026-143408 — crypto: qat - initialise state_lock on every path in adf_devmgr_add_dev()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-143408</link>
+<guid isPermaLink="false">CVE-2026-143408</guid>
+<pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 12 (bookworm), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+crypto: qat - initialise state_lock on every path in adf_devmgr_add_dev()
+
+state_lock is initialised at the end of adf_devmgr_add_dev(), but the VF
+on host path whose id mapping already exists returns earlier via
+'goto unlock'. That mapping outlives the VF, so this path is taken every
+time a VF is recreated on a BDF that already hosted one, e.g.:
+
+	echo 0 &amp;gt; sriov_numvfs
+	echo 32 &amp;gt; sriov_numvfs
+
+accel_dev is freshly allocated on each probe, so state_lock is left zeroed
+and adf_dev_up() takes an uninitialised mutex. With CONFIG_DEBUG_MUTEXES
+this is reported on a dh895xcc with 32 host-bound VFs:
+
+  DEBUG_LOCKS_WARN_ON(lock-&amp;gt;magic != lock)
+  WARNING: kernel/locking/mutex.c:159 at mutex_lock+0x171/0x1c0
+  Call Trace:
+   adf_dev_up+0x27/0xe0 [intel_qat]
+   adf_probe+0x700/0xa80 [qat_dh895xccvf]
+   local_pci_probe+0xd5/0x190
+
+The same happens on teardown when adf_dev_down() locks it again.
+
+Initialise the lock next to the other per-device state, before the tables
+are updated, so it is done on every path.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2024-50047 — smb: client: fix UAF in async decryption</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2024-50047</link>
+<guid isPermaLink="false">CVE-2024-50047</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+smb: client: fix UAF in async decryption
+
+Doing an async decryption (large read) crashes with a
+slab-use-after-free way down in the crypto API.
+
+Reproducer:
+    # mount.cifs -o ...,seal,esize=1 //srv/share /mnt
+    # dd if=/mnt/largefile of=/dev/null
+    ...
+    [  194.196391] ==================================================================
+    [  194.196844] BUG: KASAN: slab-use-after-free in gf128mul_4k_lle+0xc1/0x110
+    [  194.197269] Read of size 8 at addr ffff888112bd0448 by task kworker/u77:2/899
+    [  194.197707]
+    [  194.197818] CPU: 12 UID: 0 PID: 899 Comm: kworker/u77:2 Not tainted 6.11.0-lku-00028-gfca3ca14a17a-dirty #43
+    [  194.198400] Hardware name: QEMU Standard PC (Q35 + ICH9, 2009), BIOS rel-1.16.2-3-gd478f380-prebuilt.qemu.org 04/01/2014
+    [  194.199046] Workqueue: smb3decryptd smb2_decrypt_offload [cifs]
+    [  194.200032] Call Trace:
+    [  194.200191]  &amp;lt;TASK&amp;gt;
+    [  194.200327]  dump_stack_lvl+0x4e/0x70
+    [  194.200558]  ? gf128mul_4k_lle+0xc1/0x110
+    [  194.200809]  print_report+0x174/0x505
+    [  194.201040]  ? __pfx__raw_spin_lock_irqsave+0x10/0x10
+    [  194.201352]  ? srso_return_thunk+0x5/0x5f
+    [  194.201604]  ? __virt_addr_valid+0xdf/0x1c0
+    [  194.201868]  ? gf128mul_4k_lle+0xc1/0x110
+    [  194.202128]  kasan_report+0xc8/0x150
+    [  194.202361]  ? gf128mul_4k_lle+0xc1/0x110
+    [  194.202616]  gf128mul_4k_lle+0xc1/0x110
+    [  194.202863]  ghash_update+0x184/0x210
+    [  194.203103]  shash_ahash_update+0x184/0x2a0
+    [  194.203377]  ? __pfx_shash_ahash_update+0x10/0x10
+    [  194.203651]  ? srso_return_thunk+0x5/0x5f
+    [  194.203877]  ? crypto_gcm_init_common+0x1ba/0x340
+    [  194.204142]  gcm_hash_assoc_remain_continue+0x10a/0x140
+    [  194.204434]  crypt_message+0xec1/0x10a0 [cifs]
+    [  194.206489]  ? __pfx_crypt_message+0x10/0x10 [cifs]
+    [  194.208507]  ? srso_return_thunk+0x5/0x5f
+    [  194.209205]  ? srso_return_thunk+0x5/0x5f
+    [  194.209925]  ? srso_return_thunk+0x5/0x5f
+    [  194.210443]  ? srso_return_thunk+0x5/0x5f
+    [  194.211037]  decrypt_raw_data+0x15f/0x250 [cifs]
+    [  194.212906]  ? __pfx_decrypt_raw_data+0x10/0x10 [cifs]
+    [  194.214670]  ? srso_return_thunk+0x5/0x5f
+    [  194.215193]  smb2_decrypt_offload+0x12a/0x6c0 [cifs]
+
+This is because TFM is being used in parallel.
+
+Fix this by allocating a new AEAD TFM for async decryption, but keep
+the existing one for synchronous READ cases (similar to what is done
+in smb3_calc_signature()).
+
+Also remove the calls to aead_request_set_callback() and
+crypto_wait_req() since it's always going to be a synchronous operation.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2022-29021 — A buffer overflow vulnerability exists in the razerkbd driver of OpenRazer up to version v3.3.0 allows attackers to cause a Denial of Service (DoS) and possi…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-29021</link>
+<guid isPermaLink="false">CVE-2022-29021</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS&lt;/p&gt;&lt;p&gt;A buffer overflow vulnerability exists in the razerkbd driver of OpenRazer up to version v3.3.0 allows attackers to cause a Denial of Service (DoS) and possibly escalate their privileges via a crafted buffer sent to the matrix_custom_frame device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2022-2590 — A race condition was found in the way the Linux kernel's memory subsystem handled the copy-on-write (COW) breakage of private read-only shared memory mappings.</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-2590</link>
+<guid isPermaLink="false">CVE-2022-2590</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;A race condition was found in the way the Linux kernel's memory subsystem handled the copy-on-write (COW) breakage of private read-only shared memory mappings. This flaw allows an unprivileged, local user to gain write access to read-only memory mappings, increasing their privileges on the system.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2022-29023 — A buffer overflow vulnerability exists in the razermouse driver of OpenRazer up to version v3.3.0 allows attackers to cause a Denial of Service (DoS) and pos…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-29023</link>
+<guid isPermaLink="false">CVE-2022-29023</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS&lt;/p&gt;&lt;p&gt;A buffer overflow vulnerability exists in the razermouse driver of OpenRazer up to version v3.3.0 allows attackers to cause a Denial of Service (DoS) and possibly escalate their privileges via a crafted buffer sent to the matrix_custom_frame device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2022-23467 — Out of Bounds Read in OpenRazer Driver</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-23467</link>
+<guid isPermaLink="false">CVE-2022-23467</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS&lt;/p&gt;&lt;p&gt;OpenRazer is an open source driver and user-space daemon to control Razer device lighting and other features on GNU/Linux. Using a modified USB device an attacker can leak stack addresses of the `razer_attr_read_dpi_stages`, potentially bypassing KASLR. To exploit this vulnerability an attacker would need to access to a users keyboard or mouse or would need to convince a user to use a modified device. The issue has been patched in v3.5.1. Users are advised to upgrade and should be reminded not to plug in unknown USB devices.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2022-29022 — A buffer overflow vulnerability exists in the razeraccessory driver of OpenRazer up to version v3.3.0 allows attackers to cause a Denial of Service (DoS) and…</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-29022</link>
+<guid isPermaLink="false">CVE-2022-29022</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS&lt;/p&gt;&lt;p&gt;A buffer overflow vulnerability exists in the razeraccessory driver of OpenRazer up to version v3.3.0 allows attackers to cause a Denial of Service (DoS) and possibly escalate their privileges via a crafted buffer sent to the matrix_custom_frame device.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2025-55005 — ImageMagick: heap-buffer overflow in log colorspace handling</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-55005</link>
+<guid isPermaLink="false">CVE-2025-55005</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS&lt;/p&gt;&lt;p&gt;ImageMagick is free and open-source software used for editing and manipulating digital images. Prior to version 7.1.2-1, when preparing to transform from Log to sRGB colorspaces, the logmap construction fails to handle cases where the reference-black or reference-white value is larger than 1024. This leads to corrupting memory beyond the end of the allocated logmap buffer. This issue has been patched in version 7.1.2-1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2025-40081 — perf: arm_spe: Prevent overflow in PERF_IDX2OFF()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40081</link>
+<guid isPermaLink="false">CVE-2025-40081</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+perf: arm_spe: Prevent overflow in PERF_IDX2OFF()
+
+Cast nr_pages to unsigned long to avoid overflow when handling large
+AUX buffer sizes (&amp;gt;= 2 GiB).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2025-66628 — ImageMagick is vulnerable to an Integer Overflow in TIM decoder leading to out of bounds read (32-bit only)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-66628</link>
+<guid isPermaLink="false">CVE-2025-66628</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS&lt;/p&gt;&lt;p&gt;ImageMagick is a software suite to create, edit, compose, or convert bitmap images. In versions 7.1.2-9 and prior, the TIM (PSX TIM) image parser contains a critical integer overflow vulnerability in its ReadTIMImage function (coders/tim.c). The code reads width and height (16-bit values) from the file header and calculates image_size = 2 * width * height without checking for overflow. On 32-bit systems (or where size_t is 32-bit), this calculation can overflow if width and height are large (e.g., 65535), wrapping around to a small value. This results in a small heap allocation via AcquireQuantumMemory and later operations relying on the dimensions can trigger an out of bounds read. This issue is fixed in version 7.1.2-10.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2025-40167 — ext4: detect invalid INLINE_DATA + EXTENTS flag combination</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40167</link>
+<guid isPermaLink="false">CVE-2025-40167</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ext4: detect invalid INLINE_DATA + EXTENTS flag combination
+
+syzbot reported a BUG_ON in ext4_es_cache_extent() when opening a verity
+file on a corrupted ext4 filesystem mounted without a journal.
+
+The issue is that the filesystem has an inode with both the INLINE_DATA
+and EXTENTS flags set:
+
+    EXT4-fs error (device loop0): ext4_cache_extents:545: inode #15:
+    comm syz.0.17: corrupted extent tree: lblk 0 &amp;lt; prev 66
+
+Investigation revealed that the inode has both flags set:
+    DEBUG: inode 15 - flag=1, i_inline_off=164, has_inline=1, extents_flag=1
+
+This is an invalid combination since an inode should have either:
+- INLINE_DATA: data stored directly in the inode
+- EXTENTS: data stored in extent-mapped blocks
+
+Having both flags causes ext4_has_inline_data() to return true, skipping
+extent tree validation in __ext4_iget(). The unvalidated out-of-order
+extents then trigger a BUG_ON in ext4_es_cache_extent() due to integer
+underflow when calculating hole sizes.
+
+Fix this by detecting this invalid flag combination early in ext4_iget()
+and rejecting the corrupted inode.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 2.0] CVE-2025-68469 — ImageMagick vulnerable to heap-buffer-overflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-68469</link>
+<guid isPermaLink="false">CVE-2025-68469</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS&lt;/p&gt;&lt;p&gt;ImageMagick is free and open-source software used for editing and manipulating digital images. Prior to version 7.1.1-14, ImageMagick crashes when processing a crafted TIFF file. Version 7.1.1-14 fixes the issue.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2025-32776 — OpenRazer Vulnerable to Out of Bounds Read</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-32776</link>
+<guid isPermaLink="false">CVE-2025-32776</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS&lt;/p&gt;&lt;p&gt;OpenRazer is an open source driver and user-space daemon to control Razer device lighting and other features on GNU/Linux. By writing specially crafted data to the `matrix_custom_frame` file, an attacker can cause the custom kernel driver to read more bytes than provided by user space. This data will be written into the RGB arguments which will be sent to the USB device. This issue has been patched in v3.10.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2025-39977 — futex: Prevent use-after-free during requeue-PI</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-39977</link>
+<guid isPermaLink="false">CVE-2025-39977</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+futex: Prevent use-after-free during requeue-PI
+
+syzbot managed to trigger the following race:
+
+   T1                               T2
+
+ futex_wait_requeue_pi()
+   futex_do_wait()
+     schedule()
+                               futex_requeue()
+                                 futex_proxy_trylock_atomic()
+                                   futex_requeue_pi_prepare()
+                                   requeue_pi_wake_futex()
+                                     futex_requeue_pi_complete()
+                                      /* preempt */
+
+         * timeout/ signal wakes T1 *
+
+   futex_requeue_pi_wakeup_sync() // Q_REQUEUE_PI_LOCKED
+   futex_hash_put()
+  // back to userland, on stack futex_q is garbage
+
+                                      /* back */
+                                     wake_up_state(q-&amp;gt;task, TASK_NORMAL);
+
+In this scenario futex_wait_requeue_pi() is able to leave without using
+futex_q::lock_ptr for synchronization.
+
+This can be prevented by reading futex_q::task before updating the
+futex_q::requeue_state. A reference on the task_struct is not needed
+because requeue_pi_wake_futex() is invoked with a spinlock_t held which
+implies a RCU read section.
+
+Even if T1 terminates immediately after, the task_struct will remain valid
+during T2's wake_up_state().  A READ_ONCE on futex_q::task before
+futex_requeue_pi_complete() is enough because it ensures that the variable
+is read before the state is updated.
+
+Read futex_q::task before updating the requeue state, use it for the
+following wakeup.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2025-40277 — drm/vmwgfx: Validate command header size against SVGA_CMD_MAX_DATASIZE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40277</link>
+<guid isPermaLink="false">CVE-2025-40277</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/vmwgfx: Validate command header size against SVGA_CMD_MAX_DATASIZE
+
+This data originates from userspace and is used in buffer offset
+calculations which could potentially overflow causing an out-of-bounds
+access.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2025-40269 — ALSA: usb-audio: Fix potential overflow of PCM transfer buffer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40269</link>
+<guid isPermaLink="false">CVE-2025-40269</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ALSA: usb-audio: Fix potential overflow of PCM transfer buffer
+
+The PCM stream data in USB-audio driver is transferred over USB URB
+packet buffers, and each packet size is determined dynamically.  The
+packet sizes are limited by some factors such as wMaxPacketSize USB
+descriptor.  OTOH, in the current code, the actually used packet sizes
+are determined only by the rate and the PPS, which may be bigger than
+the size limit above.  This results in a buffer overflow, as reported
+by syzbot.
+
+Basically when the limit is smaller than the calculated packet size,
+it implies that something is wrong, most likely a weird USB
+descriptor.  So the best option would be just to return an error at
+the parameter setup time before doing any further operations.
+
+This patch introduces such a sanity check, and returns -EINVAL when
+the packet size is greater than maxpacksize.  The comparison with
+ep-&amp;gt;packsize[1] alone should suffice since it's always equal or
+greater than ep-&amp;gt;packsize[0].&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2025-37964 — x86/mm: Eliminate window where TLB flushes may be inadvertently skipped</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-37964</link>
+<guid isPermaLink="false">CVE-2025-37964</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+x86/mm: Eliminate window where TLB flushes may be inadvertently skipped
+
+tl;dr: There is a window in the mm switching code where the new CR3 is
+set and the CPU should be getting TLB flushes for the new mm.  But
+should_flush_tlb() has a bug and suppresses the flush.  Fix it by
+widening the window where should_flush_tlb() sends an IPI.
+
+Long Version:
+
+=== History ===
+
+There were a few things leading up to this.
+
+First, updating mm_cpumask() was observed to be too expensive, so it was
+made lazier.  But being lazy caused too many unnecessary IPIs to CPUs
+due to the now-lazy mm_cpumask().  So code was added to cull
+mm_cpumask() periodically[2].  But that culling was a bit too aggressive
+and skipped sending TLB flushes to CPUs that need them.  So here we are
+again.
+
+=== Problem ===
+
+The too-aggressive code in should_flush_tlb() strikes in this window:
+
+	// Turn on IPIs for this CPU/mm combination, but only
+	// if should_flush_tlb() agrees:
+	cpumask_set_cpu(cpu, mm_cpumask(next));
+
+	next_tlb_gen = atomic64_read(&amp;amp;next-&amp;gt;context.tlb_gen);
+	choose_new_asid(next, next_tlb_gen, &amp;amp;new_asid, &amp;amp;need_flush);
+	load_new_mm_cr3(need_flush);
+	// ^ After 'need_flush' is set to false, IPIs *MUST*
+	// be sent to this CPU and not be ignored.
+
+        this_cpu_write(cpu_tlbstate.loaded_mm, next);
+	// ^ Not until this point does should_flush_tlb()
+	// become true!
+
+should_flush_tlb() will suppress TLB flushes between load_new_mm_cr3()
+and writing to 'loaded_mm', which is a window where they should not be
+suppressed.  Whoops.
+
+=== Solution ===
+
+Thankfully, the fuzzy "just about to write CR3" window is already marked
+with loaded_mm==LOADED_MM_SWITCHING.  Simply checking for that state in
+should_flush_tlb() is sufficient to ensure that the CPU is targeted with
+an IPI.
+
+This will cause more TLB flush IPIs.  But the window is relatively small
+and I do not expect this to cause any kind of measurable performance
+impact.
+
+Update the comment where LOADED_MM_SWITCHING is written since it grew
+yet another user.
+
+Peter Z also raised a concern that should_flush_tlb() might not observe
+'loaded_mm' and 'is_lazy' in the same order that switch_mm_irqs_off()
+writes them.  Add a barrier to ensure that they are observed in the
+order they are written.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2025-40159 — xsk: Harden userspace-supplied xdp_desc validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40159</link>
+<guid isPermaLink="false">CVE-2025-40159</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+xsk: Harden userspace-supplied xdp_desc validation
+
+Turned out certain clearly invalid values passed in xdp_desc from
+userspace can pass xp_{,un}aligned_validate_desc() and then lead
+to UBs or just invalid frames to be queued for xmit.
+
+desc-&amp;gt;len close to ``U32_MAX`` with a non-zero pool-&amp;gt;tx_metadata_len
+can cause positive integer overflow and wraparound, the same way low
+enough desc-&amp;gt;addr with a non-zero pool-&amp;gt;tx_metadata_len can cause
+negative integer overflow. Both scenarios can then pass the
+validation successfully.
+This doesn't happen with valid XSk applications, but can be used
+to perform attacks.
+
+Always promote desc-&amp;gt;len to ``u64`` first to exclude positive
+overflows of it. Use explicit check_{add,sub}_overflow() when
+validating desc-&amp;gt;addr (which is ``u64`` already).
+
+bloat-o-meter reports a little growth of the code size:
+
+add/remove: 0/0 grow/shrink: 2/1 up/down: 60/-16 (44)
+Function                                     old     new   delta
+xskq_cons_peek_desc                          299     330     +31
+xsk_tx_peek_release_desc_batch               973    1002     +29
+xsk_generic_xmit                            3148    3132     -16
+
+but hopefully this doesn't hurt the performance much.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2025-40273 — NFSD: free copynotify stateid in nfs4_free_ol_stateid()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40273</link>
+<guid isPermaLink="false">CVE-2025-40273</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+NFSD: free copynotify stateid in nfs4_free_ol_stateid()
+
+Typically copynotify stateid is freed either when parent's stateid
+is being close/freed or in nfsd4_laundromat if the stateid hasn't
+been used in a lease period.
+
+However, in case when the server got an OPEN (which created
+a parent stateid), followed by a COPY_NOTIFY using that stateid,
+followed by a client reboot. New client instance while doing
+CREATE_SESSION would force expire previous state of this client.
+It leads to the open state being freed thru release_openowner-&amp;gt;
+nfs4_free_ol_stateid() and it finds that it still has copynotify
+stateid associated with it. We currently print a warning and is
+triggerred
+
+WARNING: CPU: 1 PID: 8858 at fs/nfsd/nfs4state.c:1550 nfs4_free_ol_stateid+0xb0/0x100 [nfsd]
+
+This patch, instead, frees the associated copynotify stateid here.
+
+If the parent stateid is freed (without freeing the copynotify
+stateids associated with it), it leads to the list corruption
+when laundromat ends up freeing the copynotify state later.
+
+[ 1626.839430] Internal error: Oops - BUG: 00000000f2000800 [#1]  SMP
+[ 1626.842828] Modules linked in: nfnetlink_queue nfnetlink_log bluetooth cfg80211 rpcrdma rdma_cm iw_cm ib_cm ib_core nfsd nfs_acl lockd grace nfs_localio ext4 crc16 mbcache jbd2 overlay uinput snd_seq_dummy snd_hrtimer qrtr rfkill vfat fat uvcvideo snd_hda_codec_generic videobuf2_vmalloc videobuf2_memops snd_hda_intel uvc snd_intel_dspcfg videobuf2_v4l2 videobuf2_common snd_hda_codec snd_hda_core videodev snd_hwdep snd_seq mc snd_seq_device snd_pcm snd_timer snd soundcore sg loop auth_rpcgss vsock_loopback vmw_vsock_virtio_transport_common vmw_vsock_vmci_transport vmw_vmci vsock xfs 8021q garp stp llc mrp nvme ghash_ce e1000e nvme_core sr_mod nvme_keyring nvme_auth cdrom vmwgfx drm_ttm_helper ttm sunrpc dm_mirror dm_region_hash dm_log iscsi_tcp libiscsi_tcp libiscsi scsi_transport_iscsi fuse dm_multipath dm_mod nfnetlink
+[ 1626.855594] CPU: 2 UID: 0 PID: 199 Comm: kworker/u24:33 Kdump: loaded Tainted: G    B   W           6.17.0-rc7+ #22 PREEMPT(voluntary)
+[ 1626.857075] Tainted: [B]=BAD_PAGE, [W]=WARN
+[ 1626.857573] Hardware name: VMware, Inc. VMware20,1/VBSA, BIOS VMW201.00V.24006586.BA64.2406042154 06/04/2024
+[ 1626.858724] Workqueue: nfsd4 laundromat_main [nfsd]
+[ 1626.859304] pstate: 61400005 (nZCv daif +PAN -UAO -TCO +DIT -SSBS BTYPE=--)
+[ 1626.860010] pc : __list_del_entry_valid_or_report+0x148/0x200
+[ 1626.860601] lr : __list_del_entry_valid_or_report+0x148/0x200
+[ 1626.861182] sp : ffff8000881d7a40
+[ 1626.861521] x29: ffff8000881d7a40 x28: 0000000000000018 x27: ffff0000c2a98200
+[ 1626.862260] x26: 0000000000000600 x25: 0000000000000000 x24: ffff8000881d7b20
+[ 1626.862986] x23: ffff0000c2a981e8 x22: 1fffe00012410e7d x21: ffff0000920873e8
+[ 1626.863701] x20: ffff0000920873e8 x19: ffff000086f22998 x18: 0000000000000000
+[ 1626.864421] x17: 20747562202c3839 x16: 3932326636383030 x15: 3030666666662065
+[ 1626.865092] x14: 6220646c756f6873 x13: 0000000000000001 x12: ffff60004fd9e4a3
+[ 1626.865713] x11: 1fffe0004fd9e4a2 x10: ffff60004fd9e4a2 x9 : dfff800000000000
+[ 1626.866320] x8 : 00009fffb0261b5e x7 : ffff00027ecf2513 x6 : 0000000000000001
+[ 1626.866938] x5 : ffff00027ecf2510 x4 : ffff60004fd9e4a3 x3 : 0000000000000000
+[ 1626.867553] x2 : 0000000000000000 x1 : ffff000096069640 x0 : 000000000000006d
+[ 1626.868167] Call trace:
+[ 1626.868382]  __list_del_entry_valid_or_report+0x148/0x200 (P)
+[ 1626.868876]  _free_cpntf_state_locked+0xd0/0x268 [nfsd]
+[ 1626.869368]  nfs4_laundromat+0x6f8/0x1058 [nfsd]
+[ 1626.869813]  laundromat_main+0x24/0x60 [nfsd]
+[ 1626.870231]  process_one_work+0x584/0x1050
+[ 1626.870595]  worker_thread+0x4c4/0xc60
+[ 1626.870893]  kthread+0x2f8/0x398
+[ 1626.871146]  ret_from_fork+0x10/0x20
+[ 1626.871422] Code: aa1303e1 aa1403e3 910e8000 97bc55d7 (d4210000)
+[ 1626.871892] SMP: stopping secondary CPUs&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2025-40176 — tls: wait for pending async decryptions if tls_strp_msg_hold fails</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40176</link>
+<guid isPermaLink="false">CVE-2025-40176</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+tls: wait for pending async decryptions if tls_strp_msg_hold fails
+
+Async decryption calls tls_strp_msg_hold to create a clone of the
+input skb to hold references to the memory it uses. If we fail to
+allocate that clone, proceeding with async decryption can lead to
+various issues (UAF on the skb, writing into userspace memory after
+the recv() call has returned).
+
+In this case, wait for all pending decryption requests.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2025-40318 — Bluetooth: hci_sync: fix race in hci_cmd_sync_dequeue_once</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40318</link>
+<guid isPermaLink="false">CVE-2025-40318</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: hci_sync: fix race in hci_cmd_sync_dequeue_once
+
+hci_cmd_sync_dequeue_once() does lookup and then cancel
+the entry under two separate lock sections. Meanwhile,
+hci_cmd_sync_work() can also delete the same entry,
+leading to double list_del() and "UAF".
+
+Fix this by holding cmd_sync_work_lock across both
+lookup and cancel, so that the entry cannot be removed
+concurrently.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2025-40111 — drm/vmwgfx: Fix Use-after-free in validation</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40111</link>
+<guid isPermaLink="false">CVE-2025-40111</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+drm/vmwgfx: Fix Use-after-free in validation
+
+Nodes stored in the validation duplicates hashtable come from an arena
+allocator that is cleared at the end of vmw_execbuf_process. All nodes
+are expected to be cleared in vmw_validation_drop_ht but this node escaped
+because its resource was destroyed prematurely.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2025-39806 — HID: multitouch: fix slab out-of-bounds access in mt_report_fixup()</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-39806</link>
+<guid isPermaLink="false">CVE-2025-39806</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Debian 11 (bullseye), Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+HID: multitouch: fix slab out-of-bounds access in mt_report_fixup()
+
+A malicious HID device can trigger a slab out-of-bounds during
+mt_report_fixup() by passing in report descriptor smaller than
+607 bytes. mt_report_fixup() attempts to patch byte offset 607
+of the descriptor with 0x25 by first checking if byte offset
+607 is 0x15 however it lacks bounds checks to verify if the
+descriptor is big enough before conducting this check. Fix
+this bug by ensuring the descriptor size is at least 608
+bytes before accessing it.
+
+Below is the KASAN splat after the out of bounds access happens:
+
+[   13.671954] ==================================================================
+[   13.672667] BUG: KASAN: slab-out-of-bounds in mt_report_fixup+0x103/0x110
+[   13.673297] Read of size 1 at addr ffff888103df39df by task kworker/0:1/10
+[   13.673297]
+[   13.673297] CPU: 0 UID: 0 PID: 10 Comm: kworker/0:1 Not tainted 6.15.0-00005-gec5d573d83f4-dirty #3
+[   13.673297] Hardware name: QEMU Standard PC (i440FX + PIIX, 1996), BIOS 1.16.2-debian-1.16.2-1 04/04
+[   13.673297] Call Trace:
+[   13.673297]  &amp;lt;TASK&amp;gt;
+[   13.673297]  dump_stack_lvl+0x5f/0x80
+[   13.673297]  print_report+0xd1/0x660
+[   13.673297]  kasan_report+0xe5/0x120
+[   13.673297]  __asan_report_load1_noabort+0x18/0x20
+[   13.673297]  mt_report_fixup+0x103/0x110
+[   13.673297]  hid_open_report+0x1ef/0x810
+[   13.673297]  mt_probe+0x422/0x960
+[   13.673297]  hid_device_probe+0x2e2/0x6f0
+[   13.673297]  really_probe+0x1c6/0x6b0
+[   13.673297]  __driver_probe_device+0x24f/0x310
+[   13.673297]  driver_probe_device+0x4e/0x220
+[   13.673297]  __device_attach_driver+0x169/0x320
+[   13.673297]  bus_for_each_drv+0x11d/0x1b0
+[   13.673297]  __device_attach+0x1b8/0x3e0
+[   13.673297]  device_initial_probe+0x12/0x20
+[   13.673297]  bus_probe_device+0x13d/0x180
+[   13.673297]  device_add+0xe3a/0x1670
+[   13.673297]  hid_add_device+0x31d/0xa40
+[...]&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2025-40309 — Bluetooth: SCO: Fix UAF on sco_conn_free</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-40309</link>
+<guid isPermaLink="false">CVE-2025-40309</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+Bluetooth: SCO: Fix UAF on sco_conn_free
+
+BUG: KASAN: slab-use-after-free in sco_conn_free net/bluetooth/sco.c:87 [inline]
+BUG: KASAN: slab-use-after-free in kref_put include/linux/kref.h:65 [inline]
+BUG: KASAN: slab-use-after-free in sco_conn_put+0xdd/0x410
+net/bluetooth/sco.c:107
+Write of size 8 at addr ffff88811cb96b50 by task kworker/u17:4/352
+
+CPU: 1 UID: 0 PID: 352 Comm: kworker/u17:4 Not tainted
+6.17.0-rc5-g717368f83676 #4 PREEMPT(voluntary)
+Hardware name: QEMU Standard PC (i440FX + PIIX, 1996), BIOS 1.15.0-1 04/01/2014
+Workqueue: hci13 hci_cmd_sync_work
+Call Trace:
+ &amp;lt;TASK&amp;gt;
+ __dump_stack lib/dump_stack.c:94 [inline]
+ dump_stack_lvl+0x10b/0x170 lib/dump_stack.c:120
+ print_address_description mm/kasan/report.c:378 [inline]
+ print_report+0x191/0x550 mm/kasan/report.c:482
+ kasan_report+0xc4/0x100 mm/kasan/report.c:595
+ sco_conn_free net/bluetooth/sco.c:87 [inline]
+ kref_put include/linux/kref.h:65 [inline]
+ sco_conn_put+0xdd/0x410 net/bluetooth/sco.c:107
+ sco_connect_cfm+0xb4/0xae0 net/bluetooth/sco.c:1441
+ hci_connect_cfm include/net/bluetooth/hci_core.h:2082 [inline]
+ hci_conn_failed+0x20a/0x2e0 net/bluetooth/hci_conn.c:1313
+ hci_conn_unlink+0x55f/0x810 net/bluetooth/hci_conn.c:1121
+ hci_conn_del+0xb6/0x1110 net/bluetooth/hci_conn.c:1147
+ hci_abort_conn_sync+0x8c5/0xbb0 net/bluetooth/hci_sync.c:5689
+ hci_cmd_sync_work+0x281/0x380 net/bluetooth/hci_sync.c:332
+ process_one_work kernel/workqueue.c:3236 [inline]
+ process_scheduled_works+0x77e/0x1040 kernel/workqueue.c:3319
+ worker_thread+0xbee/0x1200 kernel/workqueue.c:3400
+ kthread+0x3c7/0x870 kernel/kthread.c:463
+ ret_from_fork+0x13a/0x1e0 arch/x86/kernel/process.c:148
+ ret_from_fork_asm+0x1a/0x30 arch/x86/entry/entry_64.S:245
+ &amp;lt;/TASK&amp;gt;
+
+Allocated by task 31370:
+ kasan_save_stack mm/kasan/common.c:47 [inline]
+ kasan_save_track+0x30/0x70 mm/kasan/common.c:68
+ poison_kmalloc_redzone mm/kasan/common.c:388 [inline]
+ __kasan_kmalloc+0x82/0x90 mm/kasan/common.c:405
+ kasan_kmalloc include/linux/kasan.h:260 [inline]
+ __do_kmalloc_node mm/slub.c:4382 [inline]
+ __kmalloc_noprof+0x22f/0x390 mm/slub.c:4394
+ kmalloc_noprof include/linux/slab.h:909 [inline]
+ sk_prot_alloc+0xae/0x220 net/core/sock.c:2239
+ sk_alloc+0x34/0x5a0 net/core/sock.c:2295
+ bt_sock_alloc+0x3c/0x330 net/bluetooth/af_bluetooth.c:151
+ sco_sock_alloc net/bluetooth/sco.c:562 [inline]
+ sco_sock_create+0xc0/0x350 net/bluetooth/sco.c:593
+ bt_sock_create+0x161/0x3b0 net/bluetooth/af_bluetooth.c:135
+ __sock_create+0x3ad/0x780 net/socket.c:1589
+ sock_create net/socket.c:1647 [inline]
+ __sys_socket_create net/socket.c:1684 [inline]
+ __sys_socket+0xd5/0x330 net/socket.c:1731
+ __do_sys_socket net/socket.c:1745 [inline]
+ __se_sys_socket net/socket.c:1743 [inline]
+ __x64_sys_socket+0x7a/0x90 net/socket.c:1743
+ do_syscall_x64 arch/x86/entry/syscall_64.c:63 [inline]
+ do_syscall_64+0xc7/0x240 arch/x86/entry/syscall_64.c:94
+ entry_SYSCALL_64_after_hwframe+0x77/0x7f
+
+Freed by task 31374:
+ kasan_save_stack mm/kasan/common.c:47 [inline]
+ kasan_save_track+0x30/0x70 mm/kasan/common.c:68
+ kasan_save_free_info+0x40/0x50 mm/kasan/generic.c:576
+ poison_slab_object mm/kasan/common.c:243 [inline]
+ __kasan_slab_free+0x3d/0x50 mm/kasan/common.c:275
+ kasan_slab_free include/linux/kasan.h:233 [inline]
+ slab_free_hook mm/slub.c:2428 [inline]
+ slab_free mm/slub.c:4701 [inline]
+ kfree+0x199/0x3b0 mm/slub.c:4900
+ sk_prot_free net/core/sock.c:2278 [inline]
+ __sk_destruct+0x4aa/0x630 net/core/sock.c:2373
+ sco_sock_release+0x2ad/0x300 net/bluetooth/sco.c:1333
+ __sock_release net/socket.c:649 [inline]
+ sock_close+0xb8/0x230 net/socket.c:1439
+ __fput+0x3d1/0x9e0 fs/file_table.c:468
+ task_work_run+0x206/0x2a0 kernel/task_work.c:227
+ get_signal+0x1201/0x1410 kernel/signal.c:2807
+ arch_do_signal_or_restart+0x34/0x740 arch/x86/kernel/signal.c:337
+ exit_to_user_mode_loop+0x68/0xc0 kernel/entry/common.c:40
+ exit_to_user_mode_prepare include/linux/irq-entry-common.h:225 [inline]
+ s
+---truncated---&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2025-39943 — ksmbd: smbdirect: validate data_offset and data_length field of smb_direct_data_transfer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2025-39943</link>
+<guid isPermaLink="false">CVE-2025-39943</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+ksmbd: smbdirect: validate data_offset and data_length field of smb_direct_data_transfer
+
+If data_offset and data_length of smb_direct_data_transfer struct are
+invalid, out of bounds issue could happen.
+This patch validate data_offset and data_length field in recv_done.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2021-47254 — gfs2: Fix use-after-free in gfs2_glock_shrink_scan</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2021-47254</link>
+<guid isPermaLink="false">CVE-2021-47254</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Ubuntu LTS, Noyau Linux&lt;/p&gt;&lt;p&gt;In the Linux kernel, the following vulnerability has been resolved:
+
+gfs2: Fix use-after-free in gfs2_glock_shrink_scan
+
+The GLF_LRU flag is checked under lru_lock in gfs2_glock_remove_from_lru() to
+remove the glock from the lru list in __gfs2_glock_put().
+
+On the shrink scan path, the same flag is cleared under lru_lock but because
+of cond_resched_lock(&amp;amp;lru_lock) in gfs2_dispose_glock_lru(), progress on the
+put side can be made without deleting the glock from the lru list.
+
+Keep GLF_LRU across the race window opened by cond_resched_lock(&amp;amp;lru_lock) to
+ensure correct behavior on both sides - clear GLF_LRU after list_del under
+lru_lock.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

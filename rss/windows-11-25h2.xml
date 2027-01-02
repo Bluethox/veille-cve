@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Windows 11 25H2</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/windows-11-25h2.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Windows 11 25H2</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:45 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.8] CVE-2026-145712 — Lecture hors limites dans le système DFS de Microsoft Windows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145712</link>
+<guid isPermaLink="false">CVE-2026-145712</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type lecture hors limites a été découverte dans le service Distributed File System (DFS) de Microsoft Windows. Elle permet à un attaquant autorisé d'exploiter le composant localement pour élever ses privilèges.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer les mises à jour de sécurité cumulatives de Microsoft correspondantes à votre version de Windows.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 8.1] CVE-2026-105519 — Exécution de code à distance dans Microsoft Internet Information Services (IIS)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105519</link>
+<guid isPermaLink="false">CVE-2026-105519</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Une résolution incorrecte d'équivalence de chemin dans Microsoft IIS permet à un attaquant non authentifié de contourner la politique de sécurité et d'exécuter du code arbitraire à distance. Cette vulnérabilité fait l'objet d'une exploitation active, notamment par un vers informatique (NemesIIS).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; 1. Appliquer les correctifs de sécurité publiés par Microsoft.
+2. Effectuer un redémarrage complet de Windows (le redémarrage du service IIS ne suffit pas).
+3. En cas de compromission, exécuter le script PowerShell éditeur pour régénérer les clés machines (machine keys).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-127969 — Windows Hyper-V Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127969</link>
+<guid isPermaLink="false">CVE-2026-127969</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2022, Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to deny service locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145261 — Windows Storage Port Driver Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145261</link>
+<guid isPermaLink="false">CVE-2026-145261</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Use after free in Windows Storage Port Driver allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-122942 — Push message Routing Service Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122942</link>
+<guid isPermaLink="false">CVE-2026-122942</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Weak authentication in Push Message Routing Service allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-129196 — Windows App Client for Windows Desktop Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129196</link>
+<guid isPermaLink="false">CVE-2026-129196</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Remote Desktop Client allows an unauthorized attacker to execute code over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-142674 — Application Virtualization Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142674</link>
+<guid isPermaLink="false">CVE-2026-142674</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Improper link resolution before file access ('link following') in Application Virtualization allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-127942 — Microsoft Windows Search Component Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127942</link>
+<guid isPermaLink="false">CVE-2026-127942</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Microsoft Windows Search Component allows an authorized attacker to disclose information locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-122973 — Windows AppX Deployment Service Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122973</link>
+<guid isPermaLink="false">CVE-2026-122973</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows AppX Deployment Service allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-122600 — Exécution de code à distance dans Internet Explorer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122600</link>
+<guid isPermaLink="false">CVE-2026-122600</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Une vulnérabilité de déférencement de pointeur non approuvé (untrusted pointer dereference) affecte Internet Explorer sous Microsoft Windows. La faille se situe dans le composant Internet Explorer du système d'exploitation. Elle permet à un attaquant distant de provoquer une exécution de code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin de sécurité Microsoft CVE-2026-122600 et installer la mise à jour de sécurité appropriée pour la version de Windows concernée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-122549 — Microsoft Graphics Component Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122549</link>
+<guid isPermaLink="false">CVE-2026-122549</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Integer overflow or wraparound in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122858 — Windows Biometric Service Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122858</link>
+<guid isPermaLink="false">CVE-2026-122858</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in Windows Biometric Service allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-122520 — Windows Mobile Device Management Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122520</link>
+<guid isPermaLink="false">CVE-2026-122520</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-134151 — Windows Secure Socket Tunneling Protocol (SSTP) Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134151</link>
+<guid isPermaLink="false">CVE-2026-134151</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-145701 — Windows Network Connectivity Assistant Service Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145701</link>
+<guid isPermaLink="false">CVE-2026-145701</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Double free in Windows Network Connectivity Assistant Service allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-145264 — Windows HID Telephony Driver Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145264</link>
+<guid isPermaLink="false">CVE-2026-145264</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows HID Telephony Driver allows an authorized attacker to execute code with a physical attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-145329 — Windows Fast FAT Driver Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145329</link>
+<guid isPermaLink="false">CVE-2026-145329</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Windows Fast FAT Driver allows an unauthorized attacker to elevate privileges with a physical attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-125495 — Windows Group Policy Preference Client Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125495</link>
+<guid isPermaLink="false">CVE-2026-125495</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Stack-based buffer overflow in Windows Group Policy Preference Client allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-105550 — Windows Maps Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-105550</link>
+<guid isPermaLink="false">CVE-2026-105550</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Maps allows an authorized attacker to disclose information locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-142740 — Windows Management Instrumentation Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142740</link>
+<guid isPermaLink="false">CVE-2026-142740</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-142714 — Microsoft Cryptographic Services Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142714</link>
+<guid isPermaLink="false">CVE-2026-142714</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Cryptographic Services allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-145292 — Windows HID Telephony Driver Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145292</link>
+<guid isPermaLink="false">CVE-2026-145292</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows HID Telephony Driver allows an authorized attacker to elevate privileges with a physical attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-128255 — Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128255</link>
+<guid isPermaLink="false">CVE-2026-128255</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Integer overflow or wraparound in Windows IKE Extension allows an unauthorized attacker to deny service over an adjacent network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-122689 — Windows Hyper-V Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122689</link>
+<guid isPermaLink="false">CVE-2026-122689</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016, Microsoft Hyper-V&lt;/p&gt;&lt;p&gt;Buffer over-read in Windows Hyper-V allows an authorized attacker to deny service locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-129194 — Windows Mobile Broadband Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129194</link>
+<guid isPermaLink="false">CVE-2026-129194</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Mobile Broadband allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-131679 — Windows Print Spooler Components Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-131679</link>
+<guid isPermaLink="false">CVE-2026-131679</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Improper access control in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-145702 — Windows Storage Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145702</link>
+<guid isPermaLink="false">CVE-2026-145702</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2022, Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Time-of-check time-of-use (toctou) race condition in Windows Storage allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-109458 — Windows Parental Controls Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109458</link>
+<guid isPermaLink="false">CVE-2026-109458</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-128183 — Windows IIS Tampering Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128183</link>
+<guid isPermaLink="false">CVE-2026-128183</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Improper authorization in Windows IIS allows an authorized attacker to perform tampering over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-122555 — Microsoft Graphics Component Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122555</link>
+<guid isPermaLink="false">CVE-2026-122555</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Null pointer dereference in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-142728 — Windows Fast FAT Driver Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142728</link>
+<guid isPermaLink="false">CVE-2026-142728</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Fast FAT Driver allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-122510 — Windows Graphics Kernel Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122510</link>
+<guid isPermaLink="false">CVE-2026-122510</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122514 — Windows Kernel Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122514</link>
+<guid isPermaLink="false">CVE-2026-122514</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-85937 — Windows Maps Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85937</link>
+<guid isPermaLink="false">CVE-2026-85937</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-142723 — Windows Storage Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142723</link>
+<guid isPermaLink="false">CVE-2026-142723</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Use after free in Windows Storage allows an authorized attacker to elevate privileges with a physical attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122706 — Windows Autopilot Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122706</link>
+<guid isPermaLink="false">CVE-2026-122706</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Autopilot allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-122759 — Windows Mobile Device Management Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122759</link>
+<guid isPermaLink="false">CVE-2026-122759</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Incorrect authorization in Windows Mobile Device Management allows an authorized attacker to bypass a security feature locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-142715 — Windows Universal Disk Format File System Driver (UDFS) Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-142715</link>
+<guid isPermaLink="false">CVE-2026-142715</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Universal Disk Format File System Driver (UDFS) allows an unauthorized attacker to execute code with a physical attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-122855 — Microsoft Bluetooth Driver Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122855</link>
+<guid isPermaLink="false">CVE-2026-122855</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Microsoft Bluetooth Driver allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-145707 — Windows Push Notifications Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145707</link>
+<guid isPermaLink="false">CVE-2026-145707</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Push Notifications allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122798 — Windows Biometric Service Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122798</link>
+<guid isPermaLink="false">CVE-2026-122798</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;No cwe for this issue in Windows Biometric Service allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-122869 — Windows Cloud Files Mini Filter Driver Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122869</link>
+<guid isPermaLink="false">CVE-2026-122869</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Exposure of sensitive information to an unauthorized actor in Windows Cloud Files Mini Filter Driver allows an authorized attacker to disclose information locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-124107 — Windows Camera Frame Server Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124107</link>
+<guid isPermaLink="false">CVE-2026-124107</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows Camera Frame Server allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-132566 — Exécution de code à distance dans Windows Kerberos</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132566</link>
+<guid isPermaLink="false">CVE-2026-132566</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'écriture hors limites a été découverte dans le composant Windows Kerberos. Elle permet à un attaquant non authentifié d'exécuter du code à travers un réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-134145 — PowerShellGet Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-134145</link>
+<guid isPermaLink="false">CVE-2026-134145</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Improper control of generation of code ('code injection') in PowerShellGet allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-145273 — Windows Portable Device MTP Driver Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145273</link>
+<guid isPermaLink="false">CVE-2026-145273</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Portable Device MTP Driver allows an authorized attacker to execute code with a physical attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.6] CVE-2026-124108 — Windows Problem Steps Recorder Remote Code Execution Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124108</link>
+<guid isPermaLink="false">CVE-2026-124108</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Windows Problem Steps Recorder allows an authorized attacker to execute code with a physical attack.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122511 — Windows Defender Application Control (WDAC) Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122511</link>
+<guid isPermaLink="false">CVE-2026-122511</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2022, Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Protection mechanism failure in Windows Defender Application Control (WDAC) allows an authorized attacker to bypass a security feature locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-85944 — Windows Maps Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-85944</link>
+<guid isPermaLink="false">CVE-2026-85944</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Maps allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-128253 — Windows Defender Firewall Service Security Feature Bypass Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-128253</link>
+<guid isPermaLink="false">CVE-2026-128253</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Improper authorization in Windows Defender Firewall Service allows an unauthorized attacker to bypass a security feature over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.7] CVE-2026-135324 — Windows SMB Client Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-135324</link>
+<guid isPermaLink="false">CVE-2026-135324</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Untrusted pointer dereference in Windows SMB Client allows an authorized attacker to disclose information locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-124082 — Windows Device Query Broker Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124082</link>
+<guid isPermaLink="false">CVE-2026-124082</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Windows Device Query Broker allows an authorized attacker to disclose information locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-122754 — Windows Kernel Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122754</link>
+<guid isPermaLink="false">CVE-2026-122754</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Windows Kernel allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-145325 — Windows Link Layer Topology Discovery Protocol Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145325</link>
+<guid isPermaLink="false">CVE-2026-145325</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Use after free in Windows Link Layer Topology Discovery Protocol allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-127961 — Élévation de privilèges dans le client Windows SMB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127961</link>
+<guid isPermaLink="false">CVE-2026-127961</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Un dépassement de tampon basé sur le tas (CWE-122) affecte le client Windows SMB. Cette faille permet à un attaquant non authentifié d'élever ses privilèges via le réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité Windows fournies par Microsoft (https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-127961).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-125481 — Windows Event Collector Service Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-125481</link>
+<guid isPermaLink="false">CVE-2026-125481</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Improper authorization in Windows Event Collector Service allows an authorized attacker to disclose information locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-145331 — Windows exFAT File System Elevation of Privilege Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145331</link>
+<guid isPermaLink="false">CVE-2026-145331</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Heap-based buffer overflow in Windows exFAT File System allows an authorized attacker to elevate privileges locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-145299 — Windows Shell Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145299</link>
+<guid isPermaLink="false">CVE-2026-145299</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Missing authorization in Windows Shell allows an authorized attacker to disclose information locally.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-119926 — Windows Kerberos Denial of Service Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-119926</link>
+<guid isPermaLink="false">CVE-2026-119926</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Windows Kerberos allows an authorized attacker to deny service over a network.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2026-122833 — Windows USB Hub Driver Information Disclosure Vulnerability</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122833</link>
+<guid isPermaLink="false">CVE-2026-122833</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Windows Server 2019, Windows Server 2022, Windows Server 2025, Windows 10, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2, Windows Server 2016&lt;/p&gt;&lt;p&gt;Out-of-bounds read in Windows USB Hub Driver allows an unauthorized attacker to disclose information with a physical attack.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

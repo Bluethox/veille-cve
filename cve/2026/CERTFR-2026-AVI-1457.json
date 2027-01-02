@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1457","vu_le":"2026-12-18T23:04:34Z","certfr":["CERTFR-2026-AVI-1457"],"produits_certfr":[],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans Laravel. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.","publie":"2026-11-04","produits":[],"date":"2026-11-04"}

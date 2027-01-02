@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/ios.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant iOS et iPadOS</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:46 +0000</lastBuildDate>
+<item>
+<title>[CVSS 6.5] CVE-2026-149301 — Exfiltration de données via JavaScript PDF dans Foxit PDF Editor pour iOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149301</link>
+<guid isPermaLink="false">CVE-2026-149301</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Foxit PDF Editor pour iOS ne demande pas correctement le consentement de l'utilisateur lors de la soumission de données initiée par du code JavaScript intégré dans un PDF. Un document spécialement conçu peut ainsi déclencher une transmission réseau automatique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.7] CVE-2026-149302 — Suppression de fichiers via CSRF dans Foxit PDF Editor pour iOS Wi-Fi Transfer</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149302</link>
+<guid isPermaLink="false">CVE-2026-149302</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type falsification de requête intersites (CSRF) affecte la fonctionnalité Wi-Fi Transfer de Foxit PDF Editor pour iOS. Elle est déclenchée lors de la visite d'une page web frauduleuse par l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-161176 — Déni de service par épuisement de mémoire dans Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161176</link>
+<guid isPermaLink="false">CVE-2026-161176</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Tapflow est une plateforme auto-hébergée pour la diffusion de simulateurs iOS et Android. Dans les versions antérieures à 0.33.0, l'endpoint POST /api/v1/auth/login du relais utilise la fonction readJson() avant la vérification des identifiants, sans limiter la taille du corps de la requête. Un comportement similaire est présent sur le gestionnaire de réinitialisation de mot de passe.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.33.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-161177 — Déni de service par épuisement d'espace disque dans Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161177</link>
+<guid isPermaLink="false">CVE-2026-161177</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Tapflow est une plateforme auto-hébergée pour la diffusion en continu de simulateurs iOS et Android. La fonction handleUploadRecording permet l'envoi de fichiers sans restriction de taille via la route POST /api/v1/recordings/upload, ce qui peut saturer le stockage partagé avec la base de données tapflow.db.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.33.0 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-161183 — Déni de service par exception non capturée dans Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-161183</link>
+<guid isPermaLink="false">CVE-2026-161183</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Tapflow est une plateforme auto-hébergée pour la diffusion de simulateurs iOS et Android. Dans les versions antérieures à 0.27.1, les gestionnaires de téléversement du relais n'attachent pas d'écouteur d'erreur aux flux de fichiers multipart. Une requête interrompue pendant l'envoi d'une partie de fichier provoque une erreur de flux non gérée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.27.1 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-19242 — Identifiants codés en dur dans l'application mobile Digismart</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-19242</link>
+<guid isPermaLink="false">CVE-2026-19242</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;L'application mobile Digismart de Vadi Kurumsal Bilgi Sistemleri contient une vulnérabilité liée à l'utilisation d'identifiants codés en dur. Les constantes sensibles intégrées dans l'exécutable peuvent être lues par un attaquant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application Digismart vers la version 4.4.4 ou supérieure sur Android, et vers la version 6.0.11 ou supérieure sur iOS.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.1] CVE-2026-149253 — Protection insuffisante des identifiants dans les applications ASTEMPO SMART plus</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149253</link>
+<guid isPermaLink="false">CVE-2026-149253</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans les applications ASTEMPO SMART plus ainsi que dans l'application ポニークリーニング pour Android et iOS basée sur celle-ci. Les identifiants stockés au sein de l'application bénéficient d'une protection insuffisante.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-141298 — Fuite d'informations sensibles dans Bimser eBA Mobil Uygulama</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141298</link>
+<guid isPermaLink="false">CVE-2026-141298</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'utilisation de méthodes GET avec des chaînes de requête sensibles affecte l'application mobile eBA. Cette faiblesse permet à des attaquants de collecter des données à partir d'emplacements de ressources communs. Les versions Android et iOS de l'application sont concernées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application eBA Mobil Uygulama vers la version 1.17.18 ou supérieure sur Android, et vers la version 1.17.16 ou supérieure sur iOS.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-145443 — Divulgation d'adresse IP dans Safari et produits Apple malgré Private Relay</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145443</link>
+<guid isPermaLink="false">CVE-2026-145443</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Un problème de divulgation d'informations a été résolu grâce à une gestion améliorée de l'état. La vulnérabilité réside dans le traitement des connexions lorsque la fonctionnalité Private Relay est activée. Un site web peut être en mesure de déterminer l'adresse IP réelle de l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers HomeView Software Version 27.3.1, Safari 27.3.1, iOS 27.3.1, iPadOS 27.3.1, macOS Golden Gate 27.3.1 ou visionOS 27.3.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 7.0] CVE-2026-145459 — Exécution de code arbitraire via SQLite dans iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145459</link>
+<guid isPermaLink="false">CVE-2026-145459</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité présente dans iOS et iPadOS concerne le traitement des bases de données SQLite lors des sauvegardes. Le problème a été résolu en restreignant les dossiers dans lesquels ces bases de données sont traitées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'appareil vers iOS 27.3.1 ou iPadOS 27.3.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-114015 — Défaut de vérification de certificat dans plusieurs produits Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-114015</link>
+<guid isPermaLink="false">CVE-2026-114015</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Un problème de validation de certificat a été identifié dans plusieurs systèmes d'exploitation et logiciels Apple. La faille a été corrigée par une amélioration du processus de vérification des certificats lors des connexions réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour logicielle vers la version corrigée correspondant au produit concerné (ex. iOS 27.3.1, macOS Sequoia 15.8.5, Safari 27.3.1, etc.).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.0] CVE-2026-155383 — Redirection de requêtes webhook non sécurisée dans Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155383</link>
+<guid isPermaLink="false">CVE-2026-155383</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;La plateforme auto-hébergée Tapflow contient une vulnérabilité au niveau de son relais de webhooks, qui contrôle le nom d'hôte au lieu des adresses résolues et suit les redirections sans réappliquer le contrôle. Un utilisateur autorisé peut utiliser cela pour envoyer des requêtes webhook vers des services privés ou internes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.27.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-155382 — Traversée de répertoires et fuite d'informations dans Tapflow</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155382</link>
+<guid isPermaLink="false">CVE-2026-155382</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de traversée de répertoires affecte la plateforme Tapflow. Le gestionnaire serveStatic du relais concatène un chemin de requête non normalisé au répertoire du tableau de bord sans vérifier s'il reste dans les limites prévues. Cela permet la lecture arbitraire de fichiers système hébergés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.27.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-155384 — Déni de service dans Tapflow avant la version 0.27.1</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155384</link>
+<guid isPermaLink="false">CVE-2026-155384</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Tapflow est une plateforme auto-hébergée permettant de diffuser des simulateurs iOS et Android. Dans les versions antérieures à 0.27.1, le relai (relay) accepte des connexions WebSocket sans enregistrer de gestionnaire d'erreurs. Une erreur de protocole WebSocket provoque le plantage du relai avant l'authentification.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Tapflow vers la version 0.27.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.6] CVE-2026-145394 — Problème de logique dans iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145394</link>
+<guid isPermaLink="false">CVE-2026-145394</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de logique a été corrigé par l'amélioration de vérifications dans iPadOS. Cette vulnérabilité affecte le système et peut être exploitée par une personne se trouvant à proximité physique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers iPadOS 26.7.4&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-132405 — Divulgation de mémoire dans macOS et iOS/iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132405</link>
+<guid isPermaLink="false">CVE-2026-132405</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'initialisation de la mémoire a été corrigé grâce à une gestion améliorée de la mémoire dans macOS et iOS/iPadOS. Le traitement d'un fichier vidéo malveillant peut entraîner la divulgation de la mémoire d'un processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers iPadOS 26.7.4, macOS Tahoe 26.7.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-109866 — Récursion non contrôlée dans le traitement des messages LINE</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-109866</link>
+<guid isPermaLink="false">CVE-2026-109866</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Une vulnérabilité de récursion non contrôlée existe dans le composant de traitement des messages chiffrés de bout en bout des applications LINE Android et iOS avant la version 26.18.0, ainsi que sur Windows et macOS avant la version 26.7.0. Le composant ne valide pas adéquatement la structure des messages déchiffrés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour l'application LINE vers la version 26.18.0 (Android/iOS) ou 26.7.0 (Windows/macOS) ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 7.8] CVE-2022-26771 — Corruption de mémoire dans iOS, iPadOS, tvOS et watchOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-26771</link>
+<guid isPermaLink="false">CVE-2022-26771</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de corruption de mémoire a été résolu par une amélioration de la gestion des états. Une application malveillante peut être en mesure d'exécuter du code arbitraire avec les privilèges du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers watchOS 8.6, tvOS 15.5, iOS 15.5 ou iPadOS 15.5 en suivant les instructions de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[EXPLOITÉE · CVSS 7.5] CVE-2022-32793 — Écritures hors limites multiples dans macOS, iOS, iPadOS, watchOS et tvOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2022-32793</link>
+<guid isPermaLink="false">CVE-2022-32793</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Plusieurs problèmes d'écriture hors limites ont été traités grâce à une amélioration de la vérification des limites. Cette vulnérabilité peut permettre à une application de divulguer la mémoire du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les systèmes vers macOS 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 et iPadOS 15.6 (ou versions ultérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-151556 — Expiration insuffisante de session et stockage non sécurisé de jeton dans Frameo</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-151556</link>
+<guid isPermaLink="false">CVE-2026-151556</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS, Android&lt;/p&gt;&lt;p&gt;Frameo contient une vulnérabilité d'expiration de session insuffisante permettant de récupérer un jeton de rafraîchissement OAuth persistant en lisant en clair le champ CalendarMetaData.f20402A dans le fichier de base de données non chiffré calendar.realm. L'action de suppression du calendrier au sein de l'application ne parvient ni à effacer le jeton local ni à appeler le point de terminaison de révocation OAuth de Google.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Frameo vers la version v1.42.0 pour Android, v1.44.0 pour iOS, ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-141533 — Lecture hors limites dans le support Apple iOS MakerNote de ffmpeg</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141533</link>
+<guid isPermaLink="false">CVE-2026-141533</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte le support Apple iOS MakerNote dans des commits non publiés de ffmpeg situés entre les versions 9.0.3 et 9.1. La faille est due à une lecture au-delà des limites du tampon mémoire lors du traitement de ces données. Elle permet d'effectuer un test d'égalité sur deux octets de mémoire adjacents dans le tas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour ffmpeg vers la version 9.1 ou une version ultérieure intégrant les correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.9] CVE-2026-152068 — Transmission en clair d'identifiants via HTTP non chiffré</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152068</link>
+<guid isPermaLink="false">CVE-2026-152068</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une application transmet des identifiants utilisateur sensibles ainsi que des données d'authentification associées sur des connexions HTTP non chiffrées. Le trafic réseau ne bénéficiant d'aucun chiffrement, les données transitent en texte clair.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-145409 — Corruption de mémoire par utilisation de mémoire libérée (Use-After-Free)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145409</link>
+<guid isPermaLink="false">CVE-2026-145409</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type use-after-free a été traitée par une gestion améliorée de la mémoire. Le traitement de contenus web malveillants peut conduire à une corruption de la mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les composants concernés vers Safari 27.3, iOS/iPadOS 27.3 (ou iPadOS 26.7.4 selon la version), macOS Golden Gate 27.3 et visionOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.3] CVE-2026-132417 — Problème de confidentialité des contacts dans iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132417</link>
+<guid isPermaLink="false">CVE-2026-132417</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de confidentialité a été corrigé dans iOS et iPadOS grâce à l'amélioration des vérifications. Une application pourrait potentiellement accéder aux informations des contacts de l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers iOS 27.3 et iPadOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-145424 — Problème d'origine croisée dans macOS, iOS, iPadOS et Safari</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145424</link>
+<guid isPermaLink="false">CVE-2026-145424</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Un problème d'origine croisée a été résolu grâce à un meilleur suivi des origines de sécurité. Un site Web malveillant peut exploiter cette vulnérabilité pour exfiltrer des données d'une origine différente.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers HomeView Software Version 27.3, Safari 27.3, iOS 27.3 et iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-112644 — Écriture hors limites dans macOS, iOS et iPadOS lors du traitement d'images</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112644</link>
+<guid isPermaLink="false">CVE-2026-112644</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'écriture hors limites a été corrigé grâce à une validation améliorée des entrées. Le traitement d'une image malveillante peut entraîner une corruption de la mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour logistiques correspondantes (iOS/iPadOS 26.7.2 ou 27.2, macOS 15.8.4, Tahoe 26.7.2, Golden Gate 27.2).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-112527 — Lecture hors limites dans les produits Apple (iOS, iPadOS, macOS, tvOS)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112527</link>
+<guid isPermaLink="false">CVE-2026-112527</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites a été traitée via une vérification des limites améliorée dans plusieurs systèmes d'exploitation Apple. Une application peut potentiellement provoquer une fin de processus inattendue ou divulguer de la mémoire de processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les systèmes vers les versions corrigées (iOS 26.7.2 / 27.2, iPadOS 26.7.2 / 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.2, macOS Golden Gate 27.2, tvOS 27.2).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-112694 — Écriture hors limites dans plusieurs systèmes d'exploitation Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112694</link>
+<guid isPermaLink="false">CVE-2026-112694</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'écriture hors limites a été corrigé sur plusieurs systèmes d'exploitation Apple grâce à un meilleur contrôle des limites. La vulnérabilité permet à une application de compromettre la stabilité ou l'intégrité du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les équipements vers les versions corrigées (ex. iOS 27.2, iPadOS 27.2 ou 26.7.4, macOS 27.2, 15.8.4 ou 26.7.4, tvOS 27.2, visionOS 27.2, watchOS 27.2).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-145436 — Problème d'autorisation et de capture d'écran</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145436</link>
+<guid isPermaLink="false">CVE-2026-145436</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'autorisation a été corrigé grâce à une gestion améliorée des états. Cette vulnérabilité concerne HomeView Software, iOS, iPadOS, macOS Golden Gate, tvOS, visionOS et watchOS. Une application peut potentiellement capturer l'écran d'un utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer les mises à jour logicielles vers la version 27.3 pour les produits concernés.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132521 — Corruption de mémoire via contenu web malveillant dans Safari et les OS Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132521</link>
+<guid isPermaLink="false">CVE-2026-132521</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'utilisation de mémoire après libération (use-after-free) a été corrigée grâce à une meilleure gestion de la mémoire. Le traitement de contenu web conçu de manière malveillante peut conduire à une corruption de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer la version Safari 27.3, iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3, HomeView Software 27.3, tvOS 27.3, visionOS 27.3 ou watchOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-145421 — Élévation de privilèges dans l'écosystème Apple et HomeView</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145421</link>
+<guid isPermaLink="false">CVE-2026-145421</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de gestion des permissions a été corrigé en appliquant des restrictions supplémentaires sur plusieurs systèmes et applications Apple. La vulnérabilité permet d'élever les droits d'un utilisateur sur le système.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour logicielles vers les versions corrigées mentionnées (HomeView Software Version 27.3, iOS/iPadOS 27.3, etc.).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-132459 — Écriture hors limites dans iOS, iPadOS et macOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132459</link>
+<guid isPermaLink="false">CVE-2026-132459</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'écriture hors limites a été corrigé grâce à une amélioration de la vérification des limites. Le traitement d'un fichier malveillant peut entraîner une fermeture inattendue d'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour logicielles fournies par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.2] CVE-2026-132467 — Dépassement de tampon de tas dans plusieurs produits Apple et HomeView</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132467</link>
+<guid isPermaLink="false">CVE-2026-132467</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un dépassement de tampon de tas a été corrigé grâce à une vérification améliorée des limites. Cette vulnérabilité affecte plusieurs systèmes d'exploitation et logiciels Apple ainsi que HomeView.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les produits concernés vers les versions corrigées en suivant les avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.1] CVE-2026-132463 — Libération double de mémoire dans plusieurs systèmes Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132463</link>
+<guid isPermaLink="false">CVE-2026-132463</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de libération double de mémoire (double free) a été identifié dans plusieurs systèmes d'exploitation Apple. Il a été résolu par une amélioration de la gestion de la mémoire. Cette vulnérabilité permet d'altérer la mémoire du noyau ou de provoquer un arrêt du système.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers les versions corrigées : HomeView Software Version 27.3, iOS 27.3 / iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3 ou watchOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-65386 — Problème de permissions dans macOS, iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-65386</link>
+<guid isPermaLink="false">CVE-2026-65386</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de permissions a été résolu en ajoutant des restrictions supplémentaires dans macOS, iOS et iPadOS. Une application peut potentiellement accéder à des données sensibles de l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les systèmes d'exploitation concernés vers les versions corrigées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-132552 — Écriture hors limites entraînant un déni de service dans divers produits Apple et logiciels</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132552</link>
+<guid isPermaLink="false">CVE-2026-132552</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'écriture hors limites a été corrigé grâce à une vérification améliorée des limites. Cette vulnérabilité peut permettre à un attaquant distant de provoquer un déni de service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les composants concernés vers HomeView Software 27.3, iOS 27.3, iPadOS 27.3, iPadOS 26.7.4, macOS 15.8.4 / 26.7.4 / 27.3 (Golden Gate), tvOS 27.3, visionOS 27.3 ou watchOS 27.3&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-113925 — Confusion de types dans iOS, iPadOS et macOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113925</link>
+<guid isPermaLink="false">CVE-2026-113925</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de confusion de types a été résolu par l'implémentation de vérifications améliorées. Un attaquant présent sur le réseau local peut provoquer une fermeture inopinée d'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les appareils vers iOS 27.3, iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4 ou macOS Tahoe 26.7.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132408 — Vulnérabilité d'utilisation de mémoire libérée (Use-After-Free) dans Apple et Safari</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132408</link>
+<guid isPermaLink="false">CVE-2026-132408</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Un problème d'utilisation de mémoire libérée (use-after-free) a été résolu en améliorant la gestion de la mémoire. Le traitement de contenus web malveillants peut mener à un plantage inattendu de processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les logiciels et systèmes concernés vers les versions corrigées (HomeView Software Version 27.3, Safari 27.3, iOS 27.3, iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-132555 — Vulnérabilité Use-After-Free multiple sur les produits Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132555</link>
+<guid isPermaLink="false">CVE-2026-132555</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de type use-after-free a été traité avec une gestion de mémoire améliorée sur plusieurs systèmes Apple. Une application peut exploiter cette vulnérabilité pour provoquer une interruption inopinée du système.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les systèmes d'exploitation vers les versions 27.3 correspondantes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-113882 — Lecture hors limites dans le traitement d'images</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113882</link>
+<guid isPermaLink="false">CVE-2026-113882</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de lecture hors limites a été corrigé par une vérification améliorée des limites. Le traitement d'une image malveillante peut provoquer une fin d'application inopinée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour correspondante fournie par l'éditeur pour chaque composant affecté.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-132305 — Écriture hors limites via un fichier USD piégé dans les systèmes Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132305</link>
+<guid isPermaLink="false">CVE-2026-132305</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité de dépassement d'entier (integer overflow) a été corrigée dans plusieurs produits Apple grâce à une meilleure validation des entrées. Le traitement d'un fichier USD conçu de façon malveillante peut conduire à une écriture hors limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer la version mise à jour du système d'exploitation concerné : HomeView Software 27.3, iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3, tvOS 27.3 ou visionOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-86982 — Écriture hors limites dans iOS, iPadOS et macOS via les images</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-86982</link>
+<guid isPermaLink="false">CVE-2026-86982</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'écriture hors limites affecte la gestion des images sur plusieurs systèmes d'exploitation Apple. Le traitement d'une image malveillante peut entraîner un refus de service. Le problème a été corrigé par une amélioration du contrôle des limites.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer les mises à jour requises : iOS 26.7.2 / 27.2, iPadOS 26.7.2 / 27.2, macOS Sequoia 15.8.2, macOS Tahoe 26.7.4, macOS Golden Gate 27.2, tvOS 27.2 ou visionOS 27.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132323 — Corruption de mémoire par écriture hors limites dans Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132323</link>
+<guid isPermaLink="false">CVE-2026-132323</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'écriture hors limites a été corrigé grâce à une amélioration de la vérification des limites. Le traitement de contenus web malveillants peut entraîner une corruption de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour en installant les versions corrigées : iOS 27.3, iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.4] CVE-2026-145402 — Contournement des protections mémoire du noyau par corruption de mémoire</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145402</link>
+<guid isPermaLink="false">CVE-2026-145402</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de corruption de mémoire a été résolu par une amélioration du traitement de la mémoire. Un attaquant ayant déjà obtenu l'exécution de code au niveau du noyau peut potentiellement contourner les protections de la mémoire du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour des logiciels et systèmes d'exploitation fournis par l'éditeur (HomeView Software 27.3, iOS/iPadOS 27.3 et 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-113926 — Bypass de l'authentification des pointeurs via une application</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113926</link>
+<guid isPermaLink="false">CVE-2026-113926</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une faille de gestion de la mémoire a été identifiée, résolue par une amélioration du traitement de la mémoire. Une application disposant d'une capacité arbitraire de lecture et d'écriture du noyau peut être en mesure de contourner l'authentification des pointeurs (Pointer Authentication).&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour vers les versions corrigées : HomeView Software Version 27.3, iOS 27.3, iPadOS 27.3 / 26.7.4, macOS Golden Gate 27.3 / Sequoia 15.8.4 / Tahoe 26.7.4, tvOS 27.3, visionOS 27.3 et watchOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-132537 — Corruption de mémoire noyau via Use-After-Free dans les systèmes Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132537</link>
+<guid isPermaLink="false">CVE-2026-132537</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de réutilisation de mémoire après libération (use-after-free) a été corrigé dans plusieurs systèmes d'exploitation Apple grâce à une meilleure gestion de la mémoire. Une application malveillante peut causer la fermeture inopinée du système ou la corruption de la mémoire noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour correspondant à votre équipement : HomeView Software 27.3, iOS 27.3, iPadOS 27.3 ou 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3 ou watchOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-113977 — Dépassement d'entier lors du traitement de modèles 3D sur produits Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113977</link>
+<guid isPermaLink="false">CVE-2026-113977</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un dépassement d'entier est présent dans le traitement de modèles 3D au sein de plusieurs environnements Apple. Le traitement d'un fichier 3D malveillant peut engendrer une corruption de la mémoire. L'éditeur a résolu cette faille en améliorant la validation des entrées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Effectuer la mise à jour vers la version corrigée correspondante (HomeView Software Version 27.3, iOS/iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3, watchOS 27.3).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-132539 — Lecture hors limites dans macOS, iOS et iPadOS via un périphérique USB</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132539</link>
+<guid isPermaLink="false">CVE-2026-132539</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites a été traitée par une vérification améliorée des limites. Le problème touche macOS, iOS et iPadOS.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le système vers iOS 27.3, iPadOS 27.3 ou macOS Golden Gate 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-132557 — Dépassement d'entier dans les systèmes Apple (macOS, iOS, iPadOS...)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132557</link>
+<guid isPermaLink="false">CVE-2026-132557</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un dépassement d'entier a été corrigé par une validation des entrées améliorée sur plusieurs systèmes Apple. Une application malveillante peut potentiellement provoquer une fin de système inattendue ou lire la mémoire du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les appareils vers les versions corrigées correspondantes (iOS 27.3, iPadOS 27.3, macOS 15.8.4, macOS Tahoe 26.7.4, macOS Golden Gate 27.3, tvOS 27.3, visionOS 27.3, watchOS 27.3 ou ultérieures).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-113894 — Problème de permissions et d'accès aux données utilisateur</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-113894</link>
+<guid isPermaLink="false">CVE-2026-113894</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de gestion des permissions a été corrigé par l'ajout de restrictions supplémentaires. Cette vulnérabilité affecte plusieurs systèmes d'exploitation Apple et permet à une application d'accéder à des données sensibles d'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les appareils vers les versions 27.2 (ou 26.7.4 / 15.8.4 selon le système d'exploitation) en suivant les avis de l'éditeur (https://support.apple.com/en-us/149230, etc.).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.3] CVE-2026-132401 — Lecture hors limites lors du traitement de fichiers</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132401</link>
+<guid isPermaLink="false">CVE-2026-132401</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de lecture hors limites a été résolu par une vérification améliorée des limites. Le traitement d'un fichier malveillant peut conduire à la fermeture inopinée d'une application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers la dernière version correspondante du produit concerné.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-132313 — Dépassement d'entier dans plusieurs produits</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132313</link>
+<guid isPermaLink="false">CVE-2026-132313</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un dépassement d'entier a été corrigé par une validation améliorée des entrées. Le traitement d'un fichier malveillant peut provoquer l'arrêt inattendu d'une application ou la corruption de la mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers HomeView Software Version 27.3, iOS 27.3 et iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, tvOS 27.3, visionOS 27.3 et watchOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-145404 — Confusion de types dans le traitement de contenus web (Safari / iOS)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145404</link>
+<guid isPermaLink="false">CVE-2026-145404</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Un problème de confusion de types a été corrigé grâce à des vérifications renforcées. Le traitement de contenus web malveillants peut mener à une corruption de la mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour vers les versions corrigées : Safari 27.3, iOS 27.3, iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-112635 — Problème d'autorisation et d'accès aux données dans iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112635</link>
+<guid isPermaLink="false">CVE-2026-112635</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'autorisation lié à la gestion des états a été corrigé dans iOS et iPadOS. Il permet à une application d'accéder à des données utilisateur sensibles.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les appareils vers iOS 27.2, iPadOS 27.2 ou iPadOS 26.7.4 selon le modèle.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-132522 — Lecture hors limites dans Safari, iOS, iPadOS, macOS et visionOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132522</link>
+<guid isPermaLink="false">CVE-2026-132522</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type lecture hors limites a été résolue par un contrôle accru des limites. Le traitement de contenus web malveillants peut mener à la divulgation de la mémoire du processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Effectuer la mise à jour vers les versions corrigées correspondantes.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132518 — Écriture hors limites dans Safari et les systèmes Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132518</link>
+<guid isPermaLink="false">CVE-2026-132518</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS, Safari&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'écriture hors limites a été découverte dans plusieurs plateformes Apple lors du traitement de contenus web. Le composant manquait de contrôles stricts sur les limites mémoire. Le traitement d'un contenu web malveillant provoque le plantage inattendu de l'application ou du processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Safari vers la version 27.3 ou installer les mises à jour système iOS 27.3, iPadOS 27.3, macOS Golden Gate 27.3 ou visionOS 27.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-112573 — Problème de confidentialité lié aux préférences utilisateur dans macOS, iOS, iPadOS et visionOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112573</link>
+<guid isPermaLink="false">CVE-2026-112573</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de confidentialité a été corrigé grâce à une meilleure gestion des préférences utilisateur. Une application malveillante peut potentiellement identifier les autres applications installées par l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les systèmes d'exploitation vers les versions corrigées (iOS 27.2, iPadOS 27.2, iPadOS 26.7.4, macOS Golden Gate 27.2, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, visionOS 27.2).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-112422 — Écriture hors limites dans macOS, iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112422</link>
+<guid isPermaLink="false">CVE-2026-112422</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'écriture hors limites a été traitée avec une validation des entrées améliorée dans macOS, iOS et iPadOS. Elle peut permettre à une application de provoquer une fin de système imprévue ou de corrompre la mémoire des processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour logicielles de l'éditeur vers iOS 26.7.2 / 27.2, iPadOS 26.7.2 / 27.2, macOS Golden Gate 27.2, macOS Sequoia 15.8.4 et macOS Tahoe 26.7.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-132508 — Condition de compétition dans le système d'exploitation Apple</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132508</link>
+<guid isPermaLink="false">CVE-2026-132508</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; macOS, iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème de condition de course (race condition) a été résolu grâce à une gestion améliorée des états dans plusieurs systèmes Apple. Cette vulnérabilité peut permettre à un attaquant de provoquer une fin inopinée du système ou de lire la mémoire du noyau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les appareils vers iOS 27.3, iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Sequoia 15.8.4, macOS Tahoe 26.7.4, ou visionOS 27.3 selon le produit concerné.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.8] CVE-2026-112564 — Problème d'autorisation dans iOS et iPadOS</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-112564</link>
+<guid isPermaLink="false">CVE-2026-112564</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; iOS et iPadOS&lt;/p&gt;&lt;p&gt;Un problème d'autorisation a été résolu dans iOS et iPadOS via une gestion d'état améliorée. Cette vulnérabilité peut permettre à une application de profiler (fingerprint) l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les appareils vers iOS 27.2, iPadOS 27.2 ou iPadOS 26.7.4 selon les avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

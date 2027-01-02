@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/acrobat.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Adobe Acrobat et Reader</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:47 +0000</lastBuildDate>
+<item>
+<title>[CVSS 7.8] CVE-2026-138022 — Exécution de code arbitraire via écriture hors limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138022</link>
+<guid isPermaLink="false">CVE-2026-138022</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité d'écriture hors limites (out-of-bounds write). L'exploitation de cette faille nécessite une interaction avec l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Adobe apsb26-204 pour appliquer les correctifs et mettre à jour les produits vers les versions non vulnérables.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140195 — Exécution de code arbitraire via écriture hors limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140195</link>
+<guid isPermaLink="false">CVE-2026-140195</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'écriture hors limites réside dans Adobe Acrobat et Reader. Son exploitation requiert qu'un utilisateur ouvre un document spécifiquement conçu.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Adobe apsb26-204 pour appliquer les mises à jour publiées par l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140185 — Exécution de code arbitraire via Use After Free dans Adobe Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140185</link>
+<guid isPermaLink="false">CVE-2026-140185</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat Reader est affecté par une vulnérabilité d'utilisation de mémoire après libération (Use After Free). Un attaquant peut exploiter cette faille pour exécuter du code arbitraire dans le contexte de l'utilisateur courant. L'exploitation requiert qu'une victime ouvre un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) pour l'obtention des correctifs et mettre à jour les produits affectés.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140167 — Exécution de code arbitraire via Use After Free dans Adobe Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140167</link>
+<guid isPermaLink="false">CVE-2026-140167</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de réutilisation de mémoire après libération (Use After Free) touche Adobe Acrobat Reader. Elle peut conduire à l'exécution de code arbitraire dans le contexte de l'utilisateur courant. L'exploitation implique l'ouverture d'un fichier malveillant par la victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin de sécurité de l'éditeur (apsb26-204) et installer les correctifs fournis.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140146 — Divulgation d'informations dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140146</link>
+<guid isPermaLink="false">CVE-2026-140146</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte Adobe Acrobat Reader. Cette faille peut être exploitée pour accéder à de la mémoire sensible. L'exploitation nécessite l'ouverture d'un fichier malveillant par une victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) et mettre à jour le logiciel vers les versions 24.001.30529 ou 26.003.22210.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140151 — Divulgation d'informations dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140151</link>
+<guid isPermaLink="false">CVE-2026-140151</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte Adobe Acrobat Reader. Cette faille peut être exploitée pour accéder à de la mémoire sensible. L'exploitation nécessite l'ouverture d'un fichier malveillant par une victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) et mettre à jour le logiciel vers les versions 24.001.30529 ou 26.003.22210.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140143 — Exécution de code arbitraire via écriture hors limites dans Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140143</link>
+<guid isPermaLink="false">CVE-2026-140143</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader est vulnérable à une écriture mémoire hors limites (out-of-bounds write). Cette faille permet d'exécuter du code arbitraire avec les privilèges de l'utilisateur courant. L'attaque nécessite l'ouverture d'un fichier malveillant par une victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) pour télécharger et appliquer la mise à jour.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-140209 — Pollution de prototype dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140209</link>
+<guid isPermaLink="false">CVE-2026-140209</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de modification non contrôlée des attributs de prototype d'objet (Prototype Pollution) affecte Adobe Acrobat et Reader. Elle nécessite qu'une victime ouvre un fichier malveillant pour permettre l'exécution de code arbitraire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les logiciels Adobe Acrobat et Reader vers les versions corrigées en consultant le bulletin de sécurité Adobe apsb26-204.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-138017 — Injection de code dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138017</link>
+<guid isPermaLink="false">CVE-2026-138017</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité de contrôle incorrect de la génération de code (injection de code) qui peut entraîner une exécution de code arbitraire dans le contexte de l'utilisateur actuel.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Adobe apsb26-204 pour appliquer les mises à jour nécessaires.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140203 — Exécution de code via débordement de mémoire tampon dans Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140203</link>
+<guid isPermaLink="false">CVE-2026-140203</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de mémoire tampon sur la pile (Stack-based Buffer Overflow) affecte Adobe Acrobat Reader. Elle permet de déclencher l'exécution de code arbitraire dans le contexte de l'utilisateur courant. L'exploitation impose l'ouverture d'un fichier malveillant par l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs en se référant au bulletin de sécurité de l'éditeur (apsb26-204).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140158 — Exécution de code arbitraire via écriture hors limites dans Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140158</link>
+<guid isPermaLink="false">CVE-2026-140158</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat Reader est affecté par une vulnérabilité d'écriture hors limites (out-of-bounds write). L'exploitation de ce défaut peut mener à une exécution de code arbitraire dans le contexte de l'utilisateur courant. La victime doit ouvrir un fichier piégé pour que l'attaque réussisse.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter l'avis de l'éditeur (bulletin apsb26-204) pour obtenir et déployer les mises à jour de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140215 — Vulnérabilité de chemin de recherche non contrôlé dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140215</link>
+<guid isPermaLink="false">CVE-2026-140215</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité de type chemin de recherche non contrôlé (CWE-427). Cette faille peut permettre à un attaquant local disposant de faibles privilèges d'exécuter du code arbitraire dans le contexte de l'utilisateur actuel. L'exploitation ne nécessite aucune interaction de la part de l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) pour appliquer les correctifs nécessaires.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140208 — Vulnérabilité d'écriture hors limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140208</link>
+<guid isPermaLink="false">CVE-2026-140208</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité d'écriture hors limites (CWE-787). Cette faille peut conduire à une exécution de code arbitraire dans le contexte de l'utilisateur actuel. L'exploitation nécessite l'interaction de la victime qui doit ouvrir un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) pour appliquer les correctifs nécessaires.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140149 — Divulgation d'informations dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140149</link>
+<guid isPermaLink="false">CVE-2026-140149</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte Adobe Acrobat Reader. Cette faille peut être exploitée pour accéder à de la mémoire sensible. L'exploitation nécessite l'ouverture d'un fichier malveillant par une victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) et mettre à jour le logiciel vers les versions 24.001.30529 ou 26.003.22210.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140172 — Vulnérabilité d'écriture hors limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140172</link>
+<guid isPermaLink="false">CVE-2026-140172</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité d'écriture hors limites (CWE-787). L'exploitation de cette faille peut entraîner une exécution de code arbitraire dans le contexte de l'utilisateur courant et nécessite l'ouverture d'un fichier malveillant par la victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) pour appliquer les correctifs nécessaires.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140141 — Divulgation d'informations dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140141</link>
+<guid isPermaLink="false">CVE-2026-140141</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte Adobe Acrobat Reader. Cette faille peut être exploitée pour accéder à de la mémoire sensible. L'exploitation nécessite l'ouverture d'un fichier malveillant par une victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) et mettre à jour le logiciel vers les versions 24.001.30529 ou 26.003.22210.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140137 — Divulgation d'informations dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140137</link>
+<guid isPermaLink="false">CVE-2026-140137</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte Adobe Acrobat Reader. Cette faille peut être exploitée pour accéder à de la mémoire sensible. L'exploitation nécessite l'ouverture d'un fichier malveillant par une victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) et mettre à jour le logiciel vers les versions 24.001.30529 ou 26.003.22210.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140161 — Divulgation d'informations dans Adobe Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140161</link>
+<guid isPermaLink="false">CVE-2026-140161</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte Adobe Acrobat Reader. Elle survient lors de la lecture de données en mémoire par le composant d'analyse de fichiers. Son exploitation permet d'accéder à de la mémoire sensible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Adobe apsb26-204 pour appliquer les correctifs de sécurité.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140157 — Divulgation de mémoire sensible dans Adobe Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140157</link>
+<guid isPermaLink="false">CVE-2026-140157</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat Reader présente une vulnérabilité de lecture hors limites. Cette faille réside dans le traitement de certains fichiers par le composant de lecture. Elle permet à un attaquant de lire du contenu mémoire confidentiel.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour selon les instructions du bulletin de sécurité Adobe apsb26-204.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140200 — Vulnérabilité d'écriture hors limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140200</link>
+<guid isPermaLink="false">CVE-2026-140200</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader contiennent une vulnérabilité d'écriture hors limites (CWE-787). Cette faiblesse peut mener à l'exécution de code arbitraire sous le contexte de l'utilisateur actuel à condition que la victime ouvre un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) pour appliquer les correctifs nécessaires.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140198 — Vulnérabilité d'écriture hors limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140198</link>
+<guid isPermaLink="false">CVE-2026-140198</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont vulnérables à une écriture hors limites (CWE-787) pouvant provoquer l'exécution de code arbitraire. L'exploitation de cette faille requiert l'interaction de la victime par l'ouverture d'un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) pour appliquer les correctifs nécessaires.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140214 — Déni de service par débordement de tampon dans Adobe Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140214</link>
+<guid isPermaLink="false">CVE-2026-140214</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de débordement de tampon sur le tas touche Adobe Acrobat Reader. Elle est causée par une mauvaise gestion de la mémoire lors de l'ouverture de fichiers. Un attaquant peut exploiter ce défaut pour interrompre l'application.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le logiciel en se référant au bulletin de sécurité Adobe apsb26-204.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140061 — Lecture hors-limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140061</link>
+<guid isPermaLink="false">CVE-2026-140061</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité de lecture hors-limites lors de l'analyse d'un fichier piégé. Un attaquant peut exploiter cette faille pour provoquer une lecture au-delà de la fin d'une structure mémoire allouée. L'exploitation nécessite l'interaction d'un utilisateur qui doit ouvrir un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (APSB26-204) pour obtenir et appliquer les correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140154 — Lecture hors limites dans Adobe Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140154</link>
+<guid isPermaLink="false">CVE-2026-140154</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte le logiciel Adobe Acrobat Reader. Un attaquant peut l'exploiter pour accéder illicitement à la mémoire de l'application. Cette faille est liée au traitement de fichiers forgés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin de sécurité Adobe apsb26-204 et installer les versions corrigées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140212 — Déni de service par déférencement de pointeur NULL dans Adobe Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140212</link>
+<guid isPermaLink="false">CVE-2026-140212</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat Reader est vulnérable à un déférencement de pointeur NULL. Cette faille affecte le composant de traitement des fichiers de l'application. Elle peut être exploitée pour provoquer une fermeture inopinée du logiciel.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer la mise à jour recommandée dans le bulletin de sécurité Adobe apsb26-204.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140213 — Déni de service par lecture hors limites dans Adobe Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140213</link>
+<guid isPermaLink="false">CVE-2026-140213</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites affecte le logiciel Adobe Acrobat Reader. Cette faille peut provoquer le plantage inopiné de l'application. Elle est déclenchée lors de l'ouverture d'un fichier spécifiquement forgé.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité fournies par Adobe selon le bulletin apsb26-204 (passer à la version 26.003.22210 ou 24.001.30529 selon la branche).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140192 — Divulgation de mémoire par utilisation après libération dans Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140192</link>
+<guid isPermaLink="false">CVE-2026-140192</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type utilisation après libération (Use After Free) est présente dans Adobe Acrobat Reader. Elle permet d'accéder indûment à des zones de la mémoire du processus. La faille est exploitée lors du traitement d'un document frauduleux.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin apsb26-204 d'Adobe et installer les correctifs pour mettre à jour vers les versions 26.003.22210 ou 24.001.30529.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-138018 — Divulgation de mémoire par lecture hors limites dans Acrobat Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138018</link>
+<guid isPermaLink="false">CVE-2026-138018</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites a été identifiée dans Adobe Acrobat Reader. Un attaquant peut en tirer parti pour lire au-delà des limites allouées dans la mémoire. L'exploitation repose sur la manipulation d'un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité Adobe apsb26-204 et appliquer les versions corrigées (26.003.22210 ou 24.001.30529).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140140 — Écriture hors-limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140140</link>
+<guid isPermaLink="false">CVE-2026-140140</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité d'écriture hors-limites pouvant entraîner l'exécution de code arbitraire. L'exploitation de ce problème nécessite qu'un utilisateur ouvre un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (APSB26-204) pour obtenir et appliquer les correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140164 — Divulgation de mémoire par lecture hors limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140164</link>
+<guid isPermaLink="false">CVE-2026-140164</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de lecture hors limites (out-of-bounds read) affecte le composant Acrobat Reader. Elle se déclenche lors du traitement d'un fichier spécifiquement conçu. L'exploitation dépend d'une interaction directe de la victime.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Consulter le bulletin de sécurité Adobe apsb26-204 et appliquer la mise à jour vers la version 26.003.22210 (ou 24.001.30529 pour Acrobat 2024).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.3] CVE-2026-140210 — Autorisation incorrecte dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140210</link>
+<guid isPermaLink="false">CVE-2026-140210</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité d'autorisation incorrecte pouvant entraîner une élévation de privilèges. Un attaquant disposant de faibles privilèges peut exploiter cette faille pour obtenir un accès en lecture limité et modifier des données.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (apsb26-204) pour l'obtention des correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-140206 — Contournement de mesure de sécurité dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140206</link>
+<guid isPermaLink="false">CVE-2026-140206</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de vérification incorrecte de signature cryptographique affecte Adobe Acrobat et Reader, pouvant entraîner un contournement de fonctionnalité de sécurité. Un attaquant peut exploiter cette faille sur le réseau pour contourner les mesures de sécurité et apporter des modifications limitées aux données, nécessitant une interaction de l'utilisateur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs en se référant au bulletin de sécurité de l'éditeur (apsb26-204, apsb26-192, apsb26-237).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140178 — Divulgation d'informations par lecture hors limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140178</link>
+<guid isPermaLink="false">CVE-2026-140178</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat Reader présente une vulnérabilité de type lecture hors limites (out-of-bounds read). La faille peut être exploitée si un utilisateur ouvre un fichier piégé. Elle touche la gestion de la mémoire du composant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour les produits affectés en se référant au bulletin de sécurité Adobe apsb26-204.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-140169 — Écriture hors-limites dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140169</link>
+<guid isPermaLink="false">CVE-2026-140169</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Adobe Acrobat et Reader sont affectés par une vulnérabilité d'écriture hors-limites pouvant entraîner l'exécution de code arbitraire. L'exploitation de ce problème nécessite qu'un utilisateur ouvre un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur (APSB26-204) pour obtenir et appliquer les correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-140188 — Divulgation de mémoire via Use After Free dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140188</link>
+<guid isPermaLink="false">CVE-2026-140188</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité de réutilisation de mémoire après libération (Use After Free) a été identifiée dans Acrobat Reader. Elle est provoquée lors du traitement de fichiers malveillants. Un piège par ingénierie sociale est nécessaire pour déclencher l'erreur.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Installer les correctifs fournis par l'éditeur en se référant au bulletin apsb26-204.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-138020 — Fuite d'informations mémoire via Use After Free dans Adobe Acrobat et Reader</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138020</link>
+<guid isPermaLink="false">CVE-2026-138020</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Le composant Acrobat Reader est touché par une vulnérabilité de type Use After Free. Le défaut réside dans le traitement de la mémoire lors de la lecture de fichiers. Son exploitation exige qu'un utilisateur interagisse avec un fichier spécifique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour de sécurité référencées dans le bulletin Adobe apsb26-204.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-141476 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141476</link>
+<guid isPermaLink="false">CVE-2026-141476</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-121279 — Exécution de code arbitraire dans Acrobat pour Edge</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121279</link>
+<guid isPermaLink="false">CVE-2026-121279</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat pour Edge est affecté par une vulnérabilité de type utilisation de mémoire après libération (use-after-free). L'exploitation nécessite qu'une victime ouvre un fichier malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-133509 — Exécution de code arbitraire dans Adobe Acrobat for Edge</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133509</link>
+<guid isPermaLink="false">CVE-2026-133509</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'écriture hors limites (out-of-bounds write) affecte l'extension Acrobat for Edge. Elle peut entraîner l'exécution de code arbitraire dans le contexte de l'utilisateur actuel.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-133508 — Acrobat for Edge | Out-of-bounds Write (CWE-787)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133508</link>
+<guid isPermaLink="false">CVE-2026-133508</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132885 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132885</link>
+<guid isPermaLink="false">CVE-2026-132885</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-141477 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-141477</link>
+<guid isPermaLink="false">CVE-2026-141477</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-121273 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121273</link>
+<guid isPermaLink="false">CVE-2026-121273</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-121277 — Acrobat for Edge | Use After Free (CWE-416)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121277</link>
+<guid isPermaLink="false">CVE-2026-121277</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by a Use After Free vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-121271 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121271</link>
+<guid isPermaLink="false">CVE-2026-121271</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-121269 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-121269</link>
+<guid isPermaLink="false">CVE-2026-121269</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-133010 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133010</link>
+<guid isPermaLink="false">CVE-2026-133010</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-132886 — Acrobat for Edge | Use After Free (CWE-416)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132886</link>
+<guid isPermaLink="false">CVE-2026-132886</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by a Use After Free vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-132884 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-132884</link>
+<guid isPermaLink="false">CVE-2026-132884</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-100132 — Acrobat for Edge | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-100132</link>
+<guid isPermaLink="false">CVE-2026-100132</guid>
+<pubDate>Tue, 20 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-100134 — Acrobat for Edge | Out-of-bounds Write (CWE-787)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-100134</link>
+<guid isPermaLink="false">CVE-2026-100134</guid>
+<pubDate>Tue, 20 Oct 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat for Edge is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-81985 — Acrobat Reader | Use After Free (CWE-416)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81985</link>
+<guid isPermaLink="false">CVE-2026-81985</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by a Use After Free vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-81984 — Acrobat Reader | Use After Free (CWE-416)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81984</link>
+<guid isPermaLink="false">CVE-2026-81984</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by a Use After Free vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-81977 — Acrobat Reader | Integer Underflow (Wrap or Wraparound) (CWE-191)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81977</link>
+<guid isPermaLink="false">CVE-2026-81977</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by an Integer Underflow (Wrap or Wraparound) vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-81987 — Acrobat Reader | Integer Overflow or Wraparound (CWE-190)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81987</link>
+<guid isPermaLink="false">CVE-2026-81987</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by an Integer Overflow or Wraparound vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-81991 — Acrobat Reader | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81991</link>
+<guid isPermaLink="false">CVE-2026-81991</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-81993 — Acrobat Reader | Heap-based Buffer Overflow (CWE-122)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81993</link>
+<guid isPermaLink="false">CVE-2026-81993</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by a Heap-based Buffer Overflow vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-81979 — Acrobat Reader | Out-of-bounds Write (CWE-787)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81979</link>
+<guid isPermaLink="false">CVE-2026-81979</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.8] CVE-2026-81983 — Acrobat Reader | Out-of-bounds Write (CWE-787)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81983</link>
+<guid isPermaLink="false">CVE-2026-81983</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-81982 — Acrobat Reader | Out-of-bounds Read (CWE-125)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81982</link>
+<guid isPermaLink="false">CVE-2026-81982</guid>
+<pubDate>Tue, 08 Sep 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Adobe Acrobat et Reader&lt;/p&gt;&lt;p&gt;Acrobat Reader is affected by an out-of-bounds read vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

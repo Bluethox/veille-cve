@@ -1,0 +1,1 @@
+{"id":"CERTFR-2026-AVI-1548","vu_le":"2026-12-18T23:05:12Z","certfr":["CERTFR-2026-AVI-1548"],"produits_certfr":["glpi"],"sans_cve":true,"description":"Une vulnérabilité a été découverte dans GLPI. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.","publie":"2026-11-17","produits":["glpi"],"date":"2026-11-17"}

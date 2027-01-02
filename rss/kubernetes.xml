@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Veille CVE — Kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/</link>
+<atom:link href="https://bluethox.github.io/veille-cve/data/rss/kubernetes.xml" rel="self" type="application/rss+xml"/>
+<description>Alertes de sécurité concernant Kubernetes</description>
+<language>fr</language>
+<lastBuildDate>Sat, 02 Jan 2027 19:41:46 +0000</lastBuildDate>
+<item>
+<title>[CVSS 10.0] CVE-2026-160651 — Contournement d'authentification dans sshpiper</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-160651</link>
+<guid isPermaLink="false">CVE-2026-160651</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité de contournement d'authentification affecte les plugins Kubernetes et YAML de sshpiper. La fonction TestPassword() renvoie la valeur 'true' même lorsqu'aucun fichier htpasswd ou authorized_keys n'est configuré. Cela permet d'outrepasser le contrôle d'authentification par mot de passe.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour sshpiper vers la version 1.6.4.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145758 — Déni de service dans HAProxy via les trailers HTTP/2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145758</link>
+<guid isPermaLink="false">CVE-2026-145758</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité affecte HAProxy lors du traitement de requêtes HTTP/2. L'envoi d'une requête dont les en-têtes secondaires remplissent le tampon de réception bloque la récupération du flux et déclenche un contrôle de cohérence interne qui interrompt le processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour HAProxy vers la version 3.4.8 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145756 — Déni de service dans HAProxy avec écouteur QUIC</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145756</link>
+<guid isPermaLink="false">CVE-2026-145756</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans HAProxy lorsqu'un écouteur QUIC est configuré. Elle est provoquée par l'envoi d'une requête HTTP/3 dont les en-têtes secondaires ne peuvent pas être déplacés dans le tampon du canal en raison de la réserve de tampon.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour HAProxy vers la version 3.4.8 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145759 — Déni de service dans HAProxy via trames CONTINUATION HTTP/2</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145759</link>
+<guid isPermaLink="false">CVE-2026-145759</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans HAProxy survient lors de la manipulation de trames HTTP/2 CONTINUATION forgées. Lors de l'appel à la fonction b_move(), une vérification BUG_ON() trop stricte sur la distance de décalage traite le déplacement comme impossible et stoppe le processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour HAProxy vers la version 3.4.8 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-145734 — Déni de service dans HAProxy via l'implémentation HTTP/3</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145734</link>
+<guid isPermaLink="false">CVE-2026-145734</guid>
+<pubDate>Mon, 28 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'assertion joignable existe dans l'implémentation HTTP/3 d'HAProxy. Seuls les déploiements configurés avec un écouteur QUIC/HTTP/3 sont affectés par cette faille. Le problème survient lors de la réception d'un flux HTTP/3 spécifique se terminant par une trame DATA incomplète.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour HAProxy vers la version 3.4.9 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-159555 — Déni de service par épuisement de ressources dans Argo Workflows</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159555</link>
+<guid isPermaLink="false">CVE-2026-159555</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille d'épuisement de ressources affecte la fonction ReceiveEvent d'Argo Workflows. Pour chaque namespace demandé, le service instancie un diffuseur d'événements Kubernetes qui n'est jamais libéré, même si aucun WorkflowEventBindings n'est configuré. Cela génère une fuite permanente de goroutines et de mémoire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Argo Workflows vers la version 4.0.17, 4.1.8 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-159561 — Divulgation d'informations dans Argo Workflows via des jetons contrefaits</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159561</link>
+<guid isPermaLink="false">CVE-2026-159561</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille de sécurité affecte Argo Workflows lors de l'utilisation du mode d'authentification client (--auth-mode=client). Les jetons fournis par les clients ne sont pas vérifiés sur certains points de terminaison du serveur qui répondent avant d'appeler l'API Kubernetes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Argo Workflows vers les versions 4.0.12, 4.1.4 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.3] CVE-2026-159579 — Divulgation des identifiants de cluster dans Argo CD</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-159579</link>
+<guid isPermaLink="false">CVE-2026-159579</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille de sécurité réside dans le générateur de clusters ApplicationSet d'Argo CD. Ce composant transmet l'annotation kubectl.kubernetes.io/last-applied-configuration des secrets de cluster en tant que paramètre aux modèles d'application. Cette transmission expose des informations sensibles relatives aux clusters enregistrés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau Argo CD vers les versions 3.3.19, 3.4.13, 3.5.7 ou une version supérieure selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.6] CVE-2026-156462 — Exécution de code à distance dans Apache APISIX Ingress Controller</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156462</link>
+<guid isPermaLink="false">CVE-2026-156462</guid>
+<pubDate>Wed, 23 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité d'absence d'authentification affecte le webhook d'admission d'Apache APISIX Ingress Controller. Tout composant réseau du cluster pouvant joindre le webhook peut exploiter cette faille. Elle concerne les déploiements avec le webhook d'admission activé et utilisant APISIX 3.15.0+ en mode autonome ou 3.17.0+ avec etcd.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Apache APISIX Ingress Controller vers la version 2.3.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-3123 — Contournement de politique de sécurité dans TrustyAI LMEvalJob</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3123</link>
+<guid isPermaLink="false">CVE-2026-3123</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille a été détectée dans TrustyAI LMEvalJob permettant à un utilisateur disposant de permissions d'édition standard de contourner les politiques de sécurité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.1] CVE-2026-3122 — Injection de données dans les ConfigMaps via odh-model-controller</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-3122</link>
+<guid isPermaLink="false">CVE-2026-3122</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le composant odh-model-controller. La fonction getModelData(), qui récupère les métadonnées de modèles depuis l'API NVIDIA NIM, ne valide pas correctement la réponse reçue. Cela peut amener les réconciliateurs InferenceService à traiter des données non fiables.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-111193 — Redirection ouverte dans Spotfire Enterprise et Spotfire sur Kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111193</link>
+<guid isPermaLink="false">CVE-2026-111193</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité de type redirection ouverte (open redirect) affecte Spotfire Enterprise, Spotfire Enterprise with External Consumers et Spotfire sur Kubernetes. Cette faille permet à un attaquant de rediriger les utilisateurs vers des sites non approuvés.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les mises à jour fournies par l'éditeur. Consulter l'avis de l'éditeur pour les versions corrigées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-102679 — Accès non autorisé aux ressources Kubernetes dans Kite</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102679</link>
+<guid isPermaLink="false">CVE-2026-102679</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Le tableau de bord Kubernetes Kite comporte un défaut de vérification des accès aux pods ou services demandés dans une requête proxy avant la normalisation du chemin amont. Ce problème permet un détournement de chemin sur les requêtes proxy.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Kite vers la version 0.14.1.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-156504 — Absence de vérification de certificat TLS dans crio-credential-provider</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156504</link>
+<guid isPermaLink="false">CVE-2026-156504</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans le composant crio-credential-provider lié à Kubernetes. La vérification du certificat TLS y est désactivée lors des communications avec le serveur d'API Kubernetes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-156786 — Contournement de politique basée sur l'adresse IP dans Octelium</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-156786</link>
+<guid isPermaLink="false">CVE-2026-156786</guid>
+<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Octelium contient une vulnérabilité de contournement de politique basée sur l'adresse IP. Les utilisateurs connectés via des tunnels WireGuard peuvent définir l'en-tête X-Octelium-Client-Address avec une adresse autorisée. Le middleware de pré-authentification Vigil expose cette valeur comme ctx.request.ip, ce qui permet d'éluder les règles de sécurité.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Octelium vers la version 0.43.0 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.6] CVE-2026-153059 — Lecture de fichiers arbitraires et fuite de tokens dans CAPZ</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153059</link>
+<guid isPermaLink="false">CVE-2026-153059</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille affecte Cluster API Provider Azure (CAPZ) lors de la configuration du paramètre AzureClusterIdentity.spec.certPath. Le gestionnaire de contrôleur CAPZ lit un fichier arbitraire depuis le système de fichiers de son propre pod, puis le contrôleur d'identifiants ASO copie son contenu dans un secret Kubernetes. Cela expose des éléments hautement sensibles du cluster.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cluster API Provider Azure (CAPZ) vers les versions v1.26.3, v1.27.2 ou v1.28.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-153060 — Contournement d'autorisation et fuite de secrets dans CAPZ</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153060</link>
+<guid isPermaLink="false">CVE-2026-153060</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité a été découverte dans Cluster API Provider Azure (CAPZ). Le champ namespace de AzureClusterIdentity.spec.clientSecret n'est pas validé par rapport à l'espace de noms de l'identité elle-même. Le contrôleur CAPZ disposant d'accès étendus aux secrets du cluster, il copie les identifiants d'un tiers dans le namespace du locataire.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cluster API Provider Azure (CAPZ) vers les versions v1.26.3, v1.27.2 ou v1.28.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-150035 — Élévation de privilèges via AzureClusterIdentity dans CAPZ</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150035</link>
+<guid isPermaLink="false">CVE-2026-150035</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille de sécurité a été identifiée dans Cluster API Provider Azure (CAPZ). La restriction définie par AzureClusterIdentity.spec.allowedNamespaces n'était appliquée que par les contrôleurs AzureCluster et AzureManagedControlPlane, tandis que d'autres contrôleurs convertissant l'identité en identifiants omettaient cette vérification. Cela permet à un utilisateur d'accéder aux identifiants Azure d'un autre espace de noms.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cluster API Provider Azure (CAPZ) vers les versions v1.26.3, v1.27.2 ou v1.28.2.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-153061 — Usurpation d'identité managée Azure dans Cluster API Provider Azure (CAPZ)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153061</link>
+<guid isPermaLink="false">CVE-2026-153061</guid>
+<pubDate>Sun, 20 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Deux défauts de sécurité ont été identifiés dans Cluster API Provider Azure (CAPZ) pour les objets AzureClusterIdentity de type UserAssignedIdentityCredential. D'une part, le chemin spécifié dans spec.userAssignedIdentityCredentialsPath n'est pas limité aux répertoires autorisés par l'opérateur ; d'autre part, le cache des identifiants ne prend pas en compte le chemin du fichier, provoquant la réutilisation d'un identifiant déjà mis en cache.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cluster API Provider Azure vers la version v1.26.3, v1.27.2, v1.28.2 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-154579 — Élévation de privilèges dans RHACM multiclusterhub-operator</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154579</link>
+<guid isPermaLink="false">CVE-2026-154579</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans l'opérateur multiclusterhub-operator de Red Hat Advanced Cluster Management for Kubernetes (RHACM). Entre l'installation de l'opérateur et la première création de la ressource personnalisée MulticlusterHub, un utilisateur disposant des droits de modification sur un espace de noms peut y créer cette ressource, ce qui amène l'opérateur à y déployer ses ressources privilégiées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le composant selon les indications de l'éditeur (non précisé dans les sources : consulter l'avis de l'éditeur).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-155440 — Déni de service dans le multiplexeur HTTP/2 de HAProxy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155440</link>
+<guid isPermaLink="false">CVE-2026-155440</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille affecte le multiplexeur HTTP/2 (mux-h2) de HAProxy. Le multiplexeur ne rejette pas les trames HEADERS reçues sur un flux qui se trouve déjà dans un état d'erreur. Les versions antérieures à la branche 3.4 sont également touchées mais ne semblent pas provoquer d'interruption de service.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau HAProxy vers la version 3.4.10 ou 3.5.1 selon la branche déployée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-81183 — Création d'un utilisateur administrateur dans OSP Director Operator Dev Tools</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81183</link>
+<guid isPermaLink="false">CVE-2026-81183</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;La démonstration CNOSP fournie dans OSP Director Operator Dev Tools pour OpenStack Kubernetes Operators crée un utilisateur OpenShift nommé 'demo'. Cet utilisateur se voit attribuer des accès de type cluster-admin.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le patch correspondant au commit 35a1c6d946fb9de6fa91e4c61666d871431abf48.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-155660 — Défaut d'authentification sur l'API runner de Robusta</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155660</link>
+<guid isPermaLink="false">CVE-2026-155660</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité liée à l'absence d'authentification affecte Robusta avant la version 0.55.0. Le point de terminaison POST /api/trigger du runner ne valide pas les accès entrants. Cela permet l'appel non contrôlé d'actions de playbooks.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Robusta vers la version 0.55.0 ou une version ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-155240 — Élévation de privilèges via l'opérateur Node Feature Discovery (NFD)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155240</link>
+<guid isPermaLink="false">CVE-2026-155240</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans l'opérateur Node Feature Discovery (NFD) lorsqu'il est déployé via OLMv0 avec l'agrégation de rôles activée. Par défaut, le composant maître NFD traite les ressources NodeFeature et NodeFeatureRule depuis l'ensemble des espaces de noms en utilisant ses propres permissions. Un utilisateur restreint à un seul namespace peut ainsi altérer la configuration du cluster au niveau des nœuds.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.5] CVE-2026-155439 — Déni de service dans le multiplexeur QUIC de HAProxy</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-155439</link>
+<guid isPermaLink="false">CVE-2026-155439</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité est présente dans le multiplexeur QUIC (mux-quic) de HAProxy. Le composant peut laisser un flux en tête de liste d'envoi après n'avoir émis qu'une trame STOP_SENDING alors que des données restent à transmettre. Si un autre flux requiert ensuite l'envoi d'une trame STOP_SENDING ou RESET_STREAM, une assertion interne BUG_ON() échoue et provoque l'arrêt immédiat du processus.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à niveau HAProxy vers l'une des versions corrigées (3.2.29, 3.3.20, 3.4.10 ou 3.5.1 selon la branche utilisée).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-81184 — Contournement d'isolement de conteneur dans OSP Director Operator Dev Tools</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-81184</link>
+<guid isPermaLink="false">CVE-2026-81184</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;La démonstration CNOSP dans OSP Director Operator Dev Tools accorde une politique d'accès OpenShift SecurityContextConstraints très permissive à tous les principaux authentifiés. Cela permet de passer outre l'isolement standard des conteneurs.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer le correctif correspondant au commit 34d58cf791ec32fe9a4ae98e0cc6a4da63fb291e.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-154890 — Élévation de privilèges dans Kubernetes OLMv0</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154890</link>
+<guid isPermaLink="false">CVE-2026-154890</guid>
+<pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille d'élévation de privilèges a été identifiée dans l'agrégation de rôles d'Operator Lifecycle Manager v0 (OLMv0) utilisé par OpenShift Data Foundation. OLMv0 agrège automatiquement les permissions pour les ressources personnalisées dans les rôles Kubernetes par défaut, permettant à un utilisateur doté d'un rôle affecté via un RoleBinding de namespace de déclencher des actions privilégiées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.3] CVE-2026-154578 — Faiblesse de cloisonnement RBAC dans VolSync pour Kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154578</link>
+<guid isPermaLink="false">CVE-2026-154578</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Cette entrée documente des limites d'autorisation et des pistes de durcissement liées à l'agrégation RBAC OLMv0 dans backube/volsync. Deux constats de faible gravité sont identifiés, notamment la copie inconditionnelle de secrets de tirage de registre vers l'espace de noms d'un tenant sous configuration spécifique. Aucun vecteur direct d'élévation exploitable n'a été mis en évidence dans les éléments audités.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur pour vérifier l'implémentation déployée et renforcer les limites d'autorisation documentées.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.7] CVE-2026-153332 — Contournement de la politique de plugins d'identification dans Kubernetes client-node</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153332</link>
+<guid isPermaLink="false">CVE-2026-153332</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Un problème de sécurité a été découvert dans @kubernetes/client-node version 2.0.2 où les authentificateurs hérités gcp et azure kubeconfig contournent la politique ExecCredentialPluginPolicy. Les versions 2.0.1 et antérieures n'incluaient pas cette politique.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour le paquet @kubernetes/client-node vers la version 2.0.3.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.5] CVE-2026-122035 — Autorisation incorrecte dans Kong Mesh sur Kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-122035</link>
+<guid isPermaLink="false">CVE-2026-122035</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille d'autorisation incorrecte dans Kong Mesh sur Kubernetes permet à un utilisateur disposant des droits de création de politique dans un espace de nom (namespace) d'appliquer cette dernière à des charges de travail situées dans un autre espace de nom au sein de la même zone, et ce, sans posséder l'accès à cet espace de nom cible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.3] CVE-2026-154488 — Épuisement des ressources système via le plugin CRI de containerd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154488</link>
+<guid isPermaLink="false">CVE-2026-154488</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Le plugin CRI de containerd laisse fuiter des montages en lecture seule et des snapshots lorsqu'une restauration de conteneur échoue. La création répétée de conteneurs avec des métadonnées altérées ou une image de base inaccessible peut saturer la table de montage et l'espace disque de l'hôte. Dans un environnement Kubernetes, cela empêche containerd et le kubelet d'extraire des images ou de lancer de nouveaux pods.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour containerd vers la version 2.2.10, 2.3.7 ou une version supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.5] CVE-2026-154489 — Déni de service par saturation disque lors du téléchargement d'images dans containerd</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-154489</link>
+<guid isPermaLink="false">CVE-2026-154489</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Dans containerd, le téléchargement d'une image écrit les données de couches (layers) dans le magasin de contenu sans limiter les octets entrants à la taille déclarée de la couche avant sa validation. Une image spécialement forgée ou un registre malveillant peut forcer containerd à écrire sur le système de fichiers jusqu'à saturation du disque. Dans un environnement Kubernetes, cela peut générer une pression disque sur le nœud, rendre kubelet et containerd non réactifs et bloquer le démarrage de nouveaux pods.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour containerd vers les versions 2.0.14, 2.2.10, 2.3.7 ou 2.4.2 selon la branche utilisée.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-153086 — Protection insuffisante des informations d'identification dans Cyberwatch Vulnerability Manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-153086</link>
+<guid isPermaLink="false">CVE-2026-153086</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Des informations d'identification insuffisamment protégées dans le formulaire d'édition des identifiants stockés de Cyberwatch Vulnerability Manager et Compliance Manager permettent la lecture de fichiers Kubeconfig déchiffrés. Cette faille concerne les versions 15.8.0 antérieures à 16.3.0.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Cyberwatch Vulnerability Manager et Compliance Manager vers la version 16.3.0 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.9] CVE-2026-140286 — Absence d'authentification client sur l'écouteur Beats dans Logstash</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-140286</link>
+<guid isPermaLink="false">CVE-2026-140286</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Un problème survient lorsqu'un écouteur Beats est exposé sur le port 5044, notamment derrière des exemples d'ingress Kubernetes publics. L'authentification client étant optionnelle, le processus de négociation TLS (TLS handshake) se complète sans qu'aucun certificat client ne soit présenté.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.8] CVE-2026-152663 — Utilisation d'un gestionnaire de confiance non sécurisé dans org.jgroups.kubernetes:jgroups-kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-152663</link>
+<guid isPermaLink="false">CVE-2026-152663</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille a été découverte dans org.jgroups.kubernetes:jgroups-kubernetes où KUBE_PING se replie sur un gestionnaire de confiance non sécurisé si le certificat CA Kubernetes configuré est manquant, vide ou illisible.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.7] CVE-2026-127241 — Divulgation de jeton d'API dans SolarWinds Observability Kubernetes collector</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127241</link>
+<guid isPermaLink="false">CVE-2026-127241</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité de divulgation d'informations touche le collecteur Kubernetes de SolarWinds Observability. Dans une configuration spécifique de pod, le jeton d'API du collecteur peut être transmis à ce pod.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.1] CVE-2026-145352 — Vulnérabilité de lien symbolique dans le paquet Red Hat Grafana</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-145352</link>
+<guid isPermaLink="false">CVE-2026-145352</guid>
+<pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité de suivi de lien symbolique a été trouvée dans le scriptlet de post-installation du paquet Red Hat Grafana. Un attaquant local contrôlant déjà le compte de service grafana peut remplacer le fichier de base de données par un lien symbolique lors des opérations d'installation ou de mise à niveau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Appliquer les correctifs fournis par Red Hat pour le paquet Grafana.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-150026 — Consommation excessive de mémoire via WebSocket dans Teleport</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-150026</link>
+<guid isPermaLink="false">CVE-2026-150026</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Teleport lit les messages WebSocket sans limite de taille lors de la jonction d'un utilisateur à une session Kubernetes. Le flux de session dans lib/kube/proxy/streamproto/proto.go appelle ReadMessage() sans limite de lecture, entraînant une mise en mémoire tampon complète de chaque message.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-149665 — Contournement d'autorisation dans Monoscope</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-149665</link>
+<guid isPermaLink="false">CVE-2026-149665</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Monoscope souffre d'une vulnérabilité d'absence de contrôle d'autorisation dans les gestionnaires de télémétrie de projets sous /p/{projectID}/. Les vérifications de appartenance Projects.sessionAndProject sont ignorées.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.4] CVE-2026-71860 — Contournement d'autorisation dans Kubeflow Model Registry</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-71860</link>
+<guid isPermaLink="false">CVE-2026-71860</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Kubeflow Model Registry fournit une interface centrale pour l'indexation et la gestion des modèles d'apprentissage automatique. Avant la version 0.3.11, des routes de transfert de modèle autorisent le paramètre de requête namespace tandis que leurs gestionnaires opèrent sur le paramètre jobNamespace ou un espace de noms du corps de la requête, et le mode d'authentification interne exécute des opérations Kubernetes avec le ServiceAccount BFF plutôt qu'avec les informations d'identification de l'appelant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Kubeflow Model Registry vers la version 0.3.11 ou ultérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-147155 — Divulgation d'identifiants de proxy dans Keycloak Operator pour Kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147155</link>
+<guid isPermaLink="false">CVE-2026-147155</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Un défaut a été détecté dans le Keycloak Operator pour Kubernetes et OpenShift. Lors de la configuration des paramètres de proxy avec des identifiants stockés dans un Secret, l'opérateur recopie ces identifiants en texte clair dans les variables d'environnement du StatefulSet Keycloak généré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.8] CVE-2026-126533 — Contournement de privilèges et SSRF dans Kubernetes kube-controller-manager</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-126533</link>
+<guid isPermaLink="false">CVE-2026-126533</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Un problème de sécurité a été découvert dans Kubernetes permettant à un utilisateur authentifié disposant de droits de création de ressources et de contrôle sur des Services, Pods ou Noms d'obtenir le jeton de compte de service du ramasse-miettes (garbage collector). Cette vulnérabilité repose sur l'utilisation d'une référence de propriétaire forgée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour appliquer les correctifs ou désactiver le ramasse-miettes si applicable.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-124275 — Exécution de code arbitraire ou déni de service dans Kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-124275</link>
+<guid isPermaLink="false">CVE-2026-124275</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité de compétition (data race) a été découverte dans l'évaluateur JSONPath de k8s.io/client-go lors de lectures concurrentes au format Table sur des CustomResourceDefinitions utilisant le mot-clé range dans additionalPrinterColumns[]. Le composant kube-apiserver est directement touché.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.6] CVE-2026-147639 — Fuite d'identifiants dans les journaux et rapports de Traefik</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147639</link>
+<guid isPermaLink="false">CVE-2026-147639</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Traefik ne masque pas les mots de passe des fournisseurs Docker et Swarm, les jetons des fournisseurs Knative, ni les en-têtes HTTP lors de la journalisation de la configuration statique au niveau DEBUG. De plus, les en-têtes du fournisseur HTTP sont inclus dans les fichiers d'assistance (support dumps) et les statistiques d'utilisation anonymes.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Traefik vers les versions 3.7.20, 3.8.0 ou ultérieures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.3] CVE-2026-77624 — Élévation de privilèges dans Kargo pour Kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-77624</link>
+<guid isPermaLink="false">CVE-2026-77624</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Dans Kargo pour Kubernetes, les points d'accès génériques POST/PUT /v1beta1/resources et leurs équivalents gRPC ne vérifient de manière sommaire que les permissions de création ou de mise à jour. Kargo écrit ensuite les ressources RBAC Kubernetes avec ses propres identifiants sur-privilégiés. Un utilisateur authentifié disposant de droits délégués de gestion RBAC peut ainsi élever ses privilèges au sein du projet.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour Kargo vers l'une des versions corrigées : 1.9.10, 1.10.9, 1.11.12 ou 1.12.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.3] CVE-2026-111192 — Usurpation de script d'analyse lors de la validation dans Kubernetes</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111192</link>
+<guid isPermaLink="false">CVE-2026-111192</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Lorsqu'un administrateur examine et valide des scripts via la commande find-analysis-scripts, le contenu affiché pour révision peut différer de celui couvert par le hash de confiance généré. Un attaquant peut exploiter cette faille en créant un document d'analyse spécifique. Cela lui permet de présenter un script inoffensif lors de la revue alors que le hash de confiance est associé à un script malveillant.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.0] CVE-2026-147024 — Contournement de la validation Origin WebSocket dans OpenShift Console</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-147024</link>
+<guid isPermaLink="false">CVE-2026-147024</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans la console OpenShift permet aux requêtes de surclassement WebSocket de contourner la validation d'Origin, car le retour de la méthode sécurisée CSRF survient avant le contrôle d'Origin WebSocket.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.4] CVE-2026-127317 — Validation d'entrée incorrecte dans Portworx Spec Generator</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-127317</link>
+<guid isPermaLink="false">CVE-2026-127317</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une vulnérabilité de validation d'entrée incorrecte affecte le service Portworx Spec Generator (install.portworx.com). Elle permet à une URL d'installation piégée d'injecter des ressources Kubernetes non souhaitées dans le manifeste généré.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Aucune action requise par le client : le correctif a été directement appliqué sur le service hébergé.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.1] CVE-2026-137447 — Divulgation de secrets dans NGINX Gateway Fabric</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-137447</link>
+<guid isPermaLink="false">CVE-2026-137447</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Nginx&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans NGINX Gateway Fabric permet à un attaquant authentifié disposant de permissions de créer des ressources AuthenticationFilter et des secrets Kubernetes de provoquer la copie des informations d'identification de ces secrets dans tous les pods du plan de données du cluster, y compris ceux n'utilisant pas le filtre. Il s'agit d'un problème au niveau du plan de commande.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Mettre à jour NGINX Gateway Fabric vers la version 2.9.2 ou ultérieure en suivant les recommandations du bulletin de l'éditeur.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 8.7] CVE-2026-133570 — Injection de directives NGINX dans NGINX Gateway Fabric</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133570</link>
+<guid isPermaLink="false">CVE-2026-133570</guid>
+<pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes, Nginx&lt;/p&gt;&lt;p&gt;Une vulnérabilité dans NGINX Gateway Fabric permet à un attaquant authentifié disposant des permissions de créer des ressources HTTPRoute d'injecter des directives NGINX arbitraires dans la configuration du plan de données d'une passerelle partagée.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour obtenir les correctifs et mettre à jour NGINX Gateway Fabric vers la version 2.9.2 ou supérieure.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-133354 — Défaut d'élévation de privilèges dans Operator Lifecycle Manager v0 (OLMv0)</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-133354</link>
+<guid isPermaLink="false">CVE-2026-133354</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Un défaut d'élévation de privilèges a été découvert dans Operator Lifecycle Manager v0 (OLMv0). L'agrégation automatique des permissions pour les ressources personnalisées détenues par les opérateurs dans des rôles Kubernetes intégrés permet à un utilisateur disposant d'un rôle affecté via un RoleBinding de namespace d'accéder aux ressources personnalisées de l'opérateur. Si un opérateur installé traite ces ressources avec des privilèges plus larges sans vérification d'autorisation suffisante, l'utilisateur peut exécuter des actions au-delà de ses propres permissions, allant jusqu'à l'accès administrateur de cluster.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Non précisé dans les sources : consulter l'avis de l'éditeur&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.3] CVE-2026-91182 — Open-cluster-management: open-cluster-management: privilege escalation and unauthorized resource modification in grpc broker</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-91182</link>
+<guid isPermaLink="false">CVE-2026-91182</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;A flaw was found in open-cluster-management. An agent communicating via the gRPC broker can bypass authorization by manipulating the `ce-clustername` cloud event header attribute, which is used for authorization, independently of the actual event payload. This allows a registered managed cluster to gain unauthorized access, enabling it to move itself into other tenants' ManagedClusterSets and overwrite other clusters' ManagedCluster objects in the hub. The primary consequence is a breach of isolation between managed clusters, leading to unauthorized modification of cluster resources. This can lead to unauthorized receipt of newly delivered tenant workloads, policies, and secrets via Placement decisions. Additionally, an attacker can arbitrarily overwrite other clusters' ManagedCluster objects on the hub or perform unauthorized writes inside another cluster's dedicated hub namespace, such as forging Lease liveness heartbeats to manipulate availability status.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 3.9] CVE-2026-111361 — Container-libs: digest and signature validation bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-111361</link>
+<guid isPermaLink="false">CVE-2026-111361</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Red Hat Enterprise Linux, Kubernetes&lt;/p&gt;&lt;p&gt;A flaw was found in the containers/image library. This flaw allows a remote attacker operating a malicious or compromised registry to bypass container image signature and digest verification checks. When parsing container manifests, the library computes the manifest digest using unverified header data from legacy schema formats rather than hashing the actual manifest content. Consequently, an attacker can present a crafted manifest that reproduces the digest of an authentic, trusted image, causing client tools to accept and run untrusted container images.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.9] CVE-2026-136558 — Autorisation incorrecte dans Microsoft Azure Kubernetes Service</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-136558</link>
+<guid isPermaLink="false">CVE-2026-136558</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Une faille d'autorisation incorrecte a été découverte dans Microsoft Azure Kubernetes Service. Elle permet à un attaquant autorisé d'élever ses privilèges sur le réseau.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Correctif :&lt;/b&gt; Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs via le lien fourni.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-102644 — Portainer: Authorization Bypass in Docker Dashboard Endpoint</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-102644</link>
+<guid isPermaLink="false">CVE-2026-102644</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Portainer Community Edition is a lightweight service delivery platform for containerized applications that can be used to manage Docker, Swarm, Kubernetes and ACI environments. In versions from 2.22.0 before 2.39.4 and 2.44.0, the /api/docker/{id}/dashboard endpoint lacks the environment-level authorization check applied to /api/endpoints/{id}. Any authenticated user can enumerate sequential environment identifiers and retrieve aggregate container, image, volume, network, service, and stack statistics for Docker environments without assigned access. The information includes image storage size and environment scale, but does not provide resource modification, command execution, or container contents. Both Community Edition and Business Edition share the affected code. This issue is fixed in versions 2.39.4 and in version 2.44.0.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 5.3] CVE-2026-82297 — Incorrect Authorization in Elastic Cloud on Kubernetes Leading to Information Disclosure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-82297</link>
+<guid isPermaLink="false">CVE-2026-82297</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Incorrect Authorization (CWE-863) in Elastic Cloud on Kubernetes can lead to information disclosure via Exploiting Incorrectly Configured Access Control Security Levels (CAPEC-180).&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 6.5] CVE-2026-72635 — Insufficiently Protected Credentials in Elastic Cloud on Kubernetes Leading to Information Disclosure</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-72635</link>
+<guid isPermaLink="false">CVE-2026-72635</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Insufficiently Protected Credentials (CWE-522) in Elastic Cloud on Kubernetes (ECK) can lead to information disclosure via Retrieve Embedded Sensitive Data (CAPEC-37). A Logstash API basic authentication credential sourced from a Kubernetes Secret was resolved during operator reconciliation and written to a Kubernetes object that is not subject to Secret access controls. A principal holding read permissions on that object, but no read permission on the Secret, could recover the credential in cleartext.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 4.9] CVE-2026-138810 — Elastic Cloud on Kubernetes Policy Configuration Validation Bypass</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-138810</link>
+<guid isPermaLink="false">CVE-2026-138810</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;An issue was discovered in Elastic Cloud on Kubernetes where a user with namespace-scoped permissions can bypass source-integrity validation for policy configurations. By submitting a specially crafted payload to modify an internal configuration resource, an attacker can remove a per-key restriction. This causes the product to copy unselected, active credentials from a central cross-namespace source into a tenant-readable resource. An attacker could use the disclosed credentials to gain unauthorized access to protected data.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 7.0] CVE-2026-16789 — Calico CNI pod annotations allow releasing and taking over other workloads' IP addresses</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-16789</link>
+<guid isPermaLink="false">CVE-2026-16789</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;In Calico deployments that use the Kubernetes API datastore and Calico IPAM, the Calico CNI plugin released a pod's previously recorded IP addresses before assigning addresses requested through the cni.projectcalico.org/ipAddrs annotation. Before a pod has been assigned an IP, those previously recorded addresses are derived from pod annotations, such as cni.projectcalico.org/podIP, which are controlled by whoever creates the pod. The release was performed by address alone, without checking that the address belonged to the pod. A user with privileges to create pods in any namespace could therefore cause Calico IPAM to release IP addresses belonging to workloads in other namespaces and on other nodes. A released address could then be assigned to another pod, including the attacker's own pod in the same request, resulting in duplicate IP addresses, loss of connectivity for the affected workload, and interception or impersonation of traffic destined for it.&lt;/p&gt;</description>
+</item>
+<item>
+<title>[CVSS 9.4] CVE-2026-129109 — Calico FlexVolume driver pod UID path traversal allows container escape to the host</title>
+<link>https://bluethox.github.io/veille-cve/alerte.html?id=CVE-2026-129109</link>
+<guid isPermaLink="false">CVE-2026-129109</guid>
+<pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;b&gt;Produits :&lt;/b&gt; Kubernetes&lt;/p&gt;&lt;p&gt;Calico installations managed by the Tigera Operator install a FlexVolume driver (nodeagent~uds/uds) on every Linux node by default, and the kubelet runs this driver as root on the host whenever a pod mounts a volume that uses it. The driver read the pod UID, pod name, namespace and service account from the volume options supplied with the mount request, and used the pod UID as a component of host filesystem paths without validating it. Kubernetes reserves those option keys for the kubelet, but the driver matched option keys by case-folding, so a pod creator could supply the values through an alternate spelling of a reserved key that the Kubernetes API server does not recognize as reserved. A user who can create pods in a namespace that does not enforce the Pod Security Standards restricted profile could therefore set a pod UID containing path traversal sequences and cause the driver to bind-mount a host directory of their choice, including the node's root filesystem, read-write into their pod. This allows escape from the container to root on the node. If the pod is scheduled on a control-plane node, the attacker can also read the cluster administrator credentials and the cluster CA private key, leading to full cluster compromise. The same weakness lets the pod cause a root-owned file to be written outside the driver's own directories, and choose the pod name, namespace and service account that the driver records as the workload's identity.&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
